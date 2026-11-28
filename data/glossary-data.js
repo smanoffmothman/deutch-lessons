@@ -1476,5 +1476,17 @@ const GLOSSARY = [
   {de: "das Studium abschließen (schloss ab, hat abgeschlossen)", uk: "закінчити навчання (у виші)", klas: "8", modul: "C", lektion: 11},
   {de: "das Jubiläum (die Jubiläen)", uk: "ювілей", klas: "8", modul: "C", lektion: 11},
   {de: "der Friedhof (die Friedhöfe)", uk: "кладовище", klas: "8", modul: "C", lektion: 11},
-  {de: "das Schaffen", uk: "творчість", klas: "8", modul: "C", lektion: 11}
+  {de: "das Schaffen", uk: "творчість", klas: "8", modul: "C", lektion: 11},
+  {de: "der Lieblingsautor / die Lieblingsautorin", uk: "улюблений автор / улюблена авторка", klas: "8", modul: "C", lektion: 12},
+  {de: "das Lieblingswerk (die Lieblingswerke)", uk: "улюблений твір", klas: "8", modul: "C", lektion: 12},
+  {de: "die Übersetzung (die Übersetzungen)", uk: "переклад", klas: "8", modul: "C", lektion: 12},
+  {de: "vorlesen (trennbar) (las vor, hat vorgelesen)", uk: "читати вголос", klas: "8", modul: "C", lektion: 12},
+  {de: "weinen", uk: "плакати", klas: "8", modul: "C", lektion: 12},
+  {de: "schluchzen", uk: "схлипувати, ридати", klas: "8", modul: "C", lektion: 12},
+  {de: "der Bettler (die Bettler)", uk: "жебрак", klas: "8", modul: "C", lektion: 12},
+  {de: "der Stern (die Sterne)", uk: "зірка", klas: "8", modul: "C", lektion: 12},
+  {de: "das Herz (die Herzen)", uk: "серце", klas: "8", modul: "C", lektion: 12},
+  {de: "die Liebe", uk: "любов, кохання", klas: "8", modul: "C", lektion: 12},
+  {de: "der Schmerz (die Schmerzen)", uk: "біль", klas: "8", modul: "C", lektion: 12},
+  {de: "die Qual (die Qualen)", uk: "мука", klas: "8", modul: "C", lektion: 12}
 ];

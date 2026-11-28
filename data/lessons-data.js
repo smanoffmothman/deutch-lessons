@@ -1387,5 +1387,17 @@ const LESSONS = [
     gram: ["relativsaetze", "tempusformen", "nebensaetze"],
     hook: "undu",
     dz: "Ein Interview mit Iwan Franko: Stell dir vor, du bist Reporterin oder Reporter unserer Schülerzeitung und kannst mit Iwan Franko sprechen. 1) Schreib ein Interview mit 6–8 Fragen und Antworten (z. B. „Herr Franko, woher stammen Sie?“ – „Ich stamme aus Galizien. Ich wurde 1856 in Nahujewytschi geboren.“). 2) Benutze Informationen aus Üb. 3 und Üb. 4: Studium, erste Werke, Übersetzungen, Doktorarbeit in Wien. 3) In seinen Antworten erzählt Franko über sein Leben – benutze mindestens vier Verben im Präteritum (z. B. studierte, erschien, übersetzte, verteidigte) und einen Relativsatz (z. B. „‚Sachar Berkut‘ ist eine Novelle, die …“). 4) Such im Internet noch eine interessante Tatsache über Franko und bau sie in das Interview ein. Nächstes Mal spielen wir eure Interviews zu zweit vor."
+  },
+  {
+    klas: "8",
+    modul: "C",
+    lektion: 12,
+    nazva: "Unsere ukrainischen Lieblingsautoren",
+    opys: "Улюблений автор: слухаємо, доповнюємо й читаємо вголос вірш Івана Франка «Як почуєш вночі край свойого вікна…» зі збірки «Зів'яле листя» в німецькому перекладі (Hörst du einst in der Nacht …), порівнюємо його з оригіналом, розповідаємо про улюблених українських авторів (Mir gefällt Lessja Ukrajinka. Mir gefallen Frankos Märchen. Ich finde diesen Roman spannend. Am besten hat mir sein Werk … gefallen) і відгадуємо загадки «Wer bin ich?» про Шевченка, Лесю Українку, Нестайка, Котляревського й Франка.",
+    file: "klas-8/modul-c/lektion-12.html",
+    nove: true,
+    gram: ["rektion-verben", "personalpronomen", "demonstrativpronomen"],
+    hook: "fakt",
+    dz: "„Wer bin ich?“ – ein Rätsel über eine ukrainische Schriftstellerin oder einen ukrainischen Schriftsteller (wie in Üb. 5): 1) Wähle eine Autorin oder einen Autor, aber nicht aus Üb. 5 (z. B. Marko Wowtschok, Mychajlo Kozjubynskyj, Lina Kostenko, Hryhorij Skoworoda). 2) Schreib 5 Tipps in der Ich-Form – vom schwersten zum leichtesten: zuerst Geburtsjahr und Ort, dann Tatsachen aus dem Leben, am Ende ein bekanntes Werk. Den Namen nennst du nicht! 3) Benutze mindestens zwei Verben im Präteritum (z. B. „Ich wurde … geboren.“, „Ich schrieb …“) und einen Relativsatz (z. B. „Ich habe ein Buch geschrieben, das …“). 4) Lern außerdem die ersten vier Zeilen von Frankos Gedicht aus Üb. 1 auswendig. Nächstes Mal lest ihr eure Rätsel Tipp für Tipp vor, und die Klasse rät: Wer bist du?"
   }
 ];
