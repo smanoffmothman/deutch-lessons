@@ -1511,5 +1511,17 @@ const GLOSSARY = [
   {de: "herunterladen (trennbar) (Dateien herunterladen)", uk: "завантажувати (файли з інтернету)", klas: "9", modul: "C", lektion: 5},
   {de: "abrufen (trennbar) (Fahrpläne abrufen)", uk: "переглядати, отримувати онлайн (розклад руху)", klas: "9", modul: "C", lektion: 5},
   {de: "statt … zu (+ Infinitiv)", uk: "замість того щоб (Statt … zu kaufen, … — Замість того щоб купувати, …)", klas: "9", modul: "C", lektion: 5},
-  {de: "ohne … zu (+ Infinitiv)", uk: "не роблячи чогось (… ohne … herunterzuladen — не завантажуючи)", klas: "9", modul: "C", lektion: 5}
+  {de: "ohne … zu (+ Infinitiv)", uk: "не роблячи чогось (… ohne … herunterzuladen — не завантажуючи)", klas: "9", modul: "C", lektion: 5},
+  {de: "das Fachforum (die Fachforen)", uk: "тематичний форум (форуми)", klas: "9", modul: "C", lektion: 6},
+  {de: "mit jemandem in Kontakt bleiben", uk: "підтримувати зв'язок із кимось", klas: "9", modul: "C", lektion: 6},
+  {de: "sich weiterbilden (trennbar)", uk: "навчатися далі, підвищувати кваліфікацію", klas: "9", modul: "C", lektion: 6},
+  {de: "die Erfindung (die Erfindungen)", uk: "винахід (винаходи)", klas: "9", modul: "C", lektion: 6},
+  {de: "rund um die Uhr", uk: "цілодобово", klas: "9", modul: "C", lektion: 6},
+  {de: "Ahnung haben (von etwas)", uk: "розумітися (на чомусь)", klas: "9", modul: "C", lektion: 6},
+  {de: "sich anmelden (trennbar)", uk: "зареєструватися, увійти (на сайті)", klas: "9", modul: "C", lektion: 6},
+  {de: "die Streaming-Plattform (die Streaming-Plattformen)", uk: "стримінгова платформа", klas: "9", modul: "C", lektion: 6},
+  {de: "die Printmedien (Pl.)", uk: "друковані ЗМІ", klas: "9", modul: "C", lektion: 6},
+  {de: "an Bedeutung verlieren", uk: "втрачати значення", klas: "9", modul: "C", lektion: 6},
+  {de: "die Nutzungsdauer", uk: "тривалість користування", klas: "9", modul: "C", lektion: 6},
+  {de: "die Zeitersparnis", uk: "економія часу", klas: "9", modul: "C", lektion: 6}
 ];

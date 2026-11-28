@@ -1423,5 +1423,17 @@ const LESSONS = [
     gram: ["infinitiv-um-zu", "trennbare-verben"],
     hook: "prognose",
     dz: "Internet-Interview: 1) Frag drei Personen aus verschiedenen Generationen (z. B. Eltern, Großeltern, Geschwister oder Freunde): „Wozu benutzt du das Internet? Was machst du im Internet am liebsten? Was machst du lieber ohne Internet?“ Notiere die Antworten in einer Tabelle: Name – Wozu? – Lieber ohne Internet. 2) Schreib zu jeder Person zwei Sätze mit Infinitivgruppen: einen mit „um … zu“ und einen mit „statt … zu“ oder „ohne … zu“, z. B. „Meine Oma benutzt das Internet, um mit uns zu chatten.“ oder „Statt E-Bücher zu lesen, kauft mein Vater lieber Bücher aus Papier.“ Achte auf trennbare Verben (herunterzuladen, abzurufen)! 3) Lern die Wörter aus Üb. 1 mit dem Plural (das Forum – die Foren …). Nächstes Mal vergleichen wir: Wozu benutzen junge und ältere Menschen das Internet?"
+  },
+  {
+    klas: "9",
+    modul: "C",
+    lektion: 6,
+    nazva: "Jugendliche und das Internet",
+    opys: "Молодь та інтернет: доповнюємо речення словами um, statt чи ohne (… ohne sich anzumelden) і граємо в «Internetnutzer», слухаємо, навіщо Луїза, Ян та Анна користуються інтернетом (in Kontakt bleiben, Hilfe in Fachforen bekommen, Fremdsprachen lernen), читаємо текст про німецьку молодь онлайн за дослідженням JIM, підбираємо до нього заголовок і коментуємо цифри (über 90 Prozent, etwa zwei Drittel, nur noch 15 Prozent).",
+    file: "klas-9/modul-c/lektion-6.html",
+    nove: true,
+    gram: ["infinitiv-um-zu", "zahlwoerter"],
+    hook: "fakt",
+    dz: "Unsere Mini-JIM-Studie: 1) Frag mindestens sechs Personen (Mitschüler, Freunde oder Familie): „Wie viele Stunden bist du täglich online?“, „Was machst du im Internet am meisten (soziale Netzwerke, Videos und Filme, Spiele, Lernen, Einkaufen)?“ und „Liest du noch gedruckte Zeitungen oder Bücher?“ 2) Mach eine kleine Infografik (A4) mit deinen Ergebnissen: Zahlen, Prozente oder Bruchzahlen und ein Diagramm oder Bilder. 3) Schreib 5–6 Sätze dazu wie in Üb. 4, z. B. „Fast die Hälfte der Befragten ist täglich mehr als drei Stunden online.“, „Etwa zwei Drittel …“, „Nur eine Person liest noch …“. 4) Schreib einen Satz mit „um … zu“ und einen mit „statt … zu“ oder „ohne … zu“ (z. B. „Die meisten benutzen das Internet, um Videos anzusehen.“). 5) Lern die Wörter aus der Stunde. Nächstes Mal vergleichen wir unsere Ergebnisse mit der JIM-Studie: Sind wir genauso viel online wie die Jugendlichen in Deutschland?"
   }
 ];
