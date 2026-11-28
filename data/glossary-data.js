@@ -1499,5 +1499,17 @@ const GLOSSARY = [
   {de: "der / die Erwachsene (die Erwachsenen)", uk: "дорослий / доросла (дорослі)", klas: "9", modul: "C", lektion: 4},
   {de: "kaum (Kaum beliebt sind bei uns Nachrichten.)", uk: "майже не, ледь (Новини в нас майже не популярні.)", klas: "9", modul: "C", lektion: 4},
   {de: "das Säulendiagramm (die Säulendiagramme)", uk: "стовпчикова діаграма", klas: "9", modul: "C", lektion: 4},
-  {de: "das Sechstel (ein Sechstel der Befragten)", uk: "шоста частина (шоста частина опитаних)", klas: "9", modul: "C", lektion: 4}
+  {de: "das Sechstel (ein Sechstel der Befragten)", uk: "шоста частина (шоста частина опитаних)", klas: "9", modul: "C", lektion: 4},
+  {de: "der / das Blog (die Blogs)", uk: "блог (блоги)", klas: "9", modul: "C", lektion: 5},
+  {de: "das Forum (die Foren)", uk: "форум (форуми)", klas: "9", modul: "C", lektion: 5},
+  {de: "die SMS (die SMS)", uk: "есемеска, SMS-повідомлення", klas: "9", modul: "C", lektion: 5},
+  {de: "simsen", uk: "писати есемески (розм.)", klas: "9", modul: "C", lektion: 5},
+  {de: "die Kommunikation", uk: "спілкування, комунікація", klas: "9", modul: "C", lektion: 5},
+  {de: "kommunizieren (mit jemandem kommunizieren)", uk: "спілкуватися (з кимось)", klas: "9", modul: "C", lektion: 5},
+  {de: "die KI (= die Künstliche Intelligenz)", uk: "ШІ (= штучний інтелект)", klas: "9", modul: "C", lektion: 5},
+  {de: "generieren (Bilder mit KI generieren)", uk: "генерувати (генерувати зображення за допомогою ШІ)", klas: "9", modul: "C", lektion: 5},
+  {de: "herunterladen (trennbar) (Dateien herunterladen)", uk: "завантажувати (файли з інтернету)", klas: "9", modul: "C", lektion: 5},
+  {de: "abrufen (trennbar) (Fahrpläne abrufen)", uk: "переглядати, отримувати онлайн (розклад руху)", klas: "9", modul: "C", lektion: 5},
+  {de: "statt … zu (+ Infinitiv)", uk: "замість того щоб (Statt … zu kaufen, … — Замість того щоб купувати, …)", klas: "9", modul: "C", lektion: 5},
+  {de: "ohne … zu (+ Infinitiv)", uk: "не роблячи чогось (… ohne … herunterzuladen — не завантажуючи)", klas: "9", modul: "C", lektion: 5}
 ];

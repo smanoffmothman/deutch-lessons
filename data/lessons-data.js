@@ -1411,5 +1411,17 @@ const LESSONS = [
     gram: ["zahlwoerter", "komparation", "verben-dass-infinitiv"],
     hook: "fehler",
     dz: "Ein Plakat für unsere Ausstellung „Unsere Lieblingssendungen“: 1) Wähle deine Lieblingssendung (eine ukrainische oder eine deutsche). 2) Mach ein Plakat (A4) mit einem Bild oder einer Zeichnung und einem Steckbrief: Name der Sendung, Sender, Wann läuft sie? (die Uhrzeit wie im Alltag, z. B. „um Viertel nach acht“), Art der Sendung, Moderator/in oder Hauptfiguren, Für wen ist sie? 3) Schreib 5–6 Sätze: Warum magst du die Sendung? Benutze „Mir gefällt …“, „Ich finde … spannend, weil …“ und einen Satz mit „dass“ (z. B. „Ich finde gut, dass man viel Neues erfährt.“). 4) Schreib unten auf das Plakat eine Frage an die Klasse (z. B. „Wer von euch sieht diese Sendung auch?“). 5) Hast du die E-Mail an Jan in Üb. 4 noch nicht fertig geschrieben? Dann schreib sie zu Ende. Nächstes Mal machen wir eine Ausstellung, stimmen ab, welche Sendung bei uns am beliebtesten ist, und kommentieren das Ergebnis mit Bruchzahlen."
+  },
+  {
+    klas: "9",
+    modul: "C",
+    lektion: 5,
+    nazva: "Das Internet in unserem Leben",
+    opys: "Інтернет: збираємо асоціації, слухаємо й повторюємо інтернет-слова з множиною (der Blog – die Blogs, das Forum – die Foren, die SMS – simsen, die Kommunikation – kommunizieren), розповідаємо, навіщо люди користуються інтернетом (Im Internet kann man Fahrpläne abrufen, Bilder mit KI generieren …), виводимо правило інфінітивних зворотів um … zu, statt … zu, ohne … zu (herunterzuladen) і пишемо три речення про себе й інтернет.",
+    file: "klas-9/modul-c/lektion-5.html",
+    nove: true,
+    gram: ["infinitiv-um-zu", "trennbare-verben"],
+    hook: "prognose",
+    dz: "Internet-Interview: 1) Frag drei Personen aus verschiedenen Generationen (z. B. Eltern, Großeltern, Geschwister oder Freunde): „Wozu benutzt du das Internet? Was machst du im Internet am liebsten? Was machst du lieber ohne Internet?“ Notiere die Antworten in einer Tabelle: Name – Wozu? – Lieber ohne Internet. 2) Schreib zu jeder Person zwei Sätze mit Infinitivgruppen: einen mit „um … zu“ und einen mit „statt … zu“ oder „ohne … zu“, z. B. „Meine Oma benutzt das Internet, um mit uns zu chatten.“ oder „Statt E-Bücher zu lesen, kauft mein Vater lieber Bücher aus Papier.“ Achte auf trennbare Verben (herunterzuladen, abzurufen)! 3) Lern die Wörter aus Üb. 1 mit dem Plural (das Forum – die Foren …). Nächstes Mal vergleichen wir: Wozu benutzen junge und ältere Menschen das Internet?"
   }
 ];
