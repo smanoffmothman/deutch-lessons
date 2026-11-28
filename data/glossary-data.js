@@ -1488,5 +1488,16 @@ const GLOSSARY = [
   {de: "das Herz (die Herzen)", uk: "серце", klas: "8", modul: "C", lektion: 12},
   {de: "die Liebe", uk: "любов, кохання", klas: "8", modul: "C", lektion: 12},
   {de: "der Schmerz (die Schmerzen)", uk: "біль", klas: "8", modul: "C", lektion: 12},
-  {de: "die Qual (die Qualen)", uk: "мука", klas: "8", modul: "C", lektion: 12}
+  {de: "die Qual (die Qualen)", uk: "мука", klas: "8", modul: "C", lektion: 12},
+  {de: "die Regionalsendung (die Regionalsendungen)", uk: "регіональна передача", klas: "9", modul: "C", lektion: 4},
+  {de: "die Sportsendung (die Sportsendungen)", uk: "спортивна передача", klas: "9", modul: "C", lektion: 4},
+  {de: "das Magazin (die Magazine) (Politik- und Wirtschaftsmagazine)", uk: "тележурнал, інформаційна програма (суспільно-політичні й економічні програми)", klas: "9", modul: "C", lektion: 4},
+  {de: "die Lieblingssendung (die Lieblingssendungen)", uk: "улюблена передача", klas: "9", modul: "C", lektion: 4},
+  {de: "der Platz (die Plätze) (auf Platz 1)", uk: "місце (у рейтингу) (на першому місці)", klas: "9", modul: "C", lektion: 4},
+  {de: "lösen (ein Quiz lösen)", uk: "розв'язувати, розгадувати (розгадувати вікторину)", klas: "9", modul: "C", lektion: 4},
+  {de: "etwas Ähnliches (Gibt es etwas Ähnliches?)", uk: "щось схоже (Чи є щось схоже?)", klas: "9", modul: "C", lektion: 4},
+  {de: "der / die Erwachsene (die Erwachsenen)", uk: "дорослий / доросла (дорослі)", klas: "9", modul: "C", lektion: 4},
+  {de: "kaum (Kaum beliebt sind bei uns Nachrichten.)", uk: "майже не, ледь (Новини в нас майже не популярні.)", klas: "9", modul: "C", lektion: 4},
+  {de: "das Säulendiagramm (die Säulendiagramme)", uk: "стовпчикова діаграма", klas: "9", modul: "C", lektion: 4},
+  {de: "das Sechstel (ein Sechstel der Befragten)", uk: "шоста частина (шоста частина опитаних)", klas: "9", modul: "C", lektion: 4}
 ];

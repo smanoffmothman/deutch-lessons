@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 4 · Modul C · Meine Lieblingssendung</title>
+<link rel="stylesheet" href="../../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../../assets/site-nav.js"></script>
+<script>
+  renderSiteNav('siteNav', { root: '../../../', active: 'klasy' });
+  renderCrumbs('crumbs', [
+    {label: 'Головна', href: '../../../index.html'},
+    {label: 'Уроки', href: '../../../klasy/index.html'},
+    {label: 'Клас 9'},
+    {label: 'Урок 4: Meine Lieblingssendung'}
+  ]);
+</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">LEKTION 4 · MODUL C</span>
+        <h1>Meine Lieblingssendung</h1>
+        <p class="sub">Улюблена телепередача: читаємо лист Яна про найпопулярніші передачі в Німеччині, будуємо за ним діаграму, коментуємо результати опитування в класі (Die meisten … sehen am liebsten …, Mehr als die Hälfte sieht …) і пишемо Янові відповідь про свою улюблену передачу.</p>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="start" aria-selected="true">Start</button>
+    <button class="tab-btn" data-tab="dz">Hausaufgabe</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Jans E-Mail</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Diagramm</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Unsere Umfrage</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Antwort an Jan</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== ПАНЕЛЬ: вступ ===== -->
+    <section class="panel active" id="panel-start">
+      <p class="section-label">Willkommen an Bord</p>
+      <h2 class="panel-title">Worum geht es heute?</h2>
+      <div class="card">
+        <p>Wir wissen schon, was wann im Fernsehen läuft. Aber welche Sendungen sehen die Menschen wirklich am liebsten? Jan aus Deutschland hat im Internet eine Statistik gefunden und schreibt Petryk eine E-Mail. Wir lesen seine E-Mail, machen dazu ein Diagramm und sprechen über eine Umfrage in einer ukrainischen Klasse. Zum Schluss schreibst du Jan eine Antwort – über deine Lieblingssendung.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Ми вже знаємо, що й коли йде по телевізору. Але які передачі люди насправді дивляться найохочіше? Ян із Німеччини знайшов в інтернеті статистику й пише Петрикові електронного листа. Ми прочитаємо його лист, побудуємо за ним діаграму й поговоримо про опитування в українському класі. Наприкінці ти напишеш Янові відповідь — про свою улюблену передачу.
+        </div>
+      </div>
+
+      <div id="hook"></div>
+      <div id="lz-start"></div>
+
+      <div class="dog-tip">
+        <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#DE9E3B"/></svg>
+        <p class="bubble">Interessant, nicht wahr? Heute zählen wir, was alle im Fernsehen sehen! 📊</p>
+      </div>
+    </section>
+
+    <!-- ===== ПАНЕЛЬ: перевірка ДЗ (dz уроку 9-C-3: чат про телепрограму) ===== -->
+    <section class="panel" id="panel-dz">
+      <p class="section-label">Hausaufgabenkontrolle</p>
+      <h2 class="panel-title">Перевірка домашнього завдання</h2>
+      <div class="ua-note">
+        Минулого уроку було задано: вибрати три передачі з телепрограми на сьогодні; написати чат (8–10 повідомлень) із другом чи подругою, де одна людина пропонує передачу, а друга відхиляє й пропонує іншу; використати вирази з усіх трьох колонок Üb. 4; називати канал і час розмовно; наприкінці — спільне рішення («Abgemacht!»). Бонус — опитати родину й написати речення з дробом.
+      </div>
+      <div id="dz-check">
+        <div class="card" style="margin-top:18px;">
+          <p class="section-label" style="margin:0 0 6px;">Teil A · Sofias Chat mit Taras</p>
+          <p class="lead">Так виглядає чат Софії. Обери правильне слово. Потім звір зі своїм чатом: чи є в тебе пропозиція, відмова, нова пропозиція й спільне рішення?</p>
+          <div id="dz-list">
+            <div class="fill-item"><span class="num">1)</span> Sofia: Hast du Lust, dir heute Abend „Wer wird Millionär?“ <select class="blank inline" data-ans="anzuschauen" aria-label="Wort 1"><option value="">—</option><option>anschauen</option><option>anzuschauen</option><option>angeschaut</option></select>?</div>
+            <div class="fill-item"><span class="num">2)</span> Taras: <select class="blank inline" data-ans="Leider" aria-label="Wort 2"><option value="">—</option><option>Abgemacht</option><option>Prima</option><option>Leider</option></select> habe ich keine Lust, mir eine Quizshow anzuschauen.</div>
+            <div class="fill-item"><span class="num">3)</span> Taras: Ich schlage vor, „Galileo“ zu sehen. Die Sendung läuft um <select class="blank inline" data-ans="Viertel nach" aria-label="Wort 3"><option value="">—</option><option>Viertel nach</option><option>Viertel vor</option><option>halb</option></select> sieben (19:15) auf ProSieben.</div>
+            <div class="fill-item"><span class="num">4)</span> Sofia: Hm, Wissenssendungen finde ich <select class="blank inline" data-ans="langweilig" aria-label="Wort 4"><option value="">—</option><option>super</option><option>langweilig</option><option>prima</option></select>.</div>
+            <div class="fill-item"><span class="num">5)</span> Sofia: Sehen wir uns lieber den Krimi <select class="blank inline" data-ans="an" aria-label="Wort 5"><option value="">—</option><option>zu</option><option>mit</option><option>an</option></select>! Er läuft um halb neun (20:30).</div>
+            <div class="fill-item"><span class="num">6)</span> Taras: Na gut, ich habe nichts <select class="blank inline" data-ans="dagegen" aria-label="Wort 6"><option value="">—</option><option>dagegen</option><option>dafür</option><option>davon</option></select>.</div>
+            <div class="fill-item"><span class="num">7)</span> Sofia: <select class="blank inline" data-ans="Abgemacht" aria-label="Wort 7"><option value="">—</option><option>Schade</option><option>Abgemacht</option><option>Leider</option></select>! Bis heute Abend! 📺</div>
+            <div class="fill-item"><span class="num">8)</span> Bonus: Zwei Fünftel meiner Familie <select class="blank inline" data-ans="sehen" aria-label="Wort 8"><option value="">—</option><option>sieht</option><option>seht</option><option>sehen</option></select> am liebsten Nachrichten.</div>
+          </div>
+          <div class="check-bar">
+            <button class="btn" id="dz-check-btn" type="button">Prüfen</button>
+            <button class="btn secondary" id="dz-reset" type="button">Zurücksetzen</button>
+            <span class="score-pill" id="dz-score"></span>
+          </div>
+        </div>
+        <div class="card tinted-teal">
+          <p class="section-label" style="margin:0 0 6px;">Teil B · Spielt eure Chats vor</p>
+          <p style="margin:0;">Spielt eure Chats zu zweit als Dialoge vor. Die anderen hören zu: Welche Sendung habt ihr am Ende gewählt? Wann und auf welchem Sender läuft sie?</p>
+          <div class="ua-note">
+            <span class="ua-label">🇺🇦 У класі</span>
+            Розіграйте свої чати в парах як діалоги. Інші слухають: яку передачу ви зрештою обрали? Коли й на якому каналі вона йде? Удома — прочитай свій чат уголос і перевір: щонайменше по два вирази з кожної колонки, канал і час розмовно, наприкінці «Abgemacht!».
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="dz-vocab-wrap" style="margin-top:18px;">
+        <p class="section-label" style="margin:0 0 6px;">Wörter-Check</p>
+        <p class="lead">Перевір слова з минулих уроків.</p>
+        <div id="dz-vocab"></div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 1: лист Яна ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Welche Sendungen sind in Deutschland besonders populär?</h2>
+      <p class="lead">A) Прочитай електронного листа Яна до Петрика.</p>
+      <div class="mail-window">
+        <div class="mail-titlebar">Neue Nachricht</div>
+        <div class="mail-fields">Von: Jan · An: Petryk · Betreff: Wer wird Millionär?</div>
+        <div class="mail-body">
+          Hallo Petryk,<br>
+          wie geht's? Was gibt es Neues? Vor ein paar Minuten habe ich mir die Quizsendung <i>Wer wird Millionär?</i> im Fernsehen angeschaut. Ich finde diese Sendung ziemlich interessant. Mir gefällt der Moderator und ich liebe es, Quiz zu lösen. Gibt es auch etwas Ähnliches in der Ukraine?<br>
+          Vor Kurzem habe ich im Internet eine Statistik über die populärsten Fernsehsendungen der Deutschen gesehen.<br>
+          Platz 1: Nachrichten (33 %)<br>
+          Platz 2: Regionalsendungen (29 %)<br>
+          Platz 3: Sportsendungen (20 %)<br>
+          Platz 4: Krimis und Krimiserien (10 %)<br>
+          Platz 5: Politik- und Wirtschaftsmagazine (8 %)<br>
+          Interessant, nicht wahr? Ich habe früher nicht gedacht, dass Nachrichten und Regionalsendungen am beliebtesten sind. Vielleicht bei den Erwachsenen. Und wie sieht es bei euch aus? Welche Sendungen mögt ihr – deine Mitschüler und du?<br>
+          Ich freue mich immer auf deine E-Mails!<br><br>
+          Liebe Grüße<br>
+          Dein Jan
+        </div>
+      </div>
+      <div class="merke">
+        <b>Корисні слова з листа:</b><br>
+        • <b>die Regionalsendung</b> — регіональна передача (новини й події однієї землі чи міста)<br>
+        • <b>das Politik- und Wirtschaftsmagazin</b> — суспільно-політична й економічна програма (не журнал на папері!)<br>
+        • <b>ein Quiz lösen</b> — розгадувати вікторину · <b>etwas Ähnliches</b> — щось схоже<br>
+        • <b>Platz 1</b> — перше місце · <b>am beliebtesten</b> — найпопулярніші · <b>die Erwachsenen</b> — дорослі
+      </div>
+      <p class="lead" style="margin-top:18px;">B) Що пише Ян? Обери правильну відповідь.</p>
+      <div id="ub1-quiz"></div>
+    </section>
+
+    <!-- ===== Üb. 2: діаграма ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">Wir machen ein Diagramm</h2>
+      <p class="lead">A) Петрик почав малювати стовпчикову діаграму (das Säulendiagramm) за листом Яна, але переплутав порядок стовпчиків і ще не підписав їх. Подивись на висоту кожного стовпчика й підпиши його.</p>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 4px;">Statistik aus Jans E-Mail:</p>
+        <p style="font-family:var(--serif); font-weight:700; font-size:19px; margin:0 0 12px;">Die populärsten Fernsehsendungen der Deutschen</p>
+        <svg viewBox="0 0 320 222" style="width:100%; max-width:420px; display:block; margin:0 auto;" role="img" aria-label="Säulendiagramm ohne Beschriftung: fünf Säulen A bis E, Achse von 0 bis 40 Prozent">
+          <g font-family="Public Sans, sans-serif" font-size="11" fill="#6B6257">
+            <line x1="44" y1="190" x2="308" y2="190" stroke="#2B2620" stroke-width="1.5"/>
+            <line x1="44" y1="147.5" x2="308" y2="147.5" stroke="#D9CFBB" stroke-dasharray="4 3"/>
+            <line x1="44" y1="105" x2="308" y2="105" stroke="#D9CFBB" stroke-dasharray="4 3"/>
+            <line x1="44" y1="62.5" x2="308" y2="62.5" stroke="#D9CFBB" stroke-dasharray="4 3"/>
+            <line x1="44" y1="20" x2="308" y2="20" stroke="#D9CFBB" stroke-dasharray="4 3"/>
+            <text x="38" y="194" text-anchor="end">0 %</text>
+            <text x="38" y="151.5" text-anchor="end">10 %</text>
+            <text x="38" y="109" text-anchor="end">20 %</text>
+            <text x="38" y="66.5" text-anchor="end">30 %</text>
+            <text x="38" y="24" text-anchor="end">40 %</text>
+          </g>
+          <rect x="56" y="105" width="38" height="85" rx="3" fill="#6FA8A0"/>
+          <rect x="108" y="49.75" width="38" height="140.25" rx="3" fill="#1F5C56"/>
+          <rect x="160" y="156" width="38" height="34" rx="3" fill="#8A9A8E"/>
+          <rect x="212" y="66.75" width="38" height="123.25" rx="3" fill="#DE9E3B"/>
+          <rect x="264" y="147.5" width="38" height="42.5" rx="3" fill="#B14E3E"/>
+          <g font-family="Public Sans, sans-serif" font-weight="700" font-size="15" fill="#2B2620" text-anchor="middle">
+            <text x="75" y="210">A</text>
+            <text x="127" y="210">B</text>
+            <text x="179" y="210">C</text>
+            <text x="231" y="210">D</text>
+            <text x="283" y="210">E</text>
+          </g>
+        </svg>
+      </div>
+      <div class="card" id="ub2-list">
+        <div class="fill-item"><span class="num">A)</span> Säule A: <select class="blank inline" data-ans="Sportsendungen" aria-label="Säule A"><option value="">—</option><option>Nachrichten</option><option>Regionalsendungen</option><option>Sportsendungen</option><option>Krimis und Krimiserien</option><option>Politik- und Wirtschaftsmagazine</option></select> – <select class="blank inline" data-ans="20 %" aria-label="Prozent A"><option value="">—</option><option>33 %</option><option>29 %</option><option>20 %</option><option>10 %</option><option>8 %</option></select></div>
+        <div class="fill-item"><span class="num">B)</span> Säule B: <select class="blank inline" data-ans="Nachrichten" aria-label="Säule B"><option value="">—</option><option>Nachrichten</option><option>Regionalsendungen</option><option>Sportsendungen</option><option>Krimis und Krimiserien</option><option>Politik- und Wirtschaftsmagazine</option></select> – <select class="blank inline" data-ans="33 %" aria-label="Prozent B"><option value="">—</option><option>33 %</option><option>29 %</option><option>20 %</option><option>10 %</option><option>8 %</option></select></div>
+        <div class="fill-item"><span class="num">C)</span> Säule C: <select class="blank inline" data-ans="Politik- und Wirtschaftsmagazine" aria-label="Säule C"><option value="">—</option><option>Nachrichten</option><option>Regionalsendungen</option><option>Sportsendungen</option><option>Krimis und Krimiserien</option><option>Politik- und Wirtschaftsmagazine</option></select> – <select class="blank inline" data-ans="8 %" aria-label="Prozent C"><option value="">—</option><option>33 %</option><option>29 %</option><option>20 %</option><option>10 %</option><option>8 %</option></select></div>
+        <div class="fill-item"><span class="num">D)</span> Säule D: <select class="blank inline" data-ans="Regionalsendungen" aria-label="Säule D"><option value="">—</option><option>Nachrichten</option><option>Regionalsendungen</option><option>Sportsendungen</option><option>Krimis und Krimiserien</option><option>Politik- und Wirtschaftsmagazine</option></select> – <select class="blank inline" data-ans="29 %" aria-label="Prozent D"><option value="">—</option><option>33 %</option><option>29 %</option><option>20 %</option><option>10 %</option><option>8 %</option></select></div>
+        <div class="fill-item"><span class="num">E)</span> Säule E: <select class="blank inline" data-ans="Krimis und Krimiserien" aria-label="Säule E"><option value="">—</option><option>Nachrichten</option><option>Regionalsendungen</option><option>Sportsendungen</option><option>Krimis und Krimiserien</option><option>Politik- und Wirtschaftsmagazine</option></select> – <select class="blank inline" data-ans="10 %" aria-label="Prozent E"><option value="">—</option><option>33 %</option><option>29 %</option><option>20 %</option><option>10 %</option><option>8 %</option></select></div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub2-check" type="button">Prüfen</button>
+        <button class="btn secondary" id="ub2-reset" type="button">Zurücksetzen</button>
+        <span class="score-pill" id="ub2-score"></span>
+      </div>
+      <div class="dog-tip">
+        <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#DE9E3B"/></svg>
+        <p class="bubble">Tipp: Die Linien helfen dir – jede Linie ist 10 % mehr. Welche Säule ist genau 10 % hoch? 📏</p>
+      </div>
+
+      <p class="lead" style="margin-top:18px;">B) Як сказати те саме дробом? Напиши дробове число (згадай Üb. 5 минулого уроку: ein Viertel, ein Fünftel …).</p>
+      <div class="card" id="ub2b-list">
+        <div class="fill-item"><span class="num">1)</span> 33 % → Ungefähr ein <input type="text" class="blank-input inline" data-ans="Drittel" aria-label="Bruchzahl 1"> der Deutschen sieht am liebsten Nachrichten.</div>
+        <div class="fill-item"><span class="num">2)</span> 29 % → Über ein <input type="text" class="blank-input inline" data-ans="Viertel" aria-label="Bruchzahl 2"> der Befragten mag Regionalsendungen.</div>
+        <div class="fill-item"><span class="num">3)</span> 20 % → Genau ein <input type="text" class="blank-input inline" data-ans="Fünftel" aria-label="Bruchzahl 3"> schaut sich am liebsten Sportsendungen an.</div>
+        <div class="fill-item"><span class="num">4)</span> 10 % → Ein <input type="text" class="blank-input inline" data-ans="Zehntel" aria-label="Bruchzahl 4"> der Befragten sieht gern Krimis und Krimiserien.</div>
+        <div class="fill-item"><span class="num">5)</span> 8 % → Fast ein <input type="text" class="blank-input inline" data-ans="Zehntel" aria-label="Bruchzahl 5"> interessiert sich für Politik- und Wirtschaftsmagazine.</div>
+        <div class="fill-item"><span class="num">6)</span> 33 % + 29 % = 62 % → Mehr als die <input type="text" class="blank-input inline" data-ans="Hälfte" aria-label="Bruchzahl 6"> sieht gern Nachrichten oder Regionalsendungen.</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub2b-check" type="button">Prüfen</button>
+        <button class="btn secondary" id="ub2b-reset" type="button">Zurücksetzen</button>
+        <span class="score-pill" id="ub2b-score"></span>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 3: опитування в класі ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Welche ukrainischen Sender und Sendungen habt ihr am liebsten?</h2>
+      <p class="lead">Клас 9a провів опитування. Ось результати (опитано 24 учні).</p>
+      <div class="card">
+        <div class="tb-wrap">
+          <table class="gtable">
+            <thead><tr><th>Welche Sender seht ihr am meisten?</th><th>Schüler/innen</th></tr></thead>
+            <tbody>
+              <tr><td>1+1</td><td>13</td></tr>
+              <tr><td>STB</td><td>6</td></tr>
+              <tr><td>ICTV</td><td>3</td></tr>
+              <tr><td>Suspilne</td><td>2</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="tb-wrap" style="margin-top:12px;">
+          <table class="gtable">
+            <thead><tr><th>Welche Sendungen mögt ihr?</th><th>Schüler/innen</th></tr></thead>
+            <tbody>
+              <tr><td>Serien</td><td>8</td></tr>
+              <tr><td>Comedyshows</td><td>6</td></tr>
+              <tr><td>Kochshows</td><td>4</td></tr>
+              <tr><td>Sportsendungen</td><td>3</td></tr>
+              <tr><td>Nachrichten</td><td>2</td></tr>
+              <tr><td>Quizsendungen</td><td>1</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="merke">
+        <b>Як коментувати результати опитування:</b><br>
+        • <b>Die meisten</b> Schüler/innen unserer Klasse <b>sehen</b> am liebsten … — дієслово в множині<br>
+        • (Mehr als) <b>die Hälfte sieht</b> … im Fernsehen. — дієслово в однині: <i>die Hälfte</i> — це одне ціле<br>
+        • <b>Ein</b> Drittel / Viertel / Fünftel … der Befragten (… Prozent) <b>schaut sich</b> gerne … <b>an</b>. — однина; але <b>zwei</b> Drittel … <b>sehen</b> — множина<br>
+        • Sehr beliebt <b>ist</b> (одне) / <b>sind</b> (кілька) auch …<br>
+        • <b>Kaum</b> beliebt ist / sind bei uns … — <b>kaum</b> = майже не<br>
+        Нагадування: 24 учні → 12 = die Hälfte · 8 = ein Drittel · 6 = ein Viertel · 4 = ein Sechstel · 3 = ein Achtel
+      </div>
+      <p class="lead" style="margin-top:18px;">A) Прокоментуй опитування класу 9a. Обери правильне слово.</p>
+      <div class="card" id="ub3-list">
+        <div class="fill-item"><span class="num">1)</span> Mehr als die Hälfte <select class="blank inline" data-ans="sieht" aria-label="Verb 1"><option value="">—</option><option>sehen</option><option>sieht</option></select> am liebsten 1+1.</div>
+        <div class="fill-item"><span class="num">2)</span> Ein <select class="blank inline" data-ans="Viertel" aria-label="Bruchzahl 2"><option value="">—</option><option>Drittel</option><option>Viertel</option><option>Achtel</option></select> der Befragten schaut sich gerne STB an.</div>
+        <div class="fill-item"><span class="num">3)</span> Ein <select class="blank inline" data-ans="Achtel" aria-label="Bruchzahl 3"><option value="">—</option><option>Sechstel</option><option>Viertel</option><option>Achtel</option></select> der Klasse sieht am meisten ICTV.</div>
+        <div class="fill-item"><span class="num">4)</span> Die meisten Schüler/innen unserer Klasse <select class="blank inline" data-ans="sehen" aria-label="Verb 4"><option value="">—</option><option>sehen</option><option>sieht</option></select> am liebsten Serien.</div>
+        <div class="fill-item"><span class="num">5)</span> Das ist ein <select class="blank inline" data-ans="Drittel" aria-label="Bruchzahl 5"><option value="">—</option><option>Drittel</option><option>Viertel</option><option>Fünftel</option></select> der Klasse.</div>
+        <div class="fill-item"><span class="num">6)</span> Sehr beliebt <select class="blank inline" data-ans="sind" aria-label="Verb 6"><option value="">—</option><option>ist</option><option>sind</option></select> auch Comedyshows.</div>
+        <div class="fill-item"><span class="num">7)</span> Ein <select class="blank inline" data-ans="Sechstel" aria-label="Bruchzahl 7"><option value="">—</option><option>Sechstel</option><option>Viertel</option><option>Zehntel</option></select> der Befragten schaut sich gerne Kochshows an.</div>
+        <div class="fill-item"><span class="num">8)</span> <select class="blank inline" data-ans="Kaum" aria-label="Wort 8"><option value="">—</option><option>Sehr</option><option>Kaum</option><option>Am</option></select> beliebt sind bei uns Nachrichten und Quizsendungen.</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub3-check" type="button">Prüfen</button>
+        <button class="btn secondary" id="ub3-reset" type="button">Zurücksetzen</button>
+        <span class="score-pill" id="ub3-score"></span>
+      </div>
+      <p class="lead" style="margin-top:18px;">B) Склади речення-коментарі з карток.</p>
+      <div class="card" id="ub3-order"></div>
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">Jetzt ihr! · Macht eine Umfrage</p>
+        <p style="margin:0;">Welche ukrainischen Sender seht ihr am meisten? Welche Sendungen mögt ihr? Was ist eure Lieblingssendung? Wie heißt sie? Macht eine Umfrage in eurer Klasse, zeichnet ein Diagramm an die Tafel und kommentiert die Ergebnisse mit den Ausdrücken aus dem Kasten.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 У класі</span>
+          Які українські канали ви дивитеся найчастіше? Які передачі вам подобаються? Яка ваша улюблена передача, як вона називається? Проведіть опитування в класі, намалюйте діаграму на дошці й прокоментуйте результати виразами з рамки. Удома — запитай 4–6 людей у родині чи серед друзів і прокоментуй результат одним реченням із дробом.
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 4: відповідь Янові ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Schreib eine Antwort an Jan</h2>
+      <p class="lead">A) Ось як відповів Янові Петрик (за опитуванням класу 9a з Üb. 3). Встав слова — три зайві.</p>
+      <div class="card" id="ub4-bank"></div>
+      <p class="lead" style="margin-top:18px;">B) А тепер твоя відповідь Янові. Відповідай на його запитання: чи є в Україні щось схоже на «Wer wird Millionär?», що дивиться твій клас (результати Üb. 3 або вашого опитування) і яка твоя улюблена передача.</p>
+      <div class="card" id="ub4-w"></div>
+      <div class="ua-note">
+        Вставка тексту в це поле вимкнена — набирай лист сам(а). Зразок початку: <i>Hallo Jan, vielen Dank für deine E-Mail! Deine Statistik finde ich sehr interessant. Bei uns …</i>
+      </div>
+    </section>
+
+    <!-- ===== ПРИКІНЦЕВА ПАНЕЛЬ ===== -->
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+      <div id="lz-check"></div>
+
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">Hausaufgabe für nächstes Mal</p>
+        <p>Ein Plakat für unsere Ausstellung „Unsere Lieblingssendungen“: 1) Wähle deine Lieblingssendung (eine ukrainische oder eine deutsche). 2) Mach ein Plakat (A4) mit einem Bild oder einer Zeichnung und einem Steckbrief: Name der Sendung, Sender, Wann läuft sie? (die Uhrzeit wie im Alltag, z. B. „um Viertel nach acht“), Art der Sendung, Moderator/in oder Hauptfiguren, Für wen ist sie? 3) Schreib 5–6 Sätze: Warum magst du die Sendung? Benutze „Mir gefällt …“, „Ich finde … spannend, weil …“ und einen Satz mit „dass“ (z. B. „Ich finde gut, dass man viel Neues erfährt.“). 4) Schreib unten auf das Plakat eine Frage an die Klasse (z. B. „Wer von euch sieht diese Sendung auch?“). 5) Hast du die E-Mail an Jan in Üb. 4 noch nicht fertig geschrieben? Dann schreib sie zu Ende. Nächstes Mal machen wir eine Ausstellung, stimmen ab, welche Sendung bei uns am beliebtesten ist, und kommentieren das Ergebnis mit Bruchzahlen.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Плакат для нашої виставки «Наші улюблені передачі»: 1) Обери свою улюблену передачу (українську чи німецьку). 2) Зроби плакат (А4) з картинкою чи малюнком і короткою анкетою: назва передачі, канал, коли вона йде (час — як у побуті, напр. «um Viertel nach acht»), вид передачі, ведучий / ведуча чи головні герої, для кого вона. 3) Напиши 5–6 речень: чому тобі подобається ця передача? Використай «Mir gefällt …», «Ich finde … spannend, weil …» і одне речення з «dass» (напр. «Ich finde gut, dass man viel Neues erfährt.»). 4) Унизу плаката напиши запитання до класу (напр. «Wer von euch sieht diese Sendung auch?»). 5) Не встиг(ла) дописати лист Янові в Üb. 4? Тоді допиши його. Наступного уроку влаштуємо виставку, проголосуємо, яка передача в нас найпопулярніша, і прокоментуємо результат дробами.
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Wörter zum Lernen</p>
+        <div class="chip-row" id="vocabChips"></div>
+      </div>
+
+      <div class="card" id="lessonGramWrap">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="lessonGram"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script src="../../../data/glossary-data.js"></script>
+<script src="../../../data/lessons-data.js"></script>
+<script src="../../../data/grammar-data.js"></script>
+<script src="../../../assets/lesson-interactions.js"></script>
+<script>
+  const LEKTION_KLAS = "9", LEKTION_MODUL = "C", LEKTION_LEKTION = 4;
+  const LEKTION_PREV_LEKTION = 3;
+
+  // ===== Цілі уроку «Ich kann …» (Start) + самооцінка-світлофор (Fertig!) =====
+  const LERNZIELE = [
+    {de: "Ich kann eine Statistik über Fernsehsendungen lesen und als Diagramm darstellen.", uk: "Я можу прочитати статистику про телепередачі й подати її у вигляді діаграми."},
+    {de: "Ich kann die Ergebnisse einer Umfrage mit „die meisten“, „die Hälfte“ und Bruchzahlen kommentieren.", uk: "Я можу прокоментувати результати опитування за допомогою «die meisten», «die Hälfte» і дробів."},
+    {de: "Ich kann in einer E-Mail über meine Lieblingssendung erzählen.", uk: "Я можу розповісти в електронному листі про свою улюблену передачу."}
+  ];
+  buildLernziele('lz-start', 'lz-check', LERNZIELE);
+
+  // ===== Хук входу: fehler (9-C-1 — prognose, 9-C-2 — fakt, 9-C-3 — undu) =====
+  buildHook('hook', {type: 'fehler', items: [
+    {s: "1967 eröffnet man in Deutschland das Farbfernsehen.", wrong: 1, fix: "eröffnete", hint: "Präteritum — Üb. 2 уроку 2"},
+    {s: "Ich schlage vor, heute Abend eine Quizshow sehen.", wrong: 7, fix: "zu sehen", hint: "vorschlagen + …"},
+    {s: "Die Nachrichten laufen um Viertel nach acht im ZDF.", ok: true}
+  ]});
+
+  (function renderLessonVocab(){
+    const box = document.getElementById('vocabChips');
+    if (!box || typeof GLOSSARY === 'undefined') return;
+    const words = GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_LEKTION
+    );
+    if (words.length === 0){
+      box.innerHTML = '<p class="empty-note">Слова для цього уроку ще не додані в глосарій.</p>';
+      return;
+    }
+    box.innerHTML = words.map(w =>
+      '<span class="chip static">' + w.de + ' — ' + w.uk + '</span>'
+    ).join('');
+  })();
+
+  // ===== Граматика до цього уроку у вкладці Fertig (поле gram у lessons-data.js) =====
+  (function renderLessonGrammar(){
+    const wrap = document.getElementById('lessonGramWrap');
+    const box = document.getElementById('lessonGram');
+    if (!wrap || !box) return;
+    const hide = () => { wrap.style.display = 'none'; };
+    if (typeof LESSONS === 'undefined' || typeof GRAMMAR === 'undefined') return hide();
+    const me = LESSONS.find(l => l.klas === LEKTION_KLAS && l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+    const topics = ((me && me.gram) || []).map(id => GRAMMAR.find(t => t.id === id)).filter(t => t && t.opublikovano > 0);
+    if (topics.length === 0) return hide();
+    const src = document.querySelector('script[src$="data/grammar-data.js"]').getAttribute('src');
+    const root = src.slice(0, src.length - 'data/grammar-data.js'.length);
+    box.innerHTML = topics.map(t =>
+      '<a class="gram-link" href="' + root + 'gramatyka/temy/' + t.id + '.html">'
+      + '<span class="k">' + t.uk + '</span>' + t.tema + '</a>'
+    ).join('');
+  })();
+
+  // ===== Wörter-Check у вкладці Hausaufgabe =====
+  function guessPos(de){
+    var base = (de || '').replace(/\([^)]*\)/g, '').trim();
+    if(/^(der|die|das)(\/(der|die|das))?\s/.test(base)) return 'noun';
+    if(/^sich\s/.test(base)) return 'verb';
+    if(/^am\s/.test(base)) return 'other'; // "am liebsten", "am besten" — прислівникова найвища форма, не дієслово
+    if(/\(\+(Gen|Dat|Akk)\.?\)/.test(de)) return 'prep';
+    var words = base.split(/\s+/);
+    var last = words[words.length - 1];
+    if(/(en|ern|eln)$/.test(last) && last === last.toLowerCase()) return 'verb';
+    return 'other'; // прикметники / прислівники / сталі вирази
+  }
+
+  (function renderDzVocabCheck(){
+    const wrap = document.getElementById('dz-vocab-wrap');
+    const box = document.getElementById('dz-vocab');
+    if (!wrap || !box || typeof GLOSSARY === 'undefined') return;
+    const same = (w, l) => w.klas === l.klas && w.modul === l.modul && w.lektion === l.lektion;
+    const prevWords = LEKTION_PREV_LEKTION ? GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_PREV_LEKTION
+    ) : [];
+    // Інтервальне повторення (з 2026-11-03): ще 2+ слова з уроків 2–5 тому
+    // (той самий клас, порядок — як у LESSONS, тож і з попереднього модуля).
+    // Слово, яке бачили давніше, краще закріплюється, ніж повторення «вчорашнього».
+    let olderWords = [];
+    if (typeof LESSONS !== 'undefined'){
+      const mine = LESSONS.filter(l => l.klas === LEKTION_KLAS);
+      const idx = mine.findIndex(l => l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+      if (idx > 0){
+        const older = mine.slice(Math.max(0, idx - 5), idx)
+          .filter(l => !(l.modul === LEKTION_MODUL && l.lektion === LEKTION_PREV_LEKTION));
+        olderWords = GLOSSARY.filter(w => older.some(l => same(w, l)));
+      }
+    }
+    const fromPrev = shuffleArray(prevWords).slice(0, olderWords.length ? 4 : 6);
+    const pool = shuffleArray(fromPrev.concat(shuffleArray(olderWords).slice(0, 6 - fromPrev.length)));
+    if (pool.length < 3){ wrap.style.display = 'none'; return; }
+    const quizData = pool.map(w => {
+      const pos = guessPos(w.de);
+      // Пастки — тієї самої частини мови, що й правильне слово (guessPos вище),
+      // інакше учень вгадує за формою відповіді, а не за її значенням.
+      let sameKind = GLOSSARY.filter(g => g.uk !== w.uk && guessPos(g.de) === pos);
+      if(sameKind.length < 2) sameKind = GLOSSARY.filter(g => g.uk !== w.uk); // запасний варіант, якщо слів цієї частини мови замало
+      const distractors = shuffleArray(sameKind).slice(0, 2).map(g => g.uk);
+      return { q: w.de, opts: [w.uk, ...distractors], correct: w.uk };
+    });
+    buildQuiz('dz-vocab', quizData);
+  })();
+
+  // Hausaufgabe: Sofias Chat
+  setTotal(document.querySelectorAll('#dz-list .blank-input, #dz-list select.blank').length);
+  document.getElementById('dz-check-btn').addEventListener('click', () => checkBlanks('dz-list', 'dz-score', 'dz'));
+  document.getElementById('dz-reset').addEventListener('click', () => resetBlanks('dz-list', 'dz-score', 'dz'));
+
+  // Üb. 1 B: розуміння листа (позиції correct: 0-2-1-2-0-1-2)
+  buildQuiz('ub1-quiz', [
+    {q: "Was hat Jan vor ein paar Minuten gemacht?", opts: ["Er hat sich eine Quizsendung angeschaut.", "Er hat im Internet ein Quiz gelöst.", "Er hat die Nachrichten gesehen."], correct: "Er hat sich eine Quizsendung angeschaut."},
+    {q: "Was gefällt Jan an „Wer wird Millionär?“?", opts: ["die Musik und die Preise", "die Kandidaten und der Sender", "der Moderator und das Quizlösen"], correct: "der Moderator und das Quizlösen"},
+    {q: "Wo hat Jan die Statistik gesehen?", opts: ["in einer Zeitung", "im Internet", "im Fernsehen"], correct: "im Internet"},
+    {q: "Welche Sendungen sehen die Deutschen laut Statistik am liebsten?", opts: ["Sportsendungen", "Krimis", "Nachrichten"], correct: "Nachrichten"},
+    {q: "Was hat Jan früher nicht gedacht?", opts: ["dass Nachrichten und Regionalsendungen am beliebtesten sind", "dass Krimis nur auf Platz 4 sind", "dass es so viele Quizsendungen gibt"], correct: "dass Nachrichten und Regionalsendungen am beliebtesten sind"},
+    {q: "Was möchte Jan von Petryk wissen?", opts: ["wann „Wer wird Millionär?“ in der Ukraine läuft", "welche Sendungen Petryk und seine Mitschüler mögen", "wie viele Sender es in der Ukraine gibt"], correct: "welche Sendungen Petryk und seine Mitschüler mögen"},
+    {q: "Für wen sind Nachrichten und Regionalsendungen vielleicht am wichtigsten, meint Jan?", opts: ["für Kinder", "für Jugendliche", "für Erwachsene"], correct: "für Erwachsene"}
+  ]);
+
+  // Üb. 2 A: підписати діаграму; Üb. 2 B: дроби
+  wireBlanks('ub2');
+  wireBlanks('ub2b');
+
+  // Üb. 3 A: коментар до опитування
+  wireBlanks('ub3');
+
+  // Üb. 3 B: склади речення
+  buildOrder('ub3-order', [
+    {words: ["Die meisten Schüler", "sehen", "am liebsten", "Serien"], end: ".", alt: ["Am liebsten sehen die meisten Schüler Serien", "Serien sehen die meisten Schüler am liebsten"]},
+    {words: ["Mehr als die Hälfte", "sieht", "am liebsten", "1+1"], end: ".", alt: ["Am liebsten sieht mehr als die Hälfte 1+1", "1+1 sieht mehr als die Hälfte am liebsten"]},
+    {words: ["Ein Viertel", "der Befragten", "schaut sich", "gerne", "Comedyshows", "an"], end: ".", alt: ["Gerne schaut sich ein Viertel der Befragten Comedyshows an", "Comedyshows schaut sich ein Viertel der Befragten gerne an"]},
+    {words: ["Kaum beliebt", "sind", "bei uns", "Quizsendungen"], end: ".", alt: ["Quizsendungen sind bei uns kaum beliebt", "Bei uns sind Quizsendungen kaum beliebt"]}
+  ]);
+
+  // Üb. 4 A: відповідь Петрика
+  buildWordBank('ub4-bank', {
+    text: "Hallo Jan,\n\nvielen Dank für deine E-Mail! Deine Statistik finde ich sehr [interessant]. Bei uns gibt es auch etwas [Ähnliches]: Quizsendungen laufen auch im ukrainischen Fernsehen, aber ich sehe sie nicht so oft.\n\nIn unserer Klasse haben wir eine [Umfrage] gemacht. Die meisten Schüler sehen am liebsten [Serien]. Mehr als die [Hälfte] sieht am liebsten den Sender 1+1. Sehr [beliebt] sind bei uns auch Comedyshows. Nachrichten sind bei uns [kaum] beliebt – die sehen wahrscheinlich eher die [Erwachsenen].\n\nMeine [Lieblingssendung] ist eine Kochshow. Sie läuft jeden Samstag um Viertel nach sieben. Ich koche nämlich selbst gern!\n\nLiebe Grüße\nDein Petryk",
+    extra: ["Drittel", "lösen", "Moderator"]
+  });
+
+  // Üb. 4 B: exit ticket — власний лист
+  buildWriting('ub4-w', {
+    prompt: "Deine E-Mail an Jan",
+    words: "60-130",
+    rows: 10,
+    must: ["Hallo Jan/Lieber Jan", "am liebsten", "die meisten/die Hälfte/Drittel/Viertel/Fünftel"],
+    check: ["Gibt es so eine Quizsendung in der Ukraine? — відповідь на питання Яна", "Що дивиться твій клас (Üb. 3 або ваше опитування) — з дробом чи «die meisten»", "Твоя улюблена передача: назва, канал, коли йде і чому подобається", "Привітання наприкінці (Liebe Grüße …)"]
+  });
+
+  // Фінальна панель зі штампами
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['📨','📊','🗳️','✍️']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+</script>
+</body>
+</html>

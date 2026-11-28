@@ -1399,5 +1399,17 @@ const LESSONS = [
     gram: ["rektion-verben", "personalpronomen", "demonstrativpronomen"],
     hook: "fakt",
     dz: "„Wer bin ich?“ – ein Rätsel über eine ukrainische Schriftstellerin oder einen ukrainischen Schriftsteller (wie in Üb. 5): 1) Wähle eine Autorin oder einen Autor, aber nicht aus Üb. 5 (z. B. Marko Wowtschok, Mychajlo Kozjubynskyj, Lina Kostenko, Hryhorij Skoworoda). 2) Schreib 5 Tipps in der Ich-Form – vom schwersten zum leichtesten: zuerst Geburtsjahr und Ort, dann Tatsachen aus dem Leben, am Ende ein bekanntes Werk. Den Namen nennst du nicht! 3) Benutze mindestens zwei Verben im Präteritum (z. B. „Ich wurde … geboren.“, „Ich schrieb …“) und einen Relativsatz (z. B. „Ich habe ein Buch geschrieben, das …“). 4) Lern außerdem die ersten vier Zeilen von Frankos Gedicht aus Üb. 1 auswendig. Nächstes Mal lest ihr eure Rätsel Tipp für Tipp vor, und die Klasse rät: Wer bist du?"
+  },
+  {
+    klas: "9",
+    modul: "C",
+    lektion: 4,
+    nazva: "Meine Lieblingssendung",
+    opys: "Улюблена телепередача: читаємо лист Яна про найпопулярніші передачі в Німеччині (Nachrichten, Regionalsendungen, Sportsendungen, Krimis, Politik- und Wirtschaftsmagazine), підписуємо за ним стовпчикову діаграму й передаємо відсотки дробами, коментуємо опитування українського класу про канали й передачі (Die meisten … sehen am liebsten …, Mehr als die Hälfte sieht …, Kaum beliebt sind …) і пишемо Янові відповідь про свою улюблену передачу.",
+    file: "klas-9/modul-c/lektion-4.html",
+    nove: true,
+    gram: ["zahlwoerter", "komparation", "verben-dass-infinitiv"],
+    hook: "fehler",
+    dz: "Ein Plakat für unsere Ausstellung „Unsere Lieblingssendungen“: 1) Wähle deine Lieblingssendung (eine ukrainische oder eine deutsche). 2) Mach ein Plakat (A4) mit einem Bild oder einer Zeichnung und einem Steckbrief: Name der Sendung, Sender, Wann läuft sie? (die Uhrzeit wie im Alltag, z. B. „um Viertel nach acht“), Art der Sendung, Moderator/in oder Hauptfiguren, Für wen ist sie? 3) Schreib 5–6 Sätze: Warum magst du die Sendung? Benutze „Mir gefällt …“, „Ich finde … spannend, weil …“ und einen Satz mit „dass“ (z. B. „Ich finde gut, dass man viel Neues erfährt.“). 4) Schreib unten auf das Plakat eine Frage an die Klasse (z. B. „Wer von euch sieht diese Sendung auch?“). 5) Hast du die E-Mail an Jan in Üb. 4 noch nicht fertig geschrieben? Dann schreib sie zu Ende. Nächstes Mal machen wir eine Ausstellung, stimmen ab, welche Sendung bei uns am beliebtesten ist, und kommentieren das Ergebnis mit Bruchzahlen."
   }
 ];
