@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zeug: ein Wort für alles · Lesen · DeutschHeft</title>
+<link rel="stylesheet" href="../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/material-style.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../assets/site-nav.js"></script>
+<script>renderSiteNav('siteNav', { root: '../../', active: 'materialy' });</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">LESEN · Sprache</span>
+        <h1>Zeug: ein Wort für alles</h1>
+        <p class="sub">«Прибери своє барахло!» — і всім усе зрозуміло. Чому одне маленьке німецьке слово може замінити цілий список — і чому Flugzeug зовсім не «барахло для польотів»?</p>
+        <div class="mat-meta" id="matMeta"></div>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="start" aria-selected="true">Vor dem Lesen</button>
+    <button class="tab-btn" data-tab="text">Text</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Worum geht's?</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Richtig/falsch</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Paket oder Gerät?</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Wortschatz</button>
+    <button class="tab-btn" data-tab="ub5">Üb. 5 · Und bei uns?</button>
+    <button class="tab-btn" data-tab="woerter">Wörter</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <section class="panel active" id="panel-start">
+      <p class="section-label">Vor dem Lesen</p>
+      <h2 class="panel-title">Ein Wort für alles</h2>
+      <div class="card">
+        <p>Gibt es in deiner Sprache ein Wort, das man für fast alles benutzen kann? Wann benutzt du es?</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Подумай (або обговоріть у парі): як ти кажеш про купу різних речей, коли не хочеш перелічувати кожну? Як гадаєш, що спільного між словами Flugzeug, Feuerzeug і Spielzeug?
+        </div>
+      </div>
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Diese Wörter helfen dir</p>
+        <div class="mat-kw" id="matKeyWords"></div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('text')">Zum Text</button>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-text">
+      <p class="section-label">Text</p>
+      <div class="card">
+        <article class="mat-text numbered" id="matText">
+          <p class="lead-in">Manche Wörter können fast alles bedeuten. Im Deutschen ist „Zeug“ so ein Wort – und gerade deshalb ist es so praktisch, besonders für alle, die Deutsch lernen.</p>
+
+          <p>Die Journalistin Claudia May, eine Hamburgerin, die mit ihrer Familie in München lebt, kennt das Wort vor allem aus dem Zimmer ihres 14-jährigen Sohnes. Dort <span class="gl" data-uk="громадитися" data-lemma="sich türmen">türmen sich</span> Kleidung, Kabel und das <span class="gl" data-uk="посуд" data-lemma="das Geschirr">Geschirr</span> vom <span class="gl" data-uk="попередній день" data-lemma="der Vortag, -e">Vortag</span> zu kleinen Bergen. Und May sagt dann den Satz, den wohl alle Eltern in Deutschland kennen: „Räum dein Zeug weg!“ Ob der Sohn darauf hört, ist eine andere Frage. Aber der Satz zeigt, wie <span class="gl" data-uk="ощадливий, економний" data-lemma="sparsam">sparsam</span> die Sprache sein kann: Ein einziges Wort <span class="gl" data-key data-uk="замінювати" data-lemma="ersetzen">ersetzt</span> eine lange Liste. „Zeug“ heißt einfach: alles, was da <span class="gl" data-uk="валятися (довкола)" data-lemma="herumliegen (lag herum, hat herumgelegen)">herumliegt</span> – vom Kopfhörer bis zum <span class="gl" data-uk="пропітнілий" data-lemma="verschwitzt">verschwitzten</span> T-Shirt.</p>
+
+          <h3>Ein Wort als Joker</h3>
+          <p>Weil „Zeug“ so <span class="gl" data-key data-uk="неточний" data-lemma="ungenau">ungenau</span> ist, passt es fast überall. Für Deutschlernende ist das ein großer Vorteil. Wer im Sportgeschäft nicht weiß, wie <span class="gl" data-uk="намет" data-lemma="das Zelt, -e">Zelt</span>, <span class="gl" data-uk="каремат" data-lemma="die Isomatte, -n">Isomatte</span> und <span class="gl" data-uk="газовий пальник" data-lemma="der Gaskocher, -">Gaskocher</span> heißen, fragt einfach nach Campingzeug. Bei schlechtem Wetter braucht man Regenzeug, zum Training Sportzeug, in der Schule Schulzeug und zum Schreiben Schreibzeug. Man hängt „-zeug“ an ein Thema – und hat sofort ein ganzes Paket. Sogar wenn man den Namen eines Dings einfach <span class="gl" data-uk="забувати" data-lemma="vergessen (vergaß, hat vergessen)">vergessen</span> hat, hilft das Wort weiter: „Gib mir mal bitte das Zeug da!“ Jeder versteht, was gemeint ist – meistens jedenfalls.</p>
+
+          <h3>Vorsicht, Ausnahme!</h3>
+          <p>Aber nicht jedes Wort mit „-zeug“ funktioniert nach diesem Prinzip. Ein Feuerzeug ist nicht alles, was man für ein Feuer braucht, sondern ein ganz bestimmter <span class="gl" data-key data-uk="предмет" data-lemma="der Gegenstand, -ä-e">Gegenstand</span>: das kleine Ding mit Gas, mit dem man zum Beispiel eine Kerze <span class="gl" data-uk="запалювати" data-lemma="anzünden">anzündet</span>. Auch ein Flugzeug oder ein Schlagzeug ist genau ein Ding und keine <span class="gl" data-uk="збірка, сукупність" data-lemma="die Sammlung, -en">Sammlung</span> von Sachen. Da kann man sich schon <span class="gl" data-uk="дивуватися" data-lemma="sich wundern">wundern</span>: Warum steckt das ungenaue „Zeug“ <span class="gl" data-uk="саме, якраз" data-lemma="ausgerechnet">ausgerechnet</span> in so <span class="gl" data-key data-uk="однозначний" data-lemma="eindeutig">eindeutigen</span> Wörtern?</p>
+
+          <figure class="mat-fig">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/5-piece_drum_kit_with_two_crash_cymbals.jpg/960px-5-piece_drum_kit_with_two_crash_cymbals.jpg" alt="Ein Schlagzeug in einer Musikschule." width="960" height="619" loading="lazy">
+            <figcaption>Ein Schlagzeug in einer Musikschule. Foto: Pravito, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:5-piece_drum_kit_with_two_crash_cymbals.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption>
+          </figure>
+
+          <p>Die Antwort ist wenig <span class="gl" data-uk="вражаючий, ефектний" data-lemma="spektakulär">spektakulär</span>: In diesen Wörtern bedeutet „-zeug“ eher so viel wie „<span class="gl" data-key data-uk="прилад, пристрій" data-lemma="das Gerät, -e">Gerät</span>“ – ein Gegenstand für eine bestimmte <span class="gl" data-uk="діяльність, дія" data-lemma="die Tätigkeit, -en">Tätigkeit</span>. Ein Flugzeug ist ein Gerät zum Fliegen, ein Schlagzeug eines zum Schlagen. Nach demselben <span class="gl" data-uk="зразок, модель" data-lemma="das Muster, -">Muster</span> funktionieren auch das Fahrzeug und das Werkzeug. „-zeug“ ist im Deutschen also beides: ein Joker für alles Mögliche und ein <span class="gl" data-uk="будівельний блок, складова" data-lemma="der Baustein, -e">Baustein</span> für Fachwörter.</p>
+
+          <p>Und wer jetzt denkt, das alles sei ziemlich <span class="gl" data-uk="дурний" data-note="розм." data-lemma="blöd">blödes</span> Zeug, dem macht Claudia May ein Kompliment: Wer so denkt, spricht schon ziemlich gut Deutsch.</p>
+
+          <aside class="lk-box">
+            <p class="lk-title">Gut zu wissen</p>
+            <p>Mit „Zeug“ gibt es auch feste <span class="gl" data-uk="зворот, вислів" data-lemma="die Wendung, -en">Wendungen</span>. Wer <b>dummes Zeug redet</b>, sagt <span class="gl" data-uk="нісенітниця" data-lemma="der Unsinn">Unsinn</span>. Wer <b>das Zeug zu etwas hat</b>, hat Talent dafür: „Sie hat das Zeug zur Profisportlerin.“ Und wer <b>sich ins Zeug legt</b>, <span class="gl" data-uk="докладати зусиль" data-lemma="sich anstrengen">strengt sich</span> sehr an.</p>
+          </aside>
+        </article>
+        <p class="mat-source" id="matSource"></p>
+      </div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('ub1')">Zu den Aufgaben</button>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Worum geht es?</h2>
+      <p class="lead">а) Обери правильну відповідь.</p>
+      <div class="card" id="ub1-quiz"></div>
+      <p class="lead">б) Який заголовок пасує до якого абзацу? Номери абзаців — у тексті (кнопка «📄 Text»).</p>
+      <div class="card" id="ub1h-list"></div>
+    </section>
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">Richtig, falsch oder nicht im Text?</h2>
+      <p class="lead">Прочитай твердження. Якщо в тексті про це нічого не сказано — обирай «steht nicht im Text».</p>
+      <div class="card" id="ub2-rf"></div>
+    </section>
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Paket oder Gerät?</h2>
+      <p class="lead">Що означає «-zeug» у цьому слові: набір різних речей для чогось (Paket) чи один конкретний прилад (Gerät)? Натисни картку, потім потрібний кошик.</p>
+      <div class="card" id="ub3-sort"></div>
+    </section>
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Wortschatz</h2>
+      <p class="lead">а) Що означає слово? Обери переклад.</p>
+      <div class="card" id="ub4-list"></div>
+
+      <p class="lead">б) Встав слова в резюме тексту: натисни пропуск, потім слово. Два слова зайві.</p>
+      <div class="card" id="ub4-bank"></div>
+    </section>
+    <section class="panel" id="panel-ub5">
+      <p class="section-label">Üb. 5</p>
+      <h2 class="panel-title">Und bei uns?</h2>
+      <p class="lead">Напиши відповіді німецькою. Вставляти текст не можна — пиши сам(а).</p>
+      <div class="card">
+        <div class="qa">
+          <label for="ub5-a">1. Gibt es im Ukrainischen ein Wort, das ähnlich funktioniert wie „Zeug“? Erkläre, wie und wann man es benutzt, und vergleiche es mit dem deutschen Wort. (6–8 Sätze)</label>
+          <textarea id="ub5-a" rows="6"></textarea>
+        </div>
+        <div class="qa">
+          <label for="ub5-b">2. Was liegt gerade in deinem Zimmer herum? Beschreibe es mit möglichst vielen Wörtern auf „-zeug“ – und dann mit den genauen Wörtern. Was ist praktischer? (5–7 Sätze)</label>
+          <textarea id="ub5-b" rows="5"></textarea>
+        </div>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Підказка</span>
+          Корисні звороти: <i>Im Ukrainischen sagt man oft …, Dieses Wort ist genauso ungenau wie …, Im Gegensatz zum Deutschen …, Auf meinem Schreibtisch liegt mein Schulzeug, genauer gesagt: …, Praktischer finde ich …, weil …</i>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-woerter">
+      <p class="section-label">Wörter</p>
+      <h2 class="panel-title">Wörter aus dem Text</h2>
+      <p class="lead">Усі слова з перекладом із цієї статті. ☆ — додати до «моїх слів» (зберігається в цьому браузері). «Картки» — швидка самоперевірка.</p>
+      <div class="card">
+        <div id="matWords"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">Das nehme ich mit</p>
+        <p>„Zeug“ ist ein sehr ungenaues und darum universelles Wort: Schulzeug, Sportzeug oder Regenzeug meinen alles, was man für eine Sache braucht. In Wörtern wie Flugzeug, Feuerzeug oder Werkzeug bedeutet „-zeug“ dagegen ein Gerät. Dazu kommen feste Wendungen wie „dummes Zeug reden“ oder „sich ins Zeug legen“.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          «Zeug» — дуже неточне, а тому універсальне слово: Schulzeug, Sportzeug чи Regenzeug — це все, що потрібно для певної справи. А в словах на кшталт Flugzeug, Feuerzeug чи Werkzeug «-zeug» означає прилад. До того ж є сталі звороти: «dummes Zeug reden» (казати дурниці) чи «sich ins Zeug legen» (викладатися на повну).
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Lies weiter</p>
+        <div class="gram-related" id="matRelated"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script src="../../data/materials-data.js"></script>
+<script src="../../assets/lesson-interactions.js"></script>
+<script src="../../assets/material-reader.js"></script>
+<script>
+  const MAT_ID = "zeug-woerter";
+
+  buildQuiz('ub1-quiz', [
+    {q: "Was ist die Hauptidee des Textes?",
+     opts: ["„Zeug“ ist ungenau und gerade deshalb sehr praktisch – mit einigen Ausnahmen.",
+            "„Zeug“ ist ein unhöfliches Wort, das man nicht benutzen sollte.",
+            "„Zeug“ benutzen vor allem Jugendliche in Hamburg und München."],
+     correct: "„Zeug“ ist ungenau und gerade deshalb sehr praktisch – mit einigen Ausnahmen."},
+    {q: "Warum ist „Zeug“ für Deutschlernende nützlich?",
+     opts: ["Man kann es benutzen, wenn einem die genauen Wörter fehlen.",
+            "Es hat immer denselben Artikel wie das Wort davor.",
+            "Man braucht es für jeden Satz in der Prüfung."],
+     correct: "Man kann es benutzen, wenn einem die genauen Wörter fehlen."},
+    {q: "Was bedeutet „-zeug“ in Wörtern wie Flugzeug?",
+     opts: ["Ein Gerät für eine bestimmte Tätigkeit",
+            "Alle Sachen, die man für eine Reise braucht",
+            "Etwas Altes, das man nicht mehr braucht"],
+     correct: "Ein Gerät für eine bestimmte Tätigkeit"}
+  ]);
+  buildMatch('ub1h', [
+    ["Chaos im Kinderzimmer", "Absatz 1"],
+    ["Ein Paket für jedes Thema", "Absatz 2"],
+    ["Ein Wort, das nicht ins Muster passt", "Absatz 3"],
+    ["Zeug heißt hier Gerät", "Absatz 4"]
+  ], {options: ["Absatz 1", "Absatz 2", "Absatz 3", "Absatz 4", "Absatz 5"], lead: true});
+
+  buildRF('ub2-rf', [
+    {s: "Claudia May lebt mit ihrer Familie in Hamburg.", a: "f"},
+    {s: "Mays Sohn räumt sein Zimmer immer sofort auf.", a: "f"},
+    {s: "Wer die Wörter für Zelt und Isomatte nicht kennt, kann nach Campingzeug fragen.", a: "r"},
+    {s: "Ein Feuerzeug ist alles, was man für ein Lagerfeuer braucht.", a: "f"},
+    {s: "In Flugzeug und Schlagzeug bedeutet „-zeug“ so viel wie „Gerät“.", a: "r"},
+    {s: "Das Wort „Zeug“ kommt ursprünglich aus dem Lateinischen.", a: "n"},
+    {s: "Wer „dummes Zeug“ redet, sagt Unsinn.", a: "r"}
+  ]);
+
+  buildSort('ub3-sort', {
+    buckets: ["Paket: alles für …", "Gerät: ein Ding"],
+    items: [
+      {t: "das Campingzeug", b: "Paket: alles für …"},
+      {t: "das Regenzeug", b: "Paket: alles für …"},
+      {t: "das Schulzeug", b: "Paket: alles für …"},
+      {t: "das Sportzeug", b: "Paket: alles für …"},
+      {t: "das Feuerzeug", b: "Gerät: ein Ding"},
+      {t: "das Flugzeug", b: "Gerät: ein Ding"},
+      {t: "das Schlagzeug", b: "Gerät: ein Ding"},
+      {t: "das Fahrzeug", b: "Gerät: ein Ding"}
+    ]
+  });
+
+  buildMatch('ub4', [
+    ["ersetzen", "замінювати"],
+    ["ungenau", "неточний"],
+    ["eindeutig", "однозначний"],
+    ["der Gegenstand", "предмет"],
+    ["das Gerät", "прилад, пристрій"],
+    ["die Tätigkeit", "діяльність, дія"],
+    ["sich anstrengen", "докладати зусиль"]
+  ]);
+  buildWordBank('ub4-bank', {
+    text: "Das Wort „Zeug“ ist sehr [ungenau]. Deshalb kann ein einziges Wort eine lange Liste [ersetzen]. Wörter wie Feuerzeug sind dagegen [eindeutig]: Sie meinen einen bestimmten [Gegenstand]. Hier bedeutet „-zeug“ so viel wie [Gerät]. Und wer sich ins Zeug legt, [strengt sich an].",
+    extra: ["Sammlung", "Baustein"]
+  });
+
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['🎒','✈️','🥁','⭐']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+
+  initMaterialPage(MAT_ID);
+</script>
+</body>
+</html>
