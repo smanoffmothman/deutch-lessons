@@ -1,0 +1,51 @@
+/* =================================================================
+   Слова з перекладом до підручника — ОДИН ФАЙЛ НА КНИЖКУ:
+   data/slova/<id книжки>.js (id — як у pidruchnyky-data.js).
+   Окремо від glossary-data.js: глосарій сайту — лише для «Моїх класів».
+
+   Рядок слова:
+     {de: "die Mutter, -ü", uk: "мати, мама", r: "l1-a"}
+     de   — словникова форма: іменник з артиклем і множиною, дієслово в
+            інфінітиві (за потреби з формами: "fahren (fährt), fuhr, ist gefahren");
+     uk   — переклад українською (власний, не зі словника підручника);
+     r    — id розділу з pidruchnyky-data.js, до якого слово належить;
+     note — (необов'язково) коротка примітка: «розм.», «тут: …».
+   Слово повторюється в іншому розділі — окремий рядок з іншим r.
+   Сторінка повторення (typ "povtorennya") сама збирає слова всіх
+   сусідніх розділів того самого Lektion — дублювати їх не треба.
+
+   Нові слова — у кінець масиву. Перед правкою — свіжа копія з GitHub.
+   ================================================================= */
+
+(window.SLOVA = window.SLOVA || {})["sotnykova-9-klas-9-rik"] = [
+  // ---- Lektion 1 · Modul A: Beziehungen in der Familie ----
+  {de: "die Beziehung, -en", uk: "стосунки, взаємини", r: "l1-a"},
+  {de: "das Verhältnis, -se", uk: "стосунки, відносини", r: "l1-a", note: "Ich habe ein gutes Verhältnis zu meiner Schwester."},
+  {de: "das Familienmitglied, -er", uk: "член родини", r: "l1-a"},
+  {de: "der / die Verwandte, -n", uk: "родич, родичка", r: "l1-a", note: "відмінюється як прикметник: ein Verwandter, meine Verwandten"},
+  {de: "die Geschwister (Pl.)", uk: "брати й сестри", r: "l1-a", note: "лише множина: Hast du Geschwister? — Ja, eine Schwester."},
+  {de: "der Familienrat", uk: "сімейна рада", r: "l1-a"},
+  {de: "der Streit, -e", uk: "сварка, суперечка", r: "l1-a"},
+  {de: "sich streiten, stritt sich, hat sich gestritten", uk: "сваритися", r: "l1-a", note: "Ich streite mich mit meinem Bruder über das Bad."},
+  {de: "der Krach", uk: "сварка (розм.); гуркіт", r: "l1-a", note: "Bei uns gibt es oft Krach. · Krach machen — шуміти"},
+  {de: "schimpfen mit (+ Dat.)", uk: "сварити, лаяти (когось)", r: "l1-a"},
+  {de: "sauer sein auf (+ Akk.)", uk: "сердитися на (розм.)", r: "l1-a"},
+  {de: "böse sein auf (+ Akk.)", uk: "сердитися на, бути сердитим на", r: "l1-a"},
+  {de: "die Laune, -n", uk: "настрій", r: "l1-a", note: "gute / schlechte Laune haben"},
+  {de: "gestresst", uk: "у стресі, знервований", r: "l1-a"},
+  {de: "unglücklich", uk: "нещасний, засмучений", r: "l1-a"},
+  {de: "die Angst, Ängste", uk: "страх", r: "l1-a", note: "Angst haben vor (+ Dat.): Sie hat Angst vor Hunden."},
+  {de: "sich Sorgen machen um (+ Akk.)", uk: "хвилюватися, турбуватися за", r: "l1-a", note: "Mama macht sich Sorgen um mich."},
+  {de: "belasten", uk: "обтяжувати, гнітити", r: "l1-a"},
+  {de: "reden", uk: "говорити, розмовляти", r: "l1-a"},
+  {de: "versuchen", uk: "намагатися, пробувати", r: "l1-a"},
+  {de: "sich anstrengen", uk: "старатися, докладати зусиль", r: "l1-a"},
+  {de: "unterstützen", uk: "підтримувати", r: "l1-a"},
+  {de: "vertrauen (+ Dat.)", uk: "довіряти", r: "l1-a", note: "Ich vertraue meiner Schwester. (Dativ!)"},
+  {de: "sorgen für (+ Akk.)", uk: "піклуватися про", r: "l1-a"},
+  {de: "der Respekt", uk: "повага", r: "l1-a", note: "Respekt haben vor (+ Dat.)"},
+  {de: "stolz sein auf (+ Akk.)", uk: "пишатися (кимось, чимось)", r: "l1-a", note: "Ich bin stolz auf dich!"},
+  {de: "eng", uk: "близький, тісний", r: "l1-a", note: "engen Kontakt zu (+ Dat.) haben"},
+  {de: "einander", uk: "один одного", r: "l1-a", note: "Wir verstehen einander gut."},
+  {de: "miteinander", uk: "один з одним, разом", r: "l1-a", note: "Wir müssen miteinander reden."}
+];
