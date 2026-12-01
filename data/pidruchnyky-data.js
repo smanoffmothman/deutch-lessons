@@ -419,5 +419,89 @@ const PIDRUCHNYKY = [
         { id: "anhang-woerter", label: "", nazva: "Deutsch-Ukrainisches Wörterverzeichnis", storinky: "189–207", typ: "bez-storinky" }
       ] }
     ]
+  },
+  {
+    id: "sotnykova-9-klas-9-rik",
+    nazva: "Німецька мова (9-й рік навчання)",
+    nazvaDe: "Deutsch (9. Lernjahr)",
+    nazvaKorotko: "Сотникова, Гоголєва · 9 клас",
+    pidnazva: "підручник для 9 класу (з аудіосупроводом), 9-й рік навчання",
+    klas: "9 клас",
+    riven: null,
+    avtory: ["Світлана Сотникова", "Ганна Гоголєва"],
+    vydavnytstvo: "Ранок",
+    rik: 2026,
+    isbn: "978-617-8775-68-1",
+    aliasy: ["Сотникова 9 клас", "Сотникова Гоголєва 9 клас", "німецька мова 9 клас Сотникова", "Deutsch 9 Sotnykova"],
+    rivni: ["Lektion", "Modul"],
+    audio: null,
+    rozdily: [
+      { id: "l1", label: "1", nazva: "Meine nähere Umgebung und ich", storinky: "5–26", dity: [
+        { id: "l1-a", label: "A", nazva: "Beziehungen in der Familie", storinky: "8–12", typ: "vpravy", gram: ["konditionalsaetze", "temporalsaetze"], opublikovano: 1 },
+        { id: "l1-b", label: "B", nazva: "Meine Freunde sind mir wichtig", storinky: "13–17", typ: "vpravy", gram: ["adjektivdeklination"] },
+        { id: "l1-c", label: "C", nazva: "Lebenslauf", storinky: "18–21", typ: "vpravy", gram: ["temporalsaetze", "tempusformen"] },
+        { id: "l1-d", label: "D", nazva: "Wiederholung", storinky: "22–23", typ: "povtorennya", gram: ["konditionalsaetze", "temporalsaetze", "adjektivdeklination"] },
+        { id: "l1-e", label: "E", nazva: "Geschichtenzeit", storinky: "24", typ: "chytannya" },
+        { id: "l1-f", label: "F", nazva: "Projektarbeit", storinky: "25", typ: "bez-storinky" },
+        { id: "l1-selbst", label: "", nazva: "Selbsteinschätzung", storinky: "26", typ: "bez-storinky" }
+      ] },
+      { id: "l2", label: "2", nazva: "Zeig mir dein Umfeld, und ich sage, wer du bist", storinky: "27–54", dity: [
+        { id: "l2-a", label: "A", nazva: "Jugend und Mode", storinky: "30–36", typ: "vpravy", gram: ["adjektivdeklination", "komparation"] },
+        { id: "l2-b", label: "B", nazva: "Jugend und ihre Interessen", storinky: "37–43", typ: "vpravy", gram: ["fragen", "demonstrativpronomen"] },
+        { id: "l2-c", label: "C", nazva: "Jugend und Freizeit", storinky: "44–49", typ: "vpravy", gram: ["verben-dass-infinitiv"] },
+        { id: "l2-d", label: "D", nazva: "Wiederholung", storinky: "50–51", typ: "povtorennya", gram: ["adjektivdeklination", "fragen", "verben-dass-infinitiv"] },
+        { id: "l2-e", label: "E", nazva: "Geschichtenzeit", storinky: "52", typ: "chytannya" },
+        { id: "l2-f", label: "F", nazva: "Projektarbeit", storinky: "53", typ: "bez-storinky" },
+        { id: "l2-selbst", label: "", nazva: "Selbsteinschätzung", storinky: "54", typ: "bez-storinky" }
+      ] },
+      { id: "l3", label: "3", nazva: "Massenmedien in unserem Leben", storinky: "55–74", dity: [
+        { id: "l3-a", label: "A", nazva: "Radio und Fernsehen", storinky: "58–63", typ: "vpravy", gram: ["tempusformen", "zahlwoerter"] },
+        { id: "l3-b", label: "B", nazva: "Wir nutzen das Internet", storinky: "64–69", typ: "vpravy", gram: ["infinitiv-um-zu"] },
+        { id: "l3-c", label: "C", nazva: "Wiederholung", storinky: "70–71", typ: "povtorennya", gram: ["infinitiv-um-zu", "zahlwoerter"] },
+        { id: "l3-d", label: "D", nazva: "Geschichtenzeit", storinky: "72", typ: "chytannya" },
+        { id: "l3-e", label: "E", nazva: "Projektarbeit", storinky: "73", typ: "bez-storinky" },
+        { id: "l3-selbst", label: "", nazva: "Selbsteinschätzung", storinky: "74", typ: "bez-storinky" }
+      ] },
+      { id: "l4", label: "4", nazva: "Unsere Umwelt", storinky: "75–102", dity: [
+        { id: "l4-a", label: "A", nazva: "Natur, Klima und Wetter", storinky: "78–84", typ: "vpravy", gram: ["konditionalsaetze"] },
+        { id: "l4-b", label: "B", nazva: "Umweltschutz", storinky: "85–91", typ: "vpravy", gram: ["konjunktionen-position-null", "konjunktionen-position-eins"] },
+        { id: "l4-c", label: "C", nazva: "Wir mögen die Natur", storinky: "92–96", typ: "vpravy" },
+        { id: "l4-d", label: "D", nazva: "Wiederholung", storinky: "97–98", typ: "povtorennya", gram: ["konditionalsaetze", "konjunktionen-position-null", "konjunktionen-position-eins"] },
+        { id: "l4-e", label: "E", nazva: "Geschichtenzeit", storinky: "99–100", typ: "chytannya" },
+        { id: "l4-f", label: "F", nazva: "Projektarbeit", storinky: "101", typ: "bez-storinky" },
+        { id: "l4-selbst", label: "", nazva: "Selbsteinschätzung", storinky: "102", typ: "bez-storinky" }
+      ] },
+      { id: "l5", label: "5", nazva: "Wissen bewegt die Welt", storinky: "103–124", dity: [
+        { id: "l5-a", label: "A", nazva: "Wichtige Erfindungen", storinky: "106–112", typ: "vpravy", gram: ["passiv"] },
+        { id: "l5-b", label: "B", nazva: "Weltberühmte Forscher und Erfinder", storinky: "113–119", typ: "vpravy", gram: ["passiv", "starke-verben"] },
+        { id: "l5-c", label: "C", nazva: "Wiederholung", storinky: "120–121", typ: "povtorennya", gram: ["passiv", "starke-verben"] },
+        { id: "l5-d", label: "D", nazva: "Geschichtenzeit", storinky: "122", typ: "chytannya" },
+        { id: "l5-e", label: "E", nazva: "Projektarbeit", storinky: "123", typ: "bez-storinky" },
+        { id: "l5-selbst", label: "", nazva: "Selbsteinschätzung", storinky: "124", typ: "bez-storinky" }
+      ] },
+      { id: "l6", label: "6", nazva: "Die Welt der Berufe", storinky: "125–154", dity: [
+        { id: "l6-a", label: "A", nazva: "Verschiedene Berufe", storinky: "128–133", typ: "vpravy", gram: ["passiv"] },
+        { id: "l6-b", label: "B", nazva: "Berufswünsche", storinky: "134–140", typ: "vpravy", gram: ["konjunktiv-2-formen", "konjunktiv-2-gebrauch"] },
+        { id: "l6-c", label: "C", nazva: "Erfolgreich im Beruf", storinky: "141–148", typ: "vpravy", gram: ["perfekt-plusquamperfekt", "temporalsaetze"] },
+        { id: "l6-d", label: "D", nazva: "Wiederholung", storinky: "149–151", typ: "povtorennya", gram: ["passiv", "konjunktiv-2-gebrauch", "perfekt-plusquamperfekt"] },
+        { id: "l6-e", label: "E", nazva: "Geschichtenzeit", storinky: "152", typ: "chytannya" },
+        { id: "l6-f", label: "F", nazva: "Projektarbeit", storinky: "153", typ: "bez-storinky" },
+        { id: "l6-selbst", label: "", nazva: "Selbsteinschätzung", storinky: "154", typ: "bez-storinky" }
+      ] },
+      { id: "l7", label: "7", nazva: "Länderporträts: Vielfalt im Fokus", storinky: "155–182", dity: [
+        { id: "l7-a", label: "A", nazva: "Das ist meine Heimat", storinky: "158–164", typ: "vpravy", gram: ["relativsaetze"] },
+        { id: "l7-b", label: "B", nazva: "Hier wird Deutsch gesprochen", storinky: "165–171", typ: "vpravy", gram: ["relativsaetze", "zahlwoerter"] },
+        { id: "l7-c", label: "C", nazva: "Wir besuchen Deutschland", storinky: "172–177", typ: "vpravy", gram: ["temporalsaetze", "perfekt-plusquamperfekt", "passiv"] },
+        { id: "l7-d", label: "D", nazva: "Wiederholung", storinky: "178–179", typ: "povtorennya", gram: ["relativsaetze", "temporalsaetze", "passiv"] },
+        { id: "l7-e", label: "E", nazva: "Geschichtenzeit", storinky: "180", typ: "chytannya" },
+        { id: "l7-f", label: "F", nazva: "Projektarbeit", storinky: "181", typ: "bez-storinky" },
+        { id: "l7-selbst", label: "", nazva: "Selbsteinschätzung", storinky: "182", typ: "bez-storinky" }
+      ] },
+      { id: "anhang", label: "", nazva: "Anhang", storinky: "183–223", dity: [
+        { id: "anhang-grammatik", label: "", nazva: "Grammatik", storinky: "183–199", typ: "bez-storinky" },
+        { id: "anhang-verben", label: "", nazva: "Unregelmäßige Verben", storinky: "200–202", typ: "gramatyka", gram: ["starke-verben", "tempusformen"] },
+        { id: "anhang-woerter", label: "", nazva: "Wörterverzeichnis Deutsch-Ukrainisch", storinky: "203–223", typ: "bez-storinky" }
+      ] }
+    ]
   }
 ];
