@@ -105,5 +105,21 @@
   {de: "die Auszeichnung, -en", uk: "нагорода, відзнака", r: "l1-c"},
   {de: "die Erfahrung, -en", uk: "досвід", r: "l1-c"},
   {de: "damals", uk: "тоді (у минулому)", r: "l1-c"},
-  {de: "unterschreiben, unterschrieb, hat unterschrieben", uk: "підписувати", r: "l1-c"}
+  {de: "unterschreiben, unterschrieb, hat unterschrieben", uk: "підписувати", r: "l1-c"},
+  // ---- Lektion 1 · Modul E: Geschichtenzeit ----
+  {de: "das Versprechen, -", uk: "обіцянка", r: "l1-e", note: "ein Versprechen halten — дотримати обіцянки"},
+  {de: "die Ferienwohnung, -en", uk: "квартира для відпочинку (на час відпустки)", r: "l1-e"},
+  {de: "sich langweilen", uk: "нудьгувати", r: "l1-e", note: "sich zu Tode langweilen — страшенно нудьгувати"},
+  {de: "auf die Nerven gehen (+ Dat.)", uk: "діяти на нерви", r: "l1-e", note: "Das geht mir auf die Nerven!"},
+  {de: "das Watt", uk: "ватти (мілина, що осушується під час відпливу)", r: "l1-e", note: "die Wattwanderung — прогулянка по ваттах"},
+  {de: "die Ebbe", uk: "відплив", r: "l1-e"},
+  {de: "die Flut", uk: "приплив", r: "l1-e"},
+  {de: "der Deich, -e", uk: "дамба, гребля (на морі)", r: "l1-e"},
+  {de: "barfuß", uk: "босоніж", r: "l1-e"},
+  {de: "der Schlick", uk: "мул, намул", r: "l1-e"},
+  {de: "stecken bleiben, blieb stecken, ist stecken geblieben", uk: "застрягти", r: "l1-e"},
+  {de: "eklig", uk: "гидкий, огидний", r: "l1-e"},
+  {de: "spannend", uk: "захопливий, цікавий", r: "l1-e"},
+  {de: "der Seehund, -e", uk: "тюлень", r: "l1-e"},
+  {de: "flüstern", uk: "шепотіти", r: "l1-e"}
 ];
