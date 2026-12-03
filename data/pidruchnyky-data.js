@@ -439,7 +439,7 @@ const PIDRUCHNYKY = [
       { id: "l1", label: "1", nazva: "Meine nähere Umgebung und ich", storinky: "5–26", dity: [
         { id: "l1-a", label: "A", nazva: "Beziehungen in der Familie", storinky: "8–12", typ: "vpravy", gram: ["konditionalsaetze", "temporalsaetze"], opublikovano: 1 },
         { id: "l1-b", label: "B", nazva: "Meine Freunde sind mir wichtig", storinky: "13–17", typ: "vpravy", gram: ["adjektivdeklination"], opublikovano: 2 },
-        { id: "l1-c", label: "C", nazva: "Lebenslauf", storinky: "18–21", typ: "vpravy", gram: ["temporalsaetze", "tempusformen"] },
+        { id: "l1-c", label: "C", nazva: "Lebenslauf", storinky: "18–21", typ: "vpravy", gram: ["temporalsaetze", "tempusformen"], opublikovano: 3 },
         { id: "l1-d", label: "D", nazva: "Wiederholung", storinky: "22–23", typ: "povtorennya", gram: ["konditionalsaetze", "temporalsaetze", "adjektivdeklination"] },
         { id: "l1-e", label: "E", nazva: "Geschichtenzeit", storinky: "24", typ: "chytannya" },
         { id: "l1-f", label: "F", nazva: "Projektarbeit", storinky: "25", typ: "bez-storinky" },
