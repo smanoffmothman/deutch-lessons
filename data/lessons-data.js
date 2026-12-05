@@ -1435,5 +1435,17 @@ const LESSONS = [
     gram: ["infinitiv-um-zu", "zahlwoerter"],
     hook: "fakt",
     dz: "Unsere Mini-JIM-Studie: 1) Frag mindestens sechs Personen (Mitschüler, Freunde oder Familie): „Wie viele Stunden bist du täglich online?“, „Was machst du im Internet am meisten (soziale Netzwerke, Videos und Filme, Spiele, Lernen, Einkaufen)?“ und „Liest du noch gedruckte Zeitungen oder Bücher?“ 2) Mach eine kleine Infografik (A4) mit deinen Ergebnissen: Zahlen, Prozente oder Bruchzahlen und ein Diagramm oder Bilder. 3) Schreib 5–6 Sätze dazu wie in Üb. 4, z. B. „Fast die Hälfte der Befragten ist täglich mehr als drei Stunden online.“, „Etwa zwei Drittel …“, „Nur eine Person liest noch …“. 4) Schreib einen Satz mit „um … zu“ und einen mit „statt … zu“ oder „ohne … zu“ (z. B. „Die meisten benutzen das Internet, um Videos anzusehen.“). 5) Lern die Wörter aus der Stunde. Nächstes Mal vergleichen wir unsere Ergebnisse mit der JIM-Studie: Sind wir genauso viel online wie die Jugendlichen in Deutschland?"
+  },
+  {
+    klas: "7",
+    modul: "D",
+    lektion: 10,
+    nazva: "Wir treiben Sport",
+    opys: "Ми займаємося спортом: читаємо репортаж шкільної газети про спортивне свято й розповідаємо про змагання в Perfekt (Man hat den Wettbewerb im Stadion durchgeführt. Unsere Klasse hat den ersten Platz belegt.), граємо в «Welche Sportart ist das?» (Das ist eine Kampfsportart. Das Wort beginnt mit K.), описуємо спортсменів і змагання на ігровому полі «Sport in Bildern» і даємо інтерв'ю шкільній газеті.",
+    file: "klas-7/modul-d/lektion-10.html",
+    nove: true,
+    gram: ["perfekt-plusquamperfekt", "trennbare-verben", "wechselpraepositionen"],
+    hook: "fakt",
+    dz: "Ein Post für die Schulwebsite „Unser Sportwettbewerb“: 1) Denk an einen Sportwettbewerb an deiner Schule (z. B. ein Sportfest, ein Turnier oder einen Staffellauf). Hast du keinen erlebt, dann denk dir einen aus. 2) Mach ein Foto oder ein Bild dazu und schreib einen kurzen Titel. 3) Schreib einen Post (6–8 Sätze) im Perfekt wie der Bericht in Üb. 1. Beantworte die Fragen aus Üb. 4: In welcher Sportart hat eure Schule den Wettbewerb organisiert? Wann hat man den Wettbewerb durchgeführt? Wer hat am Wettbewerb teilgenommen? Welche Klassen hatten die besten Ergebnisse? Welche Resultate hatte eure Klasse? 4) Benutze mindestens vier Partizipien aus Üb. 1 (z. B. organisiert, durchgeführt, teilgenommen, angefeuert, gewonnen, belegt) und schreib am Ende zwei Hashtags (z. B. #Sportfest #WirTreibenSport). Nächstes Mal hängen wir die Posts an die Wand und stimmen ab: Welcher Wettbewerb war am spannendsten?"
   }
 ];

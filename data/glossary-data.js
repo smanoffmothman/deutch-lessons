@@ -1523,5 +1523,17 @@ const GLOSSARY = [
   {de: "die Printmedien (Pl.)", uk: "друковані ЗМІ", klas: "9", modul: "C", lektion: 6},
   {de: "an Bedeutung verlieren", uk: "втрачати значення", klas: "9", modul: "C", lektion: 6},
   {de: "die Nutzungsdauer", uk: "тривалість користування", klas: "9", modul: "C", lektion: 6},
-  {de: "die Zeitersparnis", uk: "економія часу", klas: "9", modul: "C", lektion: 6}
+  {de: "die Zeitersparnis", uk: "економія часу", klas: "9", modul: "C", lektion: 6},
+  {de: "das Sportfest (die Sportfeste)", uk: "спортивне свято", klas: "7", modul: "D", lektion: 10},
+  {de: "der Staffellauf (die Staffelläufe)", uk: "естафета", klas: "7", modul: "D", lektion: 10},
+  {de: "das Tauziehen", uk: "перетягування канату", klas: "7", modul: "D", lektion: 10},
+  {de: "anfeuern (trennbar) (Die Eltern haben die Mannschaften angefeuert.)", uk: "підбадьорювати, вболівати", klas: "7", modul: "D", lektion: 10},
+  {de: "den ersten Platz belegen (Unsere Klasse hat den ersten Platz belegt.)", uk: "посісти перше місце", klas: "7", modul: "D", lektion: 10},
+  {de: "verlieren (hat verloren)", uk: "програвати", klas: "7", modul: "D", lektion: 10},
+  {de: "der Pokal (die Pokale)", uk: "кубок", klas: "7", modul: "D", lektion: 10},
+  {de: "die Urkunde (die Urkunden)", uk: "грамота", klas: "7", modul: "D", lektion: 10},
+  {de: "die Siegerehrung", uk: "нагородження переможців", klas: "7", modul: "D", lektion: 10},
+  {de: "das Resultat (die Resultate)", uk: "результат", klas: "7", modul: "D", lektion: 10},
+  {de: "das Ratespiel (die Ratespiele)", uk: "гра-вгадайка", klas: "7", modul: "D", lektion: 10},
+  {de: "die rhythmische Gymnastik", uk: "художня гімнастика", klas: "7", modul: "D", lektion: 10}
 ];
