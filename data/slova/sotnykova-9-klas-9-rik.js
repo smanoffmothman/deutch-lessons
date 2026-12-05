@@ -201,5 +201,20 @@
   {de: "vorhaben (hat vor), hatte vor, hat vorgehabt", uk: "мати намір, планувати", r: "l2-c", note: "Ich habe vor, im Sommer zu arbeiten."},
   {de: "freiwillig", uk: "добровільний; добровільно", r: "l2-c"},
   {de: "ehrenamtlich", uk: "волонтерський, безоплатний (про роботу)", r: "l2-c"},
-  {de: "Wert legen auf (+ Akk.)", uk: "надавати значення (чомусь)", r: "l2-c", note: "Wir legen großen Wert auf Teamarbeit."}
+  {de: "Wert legen auf (+ Akk.)", uk: "надавати значення (чомусь)", r: "l2-c", note: "Wir legen großen Wert auf Teamarbeit."},
+  // ---- Lektion 2 · Modul E: Geschichtenzeit ----
+  {de: "die Jugendherberge, -n", uk: "молодіжний хостел, турбаза", r: "l2-e"},
+  {de: "die Klassenfahrt, -en", uk: "класна поїздка, поїздка класом", r: "l2-e"},
+  {de: "übernachten", uk: "ночувати", r: "l2-e"},
+  {de: "das Bett beziehen, bezog, hat bezogen", uk: "застеляти ліжко (надягати постіль)", r: "l2-e", note: "У німецьких молодіжних хостелах постіль зазвичай застеляють самі."},
+  {de: "der Bettbezug, -ü-e", uk: "підковдра", r: "l2-e"},
+  {de: "die Hausordnung, -en", uk: "правила внутрішнього розпорядку", r: "l2-e"},
+  {de: "die Nachtruhe", uk: "нічний відпочинок, «відбій»", r: "l2-e"},
+  {de: "ausfallen (fällt aus), fiel aus, ist ausgefallen", uk: "скасовуватися, не відбуватися", r: "l2-e", note: "Die Wanderung fiel wegen des Regens aus."},
+  {de: "der Saal, Säle", uk: "зала", r: "l2-e"},
+  {de: "das Publikum", uk: "публіка, глядачі", r: "l2-e"},
+  {de: "zittern", uk: "тремтіти", r: "l2-e"},
+  {de: "klatschen", uk: "плескати, аплодувати", r: "l2-e"},
+  {de: "der Erfolg, -e", uk: "успіх", r: "l2-e"},
+  {de: "kichern", uk: "хихотіти", r: "l2-e"}
 ];

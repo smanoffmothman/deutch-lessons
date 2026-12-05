@@ -449,8 +449,8 @@ const PIDRUCHNYKY = [
         { id: "l2-a", label: "A", nazva: "Jugend und Mode", storinky: "30–36", typ: "vpravy", gram: ["adjektivdeklination", "komparation"], opublikovano: 6 },
         { id: "l2-b", label: "B", nazva: "Jugend und ihre Interessen", storinky: "37–43", typ: "vpravy", gram: ["fragen", "demonstrativpronomen"], opublikovano: 7 },
         { id: "l2-c", label: "C", nazva: "Jugend und Freizeit", storinky: "44–49", typ: "vpravy", gram: ["verben-dass-infinitiv"], opublikovano: 8 },
-        { id: "l2-d", label: "D", nazva: "Wiederholung", storinky: "50–51", typ: "povtorennya", gram: ["adjektivdeklination", "fragen", "verben-dass-infinitiv"] },
-        { id: "l2-e", label: "E", nazva: "Geschichtenzeit", storinky: "52", typ: "chytannya" },
+        { id: "l2-d", label: "D", nazva: "Wiederholung", storinky: "50–51", typ: "povtorennya", gram: ["adjektivdeklination", "fragen", "verben-dass-infinitiv"], opublikovano: 9 },
+        { id: "l2-e", label: "E", nazva: "Geschichtenzeit", storinky: "52", typ: "chytannya", opublikovano: 10 },
         { id: "l2-f", label: "F", nazva: "Projektarbeit", storinky: "53", typ: "bez-storinky" },
         { id: "l2-selbst", label: "", nazva: "Selbsteinschätzung", storinky: "54", typ: "bez-storinky" }
       ] },
