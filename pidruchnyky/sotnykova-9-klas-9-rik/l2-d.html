@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 2, Modul D: Wiederholung — Німецька мова 9 клас Сотникова · DeutschHeft</title>
+<link rel="stylesheet" href="../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/material-style.css">
+<link rel="stylesheet" href="../../assets/pidruchnyk.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../assets/site-nav.js"></script>
+<script>renderSiteNav('siteNav', { root: '../../', active: 'pidruchnyky' });</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">СОТНИКОВА · 9 КЛАС</span>
+        <h1>Lektion 2 · Modul D: Wiederholung</h1>
+        <p class="sub">Повторення всього Lektion 2: мода, молодіжні субкультури, вільний час. Ступені порівняння, was für ein і welcher, інфінітив із zu. Бліц, кросворд, сортування, чат із Соломією, говоріння і тест на 18 завдань.</p>
+        <div class="kn-meta" id="knMeta"></div>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="woerter" aria-selected="true">Wörter</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Blitz</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Kreuzworträtsel</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Sortieren</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Fehler</button>
+    <button class="tab-btn" data-tab="ub5">Üb. 5 · Chat</button>
+    <button class="tab-btn" data-tab="sprechen">Sprechen</button>
+    <button class="tab-btn" data-tab="test">Test</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== WÖRTER — усі слова Lektion 2 (збираються самі) ===== -->
+    <section class="panel active" id="panel-woerter">
+      <p class="section-label">Wörter</p>
+      <h2 class="panel-title">Усі слова Lektion 2</h2>
+      <p class="lead">Тут зібрано слова всіх модулів Lektion 2. Перевір себе в «Картки ▶» і познач ☆ ті, які ще не пам'ятаєш, — їх варто повторити перед тестом.</p>
+      <div class="card"><div id="matWords"></div></div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('ub1')">Zu den Übungen</button>
+      </div>
+    </section>
+    <!-- ===== Üb. 1: бліц ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Blitz: 60 Sekunden</h2>
+      <p class="lead">Розминка на швидкість: скільки слів Lektion 2 ти перекладеш за 60 секунд? У бал не йде — це гра. Спробуй побити власний рекорд!</p>
+      <div class="card" id="ub1-blitz"></div>
+    </section>
+
+    <!-- ===== Üb. 2: кросворд ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">Kreuzworträtsel: Mode, Szenen, Freizeit</h2>
+      <p class="lead">Торкнися клітинки чи підказки й пиши слово (ще раз по клітинці — інший напрямок). Артиклі писати не треба. ä ö ü — з панелі внизу.</p>
+      <div class="card" id="ub2-kw"></div>
+    </section>
+
+    <!-- ===== Üb. 3: сортування ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Mode, Szene oder Freizeit?</h2>
+      <p class="lead">Розклади слова по трьох кошиках: натисни слово, потім кошик.</p>
+      <div class="card" id="ub3-sort"></div>
+    </section>
+
+    <!-- ===== Üb. 4: знайди помилку ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Finde den Fehler</h2>
+      <p class="lead">Граматика всього Lektion: ступені порівняння, закінчення прикметників, was für ein і welcher, інфінітив із zu. Знайди помилку й виправ її — або натисни «Fehlerfrei».</p>
+      <div class="card" id="ub4-fix"></div>
+    </section>
+
+    <!-- ===== Üb. 5: чат ===== -->
+    <section class="panel" id="panel-ub5">
+      <p class="section-label">Üb. 5</p>
+      <h2 class="panel-title">Solomija fragt</h2>
+      <p class="lead">Соломія зі Львова пише тобі: вона готує для своєї шкільної газети статтю про молодь у Німеччині. Вибирай правильну відповідь.</p>
+      <div class="card" id="ub5-chat"></div>
+    </section>
+
+    <!-- ===== SPRECHEN ===== -->
+    <section class="panel" id="panel-sprechen">
+      <p class="section-label">Sprechen</p>
+      <h2 class="panel-title">Sprich mal!</h2>
+      <p class="lead">Спершу вимов фрази в 🎤, потім відповідай уголос на запитання й порівнюй зі зразком.</p>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">🎤 Sprich nach</p>
+        <div id="sprechen-speak"></div>
+      </div>
+      <div class="card" data-no-report>
+        <div class="qa">
+          <label>1. Was trägst du am liebsten? Was ist im Moment in?</label>
+          <button class="btn secondary" type="button" data-reveal="spr1">Muster zeigen</button>
+          <div class="reveal" id="spr1">Am liebsten trage ich weite Hosen und Kapuzenpullis, weil sie bequemer sind als Jeans. Im Moment sind Lederjacken und karierte Hemden total in. Markenkleidung finde ich nicht so wichtig.</div>
+        </div>
+        <div class="qa">
+          <label>2. Welche Jugendszene findest du interessant? Was für Kleidung tragen ihre Vertreter?</label>
+          <button class="btn secondary" type="button" data-reveal="spr2">Muster zeigen</button>
+          <div class="reveal" id="spr2">Ich finde die Skater-Szene interessant. Skater tragen meistens weite Hosen, Kappen und bequeme Schuhe. Ihr Treffpunkt ist der Skatepark, und dort helfen die Älteren den Jüngeren.</div>
+        </div>
+        <div class="qa">
+          <label>3. Was machst du in deiner Freizeit? Bist du Mitglied in einem Verein?</label>
+          <button class="btn secondary" type="button" data-reveal="spr3">Muster zeigen</button>
+          <div class="reveal" id="spr3">Ich bin seit zwei Jahren Mitglied in einem Schachclub. Es macht mir Spaß, gegen andere zu spielen und neue Strategien zu lernen. Nächsten Monat habe ich vor, an einem Turnier teilzunehmen.</div>
+        </div>
+        <div class="qa">
+          <label>4. Was hast du keine Zeit zu machen, aber große Lust?</label>
+          <button class="btn secondary" type="button" data-reveal="spr4">Muster zeigen</button>
+          <div class="reveal" id="spr4">Ich habe große Lust, Gitarre spielen zu lernen. Aber leider habe ich keine Zeit, jeden Tag zu üben. Vielleicht versuche ich es in den Sommerferien.</div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== TEST — на весь Lektion ===== -->
+    <section class="panel" id="panel-test">
+      <p class="section-label">Test</p>
+      <h2 class="panel-title">Test zu Lektion 2</h2>
+      <p class="lead">Підсумковий тест на весь Lektion 2: 18 завдань. Кожна відповідь — з першої спроби, виправити не можна. Результат тесту — це бал у «Fertig!» і у звіті для вчителя.</p>
+      <div class="card" id="test-quiz"></div>
+      <div class="card" id="test-list">
+        <div class="fill-item"><span class="num">9)</span> Der Parka ist
+          <select class="blank inline" data-ans="wärmer"><option value="">—</option><option>warmer</option><option>wärmer</option><option>am wärmsten</option></select> als die Lederjacke.</div>
+        <div class="fill-item"><span class="num">10)</span> Nora ist so alt
+          <select class="blank inline" data-ans="wie"><option value="">—</option><option>als</option><option>wie</option><option>so</option></select> Nina.</div>
+        <div class="fill-item"><span class="num">11)</span> 
+          <select class="blank inline" data-ans="Welchen"><option value="">—</option><option>Welcher</option><option>Welches</option><option>Welchen</option></select> Pulli nimmst du — den lila oder den grauen?</div>
+        <div class="fill-item"><span class="num">12)</span> Was für
+          <select class="blank inline" data-ans="einen"><option value="">—</option><option>ein</option><option>einen</option><option>einem</option></select> Hut trägt der Hippie?</div>
+        <div class="fill-item"><span class="num">13)</span> Hast du Lust,
+          <select class="blank inline" data-ans="mitzumachen"><option value="">—</option><option>mitzumachen</option><option>zu mitmachen</option><option>mitmachen</option></select>?</div>
+        <div class="fill-item"><span class="num">14)</span> Unsere Gruppe nimmt
+          <select class="blank inline" data-ans="an"><option value="">—</option><option>für</option><option>an</option><option>zu</option></select> einem Wettkampf teil.</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="test-check">Prüfen</button>
+        <button class="btn secondary" id="test-reset">Zurücksetzen</button>
+        <span class="score-pill" id="test-score"></span>
+      </div>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">Finde den Fehler</p>
+        <div id="test-fix"></div>
+      </div>
+    </section>
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="knGram"></div>
+      </div>
+
+      <div class="card kn-audio-card" hidden><div class="kn-audio" id="knAudio"></div></div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">Weiter im Buch</p>
+        <div class="kn-nav" id="knNext"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+      <p class="kn-disclaimer" id="knDisclaimer"></p>
+    </section>
+  </main>
+</div>
+
+<script src="../../data/pidruchnyky-data.js"></script>
+<script src="../../data/slova/sotnykova-9-klas-9-rik.js"></script>
+<script src="../../data/grammar-data.js"></script>
+<script src="../../assets/lesson-interactions.js"></script>
+<script src="../../assets/material-reader.js"></script>
+<script src="../../assets/pidruchnyk.js"></script>
+<script>
+  const KN_BOOK = "sotnykova-9-klas-9-rik";
+  const KN_UNIT = "l2-d";
+
+  // Тест — режим контрольної; тренування й 🎤 не йдуть у бал
+  enableTestMode({exclude: ['ub1', 'ub2', 'ub3', 'ub4', 'ub5', 'sprechen']});
+
+  // Üb. 1: бліц — усі слова Lektion 2 з файлу слів (без однакових перекладів)
+  const blitzPairs = [], blitzSeen = new Set();
+  ((window.SLOVA && window.SLOVA[KN_BOOK]) || []).filter(w => /^l2-/.test(w.r)).forEach(w => {
+    const de = w.de.split(' / ')[0].split(',')[0].replace(/\s*\(.*?\)/g, '').trim();
+    const uk = w.uk.split(' / ')[0].trim();
+    const key = uk.split(/[,;]/)[0].trim().toLowerCase();
+    if (!de || /^(der|die|das)$/i.test(de) || blitzSeen.has(key)) return;
+    blitzSeen.add(key);
+    blitzPairs.push([de, uk]);
+  });
+  buildBlitz('ub1-blitz', {pairs: blitzPairs, seconds: 60, dir: "de-uk"});
+
+  // Üb. 2: кросворд
+  buildCrossword('ub2-kw', [
+    ["Gürtel", "пасок, ремінь (der)"],
+    ["Krawatte", "краватка (die)"],
+    ["Kette", "ланцюжок, намисто (die)"],
+    ["Mode", "мода (die)"],
+    ["Punk", "панк (der)"],
+    ["Kostüm", "костюм (das)"],
+    ["Treffpunkt", "місце зустрічі (der)"],
+    ["Verein", "клуб, товариство (der)"],
+    ["Knoten", "вузол (der)"],
+    ["Mitglied", "член організації (das)"]
+  ]);
+
+  // Üb. 3: сортування
+  buildSort('ub3-sort', {
+    buckets: ["Mode", "Szene", "Freizeit"],
+    items: [
+      {t: "die Lederjacke", b: "Mode"}, {t: "kariert", b: "Mode"}, {t: "die Markenkleidung", b: "Mode"}, {t: "anprobieren", b: "Mode"},
+      {t: "der Traceur", b: "Szene"}, {t: "der Cosplayer", b: "Szene"}, {t: "provozieren", b: "Szene"}, {t: "das Vorurteil", b: "Szene"},
+      {t: "der Verein", b: "Freizeit"}, {t: "das Zeltlager", b: "Freizeit"}, {t: "mitmachen", b: "Freizeit"}, {t: "der Wettkampf", b: "Freizeit"}
+    ]
+  });
+
+  // Üb. 4: знайди помилку
+  buildFixError('ub4-fix', [
+    {s: "Gebrauchte Sachen sind preiswerter als neue.", ok: true},
+    {s: "Meine Jacke ist wärmer wie deine.", wrong: 4, fix: "als"},
+    {s: "Ich trage gerner Jeans als Röcke.", wrong: 2, fix: "lieber"},
+    {s: "Was für einen Film ist das?", wrong: 2, fix: "ein"},
+    {s: "Welche Song spielt die Band?", wrong: 0, fix: "Welchen"},
+    {s: "Max möchte mitzukommen.", wrong: 2, fix: "mitkommen"},
+    {s: "Es macht Spaß, im Team zu arbeiten.", ok: true}
+  ]);
+
+  // Üb. 5: чат
+  buildChat('ub5-chat', {
+    partner: "Solomija",
+    steps: [
+      {them: "Hi! Ich schreibe einen Artikel über Jugendliche in Deutschland. Was tragt ihr gern?"},
+      {you: ["Viele tragen weite Hosen und Kapuzenpullis.", "Viele tragen weiten Hosen und Kapuzenpullis.", "Viele tragen weite Hosen und Kapuzenpullis gern am liebsten."], correct: 0},
+      {them: "Und kauft ihr lieber neue oder gebrauchte Sachen?"},
+      {you: ["Gebrauchte Sachen sind preiswerter wie neue.", "Viele kaufen lieber gebrauchte Sachen. Sie sind preiswerter als neue.", "Viele kaufen gerner gebrauchte Sachen."], correct: 1},
+      {them: "Interessant! Gibt es bei euch auch Jugendszenen?"},
+      {you: ["Ja, zum Beispiel Skater. Was für eine Szene gibt es bei euch?", "Ja, zum Beispiel Skater. Was für einen Szene gibt es bei euch?", "Ja, zum Beispiel Skater. Welcher Szene gibt es bei euch?"], correct: 0},
+      {them: "Bei uns gibt es viele Rapper. Und was machst du in deiner Freizeit?"},
+      {you: ["Ich bin im Theater. Es macht Spaß, auf der Bühne stehen.", "Ich bin im Theater. Es macht Spaß, zu auf der Bühne stehen.", "Ich bin im Theater. Es macht Spaß, auf der Bühne zu stehen."], correct: 2},
+      {them: "Toll! Hast du Lust, mir ein Foto von euch zu schicken?"},
+      {you: ["Klar! Ich schicke dir eins.", "Klar! Ich habe Lust, schicken.", "Klar! Ich möchte zu schicken."], correct: 0},
+      {them: "Danke! Mein Artikel wird bestimmt super 😊"}
+    ]
+  });
+
+  // Sprechen: 🎤
+  buildSpeak('sprechen-speak', [
+    {say: "Gebrauchte Sachen sind preiswerter als neue.", uk: "Уживані речі дешевші, ніж нові."},
+    {say: "Was für Musik hörst du gern?", uk: "Яку музику ти любиш слухати?"},
+    {say: "Welchen Pulli nimmst du?", uk: "Який светр ти береш?"},
+    {say: "Hast du Lust mitzumachen?", uk: "Маєш бажання долучитися?"},
+    {say: "Ich bin seit einem Jahr Mitglied im Verein.", uk: "Я вже рік член клубу."}
+  ]);
+
+  // Test
+  buildQuiz('test-quiz', [
+    {q: "Von allen Farben mag Erik Lila …", opts: ["am liebsten", "lieber", "am gernsten"], correct: "am liebsten"},
+    {q: "Mein Opa ist … als meine Oma.", opts: ["alter", "älter", "ältere"], correct: "älter"},
+    {q: "Das ist der … Pulli in meinem Schrank.", opts: ["bequemste", "am bequemsten", "bequemer"], correct: "bequemste"},
+    {q: "Mit … Freund gehst du ins Konzert?", opts: ["welcher", "welchen", "welchem"], correct: "welchem"},
+    {q: "Nora interessiert sich … Anime.", opts: ["für", "an", "auf"], correct: "für"},
+    {q: "Es ist wichtig, Erste Hilfe …", opts: ["lernen", "zu lernen", "lernt"], correct: "zu lernen"},
+    {q: "Die Farbe … dir super!", opts: ["steht", "trägt", "passt zu"], correct: "steht"},
+    {q: "„Alle Skater sind faul“ ist ein …", opts: ["Merkmal", "Vorurteil", "Treffpunkt"], correct: "Vorurteil"}
+  ]);
+  wireBlanks('test');
+  buildFixError('test-fix', [
+    {s: "Mein Bruder ist größer wie ich.", wrong: 4, fix: "als"},
+    {s: "Was für ein Kostüm hat Nora genäht?", ok: true},
+    {s: "Hast du Zeit, morgen Oma anrufen?", wrong: 5, fix: "anzurufen"},
+    {s: "Welcher Jacke gehört dir?", wrong: 0, fix: "Welche"}
+  ]);
+
+  // Зразки: показати / сховати
+  document.querySelectorAll('[data-reveal]').forEach(b => b.addEventListener('click', () => {
+    document.getElementById(b.dataset.reveal).classList.toggle('show');
+  }));
+
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['👕', '🛹', '🚒', '🏆']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+
+  initBookUnit(KN_BOOK, KN_UNIT);
+</script>
+</body>
+</html>
