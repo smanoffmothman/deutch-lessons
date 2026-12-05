@@ -1447,5 +1447,17 @@ const LESSONS = [
     gram: ["perfekt-plusquamperfekt", "trennbare-verben", "wechselpraepositionen"],
     hook: "fakt",
     dz: "Ein Post für die Schulwebsite „Unser Sportwettbewerb“: 1) Denk an einen Sportwettbewerb an deiner Schule (z. B. ein Sportfest, ein Turnier oder einen Staffellauf). Hast du keinen erlebt, dann denk dir einen aus. 2) Mach ein Foto oder ein Bild dazu und schreib einen kurzen Titel. 3) Schreib einen Post (6–8 Sätze) im Perfekt wie der Bericht in Üb. 1. Beantworte die Fragen aus Üb. 4: In welcher Sportart hat eure Schule den Wettbewerb organisiert? Wann hat man den Wettbewerb durchgeführt? Wer hat am Wettbewerb teilgenommen? Welche Klassen hatten die besten Ergebnisse? Welche Resultate hatte eure Klasse? 4) Benutze mindestens vier Partizipien aus Üb. 1 (z. B. organisiert, durchgeführt, teilgenommen, angefeuert, gewonnen, belegt) und schreib am Ende zwei Hashtags (z. B. #Sportfest #WirTreibenSport). Nächstes Mal hängen wir die Posts an die Wand und stimmen ab: Welcher Wettbewerb war am spannendsten?"
+  },
+  {
+    klas: "7",
+    modul: "D",
+    lektion: 11,
+    nazva: "Sportliche Hobbys",
+    opys: "Спортивні захоплення: читаємо оголошення про спортивні пропозиції (Skischule für Jung und Alt, Erlebnisschwimmbad mit Sprungbrett, Wanderurlaub in Bayern) і підбираємо їх до людей, слухаємо, про які пропозиції говорять, пояснюємо свій вибір з denn і weil (Ich finde es toll, … zu …, weil ich Lust habe, … zu …) і пишемо власне оголошення про спортивний гурток.",
+    file: "klas-7/modul-d/lektion-11.html",
+    nove: true,
+    gram: ["kausalsaetze", "konjunktionen-position-null", "verben-dass-infinitiv"],
+    hook: "prognose",
+    dz: "Ein Flyer für unsere Kurs-Messe: 1) Mach aus deiner Anzeige aus Üb. 4 einen Flyer (A4): Titel, Bild oder Foto, eine Frage am Anfang (z. B. „Magst du Wasser?“), was man im Kurs macht, wo und wann, für wen (z. B. für Jung und Alt) und einen Kontakt. 2) Schreib außerdem einen SMS-Chat (6–8 Nachrichten) mit einer Freundin oder einem Freund: Ihr wählt zusammen ein Angebot aus Üb. 1 (Anzeige A, B, C oder D). Benutze „Ich finde es toll, … zu …“ oder „Ich habe Lust, … zu …“ und je einen Satz mit „denn“ und mit „weil“, z. B. „Ich möchte nach Saalfelden fahren, denn ich schwimme gern.“ – „Und ich möchte mit, weil ich Lust habe, vom Sprungbrett zu springen.“ 3) Lern die neuen Wörter aus der Stunde. Nächstes Mal machen wir eine Kurs-Messe: Ihr hängt eure Flyer auf, lest die Angebote der anderen und sagt, welchen Kurs ihr wählt und warum."
   }
 ];

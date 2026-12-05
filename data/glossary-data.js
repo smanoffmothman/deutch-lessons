@@ -1535,5 +1535,17 @@ const GLOSSARY = [
   {de: "die Siegerehrung", uk: "нагородження переможців", klas: "7", modul: "D", lektion: 10},
   {de: "das Resultat (die Resultate)", uk: "результат", klas: "7", modul: "D", lektion: 10},
   {de: "das Ratespiel (die Ratespiele)", uk: "гра-вгадайка", klas: "7", modul: "D", lektion: 10},
-  {de: "die rhythmische Gymnastik", uk: "художня гімнастика", klas: "7", modul: "D", lektion: 10}
+  {de: "die rhythmische Gymnastik", uk: "художня гімнастика", klas: "7", modul: "D", lektion: 10},
+  {de: "das Sprungbrett (die Sprungbretter)", uk: "трамплін (для стрибків у воду)", klas: "7", modul: "D", lektion: 11},
+  {de: "das Erlebnisschwimmbad (die Erlebnisschwimmbäder)", uk: "розважальний басейн, аквапарк", klas: "7", modul: "D", lektion: 11},
+  {de: "das Freibad (die Freibäder)", uk: "відкритий басейн", klas: "7", modul: "D", lektion: 11},
+  {de: "die Skischule (die Skischulen)", uk: "лижна школа", klas: "7", modul: "D", lektion: 11},
+  {de: "die Piste (die Pisten)", uk: "(лижна) траса", klas: "7", modul: "D", lektion: 11},
+  {de: "der Ausrüstungsverleih", uk: "прокат спорядження", klas: "7", modul: "D", lektion: 11},
+  {de: "der Wanderurlaub", uk: "відпочинок із пішими мандрівками", klas: "7", modul: "D", lektion: 11},
+  {de: "die Sporthalle (die Sporthallen)", uk: "спортивна зала", klas: "7", modul: "D", lektion: 11},
+  {de: "das Bewegungsspiel (die Bewegungsspiele)", uk: "рухлива гра", klas: "7", modul: "D", lektion: 11},
+  {de: "für Jung und Alt", uk: "для молодих і старших (для всіх)", klas: "7", modul: "D", lektion: 11},
+  {de: "an der frischen Luft", uk: "на свіжому повітрі", klas: "7", modul: "D", lektion: 11},
+  {de: "Ich finde es toll, … zu … (Ich finde es toll, Ski zu fahren.)", uk: "Мені дуже подобається … (Мені дуже подобається кататися на лижах.)", klas: "7", modul: "D", lektion: 11}
 ];
