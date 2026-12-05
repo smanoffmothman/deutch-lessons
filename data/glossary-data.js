@@ -1581,5 +1581,14 @@ const GLOSSARY = [
   {de: "die Spannung (Spannung lieben)", uk: "напруга, інтрига (любити напружений сюжет)", klas: "8", modul: "C", lektion: 13},
   {de: "der Drache (des Drachen, die Drachen)", uk: "дракон", klas: "8", modul: "C", lektion: 13},
   {de: "die Höhle (die Höhlen)", uk: "печера", klas: "8", modul: "C", lektion: 13},
-  {de: "landen (Am Ende unserer Liste landet …)", uk: "приземлятися; (розм.) опинитися (наприкінці нашого списку …)", klas: "8", modul: "C", lektion: 13}
+  {de: "landen (Am Ende unserer Liste landet …)", uk: "приземлятися; (розм.) опинитися (наприкінці нашого списку …)", klas: "8", modul: "C", lektion: 13},
+  {de: "der Bücherwurm (die Bücherwürmer)", uk: "книголюб, «книжковий хробак» (розм.)", klas: "8", modul: "C", lektion: 14},
+  {de: "die Stadtbibliothek (die Stadtbibliotheken)", uk: "міська бібліотека", klas: "8", modul: "C", lektion: 14},
+  {de: "das Lesezeichen (die Lesezeichen)", uk: "закладка (для книжки)", klas: "8", modul: "C", lektion: 14},
+  {de: "erscheinen (erschien, ist erschienen) (Das Buch erscheint auf Deutsch.)", uk: "виходити друком, з'являтися (Книжка виходить німецькою.)", klas: "8", modul: "C", lektion: 14},
+  {de: "die Fremdsprache (die Fremdsprachen)", uk: "іноземна мова", klas: "8", modul: "C", lektion: 14},
+  {de: "stehlen (stiehlt, stahl, hat gestohlen) (die Zeit stehlen)", uk: "красти (красти час)", klas: "8", modul: "C", lektion: 14},
+  {de: "die Fee (die Feen)", uk: "фея", klas: "8", modul: "C", lektion: 14},
+  {de: "der Bericht (die Berichte) (der Bericht zur Kontrollarbeit)", uk: "звіт (звіт до контрольної роботи)", klas: "8", modul: "C", lektion: 14},
+  {de: "das Paar (die Paare) (Paare finden)", uk: "пара (знаходити пари)", klas: "8", modul: "C", lektion: 14}
 ];
