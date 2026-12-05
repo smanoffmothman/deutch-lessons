@@ -1570,5 +1570,16 @@ const GLOSSARY = [
   {de: "stark (stärker)", uk: "сильний", klas: "7", modul: "D", lektion: 13},
   {de: "aufgeben (trennbar) (Sie gibt nie auf.)", uk: "здаватися (Вона ніколи не здається.)", klas: "7", modul: "D", lektion: 13},
   {de: "Mut machen (+Dat.) (Du machst mir Mut.)", uk: "надихати, додавати сміливості", klas: "7", modul: "D", lektion: 13},
-  {de: "der Weltrekord (die Weltrekorde)", uk: "світовий рекорд", klas: "7", modul: "D", lektion: 13}
+  {de: "der Weltrekord (die Weltrekorde)", uk: "світовий рекорд", klas: "7", modul: "D", lektion: 13},
+  {de: "der Horrorroman (die Horrorromane)", uk: "роман жахів", klas: "8", modul: "C", lektion: 13},
+  {de: "das Drama (die Dramen)", uk: "драма", klas: "8", modul: "C", lektion: 13},
+  {de: "das Lexikon (die Lexika)", uk: "лексикон, енциклопедичний словник", klas: "8", modul: "C", lektion: 13},
+  {de: "die Leseratte (die Leseratten)", uk: "книголюб, «книжковий хробак» (розм.)", klas: "8", modul: "C", lektion: 13},
+  {de: "der Literaturkenner / die Literaturkennerin", uk: "знавець / знавчиня літератури", klas: "8", modul: "C", lektion: 13},
+  {de: "der Buchtipp (die Buchtipps)", uk: "книжкова порада, рекомендація книжки", klas: "8", modul: "C", lektion: 13},
+  {de: "lesenswert (Das Buch ist lesenswert.)", uk: "вартий прочитання", klas: "8", modul: "C", lektion: 13},
+  {de: "die Spannung (Spannung lieben)", uk: "напруга, інтрига (любити напружений сюжет)", klas: "8", modul: "C", lektion: 13},
+  {de: "der Drache (des Drachen, die Drachen)", uk: "дракон", klas: "8", modul: "C", lektion: 13},
+  {de: "die Höhle (die Höhlen)", uk: "печера", klas: "8", modul: "C", lektion: 13},
+  {de: "landen (Am Ende unserer Liste landet …)", uk: "приземлятися; (розм.) опинитися (наприкінці нашого списку …)", klas: "8", modul: "C", lektion: 13}
 ];
