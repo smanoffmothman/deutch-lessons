@@ -1481,5 +1481,17 @@ const LESSONS = [
     hook: "fehler",
     gram: ["kausalsaetze", "konjunktionen-position-null", "verben-dass-infinitiv", "fragen", "perfekt-plusquamperfekt"],
     dz: "Post von deinem Idol: Stell dir vor, dein Sportidol hat deinen Fanbrief aus Üb. 5 gelesen und schreibt dir zurück. Schreib die Antwort in der Ich-Form des Sportlers oder der Sportlerin (60–80 Wörter): 1) Bedanke dich für den Brief („Vielen Dank für deinen Brief!“). 2) Beantworte deine zwei Fragen und erzähl im Perfekt von zwei echten Erfolgen (such die Fakten im Internet), z. B. „Ich habe mit acht Jahren mit dem Training angefangen.“ 3) Gib dem Fan einen Tipp mit „Gib nie auf, …“ oder „Ich finde es wichtig, … zu …“. 4) Unterschreib mit einem „Autogramm“ und mal ein kleines Bild dazu. Lern auch die neuen Wörter. Nächstes Mal tauschen wir die Briefe: Wer bekommt die schönste Antwort?"
+  },
+  {
+    klas: "8",
+    modul: "C",
+    lektion: 13,
+    nazva: "Tipps für Leserinnen und Leser",
+    opys: "Поради читачам: повторюємо модуль «Література» — дописуємо пропущені літери в назвах жанрів (der Krimi, die Komödie, das Märchen) і радимо кожному читачеві відповідний жанр (Lies einen Krimi!), розгадуємо бібліотечні загадки, описуємо книжки відносними реченнями (die Geschichten, deren Helden …; das Fantasy-Buch, dessen Hauptfigur …), граємо в «Literaturkenner» (Goethe, Wells, Defoe, Shakespeare, Verne, Dumas, Лесі Українка), читаємо короткий зміст «Тома Сойєра», коментуємо топ-5 улюблених книжок (Auf dem ersten Platz ist …, Am Ende unserer Liste landet …) і пишемо власну книжкову пораду.",
+    file: "klas-8/modul-c/lektion-13.html",
+    nove: true,
+    gram: ["relativsaetze", "zahlwoerter"],
+    hook: "fehler",
+    dz: "Unsere Top 5 und ein Buchtipp-Lesezeichen: 1) Mach eine kleine Umfrage: Frag fünf Personen (Familie, Freundinnen und Freunde): „Was ist dein Lieblingsbuch? Wer hat es geschrieben? Welches Genre ist das?“ 2) Schreib die Antworten als Top-5-Liste in eine Tabelle (Platz – Titel, Autor/in – Genre) wie in Üb. 6. 3) Kommentiere die Ergebnisse in 4–5 Sätzen: „Auf dem ersten Platz ist …“, „Auf dem zweiten Platz ist … von …“, „Am Ende unserer Liste landet …“. Benutze mindestens zwei Relativsätze (z. B. „…, deren Autorin … ist“, „…, das die Brüder Grimm gesammelt haben“). 4) Wähle ein Buch aus deiner Liste und mach dazu ein Lesezeichen aus Papier: Auf die eine Seite schreibst du Titel und Autor/in und malst ein kleines Bild, auf die andere Seite eine kurze Inhaltsangabe im Präsens (3–4 Sätze) und am Ende: „Ich empfehle das Buch allen, die …“. 5) Lern die neuen Wörter. Nächstes Mal tauschen wir die Lesezeichen: Welches Buch möchtest du jetzt lesen?"
   }
 ];
