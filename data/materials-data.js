@@ -1440,7 +1440,7 @@ const MATERIALS = [
     dzherelo: { nazva: "Deutsch perfekt", nomer: "8/2026", storinky: "22–23" },
     dodano: "2026-11", file: "statti/hausaufgaben-debatte.html" },
   { id: "mein-erstes-jahr-oechsen", typ: "stattya", nazva: "Von Kolomyja nach Oechsen",
-    opys: "Анастасія з Коломиї вивчила німецьку з телевізора, а 2022 року опинилася на фермі в тюринзькому селі. Як вона там прижилася?",
+    opys: "Анастасія з Коломиї знала німецьку з дитячих телепередач, а 2022 року опинилася на фермі в тюринзькому селі. Як вона там прижилася?",
     riven: "A2", krayina: ["DE", "UA"], temy: ["Alltag", "Sprache"],
     dzherelo: { nazva: "Deutsch perfekt", nomer: "8/2026", storinky: "55" },
     dodano: "2026-11", file: "statti/mein-erstes-jahr-oechsen.html" },
