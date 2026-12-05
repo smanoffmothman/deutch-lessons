@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 14 · Modul C · Тематична контрольна робота</title>
+<link rel="stylesheet" href="../../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../../assets/site-nav.js"></script>
+<script>
+  renderSiteNav('siteNav', { root: '../../../', active: 'klasy' });
+  renderCrumbs('crumbs', [
+    {label: 'Головна', href: '../../../index.html'},
+    {label: 'Уроки', href: '../../../klasy/index.html'},
+    {label: 'Клас 8'},
+    {label: 'Урок 14: Тематична контрольна робота'}
+  ]);
+</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">LEKTION 14 · MODUL C</span>
+        <h1>Kontrollarbeit: Literatur</h1>
+        <p class="sub">Тематична контрольна робота за Модуль C «Література»: бібліотека й жанри, множина іменників і субстантивовані прикметники, відносні речення, Präteritum у життєписі, порядок слів, читання блогу книголюбки з Лейпцига й лист-відповідь — усе, що ми вивчили за 13 уроків.</p>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="start" aria-selected="true">Start</button>
+    <button class="tab-btn" data-tab="dz">Hausaufgabe</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Wortschatz</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Nomen</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Relativsätze</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Präteritum</button>
+    <button class="tab-btn" data-tab="ub5">Üb. 5 · Satzbau</button>
+    <button class="tab-btn" data-tab="ub6">Üb. 6 · Lesen</button>
+    <button class="tab-btn" data-tab="ub7">Üb. 7 · E-Mail</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== ПАНЕЛЬ: вступ ===== -->
+    <section class="panel active" id="panel-start">
+      <p class="section-label">Willkommen an Bord</p>
+      <h2 class="panel-title">Worum geht es heute?</h2>
+      <div class="card">
+        <p>Heute schreiben wir die Kontrollarbeit zum Modul C „Literatur“. Du zeigst, was du in den letzten Wochen gelernt hast: Wörter rund um die Bibliothek und literarische Gattungen, den Plural und substantivierte Adjektive, Relativsätze, das Präteritum und die Wortfolge mit „um … zu“, „dass“, „wenn“ und „dürfen“. Am Ende liest du den Blog einer echten Leseratte und schreibst ihr eine E-Mail.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Сьогодні пишемо контрольну роботу за Модуль C «Література». Ти показуєш, чого навчився(-лася) за останні тижні: слова про бібліотеку й літературні жанри, множину іменників і субстантивовані прикметники, відносні речення, Präteritum і порядок слів з «um … zu», «dass», «wenn» і «dürfen». Наприкінці читаєш блог справжньої книголюбки й пишеш їй електронного листа.
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Was wird geprüft?</p>
+        <table class="gtable">
+          <tr><th>Übung</th><th>Thema</th><th>Aus Lektion</th></tr>
+          <tr><td>Üb. 1</td><td>Wortschatz: Bibliothek, Gattungen, Autoren, Helden</td><td>1–13</td></tr>
+          <tr><td>Üb. 2</td><td>Plural, Dativ Plural, substantivierte Adjektive, Genitiv</td><td>1, 2, 5, 9</td></tr>
+          <tr><td>Üb. 3</td><td>Relativpronomen: der, dessen, dem, den, deren, denen</td><td>7, 9, 10, 13</td></tr>
+          <tr><td>Üb. 4</td><td>Präteritum: ein Lebenslauf</td><td>9, 11, 12</td></tr>
+          <tr><td>Üb. 5</td><td>Satzbau: um … zu, dürfen, dass, wenn, am beliebtesten, Relativsätze</td><td>2–4, 8, 10, 13</td></tr>
+          <tr><td>Üb. 6</td><td>Leseverstehen: Richtig oder falsch?</td><td>Modul C</td></tr>
+          <tr><td>Üb. 7</td><td>Schreiben: eine E-Mail über dich und deine Bücher</td><td>Modul C</td></tr>
+        </table>
+      </div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 6px;">So funktioniert die Kontrollarbeit</p>
+        <p>Arbeite allein und ohne Hefte. Nur dein erster Versuch zählt. Die Übungen 1–6 prüft der Computer, die E-Mail in Übung 7 bewertet dein Lehrer / deine Lehrerin.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Як працює контрольна</span>
+          Працюй самостійно, без зошитів і підручника. <b>Кожну відповідь можна дати лише один раз.</b> Щойно ти натиснув(-ла) варіант або «Prüfen», відповідь блокується: зелений — правильно, червоний — неправильно, змінити її вже не можна (правильна відповідь не показується). Порожні поля лишаються відкритими — їх можна заповнити й перевірити пізніше. Тому спершу подумай, а потім натискай.<br><br>
+          Вправи 1–6 перевіряє комп'ютер, лист у вправі 7 оцінює вчитель(-ка). Перевірка домашнього завдання — це розминка, вона <b>не входить</b> в оцінку. Таблицю переведення балів в оцінку знайдеш у вкладці «Fertig!». <b>Не натискай «Von vorn beginnen» і не оновлюй сторінку</b> до кінця роботи — усі відповіді зітруться.<br><br>
+          Орієнтовний час: Üb. 1–2 — приблизно по 5 хв, Üb. 3–6 — по 4 хв, Üb. 7 — 8–10 хв.
+        </div>
+      </div>
+
+      <div id="lz-start"></div>
+
+      <div class="dog-tip">
+        <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#DE9E3B"/></svg>
+        <p class="bubble">Wer liest, lebt doppelt – und wer gut gelernt hat, schreibt die Kontrollarbeit doppelt so leicht! Viel Erfolg! 📚🍀</p>
+      </div>
+    </section>
+
+    <!-- ===== ПАНЕЛЬ: перевірка ДЗ (поле dz уроку 8-C-13) ===== -->
+    <section class="panel" id="panel-dz">
+      <p class="section-label">Hausaufgabenkontrolle</p>
+      <h2 class="panel-title">Перевірка домашнього завдання</h2>
+      <div class="ua-note">
+        Минулого уроку було задано: <i>„Unsere Top 5 und ein Buchtipp-Lesezeichen: 1) Mach eine kleine Umfrage: Frag fünf Personen (Familie, Freundinnen und Freunde): „Was ist dein Lieblingsbuch? Wer hat es geschrieben? Welches Genre ist das?“ 2) Schreib die Antworten als Top-5-Liste in eine Tabelle (Platz – Titel, Autor/in – Genre) wie in Üb. 6. 3) Kommentiere die Ergebnisse in 4–5 Sätzen: „Auf dem ersten Platz ist …“, „Auf dem zweiten Platz ist … von …“, „Am Ende unserer Liste landet …“. Benutze mindestens zwei Relativsätze (z. B. „…, deren Autorin … ist“, „…, das die Brüder Grimm gesammelt haben“). 4) Wähle ein Buch aus deiner Liste und mach dazu ein Lesezeichen aus Papier: Auf die eine Seite schreibst du Titel und Autor/in und malst ein kleines Bild, auf die andere Seite eine kurze Inhaltsangabe im Präsens (3–4 Sätze) und am Ende: „Ich empfehle das Buch allen, die …“. 5) Lern die neuen Wörter. Nächstes Mal tauschen wir die Lesezeichen: Welches Buch möchtest du jetzt lesen?“</i><br><br>
+        <b>Крок 1 (2–3 хв, усно) — обмін закладками:</b> обміняйтеся закладками з сусідом чи сусідкою. Прочитай пораду й скажи: <i>„Ich möchte jetzt … lesen, weil …“</i>.<br>
+        <b>Крок 2:</b> потренуйся на коментарі Софії до її топ-5 нижче: обери правильні слова.<br><br>
+        ℹ️ Це розминка перед контрольною: тут (і у Wörter-Check) можна виправляти помилки, і результат <b>не входить</b> в оцінку за контрольну.
+      </div>
+
+      <div class="mail-window" style="margin-top:16px;">
+        <div class="mail-titlebar">Sofijas Top 5 · Lieblingsbücher meiner Familie 📖</div>
+        <div class="mail-body" id="dz-list">
+          <div class="fill-item"><span class="num">1)</span> Auf dem
+            <select class="blank inline" data-ans="ersten"><option value="">—</option><option>erste</option><option>ersten</option><option>erster</option></select>
+            Platz ist „Fuchs Mykyta“.</div>
+          <div class="fill-item"><span class="num">2)</span> Das ist ein Märchen,
+            <select class="blank inline" data-ans="das"><option value="">—</option><option>dem</option><option>dessen</option><option>das</option></select>
+            Iwan Franko geschrieben hat.</div>
+          <div class="fill-item"><span class="num">3)</span> Auf dem zweiten Platz ist „Pippi Langstrumpf“
+            <select class="blank inline" data-ans="von"><option value="">—</option><option>von</option><option>aus</option><option>mit</option></select>
+            Astrid Lindgren.</div>
+          <div class="fill-item"><span class="num">4)</span> Am Ende unserer Liste
+            <select class="blank inline" data-ans="landet"><option value="">—</option><option>liegt</option><option>landet</option><option>steht auf</option></select>
+            „Robinson Crusoe“.</div>
+          <div class="fill-item"><span class="num">5)</span> Ich empfehle „Robinson Crusoe“ allen,
+            <select class="blank inline" data-ans="die"><option value="">—</option><option>denen</option><option>deren</option><option>die</option></select>
+            Abenteuer lieben.</div>
+        </div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="dz-check">Prüfen</button>
+        <button class="btn secondary" id="dz-reset">Zurücksetzen</button>
+        <span class="score-pill" id="dz-score"></span>
+      </div>
+
+      <div class="card" id="dz-vocab-wrap" style="margin-top:18px;">
+        <p class="section-label" style="margin:0 0 6px;">Wörter-Check</p>
+        <p class="lead">Перевір слова з минулих уроків.</p>
+        <div id="dz-vocab"></div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 1: Wortschatz (квіз + сортування) ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1 · Wortschatz</p>
+      <h2 class="panel-title">Was passt?</h2>
+      <p class="lead">Teil A: Wähle das passende Wort.</p>
+      <div class="ua-note">
+        Обери слово, яке підходить за змістом. Після першого натискання питання блокується — змінити відповідь не можна.
+      </div>
+      <div class="card" style="margin-top:16px;">
+        <div id="ub1-quiz"></div>
+      </div>
+
+      <p class="lead">Teil B: Was gehört wohin?</p>
+      <div class="ua-note">
+        Розклади слова по групах: літературні жанри, приміщення й речі в бібліотеці, люди. Натисни картку, потім назву групи. Поки не натиснув(-ла) «Prüfen», картки можна переставляти; після перевірки розкладені картки блокуються.
+      </div>
+      <div class="card" style="margin-top:16px;">
+        <div id="ub1-sort"></div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 2: Plural, Dativ Plural, substantivierte Adjektive, Genitiv ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2 · Grammatik</p>
+      <h2 class="panel-title">Ein Regal, viele Regale</h2>
+      <p class="lead">Teil A: Ergänze die Pluralformen.</p>
+      <div class="ua-note">
+        Впиши форму множини (артикль <i>die</i> уже стоїть). Іменник пишемо з великої літери; не забувай про умлаут: <i>das Fach → die Fächer</i>.<br>Після «Prüfen» заповнені поля блокуються; порожні можна заповнити й перевірити пізніше.
+      </div>
+      <div class="card" style="margin-top:16px;">
+        <div id="ub2-tab"></div>
+      </div>
+
+      <p class="lead">Teil B: Wähle die richtige Form.</p>
+      <div class="ua-note">
+        Dativ Plural: іменник отримує <b>-n</b>: <i>in allen Fäch<b>ern</b>, den Lese<b>rn</b></i>. Субстантивовані прикметники відмінюються як прикметники: <i>etwas Interessant<b>es</b>, nichts Neu<b>es</b>, ein Bekannt<b>er</b> → einen Bekannt<b>en</b>, viele Jugendlich<b>e</b></i>. Genitiv: <i>Astrid Lindgren<b>s</b> Bücher, die Hauptfigur <b>des</b> Kinderbuch<b>es</b></i>.<br>Після «Prüfen» заповнені поля блокуються; порожні можна заповнити й перевірити пізніше.
+      </div>
+      <div class="card" id="ub2-list" style="margin-top:16px;">
+        <div class="fill-item">
+          <span class="num">1)</span> In unserer Bibliothek stehen in allen
+          <select class="blank inline" data-ans="Fächern"><option value="">—</option><option>Fach</option><option>Fächer</option><option>Fächern</option></select>
+          neue Bücher.
+        </div>
+        <div class="fill-item">
+          <span class="num">2)</span> Die Bibliothekarin hilft den
+          <select class="blank inline" data-ans="Lesern"><option value="">—</option><option>Lesern</option><option>Leser</option><option>Leserin</option></select>
+          gern.
+        </div>
+        <div class="fill-item">
+          <span class="num">3)</span> Hast du in letzter Zeit etwas
+          <select class="blank inline" data-ans="Interessantes"><option value="">—</option><option>Interessante</option><option>Interessanter</option><option>Interessantes</option></select>
+          gelesen?
+        </div>
+        <div class="fill-item">
+          <span class="num">4)</span> In dieser Zeitschrift gibt es leider nichts
+          <select class="blank inline" data-ans="Neues"><option value="">—</option><option>Neues</option><option>Neue</option><option>Neuen</option></select>.
+        </div>
+        <div class="fill-item">
+          <span class="num">5)</span> Im Lesesaal habe ich einen
+          <select class="blank inline" data-ans="Bekannten"><option value="">—</option><option>Bekannter</option><option>Bekannten</option><option>Bekannte</option></select>
+          getroffen.
+        </div>
+        <div class="fill-item">
+          <span class="num">6)</span> Viele
+          <select class="blank inline" data-ans="Jugendliche"><option value="">—</option><option>Jugendlicher</option><option>Jugendlichen</option><option>Jugendliche</option></select>
+          lesen gern Fantasy.
+        </div>
+        <div class="fill-item">
+          <span class="num">7)</span> Meine kleine Schwester liebt
+          <select class="blank inline wide" data-ans="Astrid Lindgrens"><option value="">—</option><option>Astrid Lindgrens</option><option>Astrids Lindgren</option><option>Astrid Lindgren</option></select>
+          Bücher.
+        </div>
+        <div class="fill-item">
+          <span class="num">8)</span> Pippi Langstrumpf ist die Hauptfigur
+          <select class="blank inline" data-ans="des"><option value="">—</option><option>dem</option><option>des</option><option>das</option></select>
+          Kinderbuches, das Astrid Lindgren geschrieben hat.
+        </div>
+        <div class="fill-item">
+          <span class="num">9)</span> Du liebst Spannung? Dann lies
+          <select class="blank inline" data-ans="einen"><option value="">—</option><option>ein</option><option>einem</option><option>einen</option></select>
+          Krimi!
+        </div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub2-check">Prüfen</button>
+        <span class="score-pill" id="ub2-score"></span>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 3: Relativsätze ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3 · Grammatik</p>
+      <h2 class="panel-title">Bücher, Autoren und Helden</h2>
+      <p class="lead">Wähle das richtige Relativpronomen.</p>
+      <div class="ua-note">
+        Рід і число відносного займенника — як у слова, до якого він стосується; відмінок — як у підрядному реченні. Чий? — <i>dessen</i> (der, das), <i>deren</i> (die, множина). Dativ множини — <i>denen</i>. Після прийменника — потрібний відмінок: <i>auf der, in dem</i>.<br>Після «Prüfen» заповнені поля блокуються; порожні можна заповнити й перевірити пізніше.
+      </div>
+      <div class="card" style="margin-top:12px;">
+        <table class="gtable">
+          <tr><th></th><th>der</th><th>die</th><th>das</th><th>Plural</th></tr>
+          <tr><td>Nom.</td><td>der</td><td>die</td><td>das</td><td>die</td></tr>
+          <tr><td>Akk.</td><td>den</td><td>die</td><td>das</td><td>die</td></tr>
+          <tr><td>Dat.</td><td>dem</td><td>der</td><td>dem</td><td>denen</td></tr>
+          <tr><td>Gen.</td><td>dessen</td><td>deren</td><td>dessen</td><td>deren</td></tr>
+        </table>
+      </div>
+      <div class="card" id="ub3-list" style="margin-top:16px;">
+        <div class="fill-item">
+          <span class="num">1)</span> Iwan Franko ist der Schriftsteller,
+          <select class="blank inline" data-ans="der"><option value="">—</option><option>der</option><option>den</option><option>dem</option></select>
+          das Märchen „Fuchs Mykyta“ geschrieben hat.
+        </div>
+        <div class="fill-item">
+          <span class="num">2)</span> Kennst du die Dichterin,
+          <select class="blank inline" data-ans="deren"><option value="">—</option><option>die</option><option>dessen</option><option>deren</option></select>
+          echter Name Larissa Kossatsch war?
+        </div>
+        <div class="fill-item">
+          <span class="num">3)</span> „Kobsar“ ist die Gedichtsammlung,
+          <select class="blank inline" data-ans="die"><option value="">—</option><option>der</option><option>die</option><option>deren</option></select>
+          jeder Ukrainer kennt.
+        </div>
+        <div class="fill-item">
+          <span class="num">4)</span> Ich mag Märchen,
+          <select class="blank inline" data-ans="deren"><option value="">—</option><option>deren</option><option>denen</option><option>die</option></select>
+          Helden Feen und Drachen sind.
+        </div>
+        <div class="fill-item">
+          <span class="num">5)</span> Das ist mein Freund,
+          <select class="blank inline" data-ans="dem"><option value="">—</option><option>den</option><option>der</option><option>dem</option></select>
+          ich das Buch geschenkt habe.
+        </div>
+        <div class="fill-item">
+          <span class="num">6)</span> Wie heißt die Insel, auf
+          <select class="blank inline" data-ans="der"><option value="">—</option><option>der</option><option>die</option><option>dem</option></select>
+          Robinson Crusoe viele Jahre lebt?
+        </div>
+        <div class="fill-item">
+          <span class="num">7)</span> Die Besucher,
+          <select class="blank inline" data-ans="denen"><option value="">—</option><option>die</option><option>denen</option><option>deren</option></select>
+          die Bibliothekarin hilft, finden schnell etwas Passendes.
+        </div>
+        <div class="fill-item">
+          <span class="num">8)</span> Harry Potter ist ein Junge,
+          <select class="blank inline" data-ans="dessen"><option value="">—</option><option>deren</option><option>dem</option><option>dessen</option></select>
+          Eltern Zauberer waren.
+        </div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub3-check">Prüfen</button>
+        <span class="score-pill" id="ub3-score"></span>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 4: Präteritum — Lebenslauf von Lessja Ukrajinka ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4 · Grammatik</p>
+      <h2 class="panel-title">Aus dem Leben von Lessja Ukrajinka</h2>
+      <p class="lead">Ergänze den Lebenslauf. Schreib die Verben in Klammern im Präteritum.</p>
+      <div class="ua-note">
+        Впиши дієслово в дужках у формі <b>Präteritum</b> (3-тя особа однини: <i>er / sie</i>). Слабкі дієслова: <i>lernen → lern<b>te</b></i>; сильні змінюють корінь: <i>schreiben → schrieb, sterben → starb</i>. Пиши з малої літери.<br>Після «Prüfen» заповнені поля блокуються; порожні можна заповнити й перевірити пізніше.
+      </div>
+      <div class="mail-window" style="margin-top:16px;">
+        <div class="mail-titlebar">Lebenslauf · Lessja Ukrajinka (1871–1913) ✒️</div>
+        <div class="mail-body" id="ub4-list">
+          <div class="fill-item"><span class="num">1)</span> Lessja Ukrajinka
+            <input type="text" class="blank-input inline" data-ans="wurde" aria-label="Präteritum von werden">
+            1871 in Nowohrad-Wolynskyj geboren. (werden)</div>
+          <div class="fill-item"><span class="num">2)</span> Ihr echter Name
+            <input type="text" class="blank-input inline" data-ans="war" aria-label="Präteritum von sein">
+            Larissa Kossatsch. (sein)</div>
+          <div class="fill-item"><span class="num">3)</span> Auch ihre Mutter, Olena Ptschilka,
+            <input type="text" class="blank-input inline" data-ans="schrieb" aria-label="Präteritum von schreiben">
+            Bücher. (schreiben)</div>
+          <div class="fill-item"><span class="num">4)</span> Mit neun Jahren
+            <input type="text" class="blank-input inline wide" data-ans="verfasste" aria-label="Präteritum von verfassen">
+            Lessja ihr erstes Gedicht. (verfassen)</div>
+          <div class="fill-item"><span class="num">5)</span> Sie
+            <input type="text" class="blank-input inline" data-ans="lernte" aria-label="Präteritum von lernen">
+            viele Fremdsprachen. (lernen)</div>
+          <div class="fill-item"><span class="num">6)</span> 1893
+            <input type="text" class="blank-input inline wide" data-ans="erschien" aria-label="Präteritum von erscheinen">
+            ihre erste Gedichtsammlung „Auf den Flügeln der Lieder“. (erscheinen)</div>
+          <div class="fill-item"><span class="num">7)</span> Sie
+            <input type="text" class="blank-input inline wide" data-ans="übersetzte" aria-label="Präteritum von übersetzen">
+            Gedichte von Heinrich Heine ins Ukrainische. (übersetzen)</div>
+          <div class="fill-item"><span class="num">8)</span> 1911
+            <input type="text" class="blank-input inline" data-ans="schuf" aria-label="Präteritum von schaffen">
+            sie ihr berühmtes Drama „Das Waldlied“. (schaffen)</div>
+          <div class="fill-item"><span class="num">9)</span> Lessja Ukrajinka
+            <input type="text" class="blank-input inline" data-ans="starb" aria-label="Präteritum von sterben">
+            1913 in Georgien. (sterben)</div>
+        </div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub4-check">Prüfen</button>
+        <span class="score-pill" id="ub4-score"></span>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 5: Satzbau (buildOrder) ===== -->
+    <section class="panel" id="panel-ub5">
+      <p class="section-label">Üb. 5 · Satzbau</p>
+      <h2 class="panel-title">Bilde Sätze</h2>
+      <p class="lead">Klicke die Wörter in der richtigen Reihenfolge an.</p>
+      <div class="ua-note">
+        Натискай картки по черзі, щоб скласти речення. Поки речення не складене повністю, поставлену картку можна повернути назад (натисни на неї ще раз). Щойно стоять усі картки — речення перевіряється й блокується. Пам'ятай: інфінітив із <i>zu</i> і інфінітив після модального дієслова стоять у кінці; після <i>dass</i>, <i>wenn</i> і у відносному реченні дієслово — у кінці; якщо речення починається з підрядного, головне починається з дієслова.
+      </div>
+      <div class="card" style="margin-top:16px;">
+        <div id="ub5-order"></div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 6: Lesen (Richtig / Falsch) ===== -->
+    <section class="panel" id="panel-ub6">
+      <p class="section-label">Üb. 6 · Leseverstehen</p>
+      <h2 class="panel-title">Leas Lesezeichen</h2>
+      <p class="lead">Lies den Blogeintrag von Lea. Sind die Aussagen richtig oder falsch?</p>
+      <div class="ua-note">
+        Лея з Лейпцига (Німеччина) веде блог про книжки. Прочитай її допис і визнач, чи твердження правильні (Richtig) чи неправильні (Falsch). Текст можна перечитувати скільки завгодно, але відповідь на кожне твердження — лише одна, вона одразу блокується.<br>
+        <b>Слова:</b> der Bücherwurm — книжковий хробак (= книголюб) · die Stadtbibliothek — міська бібліотека · die grauen Herren — сірі пани · stehlen — красти · das Autogramm — автограф.
+      </div>
+
+      <div class="mail-window" style="margin-top:16px;">
+        <div class="mail-titlebar">Blog · Leas Lesezeichen 📚</div>
+        <div class="mail-fields">Neuer Beitrag: <b>Wer liest, lebt doppelt!</b></div>
+        <div class="mail-body">
+          <p>Hallo, ihr Leseratten! Ich heiße Lea, bin 14 Jahre alt und wohne in Leipzig. Ich bin ein echter Bücherwurm: Ich lese jeden Tag, meistens abends im Bett.</p>
+          <p>Einmal pro Woche gehe ich in die Stadtbibliothek. Dort stehen in vielen Regalen Tausende Bücher, und man kann sie kostenlos ausleihen. Die Frist ist vier Wochen. Im Lesesaal ist es immer leise: Telefonieren darf man dort nicht, aber man kann in Zeitschriften blättern. Letzte Woche habe ich dort ein Referat über Märchen vorbereitet. Die Bibliothekarin hat mir geholfen, etwas Passendes zu finden.</p>
+          <p>In unserer Klasse haben wir eine Umfrage gemacht: Was lest ihr am liebsten? Ein Drittel der Schüler liest am liebsten Fantasy. Ein Viertel mag Krimis. Abenteuerromane sind etwas weniger populär, und am wenigsten beliebt sind Gedichte – nur zwei Schüler lesen gern Gedichte.</p>
+          <p>Mein Lieblingsbuch ist „Momo“ von Michael Ende. Das ist ein Roman, dessen Heldin ein kleines Mädchen ist. Momo kämpft gegen die grauen Herren, die den Menschen die Zeit stehlen. Das Buch ist spannend und ein bisschen geheimnisvoll.</p>
+          <p>Im Herbst war ich mit meinen Eltern auf der Buchmesse in Frankfurt am Main. Dort habe ich eine ukrainische Autorin kennengelernt, deren Kinderbücher jetzt auch auf Deutsch erscheinen. Ich habe ein Buch mit ihrem Autogramm gekauft!</p>
+          <p style="margin:0;">Und ihr? Was lest ihr gern? Wer ist euer Lieblingsautor oder eure Lieblingsautorin? Schreibt mir! 💌<br><i>Eure Lea</i></p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:20px;">
+        <div id="ub6-quiz"></div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 7: Schreiben (оцінює вчитель) ===== -->
+    <section class="panel" id="panel-ub7">
+      <p class="section-label">Üb. 7 · Schreiben</p>
+      <h2 class="panel-title">Schreib Lea eine E-Mail!</h2>
+      <p class="lead">Lea fragt: „Was lest ihr gern?“ Antworte ihr mit einer E-Mail (8–10 Sätze).</p>
+      <div class="card tinted-mustard">
+        <p style="margin:0 0 8px;"><b>In deiner E-Mail:</b></p>
+        <p style="margin:0;">
+          ✔ stellst du dich kurz vor (Name, Alter, Wohnort);<br>
+          ✔ schreibst du, wie oft du in die Bibliothek gehst und wozu – mit „um … zu“;<br>
+          ✔ schreibst du, was du am liebsten liest und was nicht so gern – und warum;<br>
+          ✔ erzählst du von deinem Lieblingsbuch: Titel, Autor/in, Genre, worum es geht – mit einem Relativsatz;<br>
+          ✔ schreibst du, welche ukrainische Autorin oder welchen ukrainischen Autor du magst;<br>
+          ✔ gibst du Lea einen Buchtipp: „Ich empfehle …, weil …“.
+        </p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Напиши Леї електронного листа на 8–10 речень. У листі: коротко представся (ім'я, вік, місто); напиши, як часто ти ходиш до бібліотеки й навіщо, — з «um … zu»; напиши, що ти найбільше любиш читати, а що не дуже, і чому; розкажи про свою улюблену книжку: назва, автор(ка), жанр, про що вона, — з відносним реченням; напиши, яка українська письменниця чи який український письменник тобі подобається; дай Леї книжкову пораду: «Ich empfehle …, weil …».<br><br>
+          ⚠️ Вставляти текст у поле не можна — набирай сам(а). Під полем видно кількість слів і чи вжив(-ла) ти обов'язкові звороти. Текст нікуди не надсилається автоматично: він потрапить у звіт для вчителя (вкладка «Fertig!»), або перепиши його в зошит. Цю вправу оцінює вчитель — <b>до 3 балів</b> (див. таблицю у вкладці «Fertig!»).
+        </div>
+      </div>
+      <div class="mail-window">
+        <div class="mail-titlebar">E-Mail · Antwort an Lea</div>
+        <div class="mail-fields">An: <b>lea.lesezeichen@blog.de</b> · Betreff: <b>Meine Bücher</b></div>
+        <div class="mail-body">
+          <div class="qa" style="margin:0;">
+            <label for="ub7-text">Meine E-Mail an Lea</label>
+            <textarea id="ub7-text" rows="12" data-words="70-120" data-must="Liebe Lea|um|am liebsten|empfehle|Viele Grüße/Liebe Grüße" placeholder="Liebe Lea, ich heiße … und bin … Jahre alt. …"></textarea>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ПРИКІНЦЕВА ПАНЕЛЬ ===== -->
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+
+      <div id="lz-check"></div>
+
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">Hausaufgabe für nächstes Mal</p>
+        <p>1) Fehleranalyse: Schau dir deinen Bericht zur Kontrollarbeit an. Wähle drei Aufgaben aus verschiedenen Übungen, bei denen du einen Fehler gemacht hast oder unsicher warst, und schreib sie richtig ins Heft – jeweils mit einer kurzen Regel auf Ukrainisch (z. B. „deren: die Frau, deren Bücher … – чиї? для die і множини“). Hattest du keine Fehler? Dann wähle die drei Aufgaben, die für dich am schwierigsten waren. 2) Literatur-Memory: Mach acht Paare von Karten zum Modul „Literatur“. Auf eine Karte schreibst du einen Autor oder eine Autorin (z. B. Iwan Franko, Lessja Ukrajinka, Astrid Lindgren, die Brüder Grimm), auf die andere Karte einen Satz mit einem Relativsatz über sein oder ihr Werk – ohne den Namen (z. B. „Das ist der Dichter, dessen Gedichtsammlung „Kobsar“ heißt.“, „Das ist die Schriftstellerin, die „Pippi Langstrumpf“ geschrieben hat.“). Benutze mindestens einmal „dessen“ oder „deren“ und auf zwei Karten ein Verb im Präteritum (z. B. „…, der 1856 in Nahujewytschi geboren wurde.“). Nächstes Mal spielen wir Literatur-Memory in Gruppen: Wer findet die meisten Paare?</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          1) Аналіз помилок: переглянь свій звіт до контрольної роботи. Обери три завдання з різних вправ, у яких ти помилився(-лася) або вагався(-лася), і запиши їх правильно в зошит — до кожного коротке правило українською (напр. «deren: die Frau, deren Bücher … — чиї? для die і множини»). Не мав(-ла) помилок? Тоді обери три завдання, які були для тебе найскладнішими. 2) Літературне «Мемо»: зроби вісім пар карток до модуля «Література». На одній картці напиши автора чи авторку (напр. Іван Франко, Леся Українка, Астрід Ліндгрен, брати Грімм), на іншій — речення з відносним реченням про його чи її твір, але без імені (напр. «Das ist der Dichter, dessen Gedichtsammlung „Kobsar“ heißt.», «Das ist die Schriftstellerin, die „Pippi Langstrumpf“ geschrieben hat.»). Ужий щонайменше один раз «dessen» або «deren», а на двох картках — дієслово в Präteritum (напр. «…, der 1856 in Nahujewytschi geboren wurde.»). Наступного уроку граємо в літературне «Мемо» в групах: хто знайде найбільше пар?
+        </div>
+      </div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 6px;">Deine Note</p>
+        <p>Hier siehst du dein Ergebnis für die Übungen 1–6 – in Prozent und in Punkten. Für die E-Mail (Üb. 7) gibt dein Lehrer / deine Lehrerin noch bis zu 3 Punkte.</p>
+        <div id="testResult"></div>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Твоя оцінка</span>
+          Відсоток і бали за вправи 1–6 рахуються автоматично (максимум 9) — твій рядок у таблиці підсвічено. Невиконані завдання рахуються як неправильні. Перевірка ДЗ і Wörter-Check сюди не входять. До цього додаються бали вчителя за лист (максимум 3): <b>9 + 3 = 12 балів</b>.<br>
+          Лист оцінюється так: 3 — є всі 6 пунктів плану, помилки майже не заважають розумінню; 2 — є 4–5 пунктів або багато граматичних помилок; 1 — є 2–3 пункти, текст короткий; 0 — лист не написано.
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Wörter zum Lernen</p>
+        <div class="chip-row" id="vocabChips"></div>
+      </div>
+
+      <div class="card" id="lessonGramWrap">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="lessonGram"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script src="../../../data/glossary-data.js"></script>
+<script src="../../../data/lessons-data.js"></script>
+<script src="../../../data/grammar-data.js"></script>
+<script src="../../../assets/lesson-interactions.js"></script>
+<script>
+  // ===== Слова цього уроку у вкладці Fertig =====
+  const LEKTION_KLAS = "8", LEKTION_MODUL = "C", LEKTION_LEKTION = 14;
+  const LEKTION_PREV_LEKTION = 13;
+
+  // Контрольна робота: одна відповідь без виправлень, вкладка Hausaufgabe
+  // (розминка + Wörter-Check) не входить у результат.
+  enableTestMode();
+
+  // ===== Цілі уроку «Ich kann …» (Start) + самооцінка-світлофор (Fertig!) =====
+  // Контрольна — хук входу не ставиться (STYLE-BRIEF), «Ich kann» лишається.
+  const LERNZIELE = [
+    {de: "Ich kann über Bücher, literarische Gattungen und die Bibliothek sprechen.", uk: "Я можу розповідати про книжки, літературні жанри й бібліотеку."},
+    {de: "Ich kann Bücher, Autoren und Helden mit Relativsätzen beschreiben.", uk: "Я можу описувати книжки, авторів і героїв за допомогою відносних речень."},
+    {de: "Ich kann im Präteritum über das Leben einer Schriftstellerin oder eines Schriftstellers erzählen.", uk: "Я можу розповідати в Präteritum про життя письменниці чи письменника."}
+  ];
+  buildLernziele('lz-start', 'lz-check', LERNZIELE);
+
+  (function renderLessonVocab(){
+    const box = document.getElementById('vocabChips');
+    if (!box || typeof GLOSSARY === 'undefined') return;
+    const words = GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_LEKTION
+    );
+    if (words.length === 0){
+      box.innerHTML = '<p class="empty-note">Слова для цього уроку ще не додані в глосарій.</p>';
+      return;
+    }
+    box.innerHTML = words.map(w =>
+      '<span class="chip static">' + w.de + ' — ' + w.uk + '</span>'
+    ).join('');
+  })();
+
+  // ===== Граматика до цього уроку у вкладці Fertig (поле gram у lessons-data.js) =====
+  (function renderLessonGrammar(){
+    const wrap = document.getElementById('lessonGramWrap');
+    const box = document.getElementById('lessonGram');
+    if (!wrap || !box) return;
+    const hide = () => { wrap.style.display = 'none'; };
+    if (typeof LESSONS === 'undefined' || typeof GRAMMAR === 'undefined') return hide();
+    const me = LESSONS.find(l => l.klas === LEKTION_KLAS && l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+    const topics = ((me && me.gram) || []).map(id => GRAMMAR.find(t => t.id === id)).filter(t => t && t.opublikovano > 0);
+    if (topics.length === 0) return hide();
+    const src = document.querySelector('script[src$="data/grammar-data.js"]').getAttribute('src');
+    const root = src.slice(0, src.length - 'data/grammar-data.js'.length);
+    box.innerHTML = topics.map(t =>
+      '<a class="gram-link" href="' + root + 'gramatyka/temy/' + t.id + '.html">'
+      + '<span class="k">' + t.uk + '</span>' + t.tema + '</a>'
+    ).join('');
+  })();
+
+  // ===== Wörter-Check у вкладці Hausaufgabe =====
+  function guessPos(de){
+    var base = (de || '').replace(/\([^)]*\)/g, '').trim();
+    if(/^(der|die|das)(\/(der|die|das))?\s/.test(base)) return 'noun';
+    if(/^sich\s/.test(base)) return 'verb';
+    if(/^am\s/.test(base)) return 'other'; // "am liebsten", "am besten" — прислівникова найвища форма, не дієслово
+    if(/\(\+(Gen|Dat|Akk)\.?\)/.test(de)) return 'prep';
+    var words = base.split(/\s+/);
+    var last = words[words.length - 1];
+    if(/(en|ern|eln)$/.test(last) && last === last.toLowerCase()) return 'verb';
+    return 'other'; // прикметники / прислівники / сталі вирази
+  }
+
+  (function renderDzVocabCheck(){
+    const wrap = document.getElementById('dz-vocab-wrap');
+    const box = document.getElementById('dz-vocab');
+    if (!wrap || !box || typeof GLOSSARY === 'undefined') return;
+    const same = (w, l) => w.klas === l.klas && w.modul === l.modul && w.lektion === l.lektion;
+    const prevWords = LEKTION_PREV_LEKTION ? GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_PREV_LEKTION
+    ) : [];
+
+    // Інтервальне повторення: ще 2+ слова з уроків 2–5 тому
+    let olderWords = [];
+    if (typeof LESSONS !== 'undefined'){
+      const mine = LESSONS.filter(l => l.klas === LEKTION_KLAS);
+      const idx = mine.findIndex(l => l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+      if (idx > 0){
+        const older = mine.slice(Math.max(0, idx - 5), idx)
+          .filter(l => !(l.modul === LEKTION_MODUL && l.lektion === LEKTION_PREV_LEKTION));
+        olderWords = GLOSSARY.filter(w => older.some(l => same(w, l)));
+      }
+    }
+    const fromPrev = shuffleArray(prevWords).slice(0, olderWords.length ? 4 : 6);
+    const pool = shuffleArray(fromPrev.concat(shuffleArray(olderWords).slice(0, 6 - fromPrev.length)));
+    if (pool.length < 3){ wrap.style.display = 'none'; return; }
+
+    const quizData = pool.map(w => {
+      const pos = guessPos(w.de);
+      let sameKind = GLOSSARY.filter(g => g.uk !== w.uk && guessPos(g.de) === pos);
+      if(sameKind.length < 2) sameKind = GLOSSARY.filter(g => g.uk !== w.uk);
+      const distractors = shuffleArray(sameKind).slice(0, 2).map(g => g.uk);
+      return { q: w.de, opts: [w.uk, ...distractors], correct: w.uk };
+    });
+    buildQuiz('dz-vocab', quizData);
+  })();
+
+  // Hausaufgabe: розминка-перевірка (топ-5 Софії)
+  wireBlanks('dz');
+
+  // Üb. 1 · Teil A: квіз з лексики (позиції correct: 1,2,3,2,1,3,2,3)
+  const ub1Data = [
+    {q: "In der Bibliothek kann man Bücher kostenlos …", opts: ["ausleihen", "verbieten", "beschädigen"], correct: "ausleihen"},
+    {q: "Der Raum in der Bibliothek, wo man ruhig lesen kann, heißt …", opts: ["der Katalog", "der Lesesaal", "das Fach"], correct: "der Lesesaal"},
+    {q: "Im Lesesaal darf man nicht laut …", opts: ["blättern", "auswählen", "telefonieren"], correct: "telefonieren"},
+    {q: "Eine Person, die sehr viel und sehr gern liest, ist eine …", opts: ["Hexe", "Leseratte", "Bettlerin"], correct: "Leseratte"},
+    {q: "Ein Buch, in dem man Wörter und ihre Übersetzungen findet, ist …", opts: ["ein Wörterbuch", "ein Drama", "eine Novelle"], correct: "ein Wörterbuch"},
+    {q: "Die bekannte Gedichtsammlung von Taras Schewtschenko heißt …", opts: ["„Das Waldlied“", "„Fuchs Mykyta“", "„Kobsar“"], correct: "„Kobsar“"},
+    {q: "Ein kurzer Text, der sagt, worum es in einem Buch geht, ist …", opts: ["die Übersetzung", "die Inhaltsangabe", "die Gattung"], correct: "die Inhaltsangabe"},
+    {q: "Der Held kämpft gegen einen Drachen und hat keine Angst. Er ist sehr …", opts: ["schüchtern", "gruselig", "tapfer"], correct: "tapfer"}
+  ];
+  buildQuiz('ub1-quiz', ub1Data);
+
+  // Üb. 1 · Teil B: жанри / бібліотека / люди
+  buildSort('ub1-sort', {
+    buckets: ["Literarische Gattungen", "In der Bibliothek", "Personen"],
+    items: [
+      {t: "das Märchen", b: "Literarische Gattungen"},
+      {t: "die Novelle", b: "Literarische Gattungen"},
+      {t: "die Tragödie", b: "Literarische Gattungen"},
+      {t: "der Lesesaal", b: "In der Bibliothek"},
+      {t: "der Katalog", b: "In der Bibliothek"},
+      {t: "das Regal", b: "In der Bibliothek"},
+      {t: "die Bibliothekarin", b: "Personen"},
+      {t: "der Übersetzer", b: "Personen"},
+      {t: "der Dichter", b: "Personen"}
+    ]
+  });
+
+  // Üb. 2 · Teil A: множина (регістр важливий — іменники з великої)
+  buildTable('ub2-tab', {
+    head: ["Singular", "Plural"],
+    case: true,
+    rows: [
+      ["das Regal", "die [Regale]"],
+      ["das Wörterbuch", "die [Wörterbücher]"],
+      ["der Lesesaal", "die [Lesesäle]"],
+      ["das Gedicht", "die [Gedichte]"],
+      ["die Enzyklopädie", "die [Enzyklopädien]"],
+      ["der Roman", "die [Romane]"]
+    ]
+  });
+
+  // Üb. 2 · Teil B, Üb. 3, Üb. 4: пропуски й випадні списки
+  wireBlanks('ub2');
+  wireBlanks('ub3');
+  wireBlanks('ub4');
+
+  // Üb. 5: склади речення
+  buildOrder('ub5-order', [
+    { words: ["Ich", "gehe", "in die Bibliothek,", "um", "ein Referat", "vorzubereiten"], end: ".",
+      hint: "um … zu — інфінітив із zu в кінці" },
+    { words: ["Im Lesesaal", "darf", "man", "nicht", "laut", "telefonieren"], end: ".",
+      alt: ["Man darf im Lesesaal nicht laut telefonieren"],
+      hint: "dürfen — інфінітив у кінці" },
+    { words: ["Meine Oma", "sagt,", "dass", "sie", "jede Woche", "in die Bibliothek", "geht"], end: ".",
+      hint: "dass — дієслово в кінці" },
+    { words: ["Wenn", "ich", "dringend Informationen", "brauche,", "surfe", "ich", "im Internet"], end: ".",
+      hint: "Почни з «Wenn»" },
+    { words: ["Am beliebtesten", "sind", "in unserer Klasse", "Abenteuerromane"], end: ".",
+      alt: ["Am beliebtesten sind Abenteuerromane in unserer Klasse",
+            "In unserer Klasse sind Abenteuerromane am beliebtesten",
+            "In unserer Klasse sind am beliebtesten Abenteuerromane",
+            "Abenteuerromane sind in unserer Klasse am beliebtesten"],
+      hint: "am beliebtesten — найпопулярніші" },
+    { words: ["Worum", "geht", "es", "in diesem Buch"], end: "?",
+      hint: "W-Frage: Про що ця книжка?" },
+    { words: ["Das ist", "ein Roman,", "den", "Iwan Franko", "geschrieben", "hat"], end: ".",
+      hint: "Відносне речення — дієслово в кінці" },
+    { words: ["Ich", "empfehle", "das Buch", "allen,", "die", "Spannung", "lieben"], end: ".",
+      hint: "Ich empfehle das Buch allen, die …" }
+  ]);
+
+  // Üb. 6: Richtig / Falsch (правильно: F,R,F,F,R,F,R,R; позиції correct: 2,1,1,2,2,1,2,1)
+  const ub6Data = [
+    {q: "Lea liest meistens am Morgen.", opts: ["Richtig", "Falsch"], correct: "Falsch"},
+    {q: "Lea geht jede Woche in die Stadtbibliothek.", opts: ["Richtig", "Falsch"], correct: "Richtig"},
+    {q: "In der Stadtbibliothek muss man für das Ausleihen bezahlen.", opts: ["Falsch", "Richtig"], correct: "Falsch"},
+    {q: "Im Lesesaal darf man telefonieren.", opts: ["Richtig", "Falsch"], correct: "Falsch"},
+    {q: "Die Bibliothekarin hat Lea bei ihrem Referat geholfen.", opts: ["Falsch", "Richtig"], correct: "Richtig"},
+    {q: "In Leas Klasse sind Krimis beliebter als Fantasy.", opts: ["Falsch", "Richtig"], correct: "Falsch"},
+    {q: "In Leas Klasse lesen nur wenige Schüler gern Gedichte.", opts: ["Falsch", "Richtig"], correct: "Richtig"},
+    {q: "Auf der Buchmesse hat Lea eine ukrainische Autorin kennengelernt.", opts: ["Richtig", "Falsch"], correct: "Richtig"}
+  ];
+  buildQuiz('ub6-quiz', ub6Data);
+
+  // Фінальна панель зі штампами (іконки — на тему модуля «Література»)
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['📚','📖','✒️','🏛️','🏆']);
+    renderTestResult('testResult', { label: 'Üb. 1–6', extra: { label: 'E-Mail (Üb. 7)', max: 3 } });
+  });
+  document.getElementById('restart-all').addEventListener('click', () => {
+    if (confirm('Усі відповіді зітруться. Почати спочатку?')) location.reload();
+  });
+</script>
+</body>
+</html>

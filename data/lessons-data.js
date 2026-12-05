@@ -1493,5 +1493,16 @@ const LESSONS = [
     gram: ["relativsaetze", "zahlwoerter"],
     hook: "fehler",
     dz: "Unsere Top 5 und ein Buchtipp-Lesezeichen: 1) Mach eine kleine Umfrage: Frag fünf Personen (Familie, Freundinnen und Freunde): „Was ist dein Lieblingsbuch? Wer hat es geschrieben? Welches Genre ist das?“ 2) Schreib die Antworten als Top-5-Liste in eine Tabelle (Platz – Titel, Autor/in – Genre) wie in Üb. 6. 3) Kommentiere die Ergebnisse in 4–5 Sätzen: „Auf dem ersten Platz ist …“, „Auf dem zweiten Platz ist … von …“, „Am Ende unserer Liste landet …“. Benutze mindestens zwei Relativsätze (z. B. „…, deren Autorin … ist“, „…, das die Brüder Grimm gesammelt haben“). 4) Wähle ein Buch aus deiner Liste und mach dazu ein Lesezeichen aus Papier: Auf die eine Seite schreibst du Titel und Autor/in und malst ein kleines Bild, auf die andere Seite eine kurze Inhaltsangabe im Präsens (3–4 Sätze) und am Ende: „Ich empfehle das Buch allen, die …“. 5) Lern die neuen Wörter. Nächstes Mal tauschen wir die Lesezeichen: Welches Buch möchtest du jetzt lesen?"
+  },
+  {
+    klas: "8",
+    modul: "C",
+    lektion: 14,
+    nazva: "Тематична контрольна робота за Модуль C",
+    opys: "Тематична контрольна робота за Модуль C «Література» (режим контрольної, бали рахуються автоматично): лексика (бібліотека, літературні жанри, письменники й герої), множина іменників і Dativ Plural, субстантивовані прикметники й Genitiv імен, відносні речення (dessen, deren, denen), Präteritum (життєпис Лесі Українки), порядок слів (um … zu, dürfen, dass, wenn), читання блогу книголюбки з Лейпцига й лист-відповідь.",
+    file: "klas-8/modul-c/lektion-14.html",
+    nove: true,
+    gram: ["deklination-nomen", "adjektive-als-nomen", "relativsaetze", "tempusformen", "starke-verben", "infinitiv-um-zu", "modalverben", "verben-dass-infinitiv", "konditionalsaetze", "komparation", "fragen"],
+    dz: "1) Fehleranalyse: Schau dir deinen Bericht zur Kontrollarbeit an. Wähle drei Aufgaben aus verschiedenen Übungen, bei denen du einen Fehler gemacht hast oder unsicher warst, und schreib sie richtig ins Heft – jeweils mit einer kurzen Regel auf Ukrainisch (z. B. „deren: die Frau, deren Bücher … – чиї? для die і множини“). Hattest du keine Fehler? Dann wähle die drei Aufgaben, die für dich am schwierigsten waren. 2) Literatur-Memory: Mach acht Paare von Karten zum Modul „Literatur“. Auf eine Karte schreibst du einen Autor oder eine Autorin (z. B. Iwan Franko, Lessja Ukrajinka, Astrid Lindgren, die Brüder Grimm), auf die andere Karte einen Satz mit einem Relativsatz über sein oder ihr Werk – ohne den Namen (z. B. „Das ist der Dichter, dessen Gedichtsammlung „Kobsar“ heißt.“, „Das ist die Schriftstellerin, die „Pippi Langstrumpf“ geschrieben hat.“). Benutze mindestens einmal „dessen“ oder „deren“ und auf zwei Karten ein Verb im Präteritum (z. B. „…, der 1856 in Nahujewytschi geboren wurde.“). Nächstes Mal spielen wir Literatur-Memory in Gruppen: Wer findet die meisten Paare?"
   }
 ];
