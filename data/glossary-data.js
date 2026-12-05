@@ -1558,5 +1558,17 @@ const GLOSSARY = [
   {de: "der Reporter / die Reporterin (die Reporter)", uk: "репортер / репортерка", klas: "7", modul: "D", lektion: 12},
   {de: "bewundern (Welchen Sportler bewunderst du?)", uk: "захоплюватися (кимось), милуватися", klas: "7", modul: "D", lektion: 12},
   {de: "die Erklärung (die Erklärungen)", uk: "пояснення", klas: "7", modul: "D", lektion: 12},
-  {de: "erraten (er errät) (ein Wort erraten)", uk: "відгадати, вгадати", klas: "7", modul: "D", lektion: 12}
+  {de: "erraten (er errät) (ein Wort erraten)", uk: "відгадати, вгадати", klas: "7", modul: "D", lektion: 12},
+  {de: "das Vorbild (die Vorbilder) (Du bist mein Vorbild.)", uk: "взірець, приклад для наслідування", klas: "7", modul: "D", lektion: 13},
+  {de: "das Idol (die Idole) (das Sportidol)", uk: "кумир (спортивний кумир)", klas: "7", modul: "D", lektion: 13},
+  {de: "die Fanpost", uk: "листи від шанувальників, фан-пошта", klas: "7", modul: "D", lektion: 13},
+  {de: "das Autogramm (die Autogramme) (um ein Autogramm bitten)", uk: "автограф (попросити автограф)", klas: "7", modul: "D", lektion: 13},
+  {de: "fleißig", uk: "старанний, працьовитий", klas: "7", modul: "D", lektion: 13},
+  {de: "ehrgeizig", uk: "амбітний, честолюбний", klas: "7", modul: "D", lektion: 13},
+  {de: "fair (fair spielen)", uk: "чесний (грати чесно)", klas: "7", modul: "D", lektion: 13},
+  {de: "bescheiden", uk: "скромний", klas: "7", modul: "D", lektion: 13},
+  {de: "stark (stärker)", uk: "сильний", klas: "7", modul: "D", lektion: 13},
+  {de: "aufgeben (trennbar) (Sie gibt nie auf.)", uk: "здаватися (Вона ніколи не здається.)", klas: "7", modul: "D", lektion: 13},
+  {de: "Mut machen (+Dat.) (Du machst mir Mut.)", uk: "надихати, додавати сміливості", klas: "7", modul: "D", lektion: 13},
+  {de: "der Weltrekord (die Weltrekorde)", uk: "світовий рекорд", klas: "7", modul: "D", lektion: 13}
 ];
