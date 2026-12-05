@@ -1547,5 +1547,16 @@ const GLOSSARY = [
   {de: "das Bewegungsspiel (die Bewegungsspiele)", uk: "рухлива гра", klas: "7", modul: "D", lektion: 11},
   {de: "für Jung und Alt", uk: "для молодих і старших (для всіх)", klas: "7", modul: "D", lektion: 11},
   {de: "an der frischen Luft", uk: "на свіжому повітрі", klas: "7", modul: "D", lektion: 11},
-  {de: "Ich finde es toll, … zu … (Ich finde es toll, Ski zu fahren.)", uk: "Мені дуже подобається … (Мені дуже подобається кататися на лижах.)", klas: "7", modul: "D", lektion: 11}
+  {de: "Ich finde es toll, … zu … (Ich finde es toll, Ski zu fahren.)", uk: "Мені дуже подобається … (Мені дуже подобається кататися на лижах.)", klas: "7", modul: "D", lektion: 11},
+  {de: "das Hallenbad (die Hallenbäder)", uk: "критий басейн", klas: "7", modul: "D", lektion: 12},
+  {de: "der Schwimmer / die Schwimmerin (die Schwimmer)", uk: "плавець / плавчиня", klas: "7", modul: "D", lektion: 12},
+  {de: "Brust schwimmen (100 Meter Brust schwimmen)", uk: "плавати брасом (пропливти 100 метрів брасом)", klas: "7", modul: "D", lektion: 12},
+  {de: "die Staffel (die Staffeln) (In der Staffel war unsere Mannschaft Dritte.)", uk: "естафета, естафетна команда", klas: "7", modul: "D", lektion: 12},
+  {de: "das Trainingslager (die Trainingslager)", uk: "тренувальний збір", klas: "7", modul: "D", lektion: 12},
+  {de: "mitnehmen (trennbar) (Sie hat mich ins Schwimmbad mitgenommen.)", uk: "брати з собою", klas: "7", modul: "D", lektion: 12},
+  {de: "außer (+Dat.) (Was machst du außer Schwimmen?)", uk: "крім", klas: "7", modul: "D", lektion: 12},
+  {de: "der Reporter / die Reporterin (die Reporter)", uk: "репортер / репортерка", klas: "7", modul: "D", lektion: 12},
+  {de: "bewundern (Welchen Sportler bewunderst du?)", uk: "захоплюватися (кимось), милуватися", klas: "7", modul: "D", lektion: 12},
+  {de: "die Erklärung (die Erklärungen)", uk: "пояснення", klas: "7", modul: "D", lektion: 12},
+  {de: "erraten (er errät) (ein Wort erraten)", uk: "відгадати, вгадати", klas: "7", modul: "D", lektion: 12}
 ];
