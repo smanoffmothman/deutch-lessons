@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kleine Haie, große Mission · Lesen · DeutschHeft</title>
+<link rel="stylesheet" href="../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/material-style.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../assets/site-nav.js"></script>
+<script>renderSiteNav('siteNav', { root: '../../', active: 'materialy' });</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">LESEN · Natur &amp; Umwelt</span>
+        <h1>Kleine Haie, große Mission</h1>
+        <p class="sub">Їм 3–4 роки, вони завдовжки 30 сантиметрів, і вони виросли в акваріумі. Тепер молоді котячі акули мусять навчитися жити в Північному морі.</p>
+        <div class="mat-meta" id="matMeta"></div>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="start" aria-selected="true">Vor dem Lesen</button>
+    <button class="tab-btn" data-tab="text">Text</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Worum geht's?</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Richtig/falsch</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Zahlen</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Wortschatz</button>
+    <button class="tab-btn" data-tab="ub5">Üb. 5 · Und bei uns?</button>
+    <button class="tab-btn" data-tab="woerter">Wörter</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <section class="panel active" id="panel-start">
+      <p class="section-label">Vor dem Lesen</p>
+      <h2 class="panel-title">Haie in der Nordsee?</h2>
+      <div class="card">
+        <p>Hast du schon einmal einen Hai gesehen – im Aquarium, im Film oder im Meer? Glaubst du, dass es in der Nordsee Haie gibt?</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Подумай (або обговоріть у парі): навіщо тварин, які виросли в акваріумі чи зоопарку, випускають у природу? Що їм там може загрожувати?
+        </div>
+      </div>
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Diese Wörter helfen dir</p>
+        <div class="mat-kw" id="matKeyWords"></div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('text')">Zum Text</button>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-text">
+      <p class="section-label">Text</p>
+      <div class="card">
+        <article class="mat-text numbered" id="matText">
+          <p class="lead-in">Sie sind nur etwa 30 Zentimeter lang und drei bis vier Jahre alt – und jetzt zum ersten Mal frei: Vor der Insel Borkum sind mehrere junge <span class="gl" data-key data-uk="котяча акула" data-lemma="der Katzenhai, -e">Katzenhaie</span> in die Nordsee <span class="gl" data-uk="плисти" data-lemma="schwimmen (schwamm, ist geschwommen)">geschwommen</span>.</p>
+
+          <p>Bis dahin haben die Tiere sicher in einem <span class="gl" data-uk="акваріум" data-lemma="das Aquarium, Aquarien">Aquarium</span> gelebt. In diesem Nordsee-Aquarium <span class="gl" data-uk="рости" data-lemma="aufwachsen (wuchs auf, ist aufgewachsen)">wachsen</span> schon seit den 1990er-Jahren Katzenhaie auf. Jetzt müssen die jungen Haie lernen, <span class="gl" data-uk="самостійно" data-lemma="selbstständig">selbstständig</span> im Meer zu <span class="gl" data-key data-uk="виживати" data-lemma="überleben">überleben</span>. Bevor es losging, haben sie aber noch eine letzte <span class="gl" data-uk="їжа, прийом їжі" data-lemma="die Mahlzeit, -en">Mahlzeit</span> bekommen.</p>
+
+          <figure class="mat-fig">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Scyliorhinus_canicula.jpg/960px-Scyliorhinus_canicula.jpg" alt="Ein Kleingefleckter Katzenhai aus der südlichen Nordsee." width="960" height="720" loading="lazy">
+            <figcaption>Ein Kleingefleckter Katzenhai aus der südlichen Nordsee. Foto: Hans Hillewaert, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Scyliorhinus_canicula.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption>
+          </figure>
+
+          <p>Katzenhaie gehören zu den kleinsten <span class="gl" data-uk="вид акул" data-lemma="die Haiart, -en">Haiarten</span> in der Nordsee: Sie werden <span class="gl" data-uk="щонайбільше" data-lemma="höchstens">höchstens</span> 1,20 Meter lang. Ihren Namen haben sie wegen ihrer großen Augen mit langen <span class="gl" data-uk="зіниця" data-lemma="die Pupille, -n">Pupillen</span> – sie <span class="gl" data-uk="нагадувати" data-lemma="erinnern an">erinnern</span> an die Augen einer Katze. Für Menschen sind die Tiere nicht <span class="gl" data-uk="небезпечний" data-lemma="gefährlich">gefährlich</span>.</p>
+
+          <figure class="mat-fig">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/%C5%92il_de_petite_roussette_%28Scyliorhinus_canicula%29_%28Ifremer_00378-48882_-_344%29.jpg/960px-%C5%92il_de_petite_roussette_%28Scyliorhinus_canicula%29_%28Ifremer_00378-48882_-_344%29.jpg" alt="Das große Auge eines Katzenhais." width="960" height="641" loading="lazy">
+            <figcaption>Das große Auge eines Katzenhais. Foto: Olivier Dugornay (Ifremer), <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:%C5%92il_de_petite_roussette_(Scyliorhinus_canicula)_(Ifremer_00378-48882_-_344).jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption>
+          </figure>
+
+          <h3>Warum es so wenige gibt</h3>
+          <p>Eigentlich können Katzenhaie bis zu 40 Jahre alt werden. Aber viele schaffen das nicht. Sie landen zum Beispiel als <span class="gl" data-key data-uk="прилов" data-lemma="der Beifang, -ä-e">Beifang</span> in <span class="gl" data-uk="рибальська сітка" data-lemma="das Fischernetz, -e">Fischernetzen</span>: Die Fischer wollten eigentlich andere Fische <span class="gl" data-uk="ловити" data-lemma="fangen (fing, hat gefangen)">fangen</span>, aber die Haie <span class="gl" data-uk="потрапляти" data-lemma="geraten (geriet, ist geraten)">geraten</span> mit ins Netz. Deshalb sind Katzenhaie vor allem vor der deutschen Nordseeküste <span class="gl" data-key data-uk="рідкісний" data-lemma="selten">selten</span> geworden. Die <span class="gl" data-key data-uk="випуск у дику природу" data-lemma="die Auswilderung, -en">Auswilderung</span> soll helfen, das zu ändern.</p>
+
+          <aside class="lk-box">
+            <p class="lk-title">Gut zu wissen</p>
+            <p>Borkum ist die größte der Ostfriesischen Inseln. Sie liegt ganz im Westen der <span class="gl" data-uk="ланцюг островів" data-lemma="die Inselkette, -n">Inselkette</span>, nicht weit von der Grenze zu den Niederlanden. Rund um die Inseln liegt das <span class="gl" data-uk="Ваттове море" data-lemma="das Wattenmeer">Wattenmeer</span> – seit 2009 UNESCO-Welterbe.</p>
+          </aside>
+        </article>
+        <p class="mat-source" id="matSource"></p>
+      </div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('ub1')">Zu den Aufgaben</button>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Worum geht es?</h2>
+      <p class="lead">а) Обери правильну відповідь.</p>
+      <div class="card" id="ub1-quiz"></div>
+      <p class="lead">б) Який заголовок пасує до якого абзацу? Номери абзаців — у тексті (кнопка «📄 Text»).</p>
+      <div class="card" id="ub1h-list"></div>
+    </section>
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">Richtig, falsch oder nicht im Text?</h2>
+      <p class="lead">Прочитай твердження. Якщо в тексті про це нічого не сказано — обирай «steht nicht im Text».</p>
+      <div class="card" id="ub2-rf"></div>
+    </section>
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Zahlen</h2>
+      <p class="lead">Що означає кожне число в тексті? З'єднай.</p>
+      <div class="card" id="ub3-list"></div>
+    </section>
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Wortschatz</h2>
+      <p class="lead">а) Що означає слово? Обери переклад.</p>
+      <div class="card" id="ub4-list"></div>
+
+      <p class="lead">б) Встав слова в резюме тексту: натисни пропуск, потім слово. Два слова зайві.</p>
+      <div class="card" id="ub4-bank"></div>
+    </section>
+    <section class="panel" id="panel-ub5">
+      <p class="section-label">Üb. 5</p>
+      <h2 class="panel-title">Und bei uns?</h2>
+      <p class="lead">Напиши відповіді німецькою (5–7 речень на кожне питання). Вставляти текст не можна — пиши сам(а).</p>
+      <div class="card">
+        <div class="qa">
+          <label for="ub5-a">1. Welche Tiere leben im Schwarzen Meer oder in Flüssen und Seen in der Ukraine? Welche sind selten geworden – und warum?</label>
+          <textarea id="ub5-a" rows="6"></textarea>
+        </div>
+        <div class="qa">
+          <label for="ub5-b">2. Du bist ein junger Katzenhai und schwimmst zum ersten Mal im Meer. Erzähl von deinem ersten Tag in Freiheit.</label>
+          <textarea id="ub5-b" rows="6"></textarea>
+        </div>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Підказка</span>
+          Корисні звороти: <i>Im Schwarzen Meer leben …, Diese Tiere sind selten geworden, weil …, Man schützt sie, indem …, Heute bin ich zum ersten Mal …, Zuerst hatte ich Angst, aber dann …</i>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-woerter">
+      <p class="section-label">Wörter</p>
+      <h2 class="panel-title">Wörter aus dem Text</h2>
+      <p class="lead">Усі слова з перекладом із цієї статті. ☆ — додати до «моїх слів» (зберігається в цьому браузері). «Картки» — швидка самоперевірка.</p>
+      <div class="card">
+        <div id="matWords"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">Das nehme ich mit</p>
+        <p>Vor Borkum wurden junge Katzenhaie aus einem Aquarium in die Nordsee entlassen. Katzenhaie sind kleine Haie, die für Menschen nicht gefährlich sind. Weil viele als Beifang in Fischernetzen landen, sind sie vor der deutschen Küste selten – die Auswilderung soll helfen.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Біля острова Боркум молодих котячих акул з акваріума випустили в Північне море. Котячі акули — невеликі й для людей не небезпечні. Через те що багато з них потрапляють у рибальські сітки як прилов, біля німецького узбережжя вони стали рідкісними — випуск у природу має це змінити.
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Lies weiter</p>
+        <div class="gram-related" id="matRelated"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script src="../../data/materials-data.js"></script>
+<script src="../../assets/lesson-interactions.js"></script>
+<script src="../../assets/material-reader.js"></script>
+<script>
+  const MAT_ID = "katzenhaie-nordsee";
+
+  buildQuiz('ub1-quiz', [
+    {q: "Was ist vor Borkum passiert?",
+     opts: ["Junge Katzenhaie aus einem Aquarium sind ins Meer geschwommen.",
+            "Fischer haben dort einen sehr großen Hai gefangen.",
+            "Ein neues Aquarium für Haie wurde eröffnet."],
+     correct: "Junge Katzenhaie aus einem Aquarium sind ins Meer geschwommen."},
+    {q: "Warum heißen die Tiere Katzenhaie?",
+     opts: ["Ihre Augen erinnern an die Augen einer Katze.",
+            "Sie jagen gern kleine Katzen am Strand.",
+            "Sie sind so klein wie eine Katze."],
+     correct: "Ihre Augen erinnern an die Augen einer Katze."},
+    {q: "Warum gibt es vor der deutschen Küste so wenige Katzenhaie?",
+     opts: ["Viele landen als Beifang in Fischernetzen.",
+            "Das Wasser ist für sie zu kalt geworden.",
+            "Größere Haie fressen sie alle."],
+     correct: "Viele landen als Beifang in Fischernetzen."}
+  ]);
+  buildMatch('ub1h', [
+    ["Vom Aquarium ins Meer", "Absatz 1"],
+    ["Klein, harmlos und mit Katzenaugen", "Absatz 2"],
+    ["Gefahr im Netz", "Absatz 3"]
+  ], {options: ["Absatz 1", "Absatz 2", "Absatz 3"], lead: true});
+
+  buildRF('ub2-rf', [
+    {s: "Die jungen Haie haben vorher in einem Aquarium gelebt.", a: "r"},
+    {s: "Vor dem Start haben die Haie nichts mehr zu fressen bekommen.", a: "f"},
+    {s: "Katzenhaie gehören zu den größten Haien in der Nordsee.", a: "f"},
+    {s: "Katzenhaie sind für Menschen nicht gefährlich.", a: "r"},
+    {s: "Die jungen Haie tragen jetzt einen kleinen Sender.", a: "n"},
+    {s: "Viele Katzenhaie landen als Beifang in Netzen.", a: "r"}
+  ]);
+
+  buildMatch('ub3', [
+    ["30 Zentimeter", "So lang sind die jungen Haie."],
+    ["3 bis 4 Jahre", "So alt sind die jungen Haie."],
+    ["1,20 Meter", "So lang wird ein Katzenhai höchstens."],
+    ["40 Jahre", "So alt kann ein Katzenhai werden."]
+  ]);
+
+  buildMatch('ub4', [
+    ["überleben", "виживати"],
+    ["selbstständig", "самостійно"],
+    ["gefährlich", "небезпечний"],
+    ["der Beifang", "прилов"],
+    ["selten", "рідкісний"],
+    ["die Auswilderung", "випуск у дику природу"],
+    ["fangen", "ловити"]
+  ]);
+  buildWordBank('ub4-bank', {
+    text: "Junge Katzenhaie aus einem [Aquarium] sind jetzt in der Nordsee. Dort müssen sie allein [überleben]. Für Menschen sind sie nicht [gefährlich]. Viele Haie landen als [Beifang] in Netzen. Deshalb sind sie vor der Küste [selten]. Die [Auswilderung] soll helfen.",
+    extra: ["Mahlzeit", "Pupillen"]
+  });
+
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['🦈','🌊','🐱','⭐']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+
+  initMaterialPage(MAT_ID);
+</script>
+</body>
+</html>
