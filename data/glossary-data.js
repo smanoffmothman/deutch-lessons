@@ -1590,5 +1590,17 @@ const GLOSSARY = [
   {de: "stehlen (stiehlt, stahl, hat gestohlen) (die Zeit stehlen)", uk: "красти (красти час)", klas: "8", modul: "C", lektion: 14},
   {de: "die Fee (die Feen)", uk: "фея", klas: "8", modul: "C", lektion: 14},
   {de: "der Bericht (die Berichte) (der Bericht zur Kontrollarbeit)", uk: "звіт (звіт до контрольної роботи)", klas: "8", modul: "C", lektion: 14},
-  {de: "das Paar (die Paare) (Paare finden)", uk: "пара (знаходити пари)", klas: "8", modul: "C", lektion: 14}
+  {de: "das Paar (die Paare) (Paare finden)", uk: "пара (знаходити пари)", klas: "8", modul: "C", lektion: 14},
+  {de: "die Sage (die Sagen)", uk: "легенда, переказ", klas: "8", modul: "C", lektion: 15},
+  {de: "der Felsen (die Felsen)", uk: "скеля", klas: "8", modul: "C", lektion: 15},
+  {de: "der Schiffer (die Schiffer)", uk: "човняр, корабельник", klas: "8", modul: "C", lektion: 15},
+  {de: "der Kahn (die Kähne)", uk: "човен", klas: "8", modul: "C", lektion: 15},
+  {de: "das Lied (die Lieder)", uk: "пісня", klas: "8", modul: "C", lektion: 15},
+  {de: "die Strophe (die Strophen)", uk: "строфа", klas: "8", modul: "C", lektion: 15},
+  {de: "die Melodie (die Melodien)", uk: "мелодія", klas: "8", modul: "C", lektion: 15},
+  {de: "der Gipfel (die Gipfel)", uk: "вершина", klas: "8", modul: "C", lektion: 15},
+  {de: "traurig", uk: "сумний", klas: "8", modul: "C", lektion: 15},
+  {de: "funkeln", uk: "виблискувати, іскритися", klas: "8", modul: "C", lektion: 15},
+  {de: "kämmen (kämmte, hat gekämmt) (das Haar kämmen)", uk: "розчісувати (розчісувати волосся)", klas: "8", modul: "C", lektion: 15},
+  {de: "verschlingen (verschlang, hat verschlungen)", uk: "поглинати", klas: "8", modul: "C", lektion: 15}
 ];

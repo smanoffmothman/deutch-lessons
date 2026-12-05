@@ -1504,5 +1504,17 @@ const LESSONS = [
     nove: true,
     gram: ["deklination-nomen", "adjektive-als-nomen", "relativsaetze", "tempusformen", "starke-verben", "infinitiv-um-zu", "modalverben", "verben-dass-infinitiv", "konditionalsaetze", "komparation", "fragen"],
     dz: "1) Fehleranalyse: Schau dir deinen Bericht zur Kontrollarbeit an. Wähle drei Aufgaben aus verschiedenen Übungen, bei denen du einen Fehler gemacht hast oder unsicher warst, und schreib sie richtig ins Heft – jeweils mit einer kurzen Regel auf Ukrainisch (z. B. „deren: die Frau, deren Bücher … – чиї? для die і множини“). Hattest du keine Fehler? Dann wähle die drei Aufgaben, die für dich am schwierigsten waren. 2) Literatur-Memory: Mach acht Paare von Karten zum Modul „Literatur“. Auf eine Karte schreibst du einen Autor oder eine Autorin (z. B. Iwan Franko, Lessja Ukrajinka, Astrid Lindgren, die Brüder Grimm), auf die andere Karte einen Satz mit einem Relativsatz über sein oder ihr Werk – ohne den Namen (z. B. „Das ist der Dichter, dessen Gedichtsammlung „Kobsar“ heißt.“, „Das ist die Schriftstellerin, die „Pippi Langstrumpf“ geschrieben hat.“). Benutze mindestens einmal „dessen“ oder „deren“ und auf zwei Karten ein Verb im Präteritum (z. B. „…, der 1856 in Nahujewytschi geboren wurde.“). Nächstes Mal spielen wir Literatur-Memory in Gruppen: Wer findet die meisten Paare?"
+  },
+  {
+    klas: "8",
+    modul: "C",
+    lektion: 15,
+    nazva: "Heinrich Heine: „Die Loreley“",
+    opys: "Генріх Гейне «Лорелея»: слухаємо пісню й розставляємо картини легенди по порядку, шукаємо Рейн, Рейнланд-Пфальц, Майнц і Дюссельдорф на карті, вставляємо пропущені слова у вірш і з'ясовуємо, що означають старовинні слова (sitzet, Melodei, Geschmeide, der Kahn), перевіряємо розуміння (richtig / falsch), переказуємо легенду в Präteritum (saß, sang, sah, verschlangen), читаємо біографію Гейне, беремо в нього «інтерв'ю» і пишемо, як нам пісня.",
+    file: "klas-8/modul-c/lektion-15.html",
+    nove: true,
+    gram: ["starke-verben", "tempusformen", "relativsaetze"],
+    hook: "prognose",
+    dz: "Ein Plakat über die Loreley: 1) Lern die erste Strophe des Gedichts „Die Loreley“ auswendig. 2) Recherchiere zum Loreley-Felsen: Wo liegt er? Wie hoch ist er? Warum war diese Stelle am Rhein für Schiffer gefährlich? 3) Finde ein anderes Gedicht, ein Lied oder eine Geschichte über die Loreley (z. B. „Zu Bacharach am Rheine“ von Clemens Brentano oder „Der Handstand auf der Loreley“ von Erich Kästner). Schreib dazu: Titel, Autor/in, Jahr und 2–3 Sätze zum Inhalt im Präsens. 4) Mach ein Plakat oder 4–5 Folien für eine kurze Präsentation (1–2 Minuten): ein Bild vom Felsen, Infos zum Felsen, das Werk, das du gefunden hast, und deine Lieblingszeile aus Heines Gedicht. Benutze mindestens zwei Verben im Präteritum und einen Relativsatz (z. B. „Die Loreley ist eine Frau, die …“). 5) Lern die neuen Wörter. Nächstes Mal präsentieren wir die Plakate und sagen die erste Strophe auswendig auf: Wessen Plakat gefällt der Klasse am besten?"
   }
 ];
