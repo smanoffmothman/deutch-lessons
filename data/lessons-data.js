@@ -1459,5 +1459,16 @@ const LESSONS = [
     gram: ["kausalsaetze", "konjunktionen-position-null", "verben-dass-infinitiv"],
     hook: "prognose",
     dz: "Ein Flyer für unsere Kurs-Messe: 1) Mach aus deiner Anzeige aus Üb. 4 einen Flyer (A4): Titel, Bild oder Foto, eine Frage am Anfang (z. B. „Magst du Wasser?“), was man im Kurs macht, wo und wann, für wen (z. B. für Jung und Alt) und einen Kontakt. 2) Schreib außerdem einen SMS-Chat (6–8 Nachrichten) mit einer Freundin oder einem Freund: Ihr wählt zusammen ein Angebot aus Üb. 1 (Anzeige A, B, C oder D). Benutze „Ich finde es toll, … zu …“ oder „Ich habe Lust, … zu …“ und je einen Satz mit „denn“ und mit „weil“, z. B. „Ich möchte nach Saalfelden fahren, denn ich schwimme gern.“ – „Und ich möchte mit, weil ich Lust habe, vom Sprungbrett zu springen.“ 3) Lern die neuen Wörter aus der Stunde. Nächstes Mal machen wir eine Kurs-Messe: Ihr hängt eure Flyer auf, lest die Angebote der anderen und sagt, welchen Kurs ihr wählt und warum."
+  },
+  {
+    klas: "7",
+    modul: "D",
+    lektion: 12,
+    nazva: "Тематична контрольна робота за Модуль D",
+    opys: "Тематична контрольна робота за Модуль D «Спорт» (режим контрольної, бали рахуються автоматично): лексика (види спорту, змагання, Олімпійські ігри, спортсмени й спортсменки), місця в Dativ і welcher / welche / welches, ehemalig / dreimalig, weil / denn / dass і Lust haben, … zu …, Perfekt (звіт про спортивне свято), порядок слів, читання інтерв'ю з юною плавчинею зі шкільної газети й власний допис для «Sport-Ecke».",
+    file: "klas-7/modul-d/lektion-12.html",
+    nove: true,
+    gram: ["deklination-nomen", "wechselpraepositionen", "fragen", "adjektivdeklination", "zahlwoerter", "kausalsaetze", "konjunktionen-position-null", "verben-dass-infinitiv", "trennbare-verben", "perfekt-plusquamperfekt", "satzstellung-hauptsatz", "komparation"],
+    dz: "1) Fehleranalyse: Schau dir deinen Bericht zur Kontrollarbeit an. Wähle drei Aufgaben aus verschiedenen Übungen, bei denen du einen Fehler gemacht hast oder unsicher warst, und schreib sie richtig ins Heft – jeweils mit einer kurzen Regel auf Ukrainisch (z. B. „weil: Das Verb steht am Ende – …, weil Sport gesund ist.“). Hattest du keine Fehler? Dann wähle die drei Aufgaben, die für dich am schwierigsten waren. 2) Sport-Tabu: Mach vier Tabu-Karten zum Modul „Sport“. Oben steht ein Wort (z. B. das Schwimmbad, der Olympiasieger, der Staffellauf, die Goldmedaille), darunter drei verbotene Wörter (z. B. für „das Schwimmbad“: Wasser, schwimmen, Pool). Schreib zu jeder Karte eine Erklärung in 2–3 Sätzen – ohne die verbotenen Wörter! Benutze mindestens einmal „weil“, einmal einen Ort im Dativ (z. B. auf dem Sportplatz, in der Turnhalle) und einmal das Perfekt (z. B. „Bei den Olympischen Spielen hat er Gold gewonnen.“). Nächstes Mal spielen wir Tabu in Gruppen: Wer errät die meisten Wörter?"
   }
 ];
