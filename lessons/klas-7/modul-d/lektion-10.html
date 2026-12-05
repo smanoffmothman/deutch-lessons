@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 10 · Modul D · Wir treiben Sport</title>
+<link rel="stylesheet" href="../../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../../assets/site-nav.js"></script>
+<script>
+  renderSiteNav('siteNav', { root: '../../../', active: 'klasy' });
+  renderCrumbs('crumbs', [
+    {label: 'Головна', href: '../../../index.html'},
+    {label: 'Уроки', href: '../../../klasy/index.html'},
+    {label: 'Клас 7'},
+    {label: 'Урок 10: Wir treiben Sport'}
+  ]);
+</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">LEKTION 10 · MODUL D</span>
+        <h1>Wir treiben Sport</h1>
+        <p class="sub">Ми займаємося спортом: читаємо репортаж шкільної газети про спортивне свято й розповідаємо про змагання в Perfekt, граємо в «Welche Sportart ist das?» і описуємо спортсменів, види спорту й змагання на ігровому полі «Sport in Bildern».</p>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="start" aria-selected="true">Start</button>
+    <button class="tab-btn" data-tab="dz">Hausaufgabe</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Unser Sportfest</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Welche Sportart ist das?</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Sport in Bildern</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Ein Interview für die Schülerzeitung</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== ПАНЕЛЬ: вступ ===== -->
+    <section class="panel active" id="panel-start">
+      <p class="section-label">Willkommen an Bord</p>
+      <h2 class="panel-title">Wir treiben Sport</h2>
+      <div class="card">
+        <p>Heute ist unsere letzte Stunde zum Thema <strong>Sport</strong>. Du liest einen Bericht aus der Schülerzeitung über ein <strong>Sportfest</strong> und erzählst im <strong>Perfekt</strong>, wer teilgenommen und wer gewonnen hat. Dann spielst du das Ratespiel <strong>„Welche Sportart ist das?“</strong> und beschreibst Sportler und Sportarten auf dem Spielfeld <strong>„Sport in Bildern“</strong>. Zum Schluss gibst du der Schülerzeitung ein <strong>Interview</strong>.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Сьогодні — останній урок теми <b>«Спорт»</b>. Ти прочитаєш репортаж шкільної газети про <b>спортивне свято</b> й розповіси в <b>Perfekt</b>, хто брав участь і хто переміг. Потім зіграєш у гру-вгадайку <b>«Який це вид спорту?»</b> та опишеш спортсменів і види спорту на ігровому полі <b>«Спорт у картинках»</b>. Наприкінці дасиш <b>інтерв'ю</b> шкільній газеті.
+        </div>
+      </div>
+
+      <div id="hook"></div>
+
+      <div id="lz-start"></div>
+
+      <div class="dog-tip">
+        <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#DE9E3B"/></svg>
+        <p class="bubble">Auf die Plätze, fertig, los! Heute würfeln, raten und erzählen wir. Viel Glück!</p>
+      </div>
+    </section>
+
+    <!-- ===== ПАНЕЛЬ: перевірка домашнього завдання (dz уроку 7-D-9) ===== -->
+    <section class="panel" id="panel-dz">
+      <p class="section-label">Hausaufgabenkontrolle</p>
+      <h2 class="panel-title">Перевірка домашнього завдання</h2>
+      <div class="ua-note">
+        Минулого уроку було задано: інтерв'ю вдома — розпитати про спорт двох людей із родини чи друзів («Magst du …?», «Welche Sportart hast du am liebsten?», «Welche Sportart treibst du?»), записати відповіді в таблицю (ім'я – любить … – найбільше любить … – займається …) і написати про кожного 2–3 речення, напр. «Am liebsten spielt mein Bruder Fußball auf dem Sportplatz.»
+      </div>
+
+      <div id="dz-check">
+        <div class="card" style="margin-top:18px;">
+          <p class="section-label" style="margin:0 0 6px;">Teil A · Sofias Tabelle</p>
+          <p class="lead">Софія теж провела інтерв'ю вдома. Ось її таблиця. Допиши речення: постав дієслово в дужках у правильній формі. Пам'ятай: після <b>Am liebsten</b> дієслово стоїть на 2-му місці.</p>
+          <table class="gtable">
+            <thead><tr><th>Name</th><th>mag …</th><th>am liebsten …</th><th>treibt …</th></tr></thead>
+            <tbody>
+              <tr><td>Oma Halyna</td><td>Wassersport</td><td>Schwimmen</td><td>schwimmt im Sommer im See</td></tr>
+              <tr><td>Bruder Dmytro</td><td>Ballsport</td><td>Basketball</td><td>spielt Basketball in der Turnhalle</td></tr>
+              <tr><td>Papa</td><td>Wintersport</td><td>Skifahren</td><td>fährt Rad, läuft im Winter Schlittschuh</td></tr>
+            </tbody>
+          </table>
+          <div id="hw-list" style="margin-top:12px;">
+            <div class="fill-item"><span class="num">1)</span> Am liebsten <input class="blank-input inline" data-ans="schwimmt" aria-label="schwimmen"> (schwimmen) meine Oma im See.</div>
+            <div class="fill-item"><span class="num">2)</span> Mein Bruder <input class="blank-input inline" data-ans="mag" aria-label="mögen"> (mögen) Ballsport.</div>
+            <div class="fill-item"><span class="num">3)</span> Am liebsten <input class="blank-input inline" data-ans="spielt" aria-label="spielen"> (spielen) er Basketball in der Turnhalle.</div>
+            <div class="fill-item"><span class="num">4)</span> Mein Papa <input class="blank-input inline" data-ans="fährt" aria-label="fahren"> (fahren) oft Rad.</div>
+            <div class="fill-item"><span class="num">5)</span> Im Winter <input class="blank-input inline" data-ans="läuft" aria-label="laufen"> (laufen) er Schlittschuh auf der Eisbahn.</div>
+            <div class="fill-item"><span class="num">6)</span> „Welche Sportart <input class="blank-input inline" data-ans="treibst" aria-label="treiben"> (treiben) du, Oma?“ – „Ich schwimme.“</div>
+          </div>
+          <div class="check-bar">
+            <button class="btn" id="hw-check">Prüfen</button>
+            <button class="btn secondary" id="hw-reset">Zurücksetzen</button>
+            <span class="score-pill" id="hw-score"></span>
+          </div>
+        </div>
+        <div class="card tinted-teal">
+          <p class="section-label" style="margin:0 0 6px;">Teil B · Erzählt über eure Interviews!</p>
+          <p style="margin:0;">Erzählt über eure Interviews: <em>„Ich habe meine Mutter und meinen Opa interviewt. Meine Mutter mag Ballsport. Am liebsten spielt sie Volleyball.“</em> Welche Sportart ist in euren Familien am beliebtesten?</p>
+          <div class="ua-note">
+            <span class="ua-label">🇺🇦 У класі</span>
+            По черзі розкажіть про свої інтерв'ю. Яким спортом у ваших родинах займаються найчастіше? Якщо працюєш удома — перевір свої речення: er/sie <b>fährt</b>, <b>läuft</b>, <b>mag</b> (не «fahrt», «lauft», «mögt»); після <b>Am liebsten</b> — одразу дієслово.
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="dz-vocab-wrap" style="margin-top:18px;">
+        <p class="section-label" style="margin:0 0 6px;">Wörter-Check</p>
+        <p class="lead">Перевір слова з минулих уроків.</p>
+        <div id="dz-vocab"></div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 1: Unser Sportfest ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Eure Schule organisiert einen Sportwettbewerb</h2>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 6px;">Teil A · Lies den Bericht</p>
+        <p class="lead">Прочитай репортаж зі шкільної газети про спортивне свято.</p>
+        <div class="card tinted-teal" style="margin:0;">
+          <p class="section-label" style="margin:0 0 6px;">📰 Schülerzeitung „Pausenhof“</p>
+          <p style="margin:0 0 8px;"><b>Unser Sportfest – ein voller Erfolg!</b></p>
+          <p style="margin:0;">Im Mai hat unsere Schule ein großes Sportfest organisiert. Man hat den Wettbewerb am 15. Mai im Stadion und in der Turnhalle durchgeführt. Am Sportfest haben die Klassen 5 bis 9 teilgenommen – insgesamt über 200 Schülerinnen und Schüler. Es gab vier Wettkämpfe: den 60-Meter-Lauf, den Weitsprung, den Staffellauf und das Tauziehen. Die Eltern und Lehrer haben die Mannschaften laut angefeuert. Die besten Ergebnisse hatten die Klassen 8-A und 6-B: Sie haben die meisten Punkte gesammelt. Die 8-A hat den Pokal gewonnen. Unsere Klasse, die 7-A, hat im Staffellauf den ersten Platz belegt und im Weitsprung den dritten Platz. Im Tauziehen haben wir leider verloren. Bei der Siegerehrung hat unser Direktor den Siegern Urkunden überreicht. Alle waren müde, aber glücklich!</p>
+        </div>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Корисні слова</span>
+          <dl>
+            <dt>das Sportfest · der Wettkampf (die Wettkämpfe)</dt><dd>спортивне свято · змагання (окремий вид)</dd>
+            <dt>den Wettbewerb durchführen</dt><dd>проводити змагання</dd>
+            <dt>der Staffellauf · das Tauziehen</dt><dd>естафета · перетягування канату</dd>
+            <dt>anfeuern (die Mannschaft anfeuern)</dt><dd>підбадьорювати, вболівати за команду</dd>
+            <dt>den ersten Platz belegen</dt><dd>посісти перше місце</dd>
+            <dt>der Pokal · die Urkunde · die Siegerehrung</dt><dd>кубок · грамота · нагородження переможців</dd>
+            <dt>überreichen · verlieren (hat verloren)</dt><dd>вручати · програвати (програв)</dd>
+          </dl>
+        </div>
+      </div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 6px;">Teil B · Antworte auf die Fragen</p>
+        <p class="lead">Дай відповіді на запитання до репортажу.</p>
+        <div id="ub1-quiz"></div>
+      </div>
+
+      <div class="merke">
+        <b>Partizip II</b> — у кінці речення: Unsere Schule <b>hat</b> ein Sportfest <b>organisiert</b>.<br>
+        -ieren → без ge-: organisier<b>t</b> · trennbar → ge- в середині: teil<b>ge</b>nommen, durch<b>ge</b>führt, an<b>ge</b>feuert<br>
+        be-, ver-, über- (untrennbar) → без ge-: belegt, verloren, überreicht · gewinnen → <b>gewonnen</b>
+      </div>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 6px;">Teil C · Was ist passiert?</p>
+        <p class="lead">Встав Partizip II дієслова в дужках.</p>
+        <div id="ub1-list">
+          <div class="fill-item"><span class="num">1)</span> Unsere Schule hat ein großes Sportfest <input class="blank-input inline" data-ans="organisiert" aria-label="organisieren"> (organisieren).</div>
+          <div class="fill-item"><span class="num">2)</span> Man hat den Wettbewerb im Stadion <input class="blank-input inline" data-ans="durchgeführt" aria-label="durchführen"> (durchführen).</div>
+          <div class="fill-item"><span class="num">3)</span> Über 200 Schüler haben am Sportfest <input class="blank-input inline" data-ans="teilgenommen" aria-label="teilnehmen"> (teilnehmen).</div>
+          <div class="fill-item"><span class="num">4)</span> Die Eltern haben die Mannschaften laut <input class="blank-input inline" data-ans="angefeuert" aria-label="anfeuern"> (anfeuern).</div>
+          <div class="fill-item"><span class="num">5)</span> Die 8-A hat den Pokal <input class="blank-input inline" data-ans="gewonnen" aria-label="gewinnen"> (gewinnen).</div>
+          <div class="fill-item"><span class="num">6)</span> Unsere Klasse hat im Staffellauf den ersten Platz <input class="blank-input inline" data-ans="belegt" aria-label="belegen"> (belegen).</div>
+          <div class="fill-item"><span class="num">7)</span> Im Tauziehen haben wir leider <input class="blank-input inline" data-ans="verloren" aria-label="verlieren"> (verlieren).</div>
+          <div class="fill-item"><span class="num">8)</span> Der Direktor hat den Siegern Urkunden <input class="blank-input inline" data-ans="überreicht" aria-label="überreichen"> (überreichen).</div>
+        </div>
+        <div class="check-bar">
+          <button class="btn" id="ub1-check">Prüfen</button>
+          <button class="btn secondary" id="ub1-reset">Zurücksetzen</button>
+          <span class="score-pill" id="ub1-score"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 2: Ratespiel ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">Ratespiel „Welche Sportart ist das?“</h2>
+      <div class="merke">
+        <b>A:</b> Das ist eine Kampfsportart / Ballsportart / Wintersportart / Wassersportart.<br>
+        Man treibt diesen Sport in einer Sporthalle / auf dem Eis / draußen. Man braucht … . Das Wort beginnt mit K.<br>
+        <b>B:</b> Ist das Kung-Fu? — <b>A:</b> Ja, das stimmt. / Nein, das stimmt nicht.
+      </div>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 6px;">Teil A · Rate mal!</p>
+        <p class="lead">Прочитай загадку й обери вид спорту. Зверни увагу на першу літеру!</p>
+        <div id="ub2-quiz"></div>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Корисні слова</span>
+          <dl>
+            <dt>das Ratespiel · raten</dt><dd>гра-вгадайка · вгадувати</dd>
+            <dt>Das Wort beginnt mit K.</dt><dd>Слово починається на К.</dd>
+            <dt>der Schläger · der Puck · das Brett</dt><dd>ключка, ракетка · шайба · дошка</dd>
+            <dt>schießen · so weit wie möglich</dt><dd>стріляти · якнайдалі</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 6px;">Teil B · Wo treibt man diesen Sport?</p>
+        <p class="lead">Для загадки знадобиться й місце. Де займаються цим спортом? Обери правильний варіант із Dativ.</p>
+        <div id="ub2-list">
+          <div class="fill-item"><span class="num">1)</span> Man boxt <select class="blank inline" data-ans="im Ring"><option value="">—</option><option value="auf der Eisbahn">auf der Eisbahn</option><option value="im Ring">im Ring</option><option value="im Schwimmbad">im Schwimmbad</option><option value="in der Turnhalle">in der Turnhalle</option><option value="auf dem Tennisplatz">auf dem Tennisplatz</option><option value="auf dem Reitplatz">auf dem Reitplatz</option></select>.</div>
+          <div class="fill-item"><span class="num">2)</span> Man läuft Schlittschuh <select class="blank inline" data-ans="auf der Eisbahn"><option value="">—</option><option value="im Schwimmbad">im Schwimmbad</option><option value="auf dem Reitplatz">auf dem Reitplatz</option><option value="auf der Eisbahn">auf der Eisbahn</option><option value="im Ring">im Ring</option><option value="auf dem Tennisplatz">auf dem Tennisplatz</option><option value="in der Turnhalle">in der Turnhalle</option></select>.</div>
+          <div class="fill-item"><span class="num">3)</span> Man spielt Tennis <select class="blank inline" data-ans="auf dem Tennisplatz"><option value="">—</option><option value="auf dem Tennisplatz">auf dem Tennisplatz</option><option value="in der Turnhalle">in der Turnhalle</option><option value="im Ring">im Ring</option><option value="auf der Eisbahn">auf der Eisbahn</option><option value="auf dem Reitplatz">auf dem Reitplatz</option><option value="im Schwimmbad">im Schwimmbad</option></select>.</div>
+          <div class="fill-item"><span class="num">4)</span> Man schwimmt <select class="blank inline" data-ans="im Schwimmbad"><option value="">—</option><option value="in der Turnhalle">in der Turnhalle</option><option value="auf der Eisbahn">auf der Eisbahn</option><option value="auf dem Reitplatz">auf dem Reitplatz</option><option value="im Schwimmbad">im Schwimmbad</option><option value="im Ring">im Ring</option><option value="auf dem Tennisplatz">auf dem Tennisplatz</option></select>.</div>
+          <div class="fill-item"><span class="num">5)</span> Man macht rhythmische Gymnastik <select class="blank inline" data-ans="in der Turnhalle"><option value="">—</option><option value="auf dem Reitplatz">auf dem Reitplatz</option><option value="im Ring">im Ring</option><option value="auf dem Tennisplatz">auf dem Tennisplatz</option><option value="im Schwimmbad">im Schwimmbad</option><option value="in der Turnhalle">in der Turnhalle</option><option value="auf der Eisbahn">auf der Eisbahn</option></select>.</div>
+          <div class="fill-item"><span class="num">6)</span> Man reitet <select class="blank inline" data-ans="auf dem Reitplatz"><option value="">—</option><option value="im Ring">im Ring</option><option value="auf dem Tennisplatz">auf dem Tennisplatz</option><option value="im Schwimmbad">im Schwimmbad</option><option value="auf dem Reitplatz">auf dem Reitplatz</option><option value="in der Turnhalle">in der Turnhalle</option><option value="auf der Eisbahn">auf der Eisbahn</option></select>.</div>
+        </div>
+        <div class="check-bar">
+          <button class="btn" id="ub2-check">Prüfen</button>
+          <button class="btn secondary" id="ub2-reset">Zurücksetzen</button>
+          <span class="score-pill" id="ub2-score"></span>
+        </div>
+      </div>
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Jetzt ihr!</p>
+        <p style="margin:0;">Spielt in Gruppen. Beschreibt der Reihe nach Sportarten, nennt sie aber nicht. Die anderen müssen diese Sportarten raten.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 У класі</span>
+          Грайте в групах: по черзі описуйте вид спорту за зразком у рамці вгорі (яка це група, де ним займаються, що потрібно, на яку літеру починається), але не називайте його. Інші вгадують: «Ist das …?». Удома — придумай дві такі загадки й прочитай уголос.
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 3: Sport in Bildern ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Würfelspiel „Sport in Bildern“</h2>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 6px;">Teil A · Das Spielfeld</p>
+        <p class="lead">Ось ігрове поле: від START (поле 1) до ZIEL (поле 12) — змійкою. Що ти бачиш на кожному полі?</p>
+        <table class="gtable" style="text-align:center;">
+          <tbody>
+            <tr><td><b>START</b><br><span style="font-size:1.8em;">🏎️</span><br>1 · Michael Schumacher</td><td><span style="font-size:1.6em;">🔵⚫🔴<br>🟡🟢</span><br>2</td><td><span style="font-size:1.8em;">⛷️🎯</span><br>3</td></tr>
+            <tr><td><span style="font-size:1.8em;">🏐🏖️</span><br>6</td><td><span style="font-size:1.8em;">🤸‍♀️🎀</span><br>5</td><td><span style="font-size:1.8em;">🏃‍♀️🏃‍♀️</span><br>4</td></tr>
+            <tr><td><span style="font-size:1.8em;">♟️⏱️</span><br>7</td><td><span style="font-size:1.8em;">🏊</span><br>8</td><td><span style="font-size:1.8em;">⚽</span><br>9 · Andrij Schewtschenko</td></tr>
+            <tr><td><b>ZIEL</b><br><span style="font-size:1.8em;">🤺🥈🥉</span><br>12 · Olha Charlan</td><td><span style="font-size:1.8em;">🎾</span><br>11</td><td><span style="font-size:1.8em;">👵👴🏃</span><br>10</td></tr>
+          </tbody>
+        </table>
+        <div class="merke" style="margin-top:12px;">
+          Auf Bild 1 sehe ich … · Das ist ein Rennfahrer / eine Fechterin / ein Fußballspieler … .<br>
+          Er/Sie treibt … / spielt … / läuft … · Das ist eine Wintersportart / Ballsportart … .<br>
+          Er/Sie hat an … teilgenommen. Er/Sie hat … gewonnen. · Das ist ein Symbol der Olympischen Spiele.
+        </div>
+      </div>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 6px;">Teil B · Was passt zum Bild?</p>
+        <p class="lead">Обери речення, яке підходить до поля.</p>
+        <div id="ub3-pic"></div>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Корисні слова</span>
+          <dl>
+            <dt>die rhythmische Gymnastik · das Band</dt><dd>художня гімнастика · стрічка</dd>
+            <dt>die Schachuhr · das Rennen</dt><dd>шаховий годинник · перегони</dd>
+            <dt>die Senioren (Pl.)</dt><dd>літні люди, пенсіонери</dd>
+            <dt>das Spielfeld · der Würfel · würfeln</dt><dd>ігрове поле · кубик · кидати кубик</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Jetzt ihr! Viel Glück!</p>
+        <p style="margin:0;">Würfelt der Reihe nach und beschreibt kurz die Sportler/innen, die Sportarten oder die Sportwettkämpfe in den Kästchen des Spielfeldes. Wer am schnellsten ans Ziel kommt, gewinnt.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 У класі</span>
+          Кидайте кубик по черзі й рухайтеся полем. На якому полі зупинився — опиши його 2–3 реченнями (фрази — у рамці вгорі). Не можеш описати — лишаєшся на старому місці. Хто першим дійде до ZIEL, той виграв. Удома — опиши вголос будь-які п'ять полів.
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 4: Interview ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Ein Interview für die Schülerzeitung</h2>
+      <p class="lead">Мія зі шкільної газети розпитує тебе про шкільні змагання з волейболу. Обирай доречні відповіді.</p>
+      <div class="card">
+        <div id="ub4-chat"></div>
+      </div>
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Jetzt ihr!</p>
+        <p style="margin:0;">Welchen Sportwettbewerb hat eure Schule schon organisiert? Spielt in Paaren: A ist Reporter/in, B antwortet. Fragt: <em>In welcher Sportart hat eure Schule den Wettbewerb organisiert? Wann hat man den Wettbewerb durchgeführt? Wer hat am Wettbewerb teilgenommen? Welche Klassen hatten die besten Ergebnisse? Welche Resultate hatte eure Klasse?</em></p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 У класі</span>
+          Згадайте справжні змагання у вашій школі. Розіграйте в парах інтерв'ю: один — репортер, другий відповідає повними реченнями в Perfekt; потім поміняйтеся. Удома — дай усні відповіді на ці п'ять запитань про свою школу.
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ПРИКІНЦЕВА ПАНЕЛЬ ===== -->
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+
+      <div id="lz-check"></div>
+
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">Hausaufgabe für nächstes Mal</p>
+        <p>Ein Post für die Schulwebsite „Unser Sportwettbewerb“: 1) Denk an einen Sportwettbewerb an deiner Schule (z. B. ein Sportfest, ein Turnier oder einen Staffellauf). Hast du keinen erlebt, dann denk dir einen aus. 2) Mach ein Foto oder ein Bild dazu und schreib einen kurzen Titel. 3) Schreib einen Post (6–8 Sätze) im Perfekt wie der Bericht in Üb. 1. Beantworte die Fragen aus Üb. 4: In welcher Sportart hat eure Schule den Wettbewerb organisiert? Wann hat man den Wettbewerb durchgeführt? Wer hat am Wettbewerb teilgenommen? Welche Klassen hatten die besten Ergebnisse? Welche Resultate hatte eure Klasse? 4) Benutze mindestens vier Partizipien aus Üb. 1 (z. B. organisiert, durchgeführt, teilgenommen, angefeuert, gewonnen, belegt) und schreib am Ende zwei Hashtags (z. B. #Sportfest #WirTreibenSport). Nächstes Mal hängen wir die Posts an die Wand und stimmen ab: Welcher Wettbewerb war am spannendsten?</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Пост для шкільного сайту «Наші спортивні змагання»: 1) Згадай спортивні змагання у твоїй школі (напр. спортивне свято, турнір чи естафету). Якщо таких не було — вигадай. 2) Додай фото або малюнок і напиши короткий заголовок. 3) Напиши пост (6–8 речень) у Perfekt, як репортаж в Üb. 1. Дай відповіді на запитання з Üb. 4: з якого виду спорту школа організувала змагання? Коли їх провели? Хто брав участь? Які класи мали найкращі результати? Які результати мав твій клас? 4) Використай щонайменше чотири Partizip II з Üb. 1 (напр. organisiert, durchgeführt, teilgenommen, angefeuert, gewonnen, belegt), а в кінці напиши два хештеги (напр. #Sportfest #WirTreibenSport). Наступного уроку повісимо пости на стіну й проголосуємо: які змагання були найцікавішими?
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Wörter zum Lernen</p>
+        <div class="chip-row" id="vocabChips"></div>
+      </div>
+
+      <div class="card" id="lessonGramWrap">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="lessonGram"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script src="../../../data/glossary-data.js"></script>
+<script src="../../../data/lessons-data.js"></script>
+<script src="../../../data/grammar-data.js"></script>
+<script src="../../../assets/lesson-interactions.js"></script>
+<script>
+  // ===== Слова цього уроку у вкладці Fertig =====
+  const LEKTION_KLAS = "7", LEKTION_MODUL = "D", LEKTION_LEKTION = 10;
+  const LEKTION_PREV_LEKTION = 9;
+
+  // ===== Цілі уроку «Ich kann …» (Start) + самооцінка-світлофор (Fertig!) =====
+  const LERNZIELE = [
+    {de: "Ich kann im Perfekt über einen Sportwettbewerb an meiner Schule erzählen.", uk: "Я можу розповісти в Perfekt про спортивні змагання в моїй школі."},
+    {de: "Ich kann eine Sportart mit ein paar Sätzen beschreiben und eine Sportart erraten.", uk: "Я можу кількома реченнями описати вид спорту й вгадати вид спорту."},
+    {de: "Ich kann Sportler, Sportarten und Wettkämpfe auf Bildern kurz beschreiben.", uk: "Я можу коротко описати спортсменів, види спорту та змагання на картинках."}
+  ];
+  buildLernziele('lz-start', 'lz-check', LERNZIELE);
+
+  // ===== Хук входу: fakt (7-D-1 prognose, 7-D-2 undu, 7-D-3 fakt, 7-D-4 fehler, 7-D-5 prognose, 7-D-6 undu, 7-D-7 fakt, 7-D-8 fehler, 7-D-9 undu) =====
+  buildHook('hook', {type: 'fakt', pic: '🏃', q: "Seit wann gibt es in Deutschland die Bundesjugendspiele – ein Sportfest an fast allen Schulen?",
+    opts: ["seit 1951", "seit 1991", "seit 2011"], correct: "seit 1951",
+    fakt: "Die Bundesjugendspiele gibt es seit 1951. Jedes Jahr nehmen rund fünf Millionen Schülerinnen und Schüler daran teil: Sie laufen, springen, werfen, turnen oder schwimmen. Die Besten bekommen eine Ehrenurkunde mit der Unterschrift des Bundespräsidenten.",
+    uk: "Федеральні юнацькі ігри (Bundesjugendspiele) проводять з 1951 року. Щороку в них беруть участь близько п'яти мільйонів школярів: вони бігають, стрибають, метають, займаються гімнастикою або плавають. Найкращі отримують почесну грамоту з підписом Федерального президента."});
+
+  (function renderLessonVocab(){
+    const box = document.getElementById('vocabChips');
+    if (!box || typeof GLOSSARY === 'undefined') return;
+    const words = GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_LEKTION
+    );
+    if (words.length === 0){
+      box.innerHTML = '<p class="empty-note">Слова для цього уроку ще не додані в глосарій.</p>';
+      return;
+    }
+    box.innerHTML = words.map(w =>
+      '<span class="chip static">' + w.de + ' — ' + w.uk + '</span>'
+    ).join('');
+  })();
+
+  // ===== Граматика до цього уроку у вкладці Fertig (поле gram у lessons-data.js) =====
+  (function renderLessonGrammar(){
+    const wrap = document.getElementById('lessonGramWrap');
+    const box = document.getElementById('lessonGram');
+    if (!wrap || !box) return;
+    const hide = () => { wrap.style.display = 'none'; };
+    if (typeof LESSONS === 'undefined' || typeof GRAMMAR === 'undefined') return hide();
+    const me = LESSONS.find(l => l.klas === LEKTION_KLAS && l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+    const topics = ((me && me.gram) || []).map(id => GRAMMAR.find(t => t.id === id)).filter(t => t && t.opublikovano > 0);
+    if (topics.length === 0) return hide();
+    const src = document.querySelector('script[src$="data/grammar-data.js"]').getAttribute('src');
+    const root = src.slice(0, src.length - 'data/grammar-data.js'.length);
+    box.innerHTML = topics.map(t =>
+      '<a class="gram-link" href="' + root + 'gramatyka/temy/' + t.id + '.html">'
+      + '<span class="k">' + t.uk + '</span>' + t.tema + '</a>'
+    ).join('');
+  })();
+
+  // ===== Wörter-Check у вкладці Hausaufgabe =====
+  function guessPos(de){
+    var base = (de || '').replace(/\([^)]*\)/g, '').trim();
+    if(/^(der|die|das)(\/(der|die|das))?\s/.test(base)) return 'noun';
+    if(/^sich\s/.test(base)) return 'verb';
+    if(/^am\s/.test(base)) return 'other'; // "am liebsten", "am besten" — прислівникова найвища форма, не дієслово
+    if(/\(\+(Gen|Dat|Akk)\.?\)/.test(de)) return 'prep';
+    var words = base.split(/\s+/);
+    var last = words[words.length - 1];
+    if(/(en|ern|eln)$/.test(last) && last === last.toLowerCase()) return 'verb';
+    return 'other';
+  }
+
+  (function renderDzVocabCheck(){
+    const wrap = document.getElementById('dz-vocab-wrap');
+    const box = document.getElementById('dz-vocab');
+    if (!wrap || !box || typeof GLOSSARY === 'undefined') return;
+    const same = (w, l) => w.klas === l.klas && w.modul === l.modul && w.lektion === l.lektion;
+    const prevWords = LEKTION_PREV_LEKTION ? GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_PREV_LEKTION
+    ) : [];
+    let olderWords = [];
+    if (typeof LESSONS !== 'undefined'){
+      const mine = LESSONS.filter(l => l.klas === LEKTION_KLAS);
+      const idx = mine.findIndex(l => l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+      if (idx > 0){
+        const older = mine.slice(Math.max(0, idx - 5), idx)
+          .filter(l => !(l.modul === LEKTION_MODUL && l.lektion === LEKTION_PREV_LEKTION));
+        olderWords = GLOSSARY.filter(w => older.some(l => same(w, l)));
+      }
+    }
+    const fromPrev = shuffleArray(prevWords).slice(0, olderWords.length ? 4 : 6);
+    const pool = shuffleArray(fromPrev.concat(shuffleArray(olderWords).slice(0, 6 - fromPrev.length)));
+    if (pool.length < 3){ wrap.style.display = 'none'; return; }
+
+    const quizData = pool.map(w => {
+      const pos = guessPos(w.de);
+      let sameKind = GLOSSARY.filter(g => g.uk !== w.uk && guessPos(g.de) === pos);
+      if(sameKind.length < 2) sameKind = GLOSSARY.filter(g => g.uk !== w.uk);
+      const distractors = shuffleArray(sameKind).slice(0, 2).map(g => g.uk);
+      return { q: w.de, opts: [w.uk, ...distractors], correct: w.uk };
+    });
+    buildQuiz('dz-vocab', quizData);
+  })();
+
+
+  // Hausaufgabe: таблиця Софії
+  wireBlanks('hw');
+
+  // Üb. 1: репортаж про спортивне свято
+  buildQuiz('ub1-quiz', [
+    {q: "Was für einen Wettbewerb hat die Schule organisiert?", opts: ["Ein Fußballturnier.", "Ein großes Sportfest.", "Ein Schachturnier."], correct: "Ein großes Sportfest."},
+    {q: "Wann und wo hat man den Wettbewerb durchgeführt?", opts: ["Am 15. Mai im Schwimmbad.", "Im März auf dem Schulhof.", "Am 15. Mai im Stadion und in der Turnhalle."], correct: "Am 15. Mai im Stadion und in der Turnhalle."},
+    {q: "Wer hat am Wettbewerb teilgenommen?", opts: ["Die Klassen 5 bis 9.", "Nur die Klasse 7-A.", "Die Eltern und Lehrer."], correct: "Die Klassen 5 bis 9."},
+    {q: "Welche Klassen hatten die besten Ergebnisse?", opts: ["Die Klassen 7-A und 9-B.", "Die Klassen 8-A und 6-B.", "Die Klassen 5-A und 6-A."], correct: "Die Klassen 8-A und 6-B."},
+    {q: "Welche Resultate hatte die Klasse 7-A?", opts: ["Sie hat den Pokal gewonnen.", "Sie hat im Tauziehen den ersten Platz belegt.", "Sie hat im Staffellauf den ersten Platz und im Weitsprung den dritten Platz belegt."], correct: "Sie hat im Staffellauf den ersten Platz und im Weitsprung den dritten Platz belegt."},
+    {q: "Was haben die Sieger bei der Siegerehrung bekommen?", opts: ["Urkunden.", "Goldmedaillen.", "Neue Bälle."], correct: "Urkunden."}
+  ]);
+  wireBlanks('ub1');
+
+  // Üb. 2: Ratespiel
+  buildQuiz('ub2-quiz', [
+    {q: "Das ist eine Kampfsportart. Man treibt diesen Sport in einer Sporthalle oder draußen. Das Wort beginnt mit K.", opts: ["Kung-Fu", "Boxen", "Judo"], correct: "Kung-Fu"},
+    {q: "Das ist eine Ballsportart. Man spielt in einer Sporthalle oder draußen. Der Ball muss in einen Korb. Das Wort beginnt mit B.", opts: ["Volleyball", "Basketball", "Biathlon"], correct: "Basketball"},
+    {q: "Das ist eine Wintersportart. Man treibt diesen Sport auf dem Eis. Man braucht einen Schläger und einen Puck. Das Wort beginnt mit E.", opts: ["Eiskunstlauf", "Eishockey", "Skifahren"], correct: "Eishockey"},
+    {q: "Das ist eine Wassersportart. Man braucht ein Boot und viel Wind. Das Wort beginnt mit S.", opts: ["Schwimmen", "Surfen", "Segeln"], correct: "Segeln"},
+    {q: "Man braucht ein Brett, Figuren und viel Geduld. Man spielt oft mit einer Uhr. Das Wort beginnt mit S.", opts: ["Schach", "Schwimmen", "Skispringen"], correct: "Schach"},
+    {q: "Das ist eine Disziplin in der Leichtathletik. Man läuft und springt dann so weit wie möglich. Das Wort beginnt mit W.", opts: ["Hochsprung", "Wandern", "Weitsprung"], correct: "Weitsprung"},
+    {q: "Das ist eine olympische Wintersportart. Man fährt Ski und schießt. Das Wort beginnt mit B.", opts: ["Biathlon", "Boxen", "Snowboarden"], correct: "Biathlon"}
+  ]);
+  wireBlanks('ub2');
+
+  // Üb. 3: Sport in Bildern
+  buildPicture('ub3-pic', [
+    {pic: "🏎️", q: "Feld 1 · Michael Schumacher", opts: ["Das ist ein Rennfahrer. Er hat an vielen Rennen teilgenommen.", "Das ist ein Biathlet. Er fährt Ski und schießt.", "Das ist ein Schwimmer. Er trainiert im Schwimmbad."], correct: "Das ist ein Rennfahrer. Er hat an vielen Rennen teilgenommen."},
+    {pic: "🔵⚫🔴🟡🟢", q: "Feld 2", opts: ["Das ist eine Goldmedaille.", "Das sind die Olympischen Ringe – ein Symbol der Olympischen Spiele.", "Das ist ein Pokal für den Sieger."], correct: "Das sind die Olympischen Ringe – ein Symbol der Olympischen Spiele."},
+    {pic: "⛷️🎯", q: "Feld 3", opts: ["Das ist eine Eiskunstläuferin auf der Eisbahn.", "Das ist eine Tennisspielerin auf dem Tennisplatz.", "Das ist eine Biathletin. Biathlon ist eine Wintersportart."], correct: "Das ist eine Biathletin. Biathlon ist eine Wintersportart."},
+    {pic: "🤸‍♀️🎀", q: "Feld 5", opts: ["Das ist rhythmische Gymnastik. Die Sportlerin turnt mit einem Band.", "Das ist Kung-Fu. Das ist eine Kampfsportart.", "Das ist Beachvolleyball am Strand."], correct: "Das ist rhythmische Gymnastik. Die Sportlerin turnt mit einem Band."},
+    {pic: "♟️⏱️", q: "Feld 7", opts: ["Das ist ein Fußballturnier im Stadion.", "Das ist ein Schachturnier. Man spielt mit einer Schachuhr.", "Das ist ein Staffellauf."], correct: "Das ist ein Schachturnier. Man spielt mit einer Schachuhr."},
+    {pic: "⚽", q: "Feld 9 · Andrij Schewtschenko", opts: ["Er ist ein ukrainischer Boxer.", "Er ist ein deutscher Rennfahrer.", "Er ist ein berühmter ukrainischer Fußballspieler."], correct: "Er ist ein berühmter ukrainischer Fußballspieler."},
+    {pic: "👵👴🏃", q: "Feld 10", opts: ["Das sind Senioren. Sie joggen im Park.", "Das sind Kinder. Sie spielen Volleyball am Strand.", "Das sind Schwimmer im Schwimmbad."], correct: "Das sind Senioren. Sie joggen im Park."},
+    {pic: "🤺🥈🥉", q: "Feld 12 · Olha Charlan", opts: ["Das ist eine Tennisspielerin. Sie spielt auf dem Tennisplatz.", "Das ist eine Fechterin. Sie hat bei den Olympischen Spielen Medaillen gewonnen.", "Das ist eine Schachspielerin."], correct: "Das ist eine Fechterin. Sie hat bei den Olympischen Spielen Medaillen gewonnen."}
+  ]);
+
+  // Üb. 4: інтерв'ю для шкільної газети
+  buildChat('ub4-chat', {
+    partner: "Mia",
+    steps: [
+      {them: "Hallo! Ich bin Mia von der Schülerzeitung. Eure Schule hat einen Sportwettbewerb organisiert. Kannst du ein paar Fragen beantworten?"},
+      {you: ["Gern geschehen!", "Ja, gerne!", "Auf die Plätze, fertig, los!"], correct: 1},
+      {them: "In welcher Sportart hat eure Schule den Wettbewerb organisiert?"},
+      {you: ["In Volleyball. Es war ein Volleyballturnier.", "Im Oktober.", "Die Klasse 9-B."], correct: 0},
+      {them: "Wann hat man den Wettbewerb durchgeführt?"},
+      {you: ["In der Turnhalle.", "Alle Klassen.", "Im Oktober, am letzten Freitag."], correct: 2},
+      {them: "Wer hat am Wettbewerb teilgenommen?"},
+      {you: ["Die Mannschaften der Klassen 5 bis 9 haben teilgenommen.", "Wir haben den Pokal gewonnen.", "Am liebsten spiele ich Volleyball."], correct: 0},
+      {them: "Welche Klassen hatten die besten Ergebnisse?"},
+      {you: ["Das Turnier hat drei Stunden gedauert.", "Die Klassen 9-A und 8-B hatten die besten Ergebnisse.", "Ja, gerne."], correct: 1},
+      {them: "Und welche Resultate hatte eure Klasse?"},
+      {you: ["Wir hat den dritten Platz belegt.", "Wir haben den dritten Platz belegen.", "Wir haben den dritten Platz belegt und eine Urkunde bekommen."], correct: 2},
+      {them: "Toll! Herzlichen Glückwunsch! Danke für die Antworten!"},
+      {you: ["Ja, ich mag Volleyball.", "Wann?", "Gern geschehen!"], correct: 2}
+    ]
+  });
+
+  // Фінальна панель зі штампами
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['📰','❓','🎲','🎤']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+</script>
+</body>
+</html>
