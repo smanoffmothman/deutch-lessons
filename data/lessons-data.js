@@ -1476,7 +1476,7 @@ const LESSONS = [
     modul: "D",
     lektion: 13,
     nazva: "Mein Sportidol – ein Fanbrief",
-    opys: "Фан-пошта замість проєкту: читаємо лист школярки до стрибунки у висоту Ярослави Магучіх (світовий рекорд 2,10 м, олімпійське золото в Парижі), описуємо риси кумира (fleißig, ehrgeizig, fair, bescheiden, nie aufgeben), будуємо речення з weil / dass / denn і Lust haben, … zu …, беремо інтерв'ю в юного тенісиста (Wann hast du … angefangen? Was war dein größter Erfolg?) і пишемо власний лист улюбленому спортсменові чи спортсменці.",
+    opys: "Фан-пошта: читаємо лист школярки до стрибунки у висоту Ярослави Магучіх (світовий рекорд 2,10 м, олімпійське золото в Парижі), описуємо риси кумира (fleißig, ehrgeizig, fair, bescheiden, nie aufgeben), будуємо речення з weil / dass / denn і Lust haben, … zu …, беремо інтерв'ю в юного тенісиста (Wann hast du … angefangen? Was war dein größter Erfolg?) і пишемо власний лист улюбленому спортсменові чи спортсменці.",
     file: "klas-7/modul-d/lektion-13.html",
     hook: "fehler",
     gram: ["kausalsaetze", "konjunktionen-position-null", "verben-dass-infinitiv", "fragen", "perfekt-plusquamperfekt"],
