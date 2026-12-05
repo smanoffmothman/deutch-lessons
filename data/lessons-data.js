@@ -1470,5 +1470,16 @@ const LESSONS = [
     nove: true,
     gram: ["deklination-nomen", "wechselpraepositionen", "fragen", "adjektivdeklination", "zahlwoerter", "kausalsaetze", "konjunktionen-position-null", "verben-dass-infinitiv", "trennbare-verben", "perfekt-plusquamperfekt", "satzstellung-hauptsatz", "komparation"],
     dz: "1) Fehleranalyse: Schau dir deinen Bericht zur Kontrollarbeit an. Wähle drei Aufgaben aus verschiedenen Übungen, bei denen du einen Fehler gemacht hast oder unsicher warst, und schreib sie richtig ins Heft – jeweils mit einer kurzen Regel auf Ukrainisch (z. B. „weil: Das Verb steht am Ende – …, weil Sport gesund ist.“). Hattest du keine Fehler? Dann wähle die drei Aufgaben, die für dich am schwierigsten waren. 2) Sport-Tabu: Mach vier Tabu-Karten zum Modul „Sport“. Oben steht ein Wort (z. B. das Schwimmbad, der Olympiasieger, der Staffellauf, die Goldmedaille), darunter drei verbotene Wörter (z. B. für „das Schwimmbad“: Wasser, schwimmen, Pool). Schreib zu jeder Karte eine Erklärung in 2–3 Sätzen – ohne die verbotenen Wörter! Benutze mindestens einmal „weil“, einmal einen Ort im Dativ (z. B. auf dem Sportplatz, in der Turnhalle) und einmal das Perfekt (z. B. „Bei den Olympischen Spielen hat er Gold gewonnen.“). Nächstes Mal spielen wir Tabu in Gruppen: Wer errät die meisten Wörter?"
+  },
+  {
+    klas: "7",
+    modul: "D",
+    lektion: 13,
+    nazva: "Mein Sportidol – ein Fanbrief",
+    opys: "Фан-пошта замість проєкту: читаємо лист школярки до стрибунки у висоту Ярослави Магучіх (світовий рекорд 2,10 м, олімпійське золото в Парижі), описуємо риси кумира (fleißig, ehrgeizig, fair, bescheiden, nie aufgeben), будуємо речення з weil / dass / denn і Lust haben, … zu …, беремо інтерв'ю в юного тенісиста (Wann hast du … angefangen? Was war dein größter Erfolg?) і пишемо власний лист улюбленому спортсменові чи спортсменці.",
+    file: "klas-7/modul-d/lektion-13.html",
+    hook: "fehler",
+    gram: ["kausalsaetze", "konjunktionen-position-null", "verben-dass-infinitiv", "fragen", "perfekt-plusquamperfekt"],
+    dz: "Post von deinem Idol: Stell dir vor, dein Sportidol hat deinen Fanbrief aus Üb. 5 gelesen und schreibt dir zurück. Schreib die Antwort in der Ich-Form des Sportlers oder der Sportlerin (60–80 Wörter): 1) Bedanke dich für den Brief („Vielen Dank für deinen Brief!“). 2) Beantworte deine zwei Fragen und erzähl im Perfekt von zwei echten Erfolgen (such die Fakten im Internet), z. B. „Ich habe mit acht Jahren mit dem Training angefangen.“ 3) Gib dem Fan einen Tipp mit „Gib nie auf, …“ oder „Ich finde es wichtig, … zu …“. 4) Unterschreib mit einem „Autogramm“ und mal ein kleines Bild dazu. Lern auch die neuen Wörter. Nächstes Mal tauschen wir die Briefe: Wer bekommt die schönste Antwort?"
   }
 ];
