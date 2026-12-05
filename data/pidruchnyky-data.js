@@ -455,7 +455,7 @@ const PIDRUCHNYKY = [
         { id: "l2-selbst", label: "", nazva: "Selbsteinschätzung", storinky: "54", typ: "bez-storinky" }
       ] },
       { id: "l3", label: "3", nazva: "Massenmedien in unserem Leben", storinky: "55–74", dity: [
-        { id: "l3-a", label: "A", nazva: "Radio und Fernsehen", storinky: "58–63", typ: "vpravy", gram: ["tempusformen", "zahlwoerter"] },
+        { id: "l3-a", label: "A", nazva: "Radio und Fernsehen", storinky: "58–63", typ: "vpravy", gram: ["tempusformen", "zahlwoerter"], opublikovano: 11 },
         { id: "l3-b", label: "B", nazva: "Wir nutzen das Internet", storinky: "64–69", typ: "vpravy", gram: ["infinitiv-um-zu"] },
         { id: "l3-c", label: "C", nazva: "Wiederholung", storinky: "70–71", typ: "povtorennya", gram: ["infinitiv-um-zu", "zahlwoerter"] },
         { id: "l3-d", label: "D", nazva: "Geschichtenzeit", storinky: "72", typ: "chytannya" },
