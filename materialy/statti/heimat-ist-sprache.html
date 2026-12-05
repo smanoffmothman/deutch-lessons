@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mit der Stimme zu Hause · Lesen · DeutschHeft</title>
+<link rel="stylesheet" href="../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/material-style.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../assets/site-nav.js"></script>
+<script>renderSiteNav('siteNav', { root: '../../', active: 'materialy' });</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">LESEN · Sprache</span>
+        <h1>Mit der Stimme zu Hause</h1>
+        <p class="sub">Чому дівчаткам не можна злитися, що таке «дім» для людини, яка співає 13 мовами, і чого можуть навчити немовлята тих, хто вчить іноземну мову?</p>
+        <div class="mat-meta" id="matMeta"></div>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="start" aria-selected="true">Vor dem Lesen</button>
+    <button class="tab-btn" data-tab="text">Text</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Worum geht's?</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Richtig/falsch</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Wortschatz</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Und du?</button>
+    <button class="tab-btn" data-tab="woerter">Wörter</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <section class="panel active" id="panel-start">
+      <p class="section-label">Vor dem Lesen</p>
+      <h2 class="panel-title">Stimme und Sprache</h2>
+      <div class="card">
+        <p>Sprichst du gern laut? Singst du gern? Wie fühlst du dich, wenn du Deutsch sprichst?</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Подумай (або обговоріть у парі): чи буває, що ти знаєш слово, але боїшся його сказати? Що для тебе «дім» — місце, люди чи, може, мова?
+        </div>
+      </div>
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Diese Wörter helfen dir</p>
+        <div class="mat-kw" id="matKeyWords"></div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('text')">Zum Text</button>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-text">
+      <p class="section-label">Text</p>
+      <div class="card">
+        <article class="mat-text numbered" id="matText">
+          <p class="lead-in">Ragna Kuhn ist Sängerin und <span class="gl" data-uk="тренерка з постановки голосу" data-lemma="die Stimmtrainerin, -nen">Stimmtrainerin</span>. Sie hilft Menschen, ihre <span class="gl" data-key data-uk="голос" data-lemma="die Stimme, -n">Stimme</span> zu finden – und frei zu sprechen.</p>
+
+          <p>In ihren Trainings lernen die Menschen, mit der Stimme <span class="gl" data-key data-uk="почуття" data-lemma="das Gefühl, -e">Gefühle</span> zu zeigen. Das ist nicht so einfach, sagt Kuhn. Viele haben gelernt, ihre Gefühle zu <span class="gl" data-uk="придушувати" data-lemma="unterdrücken">unterdrücken</span>. Ein Beispiel ist die <span class="gl" data-key data-uk="лють, гнів" data-lemma="die Wut">Wut</span> bei Frauen: Schon kleine Mädchen sollen <span class="gl" data-uk="слухняний, милий" data-lemma="lieb">lieb</span> sein und dürfen nicht <span class="gl" data-uk="розлючений" data-lemma="wütend">wütend</span> werden. Also werden sie lieber traurig. Als <span class="gl" data-uk="дорослий" data-lemma="der/die Erwachsene, -n">Erwachsene</span> können viele Frauen dann keine Wut mehr zeigen. Dabei ist Wut wichtig, findet Kuhn.</p>
+
+          <figure class="mat-fig">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Microphone_%28Shure_SM58%29_%284900485245%29.jpg/960px-Microphone_%28Shure_SM58%29_%284900485245%29.jpg" alt="Ein Mikrofon." width="960" height="640" loading="lazy">
+            <figcaption>Ein Mikrofon. Foto: Marcel Grieder, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Microphone_(Shure_SM58)_(4900485245).jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption>
+          </figure>
+
+          <p>Auch Kuhn selbst musste ihre Stimme erst finden. Heute singt sie in ihrem Projekt „Home in Between“ in 13 Sprachen über das Thema <span class="gl" data-key data-uk="батьківщина, рідний дім" data-lemma="die Heimat">Heimat</span>. Ihre <span class="gl" data-uk="досвід" data-lemma="die Erfahrung, -en">Erfahrung</span>: Heimat kann alles sein – auch eine Sprache. Alle Menschen wünschen sich ein <span class="gl" data-uk="дім, домівка" data-lemma="das Zuhause">Zuhause</span>, einen Ort, an dem sie <span class="gl" data-uk="у безпеці" data-lemma="sicher">sicher</span> sind. Und nur wer sich sicher fühlt, kann auch frei sprechen.</p>
+
+          <p>Und was hilft beim Sprechen in einer <span class="gl" data-uk="іноземна мова" data-lemma="die Fremdsprache, -n">Fremdsprache</span>? In ihre Trainings kommen oft Menschen, die zum Beispiel das englische <i>th</i> nicht singen können. <span class="gl" data-uk="насправді, власне" data-lemma="eigentlich">Eigentlich</span> wissen sie, wie es geht. Aber sie <span class="gl" data-uk="помічати, відчувати" data-lemma="merken">merken</span> nicht, wo sie die Sprache im <span class="gl" data-uk="тіло" data-lemma="der Körper, -">Körper</span> fühlen. Kuhn glaubt: Beim Lernen denken wir zu schnell an „richtig“ und „falsch“. Babys <span class="gl" data-uk="пробувати, випробовувати" data-lemma="ausprobieren">probieren</span> die Sprache zuerst einfach aus – richtige Wörter kommen erst später. Das können wir auch versuchen.</p>
+        </article>
+        <p class="mat-source" id="matSource"></p>
+      </div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('ub1')">Zu den Aufgaben</button>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Worum geht es?</h2>
+      <p class="lead">а) Обери правильну відповідь.</p>
+      <div class="card" id="ub1-quiz"></div>
+      <p class="lead">б) Який заголовок пасує до якого абзацу? Номери абзаців — у тексті (кнопка «📄 Text»).</p>
+      <div class="card" id="ub1h-list"></div>
+    </section>
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">Richtig, falsch oder nicht im Text?</h2>
+      <p class="lead">Прочитай твердження. Якщо в тексті про це нічого не сказано — обирай «steht nicht im Text».</p>
+      <div class="card" id="ub2-rf"></div>
+    </section>
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Wortschatz</h2>
+      <p class="lead">а) Що означає слово? Обери переклад.</p>
+      <div class="card" id="ub3-list"></div>
+
+      <p class="lead">б) Встав слова: натисни пропуск, потім слово. Два слова зайві.</p>
+      <div class="card" id="ub3-bank"></div>
+    </section>
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Und du?</h2>
+      <p class="lead">Напиши відповіді німецькою (4–6 речень на кожне питання). Вставляти текст не можна — пиши сам(а).</p>
+      <div class="card">
+        <div class="qa">
+          <label for="ub4-a">1. Was ist Heimat für dich? Ein Ort, Menschen, eine Sprache – oder etwas anderes?</label>
+          <textarea id="ub4-a" rows="5"></textarea>
+        </div>
+        <div class="qa">
+          <label for="ub4-b">2. Wann fällt dir das Sprechen auf Deutsch leicht, wann schwer? Was hilft dir?</label>
+          <textarea id="ub4-b" rows="5"></textarea>
+        </div>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Підказка</span>
+          Корисні звороти: <i>Heimat ist für mich …, Ich fühle mich zu Hause, wenn …, Das Sprechen fällt mir leicht, wenn …, Schwer finde ich …, Mir hilft …</i>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-woerter">
+      <p class="section-label">Wörter</p>
+      <h2 class="panel-title">Wörter aus dem Text</h2>
+      <p class="lead">Усі слова з перекладом із цієї статті. ☆ — додати до «моїх слів» (зберігається в цьому браузері). «Картки» — швидка самоперевірка.</p>
+      <div class="card">
+        <div id="matWords"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">Das nehme ich mit</p>
+        <p>Ragna Kuhn hilft Menschen, mit ihrer Stimme Gefühle zu zeigen und frei zu sprechen. Für sie kann Heimat auch eine Sprache sein. Beim Sprachenlernen sollten wir weniger an „richtig“ und „falsch“ denken und die Sprache – wie Babys – einfach ausprobieren.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Раґна Кун допомагає людям показувати голосом почуття й говорити вільно. Для неї батьківщиною може бути й мова. Вивчаючи мову, варто менше думати про «правильно» і «неправильно» й просто пробувати її — як це роблять немовлята.
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Lies weiter</p>
+        <div class="gram-related" id="matRelated"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script src="../../data/materials-data.js"></script>
+<script src="../../assets/lesson-interactions.js"></script>
+<script src="../../assets/material-reader.js"></script>
+<script>
+  const MAT_ID = "heimat-ist-sprache";
+
+  buildQuiz('ub1-quiz', [
+    {q: "Wobei hilft Ragna Kuhn den Menschen?",
+     opts: ["Mit der Stimme Gefühle zu zeigen und frei zu sprechen",
+            "Eine neue Heimat in einem anderen Land zu finden",
+            "In kurzer Zeit 13 Sprachen zu lernen"],
+     correct: "Mit der Stimme Gefühle zu zeigen und frei zu sprechen"},
+    {q: "Was ist Heimat für Ragna Kuhn?",
+     opts: ["Alles Mögliche – auch eine Sprache", "Nur die Stadt, in der man geboren ist", "Ein Lied, das man als Kind gesungen hat"],
+     correct: "Alles Mögliche – auch eine Sprache"},
+    {q: "Was können wir von Babys lernen?",
+     opts: ["Die Sprache zuerst einfach ausprobieren", "Jeden Tag viele neue Wörter aufschreiben", "Nur sprechen, wenn alles richtig ist"],
+     correct: "Die Sprache zuerst einfach ausprobieren"}
+  ]);
+  buildMatch('ub1h', [
+    ["Warum Mädchen lieber traurig sind", "Absatz 1"],
+    ["Ein Lied über Heimat", "Absatz 2"],
+    ["Lernen wie ein Baby", "Absatz 3"]
+  ], {options: ["Absatz 1", "Absatz 2", "Absatz 3"], lead: true});
+
+  buildRF('ub2-rf', [
+    {s: "Viele Menschen haben gelernt, ihre Gefühle zu unterdrücken.", a: "r"},
+    {s: "Ragna Kuhn findet, dass Wut nicht wichtig ist.", a: "f"},
+    {s: "Im Projekt „Home in Between“ singt Kuhn in 13 Sprachen.", a: "r"},
+    {s: "Ragna Kuhn hat in vielen Ländern gewohnt.", a: "n"},
+    {s: "Wer sich nicht sicher fühlt, kann laut Kuhn gut frei sprechen.", a: "f"},
+    {s: "Babys sprechen von Anfang an richtige Wörter.", a: "f"}
+  ]);
+
+  buildMatch('ub3', [
+    ["die Stimme", "голос"],
+    ["das Gefühl", "почуття"],
+    ["die Wut", "лють, гнів"],
+    ["die Heimat", "батьківщина, рідний дім"],
+    ["sicher", "у безпеці"],
+    ["die Fremdsprache", "іноземна мова"]
+  ]);
+  buildWordBank('ub3-bank', {
+    text: "Ragna Kuhn hilft Menschen, ihre [Stimme] zu finden. Viele Frauen können keine [Wut] zeigen. Kuhn singt in 13 Sprachen über [Heimat]. Wer sich [sicher] fühlt, kann frei sprechen. Babys [probieren] die Sprache zuerst einfach aus.",
+    extra: ["Körper", "traurig"]
+  });
+
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['🎤','🗣️','🏠','⭐']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+
+  initMaterialPage(MAT_ID);
+</script>
+</body>
+</html>

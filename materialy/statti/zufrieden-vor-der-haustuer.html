@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zufrieden vor der Haustür · Lesen · DeutschHeft</title>
+<link rel="stylesheet" href="../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/material-style.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../assets/site-nav.js"></script>
+<script>renderSiteNav('siteNav', { root: '../../', active: 'materialy' });</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">LESEN · Gesellschaft</span>
+        <h1>Zufrieden vor der Haustür</h1>
+        <p class="sub">Дослідники перевірили 11 000 німецьких громад — і самі здивувалися результатам. Де людям живеться найкраще?</p>
+        <div class="mat-meta" id="matMeta"></div>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="start" aria-selected="true">Vor dem Lesen</button>
+    <button class="tab-btn" data-tab="text">Text</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Worum geht's?</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Richtig/falsch</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Was wurde gefragt?</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Wortschatz</button>
+    <button class="tab-btn" data-tab="ub5">Üb. 5 · Und bei dir?</button>
+    <button class="tab-btn" data-tab="woerter">Wörter</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <section class="panel active" id="panel-start">
+      <p class="section-label">Vor dem Lesen</p>
+      <h2 class="panel-title">Mein Wohnort</h2>
+      <div class="card">
+        <p>Wohnst du gern dort, wo du wohnst? Was gibt es in deiner Nähe? Was fehlt dir?</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Подумай (або обговоріть у парі): що робить місто чи село добрим місцем для життя — транспорт, інтернет, парки, кафе? Що найважливіше для тебе?
+        </div>
+      </div>
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Diese Wörter helfen dir</p>
+        <div class="mat-kw" id="matKeyWords"></div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('text')">Zum Text</button>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-text">
+      <p class="section-label">Text</p>
+      <div class="card">
+        <article class="mat-text numbered" id="matText">
+          <p class="lead-in">Wie gut lebt man dort, wo man wohnt? Das wollten <span class="gl" data-uk="дослідник" data-lemma="der Forscher, -">Forscher</span> in Deutschland wissen. Die Antwort hat sie selbst <span class="gl" data-key data-uk="дивувати" data-lemma="überraschen">überrascht</span>.</p>
+
+          <p>Das Team vom Institut der deutschen Wirtschaft in Köln hat sich etwa 11 000 deutsche <span class="gl" data-key data-uk="громада, населений пункт" data-lemma="die Gemeinde, -n">Gemeinden</span> <span class="gl" data-uk="розглядати, вивчати" data-lemma="sich ansehen (sah an, hat angesehen)">angesehen</span>. Die Forscher haben zum Beispiel gefragt: Wie gut ist die <span class="gl" data-uk="інфраструктура" data-lemma="die Infrastruktur, -en">Infrastruktur</span> – also zum Beispiel Straßen, Busse und Bahnen? Funktionieren Internet und Handy gut? Und was kann man in seiner <span class="gl" data-uk="вільний час" data-lemma="die Freizeit">Freizeit</span> machen? Aus den <span class="gl" data-key data-uk="результат" data-lemma="das Ergebnis, -se">Ergebnissen</span> haben sie ein <span class="gl" data-uk="рейтинг" data-lemma="das Ranking, -s">Ranking</span> gemacht.</p>
+
+          <p>Das Ergebnis ist viel besser, als die Forscher <span class="gl" data-uk="очікувати" data-lemma="erwarten">erwartet</span> haben: Die meisten Menschen in Deutschland sind mit ihrer <span class="gl" data-key data-uk="оточення, місцевість" data-lemma="die Umgebung, -en">Umgebung</span> <span class="gl" data-key data-uk="задоволений" data-lemma="zufrieden">zufrieden</span>. Sie sagen also: Hier lebe ich gern. Nur jede vierte Person ist nicht zufrieden.</p>
+
+          <figure class="mat-fig">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/20051102060DR_Radebeul_Belvedere_Wackerbarth.jpg/960px-20051102060DR_Radebeul_Belvedere_Wackerbarth.jpg" alt="Das Belvedere im Weinberg von Schloss Wackerbarth in Radebeul." width="960" height="632" loading="lazy">
+            <figcaption>Das Belvedere im Weinberg von Schloss Wackerbarth in Radebeul. Foto: Jörg Blobelt, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:20051102060DR_Radebeul_Belvedere_Wackerbarth.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption>
+          </figure>
+
+          <p>Auch eine zweite Sache war eine <span class="gl" data-uk="несподіванка, сюрприз" data-lemma="die Überraschung, -en">Überraschung</span>: Viele ostdeutsche Städte haben bessere Ergebnisse als Städte im Westen. Unter den ersten zehn ist zum Beispiel Radebeul in Sachsen, nicht weit von Dresden. Und wer ist auf <span class="gl" data-uk="місце (у рейтингу)" data-lemma="der Platz, -ä-e">Platz</span> eins? Die Gemeinde Haar bei München in Bayern.</p>
+
+          <aside class="lk-box">
+            <p class="lk-title">Gut zu wissen</p>
+            <p>Eine <b>Gemeinde</b> ist der kleinste Teil der <span class="gl" data-uk="адміністрація, управління" data-lemma="die Verwaltung, -en">Verwaltung</span> in Deutschland: ein Dorf, eine kleine Stadt oder eine große Stadt. Jede Gemeinde hat einen <span class="gl" data-uk="мер, голова громади" data-lemma="der Bürgermeister, -">Bürgermeister</span> oder eine Bürgermeisterin. In Deutschland gibt es rund 11 000 Gemeinden.</p>
+          </aside>
+        </article>
+        <p class="mat-source" id="matSource"></p>
+      </div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('ub1')">Zu den Aufgaben</button>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Worum geht es?</h2>
+      <p class="lead">Обери правильну відповідь.</p>
+      <div class="card" id="ub1-quiz"></div>
+    </section>
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">Richtig, falsch oder nicht im Text?</h2>
+      <p class="lead">Прочитай твердження. Якщо в тексті про це нічого не сказано — обирай «steht nicht im Text».</p>
+      <div class="card" id="ub2-rf"></div>
+    </section>
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Was haben die Forscher untersucht?</h2>
+      <p class="lead">Про що питали дослідники, а про що — ні? Натисни картку, потім потрібний кошик.</p>
+      <div class="card" id="ub3-sort"></div>
+    </section>
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Wortschatz</h2>
+      <p class="lead">а) Що означає слово? Обери переклад.</p>
+      <div class="card" id="ub4-list"></div>
+
+      <p class="lead">б) Встав слова: натисни пропуск, потім слово. Два слова зайві.</p>
+      <div class="card" id="ub4-bank"></div>
+    </section>
+    <section class="panel" id="panel-ub5">
+      <p class="section-label">Üb. 5</p>
+      <h2 class="panel-title">Und bei dir?</h2>
+      <p class="lead">Напиши відповіді німецькою (4–6 речень на кожне питання). Вставляти текст не можна — пиши сам(а).</p>
+      <div class="card">
+        <div class="qa">
+          <label for="ub5-a">1. Bist du mit deiner Umgebung zufrieden? Was ist gut, was ist nicht so gut? Denk an Bus und Bahn, Internet und Freizeit.</label>
+          <textarea id="ub5-a" rows="5"></textarea>
+        </div>
+        <div class="qa">
+          <label for="ub5-b">2. Was soll es in deinem Wohnort neu geben? Warum?</label>
+          <textarea id="ub5-b" rows="5"></textarea>
+        </div>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Підказка</span>
+          Корисні звороти: <i>Ich bin (nicht) zufrieden, weil …, In meiner Nähe gibt es …, Leider gibt es keinen/keine/kein …, Der Bus fährt …, Ich wünsche mir …, Das ist wichtig, weil …</i>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-woerter">
+      <p class="section-label">Wörter</p>
+      <h2 class="panel-title">Wörter aus dem Text</h2>
+      <p class="lead">Усі слова з перекладом із цієї статті. ☆ — додати до «моїх слів» (зберігається в цьому браузері). «Картки» — швидка самоперевірка.</p>
+      <div class="card">
+        <div id="matWords"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">Das nehme ich mit</p>
+        <p>Forscher haben rund 11 000 Gemeinden in Deutschland untersucht. Die meisten Menschen sind mit ihrer Umgebung zufrieden, nur jede vierte Person nicht. Viele ostdeutsche Städte haben gute Ergebnisse; auf Platz eins ist Haar bei München.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Дослідники вивчили близько 11 000 громад у Німеччині. Більшість людей задоволені місцем, де живуть, — незадоволена лише кожна четверта людина. Чимало східнонімецьких міст мають добрі результати, а перше місце посіла громада Гаар біля Мюнхена.
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Lies weiter</p>
+        <div class="gram-related" id="matRelated"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script src="../../data/materials-data.js"></script>
+<script src="../../assets/lesson-interactions.js"></script>
+<script src="../../assets/material-reader.js"></script>
+<script>
+  const MAT_ID = "zufrieden-vor-der-haustuer";
+
+  buildQuiz('ub1-quiz', [
+    {q: "Was wollten die Forscher wissen?",
+     opts: ["Wie gut man dort lebt, wo man wohnt",
+            "Wie viele Menschen in Deutschland umziehen",
+            "Welche Städte die meisten Touristen haben"],
+     correct: "Wie gut man dort lebt, wo man wohnt"},
+    {q: "Wie viele Menschen sind nicht zufrieden?",
+     opts: ["Jede vierte Person", "Jede zweite Person", "Fast niemand"],
+     correct: "Jede vierte Person"},
+    {q: "Welche Gemeinde ist auf Platz eins?",
+     opts: ["Haar bei München", "Radebeul bei Dresden", "Köln"],
+     correct: "Haar bei München"}
+  ]);
+
+  buildRF('ub2-rf', [
+    {s: "Die Forscher haben etwa 11 000 Gemeinden untersucht.", a: "r"},
+    {s: "Die Forscher haben ein sehr negatives Ergebnis erwartet.", a: "n"},
+    {s: "Die meisten Menschen sind mit ihrer Umgebung zufrieden.", a: "r"},
+    {s: "Westdeutsche Städte sind immer besser als ostdeutsche.", a: "f"},
+    {s: "Radebeul liegt in der Nähe von Dresden.", a: "r"},
+    {s: "Haar liegt in Sachsen.", a: "f"}
+  ]);
+
+  buildSort('ub3-sort', {
+    buckets: ["Das wurde gefragt", "Das steht nicht im Text"],
+    items: [
+      {t: "die Infrastruktur", b: "Das wurde gefragt"},
+      {t: "Internet und Handy", b: "Das wurde gefragt"},
+      {t: "Freizeitangebote", b: "Das wurde gefragt"},
+      {t: "das Wetter", b: "Das steht nicht im Text"},
+      {t: "die Preise für Wohnungen", b: "Das steht nicht im Text"},
+      {t: "die Zahl der Schulen", b: "Das steht nicht im Text"}
+    ]
+  });
+
+  buildMatch('ub4', [
+    ["zufrieden", "задоволений"],
+    ["die Umgebung", "оточення, місцевість"],
+    ["die Gemeinde", "громада, населений пункт"],
+    ["das Ergebnis", "результат"],
+    ["erwarten", "очікувати"],
+    ["überraschen", "дивувати"]
+  ]);
+  buildWordBank('ub4-bank', {
+    text: "Forscher haben viele [Gemeinden] in Deutschland untersucht. Die meisten Menschen sind mit ihrer [Umgebung] zufrieden. Das [Ergebnis] ist besser, als die Forscher [erwartet] haben. Auf [Platz] eins ist Haar bei München.",
+    extra: ["Verwaltung", "Überraschung"]
+  });
+
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['🏡','📶','🚌','⭐']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+
+  initMaterialPage(MAT_ID);
+</script>
+</body>
+</html>
