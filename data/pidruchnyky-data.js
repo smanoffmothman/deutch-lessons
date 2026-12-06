@@ -463,7 +463,7 @@ const PIDRUCHNYKY = [
         { id: "l3-selbst", label: "", nazva: "Selbsteinschätzung", storinky: "74", typ: "bez-storinky" }
       ] },
       { id: "l4", label: "4", nazva: "Unsere Umwelt", storinky: "75–102", dity: [
-        { id: "l4-a", label: "A", nazva: "Natur, Klima und Wetter", storinky: "78–84", typ: "vpravy", gram: ["konditionalsaetze"] },
+        { id: "l4-a", label: "A", nazva: "Natur, Klima und Wetter", storinky: "78–84", typ: "vpravy", gram: ["konditionalsaetze"], opublikovano: 15 },
         { id: "l4-b", label: "B", nazva: "Umweltschutz", storinky: "85–91", typ: "vpravy", gram: ["konjunktionen-position-null", "konjunktionen-position-eins"] },
         { id: "l4-c", label: "C", nazva: "Wir mögen die Natur", storinky: "92–96", typ: "vpravy" },
         { id: "l4-d", label: "D", nazva: "Wiederholung", storinky: "97–98", typ: "povtorennya", gram: ["konditionalsaetze", "konjunktionen-position-null", "konjunktionen-position-eins"] },
