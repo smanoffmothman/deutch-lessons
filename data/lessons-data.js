@@ -1540,5 +1540,17 @@ const LESSONS = [
     gram: ["imperativ", "finalsaetze"],
     hook: "fehler",
     dz: "Ein Sicherheits-Plakat für die 5. Klasse: 1) Sammle mit deiner Familie weitere Tipps für eine sichere Internetnutzung – mindestens drei Tipps, die nicht im Text aus Üb. 2 stehen (z. B. zu Fotos, Onlinespielen oder Nachrichten von Fremden). 2) Mach ein Plakat (A4) „Sicher im Netz – 7 Tipps“: Schreib sieben Tipps im Imperativ (du-Form), zwei davon mit „damit“ (z. B. „Lade keine privaten Fotos hoch, damit …“). 3) Mal zu jedem Tipp ein kleines Symbol. 4) Markiere den Tipp, den du am wichtigsten findest, und schreib darunter einen Satz: „Ich finde diesen Tipp am wichtigsten, weil …“. 5) Lern die neuen Wörter. Nächstes Mal hängen wir die Plakate auf und wählen gemeinsam die sieben besten Tipps für unsere Klasse."
+  },
+  {
+    klas: "9",
+    modul: "C",
+    lektion: 9,
+    nazva: "Traditionelle und neue Medien",
+    opys: "Традиційні й новітні ЗМІ (повторення): сортуємо телепередачі й онлайн-активності, слухаємо, що найбільше дивляться Beate Vogt, Michael і Thomas Uhrmann (Krimis, Actionfilme, Nachrichten), розповідаємо з um … zu, statt … zu, ohne … zu, навіщо нам смартфон та інтернет, розгадуємо загадку про месенджер (mit dessen Hilfe …), пишемо власну й граємо в «Was ist das?».",
+    file: "klas-9/modul-c/lektion-9.html",
+    nove: true,
+    gram: ["infinitiv-um-zu", "relativsaetze"],
+    hook: "prognose",
+    dz: "Medien-Interview in der Familie: 1) Frag eine ältere Person aus deiner Familie (Oma, Opa, Mutter, Vater …): Wie viel sieht sie fern? Was sieht sie am meisten? Welche Medien benutzt sie noch – Zeitung, Radio, Internet? Wozu benutzt sie das Smartphone? 2) Schreib ihre Antworten als kurzen Text wie in Üb. 2 – in der Ich-Form (6–8 Sätze), z. B.: „Hallo, ich bin …, ich bin … Jahre alt. Am liebsten sehe ich …“. Benutze mindestens einen Satz mit „um … zu“ und einen mit „ohne … zu“ oder „statt … zu“. 3) Schreib darunter 2–3 Sätze über dich: Was ist bei euch gleich, was ist anders? 4) Lern die neuen Wörter. Nächstes Mal lesen wir die Interviews vor, und die Klasse rät: Wer spricht da – Oma, Opa, Mutter oder Vater?"
   }
 ];
