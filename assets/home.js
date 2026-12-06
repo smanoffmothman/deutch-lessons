@@ -80,6 +80,55 @@
     if(c){ el.textContent = c[0] + ' ' + (c[2] || c[1]); el.hidden = false; } // на плитці — короткий підпис
   });
 
+  /* ---------- Продовжити (з 2026-12-06) ----------
+     Остання навчальна сторінка, яку учень відкривав у ЦЬОМУ браузері:
+     localStorage 'dmu:recent' (пише site-nav.js). Назва — з data-файлів
+     (якщо сторінку знайдено), інакше збережений <title>. Відсоток — з
+     'dmu:progress:<key>' (теми граматики, статті, підручники; уроки свого
+     прогресу не зберігають). Сторінки, якої вже немає в data-файлах, не
+     показуємо (для уроків/тем/статей). */
+  (function(){
+    const el = document.getElementById('homeContinue');
+    if(!el) return;
+    let recent = [];
+    try { recent = JSON.parse(localStorage.getItem('dmu:recent')) || []; } catch(_) { return; }
+    const readProgress = key => {
+      try { const v = JSON.parse(localStorage.getItem('dmu:progress:' + key)); return v && v.total ? v : null; } catch(_) { return null; }
+    };
+    for(const r of (Array.isArray(recent) ? recent : [])){
+      if(!r || typeof r.p !== 'string') continue;
+      const p = r.p;
+      let kind = '', name = r.t || '', key = null, m;
+      if((m = p.match(/^lessons\/(klas-(\d+)\/.+)$/))){
+        const l = lessons.find(x => x.file === m[1]);
+        if(lessons.length && !l) continue;
+        kind = 'Урок · ' + m[2] + ' клас';
+        if(l) name = l.nazva;
+      } else if((m = p.match(/^gramatyka\/temy\/([^\/]+)\.html$/))){
+        const t = grammar.find(x => x.id === m[1]);
+        if(grammar.length && !t) continue;
+        kind = 'Граматика'; key = 'gram:' + m[1];
+        if(t) name = t.tema;
+      } else if((m = p.match(/^materialy\/statti\/([^\/]+)\.html$/))){
+        const a = materials.find(x => x.id === m[1]);
+        if(materials.length && !a) continue;
+        kind = 'Стаття'; key = 'mat:' + m[1];
+        if(a) name = a.nazva;
+      } else if((m = p.match(/^pidruchnyky\/([^\/]+)\/([^\/]+)\.html$/))){
+        kind = 'Підручник'; key = 'kn:' + m[1] + '/' + m[2];
+      } else continue;
+      if(!name) continue;
+      const pr = key ? readProgress(key) : null;
+      const pct = pr ? Math.round(100 * Math.min(pr.best || pr.done || 0, pr.total) / pr.total) : null;
+      el.href = p;
+      el.innerHTML = '<span class="hc-play" aria-hidden="true">▶</span>'
+        + '<span class="hc-txt"><small>Продовжити · ' + esc(kind) + '</small><b>' + esc(name) + '</b></span>'
+        + (pct !== null ? '<span class="hc-pct">' + (pct >= 100 ? '✓' : pct + ' %') + '</span>' : '');
+      el.hidden = false;
+      break;
+    }
+  })();
+
   /* ---------- Слово дня ---------- */
   // Одне й те саме слово для всіх протягом дня (за датою), «Ще слово» — випадкове.
   const wordEl = document.getElementById('wordCard');

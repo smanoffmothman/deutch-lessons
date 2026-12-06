@@ -43,7 +43,11 @@ function renderClassCatalog(klasList, lessonFileBase){
   const tabsEl = document.getElementById('classTabs');
   const contentEl = document.getElementById('catalogContent');
   const searchEl = document.getElementById('catalogSearch');
-  const state = {klas: klasList[0], query: ''};
+  // Клас за замовчуванням — останній вибраний або клас останнього відкритого
+  // уроку (localStorage 'dmu:klas', пише site-nav.js і вкладки нижче).
+  let savedKlas = null;
+  try { savedKlas = localStorage.getItem('dmu:klas'); } catch(_) {}
+  const state = {klas: klasList.indexOf(savedKlas) >= 0 ? savedKlas : klasList[0], query: ''};
 
   function renderTabs(){
     tabsEl.innerHTML = '';
@@ -54,6 +58,7 @@ function renderClassCatalog(klasList, lessonFileBase){
       btn.textContent = 'Клас ' + k;
       btn.addEventListener('click', () => {
         state.klas = k; state.query = ''; searchEl.value = '';
+        try { localStorage.setItem('dmu:klas', k); } catch(_) {}
         renderTabs(); renderContent();
       });
       tabsEl.appendChild(btn);
