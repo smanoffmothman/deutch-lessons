@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 8 · Modul C · Sicher im Internet</title>
+<link rel="stylesheet" href="../../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../../assets/site-nav.js"></script>
+<script>
+  renderSiteNav('siteNav', { root: '../../../', active: 'klasy' });
+  renderCrumbs('crumbs', [
+    {label: 'Головна', href: '../../../index.html'},
+    {label: 'Уроки', href: '../../../klasy/index.html'},
+    {label: 'Клас 9'},
+    {label: 'Урок 8: Sicher im Internet'}
+  ]);
+</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">LEKTION 8 · MODUL C</span>
+        <h1>Sicher im Internet</h1>
+        <p class="sub">Безпека в інтернеті: читаємо текст про небезпеки в мережі й перевіряємо, що правда, а що ні, даємо поради в наказовому способі (Wähle sichere Passwörter!), пояснюємо їх із damit, відрізняємо безпечну поведінку від ризикованої й кажемо, які поради вважаємо найважливішими.</p>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="start" aria-selected="true">Start</button>
+    <button class="tab-btn" data-tab="dz">Hausaufgabe</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Wörter</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Es ist wichtig zu wissen</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Tipps im Imperativ</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Sicher oder riskant?</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== ПАНЕЛЬ: вступ ===== -->
+    <section class="panel active" id="panel-start">
+      <p class="section-label">Willkommen an Bord</p>
+      <h2 class="panel-title">Worum geht es heute?</h2>
+      <div class="card">
+        <p>Wir sind jeden Tag online: Wir chatten, posten Fotos, kaufen ein und melden uns auf vielen Websites an. Aber ist das Internet immer sicher? Heute lesen wir einen Text über Gefahren im Netz – Datendiebstahl, Cybermobbing, Kontaktversuche von Fremden – und lernen Tipps für sicheres Verhalten. Wir geben selbst Tipps im Imperativ, erklären sie mit „damit“ und sagen, welche Tipps wir am wichtigsten finden.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Ми щодня онлайн: переписуємося, публікуємо фото, робимо покупки й реєструємося на багатьох сайтах. Але чи завжди інтернет безпечний? Сьогодні прочитаємо текст про небезпеки в мережі — крадіжку даних, кібербулінг, спроби незнайомців вийти на контакт — і вивчимо поради, як поводитися безпечно. Ми самі даватимемо поради в наказовому способі, пояснюватимемо їх із «damit» і скажемо, які поради вважаємо найважливішими.
+        </div>
+      </div>
+
+      <div id="hook"></div>
+      <div id="lz-start"></div>
+
+      <div class="dog-tip">
+        <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#DE9E3B"/></svg>
+        <p class="bubble">Es ist sehr ratsam, diesen Tipps zu folgen! Mein Passwort ist übrigens nicht „Knochen123“. 🐾</p>
+      </div>
+    </section>
+
+    <!-- ===== ПАНЕЛЬ: перевірка ДЗ (dz уроку 9-C-7: Mein Website-Tipp für die Klasse) ===== -->
+    <section class="panel" id="panel-dz">
+      <p class="section-label">Hausaufgabenkontrolle</p>
+      <h2 class="panel-title">Перевірка домашнього завдання</h2>
+      <div class="ua-note">
+        Минулого уроку було задано: мій сайт-порада для класу — обрати сайт або застосунок, корисний і для однокласників; зробити картку (А5) з «анкетою» (назва, вид сайту, навіщо його відвідують, як часто ти його відвідуєш, що найбільше подобається); написати до неї 5–6 речень з «Man besucht diese Website, um … zu …», одним реченням зі «statt … zu» або «ohne … zu» і словами «meistens, oft, manchmal, selten»; бонус — порадити сайт пані Шуман, Янові чи Каті; вивчити слова з уроку.
+      </div>
+      <div id="dz-check">
+        <div class="card" style="margin-top:18px;">
+          <p class="section-label" style="margin:0 0 6px;">Teil A · Tarasʼ Website-Tipp</p>
+          <p class="lead">Тарас зробив свою картку. Обери правильні слова. Потім звір зі своєю карткою: чи правильно стоїть <b>zu</b> у твоїх реченнях з <i>um … zu</i>, <i>statt … zu</i>, <i>ohne … zu</i>?</p>
+          <div class="mail-window">
+            <div class="mail-titlebar">Mein Website-Tipp: „Deutsch üben“ 💡</div>
+            <div class="mail-body" id="dz-list">
+              <div class="fill-item"><span class="num">1)</span> „Deutsch üben“ ist <select class="blank inline" data-ans="ein Onlinekurs" aria-label="Art der Website 1"><option value="">—</option><option>ein Onlineshop</option><option>ein Onlinekurs</option><option>ein Internetforum</option></select> für Schüler.</div>
+              <div class="fill-item"><span class="num">2)</span> Man besucht diese Website, um Deutsch <select class="blank inline" data-ans="zu lernen" aria-label="Verb 2"><option value="">—</option><option>lernen zu</option><option>zu lernt</option><option>zu lernen</option></select>.</div>
+              <div class="fill-item"><span class="num">3)</span> Ich besuche sie sehr <select class="blank inline" data-ans="oft" aria-label="Wie oft 3"><option value="">—</option><option>oft</option><option>selten</option><option>nie</option></select> – fast jeden Tag.</div>
+              <div class="fill-item"><span class="num">4)</span> <select class="blank inline" data-ans="Statt" aria-label="Wort 4"><option value="">—</option><option>Um</option><option>Statt</option><option>Damit</option></select> Vokabeln nur im Heft zu lernen, spiele ich dort Wortspiele.</div>
+              <div class="fill-item"><span class="num">5)</span> Man kann dort üben, ohne sich <select class="blank inline" data-ans="anzumelden" aria-label="Verb 5"><option value="">—</option><option>zu anmelden</option><option>anzumelden</option><option>anmelden zu</option></select>.</div>
+              <div class="fill-item"><span class="num">6)</span> Ich empfehle die Website Jan, <select class="blank inline" data-ans="um" aria-label="Wort 6"><option value="">—</option><option>ohne</option><option>statt</option><option>um</option></select> seine Fremdsprachenkenntnisse zu erweitern.</div>
+            </div>
+          </div>
+          <div class="check-bar">
+            <button class="btn" id="dz-check-btn" type="button">Prüfen</button>
+            <button class="btn secondary" id="dz-reset" type="button">Zurücksetzen</button>
+            <span class="score-pill" id="dz-score"></span>
+          </div>
+        </div>
+        <div class="card tinted-teal">
+          <p class="section-label" style="margin:0 0 6px;">Teil B · Unsere Wandzeitung</p>
+          <p style="margin:0;">Hängt eure Karten an die Wand und lest eure Sätze vor. Welche Website ist die nützlichste? Stimmt ab! Und noch eine Frage zum heutigen Thema: Beginnt die Adresse eurer Website mit <b>https://</b>?</p>
+          <div class="ua-note">
+            <span class="ua-label">🇺🇦 У класі</span>
+            Повісьте картки на стіну й прочитайте свої речення. Який сайт найкорисніший? Проголосуйте! Почни так: «Ich finde … am nützlichsten, weil …». І ще питання до сьогоднішньої теми: чи починається адреса вашого сайту з <b>https://</b>? Удома — перевір це у своєму браузері й допиши на картку «sicher: ja / nein».
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="dz-vocab-wrap" style="margin-top:18px;">
+        <p class="section-label" style="margin:0 0 6px;">Wörter-Check</p>
+        <p class="lead">Перевір слова з минулих уроків.</p>
+        <div id="dz-vocab"></div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 1: нові слова ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Neue Wörter: Sicherheit im Netz</h2>
+      <p class="lead">A) Знайди пари: німецьке слово — український переклад. Ці слова знадобляться тобі в тексті (Üb. 2).</p>
+      <div class="card" id="ub1-mem"></div>
+
+      <p class="lead" style="margin-top:18px;">B) Встав слова з карток (одна картка зайва).</p>
+      <div class="card" id="ub1-bank"></div>
+      <div class="merke">
+        <b>Зверни увагу:</b><br>
+        • <b>hochladen</b> (завантажити <i>в</i> мережу) — відокремлюване: Ich <b>lade</b> ein Foto <b>hoch</b>. → Ich habe ein Foto <b>hochgeladen</b>.<br>
+        • <b>einmal hochgeladene Fotos</b> — фото, які одного разу завантажили; <b>auffindbar</b> = таке, що його можна знайти (<i>finden → auffindbar</i>).<br>
+        • Складні слова — рід за останньою частиною: <b>der Schutz → der Datenschutz</b>, <b>die Daten → die Kontodaten</b>.
+      </div>
+    </section>
+
+    <!-- ===== Üb. 2: текст + richtig/falsch ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">Es ist wichtig zu wissen</h2>
+      <p class="lead">A) Прочитай текст.</p>
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Es ist wichtig zu wissen</p>
+        <p>Kinder und Jugendliche finden das Internet spannend. Sie entdecken gerne neue Websites und nutzen oft soziale Netzwerke. Viele besitzen schon mit 12 Jahren ein eigenes Smartphone. Deshalb ist es wichtig für Kinder und Jugendliche, bereits frühzeitig den Umgang mit dem Internet zu lernen, vor allem im Bereich Datenschutz.</p>
+        <p>Das Internet vergisst nichts. Einmal hochgeladene Fotos, Kommentare oder persönliche Infos bleiben oft jahrelang auffindbar – auch wenn man sie gelöscht hat. Wer Informationen veröffentlicht, verliert oft die Kontrolle darüber. Andere können diese Daten speichern, verändern oder weitergeben. Kriminelle verdienen Geld mit dem Diebstahl von persönlichen Daten. Dabei sind solche Daten wie Name, Adresse und Telefonnummer ebenso interessant wie Kontodaten oder Logins für Profile. Weitere Gefahren im Internet sind unangemessene Inhalte wie Gewalt, Pornografie oder Extremismus, aber auch Cybermobbing oder Kontaktversuche von Fremden.</p>
+        <p style="margin-bottom:4px;"><b><u>Tipps für sicheres Verhalten im Netz:</u></b></p>
+        <ul style="margin:0;">
+          <li>Führe Online-Zahlungen nur im eigenen WLAN durch. Achte darauf, dass die Website mit <i>https://</i> beginnt.</li>
+          <li>Wähle sichere Passwörter, damit Betrüger keinen Zugang zu deinen Daten bekommen.</li>
+          <li>Benutze keine persönlichen Infos im Login oder Passwort. Eine gute Kombination besteht aus Groß- und Kleinbuchstaben, Zahlen und Sonderzeichen.</li>
+          <li>Teile möglichst wenige persönliche Informationen. Weniger Daten bedeuten weniger Risiko.</li>
+          <li>Installiere nur sichere Apps und besuche vertrauenswürdige Websites.</li>
+          <li>Sperre problematische Seiten und melde Verstöße.</li>
+        </ul>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Підказки</span>
+          <b>frühzeitig</b> — завчасно, змалку; <b>der Umgang mit</b> — поводження з; <b>speichern</b> — зберігати; <b>weitergeben</b> — передавати далі; <b>unangemessene Inhalte</b> — недоречний (неприйнятний) вміст; <b>die Gewalt</b> — насильство; <b>Kontaktversuche von Fremden</b> — спроби незнайомців вийти на контакт; <b>die Online-Zahlung</b> — онлайн-платіж; <b>Groß- und Kleinbuchstaben</b> — великі й малі літери.
+        </div>
+      </div>
+
+      <p class="lead" style="margin-top:18px;">B) <b>Richtig</b> чи <b>falsch</b>? Визнач, чи відповідають речення змісту тексту. Перше речення — зразок.</p>
+      <div class="card" id="ub2-list">
+        <div class="fill-item"><span class="num">0)</span> Kinder und Jugendliche benutzen das Internet nicht gern. – <b><u>falsch</u></b> <i>(Beispiel)</i></div>
+        <div class="fill-item"><span class="num">1)</span> Viele Kinder haben schon mit 12 Jahren ein eigenes Smartphone. – <select class="blank inline" data-ans="richtig" aria-label="Satz 1"><option value="">—</option><option>richtig</option><option>falsch</option></select></div>
+        <div class="fill-item"><span class="num">2)</span> Wenn man etwas aus dem Internet löscht, sind diese Dateien nicht mehr auffindbar. – <select class="blank inline" data-ans="falsch" aria-label="Satz 2"><option value="">—</option><option>richtig</option><option>falsch</option></select></div>
+        <div class="fill-item"><span class="num">3)</span> Persönliche Daten im Internet sind ziemlich wertvoll. – <select class="blank inline" data-ans="richtig" aria-label="Satz 3"><option value="">—</option><option>richtig</option><option>falsch</option></select></div>
+        <div class="fill-item"><span class="num">4)</span> Im Internet gibt es nur zuverlässige Informationen. – <select class="blank inline" data-ans="falsch" aria-label="Satz 4"><option value="">—</option><option>richtig</option><option>falsch</option></select></div>
+        <div class="fill-item"><span class="num">5)</span> Für Online-Zahlungen kann man jede beliebige Verbindung benutzen. – <select class="blank inline" data-ans="falsch" aria-label="Satz 5"><option value="">—</option><option>richtig</option><option>falsch</option></select></div>
+        <div class="fill-item"><span class="num">6)</span> Das Passwort muss möglichst kompliziert sein. – <select class="blank inline" data-ans="richtig" aria-label="Satz 6"><option value="">—</option><option>richtig</option><option>falsch</option></select></div>
+        <div class="fill-item"><span class="num">7)</span> Man kann ohne Angst viele Informationen über sich im Internet preisgeben. – <select class="blank inline" data-ans="falsch" aria-label="Satz 7"><option value="">—</option><option>richtig</option><option>falsch</option></select></div>
+        <div class="fill-item"><span class="num">8)</span> Für Kriminelle sind auch Logins für Profile interessant. – <select class="blank inline" data-ans="richtig" aria-label="Satz 8"><option value="">—</option><option>richtig</option><option>falsch</option></select></div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub2-check" type="button">Prüfen</button>
+        <button class="btn secondary" id="ub2-reset" type="button">Zurücksetzen</button>
+        <span class="score-pill" id="ub2-score"></span>
+      </div>
+      <div class="ua-note">
+        <b>preisgeben</b> — розголошувати, викладати (інформацію про себе); <b>beliebig</b> — будь-який; <b>wertvoll</b> — цінний; <b>zuverlässig</b> — надійний. Виправ у зошиті неправильні речення так, щоб вони відповідали тексту.
+      </div>
+    </section>
+
+    <!-- ===== Üb. 3: Imperativ + damit ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Tipps im Imperativ</h2>
+      <div class="merke">
+        <b>Imperativ (du-Form) — поради й прохання:</b><br>
+        • du-форма теперішнього часу <b>без -st</b> і без <i>du</i>: du wählst → <b>Wähl(e)!</b>, du installierst → <b>Installier(e)!</b> (-e можна додавати, у текстах порад воно часто є).<br>
+        • Сильні дієслова з <b>e → i/ie</b> міняють голосний: du gibst → <b>Gib!</b>, du liest → <b>Lies!</b>, du sprichst → <b>Sprich!</b> — без -e.<br>
+        • Умлаута немає: du fährst → <b>Fahr!</b><br>
+        • Основа на <b>-d, -t, -n</b> після приголосного — завжди з <b>-e</b>: <b>Öffne!</b>, <b>Achte darauf!</b><br>
+        • Відокремлюваний префікс — у кінець: <b>Lade</b> keine Fotos <b>hoch</b>! <b>Führe</b> Zahlungen im eigenen WLAN <b>durch</b>!
+      </div>
+      <p class="lead" style="margin-top:18px;">A) Зроби з речень поради в наказовому способі (du-форма).</p>
+      <div class="card" id="ub3-tr"></div>
+
+      <div class="merke" style="margin-top:18px;">
+        <b>Навіщо? — damit</b><br>
+        • <b>damit</b> пояснює мету поради; дієслово — в <b>кінці</b> підрядного речення: Wähle sichere Passwörter, <b>damit</b> Betrüger keinen Zugang zu deinen Daten <b>bekommen</b>.<br>
+        • Різні суб'єкти (ти — шахраї) → лише <b>damit</b>. Той самий суб'єкт → краще <b>um … zu</b>: Benutze ein sicheres Passwort, <b>um</b> deine Daten <b>zu schützen</b>.
+      </div>
+      <p class="lead" style="margin-top:18px;">B) Склади пораду з поясненням: розстав картки в правильному порядку.</p>
+      <div class="card" id="ub3-order"></div>
+    </section>
+
+    <!-- ===== Üb. 4: sicher / riskant + власні поради ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Sicher oder riskant?</h2>
+      <p class="lead">A) Як поводяться ці підлітки в інтернеті — безпечно (<b>sicher</b>) чи ризиковано (<b>riskant</b>)? Розклади картки.</p>
+      <div class="card" id="ub4-sort"></div>
+
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">Jetzt du! · Welche Tipps findest du am wichtigsten?</p>
+        <p style="margin:0;">Lies die Tipps aus dem Text noch einmal. Welche zwei Tipps findest du am wichtigsten? Warum? Welchen Tipp befolgst du schon, welchen noch nicht?</p>
+        <p style="margin:8px 0 0;"><i>Ich finde den Tipp „…“ am wichtigsten, weil … · Diesen Tipp befolge ich schon: … · Ab heute will ich …</i></p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 У класі</span>
+          Ще раз прочитай поради з тексту. Які дві поради ти вважаєш найважливішими? Чому? Якої поради ти вже дотримуєшся, а якої — ще ні? Розкажіть по черзі; клас рахує, яку пораду назвали найчастіше. Удома — скажи це вголос перед дзеркалом і запиши в зошит.
+        </div>
+      </div>
+
+      <p class="lead" style="margin-top:18px;">B) Напиши 4–6 речень: які дві поради з тексту ти вважаєш найважливішими і чому, а також одну-дві <b>власні</b> поради, яких немає в тексті (про фото, ігри, повідомлення від незнайомців …).</p>
+      <div class="card" id="ub4-w"></div>
+      <div class="ua-note">
+        Вставка тексту в це поле вимкнена — набирай речення сам(а). Свої поради пиши в наказовому способі (du-форма), одну з них — з <b>damit</b>, напр.: <i>Antworte nicht auf Nachrichten von Fremden, damit …</i>
+      </div>
+    </section>
+
+    <!-- ===== ПРИКІНЦЕВА ПАНЕЛЬ ===== -->
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+      <div id="lz-check"></div>
+
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">Hausaufgabe für nächstes Mal</p>
+        <p>Ein Sicherheits-Plakat für die 5. Klasse: 1) Sammle mit deiner Familie weitere Tipps für eine sichere Internetnutzung – mindestens drei Tipps, die nicht im Text aus Üb. 2 stehen (z. B. zu Fotos, Onlinespielen oder Nachrichten von Fremden). 2) Mach ein Plakat (A4) „Sicher im Netz – 7 Tipps“: Schreib sieben Tipps im Imperativ (du-Form), zwei davon mit „damit“ (z. B. „Lade keine privaten Fotos hoch, damit …“). 3) Mal zu jedem Tipp ein kleines Symbol. 4) Markiere den Tipp, den du am wichtigsten findest, und schreib darunter einen Satz: „Ich finde diesen Tipp am wichtigsten, weil …“. 5) Lern die neuen Wörter. Nächstes Mal hängen wir die Plakate auf und wählen gemeinsam die sieben besten Tipps für unsere Klasse.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Плакат про безпеку для 5 класу: 1) Збери разом із рідними ще поради щодо безпечного користування інтернетом — щонайменше три поради, яких немає в тексті з Üb. 2 (напр., про фото, онлайн-ігри чи повідомлення від незнайомців). 2) Зроби плакат (А4) «Sicher im Netz – 7 Tipps»: напиши сім порад у наказовому способі (du-форма), дві з них — із «damit» (напр., «Lade keine privaten Fotos hoch, damit …»). 3) Намалюй до кожної поради маленький значок. 4) Познач пораду, яку вважаєш найважливішою, і напиши під нею речення: «Ich finde diesen Tipp am wichtigsten, weil …». 5) Вивчи нові слова. Наступного разу повісимо плакати й разом оберемо сім найкращих порад для нашого класу.
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Wörter zum Lernen</p>
+        <div class="chip-row" id="vocabChips"></div>
+      </div>
+
+      <div class="card" id="lessonGramWrap">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="lessonGram"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script src="../../../data/glossary-data.js"></script>
+<script src="../../../data/lessons-data.js"></script>
+<script src="../../../data/grammar-data.js"></script>
+<script src="../../../assets/lesson-interactions.js"></script>
+<script>
+  // ===== Слова цього уроку у вкладці Fertig =====
+  const LEKTION_KLAS = "9", LEKTION_MODUL = "C", LEKTION_LEKTION = 8;
+  const LEKTION_PREV_LEKTION = 7;
+
+  // ===== Цілі уроку «Ich kann …» (Start) + самооцінка-світлофор (Fertig!) =====
+  const LERNZIELE = [
+    {de: "Ich kann einen Text über Gefahren im Internet verstehen.", uk: "Я можу зрозуміти текст про небезпеки в інтернеті."},
+    {de: "Ich kann Tipps für sicheres Verhalten im Netz im Imperativ geben und mit „damit“ erklären.", uk: "Я можу дати поради щодо безпечної поведінки в мережі в наказовому способі й пояснити їх із «damit»."},
+    {de: "Ich kann sagen, welche Tipps ich am wichtigsten finde und warum.", uk: "Я можу сказати, які поради вважаю найважливішими і чому."}
+  ];
+  buildLernziele('lz-start', 'lz-check', LERNZIELE);
+
+  // ===== Хук входу: fehler (9-C-4 — fehler, 9-C-5 — prognose, 9-C-6 — fakt, 9-C-7 — undu) =====
+  // Помилки з минулої граматики: um … zu / statt … zu (9-C-6, 9-C-7)
+  buildHook('hook', {type: 'fehler', items: [
+    {s: "Ich besuche die Website, um eine Fahrkarte buchen.", wrong: 7, fix: "zu buchen"},
+    {s: "Statt eine Zeitung zu kaufen, lese ich Nachrichten online.", ok: true},
+    {s: "Man besucht Onlineshops, um Waren auszuwählen und online einkaufen.", wrong: 8, fix: "einzukaufen"}
+  ]});
+
+  (function renderLessonVocab(){
+    const box = document.getElementById('vocabChips');
+    if (!box || typeof GLOSSARY === 'undefined') return;
+    const words = GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_LEKTION
+    );
+    if (words.length === 0){
+      box.innerHTML = '<p class="empty-note">Слова для цього уроку ще не додані в глосарій.</p>';
+      return;
+    }
+    box.innerHTML = words.map(w =>
+      '<span class="chip static">' + w.de + ' — ' + w.uk + '</span>'
+    ).join('');
+  })();
+
+  // ===== Граматика до цього уроку у вкладці Fertig (поле gram у lessons-data.js) =====
+  (function renderLessonGrammar(){
+    const wrap = document.getElementById('lessonGramWrap');
+    const box = document.getElementById('lessonGram');
+    if (!wrap || !box) return;
+    const hide = () => { wrap.style.display = 'none'; };
+    if (typeof LESSONS === 'undefined' || typeof GRAMMAR === 'undefined') return hide();
+    const me = LESSONS.find(l => l.klas === LEKTION_KLAS && l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+    const topics = ((me && me.gram) || []).map(id => GRAMMAR.find(t => t.id === id)).filter(t => t && t.opublikovano > 0);
+    if (topics.length === 0) return hide();
+    const src = document.querySelector('script[src$="data/grammar-data.js"]').getAttribute('src');
+    const root = src.slice(0, src.length - 'data/grammar-data.js'.length);
+    box.innerHTML = topics.map(t =>
+      '<a class="gram-link" href="' + root + 'gramatyka/temy/' + t.id + '.html">'
+      + '<span class="k">' + t.uk + '</span>' + t.tema + '</a>'
+    ).join('');
+  })();
+
+  // ===== Wörter-Check у вкладці Hausaufgabe =====
+  function guessPos(de){
+    var base = (de || '').replace(/\([^)]*\)/g, '').trim();
+    if(/^(der|die|das)(\/(der|die|das))?\s/.test(base)) return 'noun';
+    if(/^sich\s/.test(base)) return 'verb';
+    if(/^am\s/.test(base)) return 'other'; // "am liebsten", "am besten" — прислівникова найвища форма, не дієслово
+    if(/\(\+(Gen|Dat|Akk)\.?\)/.test(de)) return 'prep';
+    var words = base.split(/\s+/);
+    var last = words[words.length - 1];
+    if(/(en|ern|eln)$/.test(last) && last === last.toLowerCase()) return 'verb';
+    return 'other'; // прикметники / прислівники / сталі вирази
+  }
+
+  (function renderDzVocabCheck(){
+    const wrap = document.getElementById('dz-vocab-wrap');
+    const box = document.getElementById('dz-vocab');
+    if (!wrap || !box || typeof GLOSSARY === 'undefined') return;
+    const same = (w, l) => w.klas === l.klas && w.modul === l.modul && w.lektion === l.lektion;
+    const prevWords = LEKTION_PREV_LEKTION ? GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_PREV_LEKTION
+    ) : [];
+    let olderWords = [];
+    if (typeof LESSONS !== 'undefined'){
+      const mine = LESSONS.filter(l => l.klas === LEKTION_KLAS);
+      const idx = mine.findIndex(l => l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+      if (idx > 0){
+        const older = mine.slice(Math.max(0, idx - 5), idx)
+          .filter(l => !(l.modul === LEKTION_MODUL && l.lektion === LEKTION_PREV_LEKTION));
+        olderWords = GLOSSARY.filter(w => older.some(l => same(w, l)));
+      }
+    }
+    const fromPrev = shuffleArray(prevWords).slice(0, olderWords.length ? 4 : 6);
+    const pool = shuffleArray(fromPrev.concat(shuffleArray(olderWords).slice(0, 6 - fromPrev.length)));
+    if (pool.length < 3){ wrap.style.display = 'none'; return; }
+
+    const quizData = pool.map(w => {
+      // Пастки — тієї самої частини мови, що й правильне слово (guessPos вище),
+      // інакше учень вгадує за формою відповіді, а не за її значенням.
+      const pos = guessPos(w.de);
+      let sameKind = GLOSSARY.filter(g => g.uk !== w.uk && guessPos(g.de) === pos);
+      if(sameKind.length < 2) sameKind = GLOSSARY.filter(g => g.uk !== w.uk); // запасний варіант, якщо слів цієї частини мови замало
+      const distractors = shuffleArray(sameKind).slice(0, 2).map(g => g.uk);
+      return { q: w.de, opts: [w.uk, ...distractors], correct: w.uk };
+    });
+    buildQuiz('dz-vocab', quizData);
+  })();
+
+  // Hausaufgabe: Tarasʼ Website-Tipp
+  setTotal(document.querySelectorAll('#dz-list .blank-input, #dz-list select.blank').length);
+  document.getElementById('dz-check-btn').addEventListener('click', () => checkBlanks('dz-list', 'dz-score', 'dz'));
+  document.getElementById('dz-reset').addEventListener('click', () => resetBlanks('dz-list', 'dz-score', 'dz'));
+
+  // Üb. 1 A: Memory
+  buildMemory('ub1-mem', {
+    pairs: [
+      ["der Datenschutz", "захист даних"],
+      ["der Diebstahl", "крадіжка"],
+      ["der Betrüger", "шахрай"],
+      ["das Passwort", "пароль"],
+      ["hochladen", "завантажувати в мережу"],
+      ["löschen", "видаляти"],
+      ["sperren", "блокувати"],
+      ["vertrauenswürdig", "надійний, вартий довіри"]
+    ]
+  });
+
+  // Üb. 1 B: банк слів
+  buildWordBank('ub1-bank', {
+    text: "Einmal [hochgeladene] Fotos bleiben oft jahrelang im Netz – auch wenn man sie [gelöscht] hat. Ein gutes Passwort hat Groß- und Kleinbuchstaben, Zahlen und [Sonderzeichen]. So bekommen [Betrüger] keinen Zugang zu deinen Daten. Siehst du Cybermobbing oder Gewalt im Netz? Dann [melde] die [Verstöße]!",
+    extra: ["vertrauenswürdig"]
+  });
+
+  // Üb. 2 B: richtig / falsch
+  wireBlanks('ub2');
+
+  // Üb. 3 A: Imperativ
+  buildTransform('ub3-tr', [
+    {s: "Du sollst Online-Zahlungen nur im eigenen WLAN durchführen.", task: "Imperativ",
+      ans: "Führe Online-Zahlungen nur im eigenen WLAN durch|Führ Online-Zahlungen nur im eigenen WLAN durch"},
+    {s: "Du sollst dein Passwort niemandem geben.", task: "Imperativ",
+      ans: "Gib dein Passwort niemandem"},
+    {s: "Du sollst keine privaten Fotos hochladen.", task: "Imperativ",
+      ans: "Lade keine privaten Fotos hoch|Lad keine privaten Fotos hoch"},
+    {s: "Du sollst E-Mails von Fremden nicht öffnen.", task: "Imperativ",
+      ans: "Öffne E-Mails von Fremden nicht|Öffne keine E-Mails von Fremden"},
+    {s: "Du sollst die Datenschutzregeln genau lesen.", task: "Imperativ",
+      ans: "Lies die Datenschutzregeln genau"},
+    {s: "Du sollst mit deinen Eltern über Probleme im Netz sprechen.", task: "Imperativ",
+      ans: "Sprich mit deinen Eltern über Probleme im Netz|Sprich über Probleme im Netz mit deinen Eltern"},
+    {s: "Du sollst problematische Seiten sperren.", task: "Imperativ",
+      ans: "Sperre problematische Seiten|Sperr problematische Seiten"}
+  ]);
+
+  // Üb. 3 B: порада + damit
+  buildOrder('ub3-order', [
+    {words: ["wähle", "sichere Passwörter,", "damit", "Betrüger", "keinen Zugang", "zu deinen Daten", "bekommen"], end: ".",
+      hint: "Обери надійні паролі, щоб шахраї не отримали доступу до твоїх даних."},
+    {words: ["teile", "möglichst wenige Infos,", "damit", "Fremde", "nichts", "über dich", "erfahren"], end: ".",
+      alt: ["teile möglichst wenige Infos, damit Fremde über dich nichts erfahren"],
+      hint: "Поширюй якомога менше інформації, щоб незнайомці нічого про тебе не дізналися."},
+    {words: ["melde", "Verstöße,", "damit", "die Website", "problematische Inhalte", "löscht"], end: ".",
+      hint: "Повідомляй про порушення, щоб сайт видалив проблемний вміст."},
+    {words: ["sprich", "mit deinen Eltern,", "damit", "sie", "dir", "helfen", "können"], end: ".",
+      hint: "Поговори з батьками, щоб вони могли тобі допомогти."}
+  ]);
+
+  // Üb. 4 A: sicher / riskant
+  buildSort('ub4-sort', {
+    buckets: ["sicher", "riskant"],
+    items: [
+      {t: "Lena prüft, ob die Adresse mit https:// beginnt.", b: "sicher"},
+      {t: "Max installiert Apps nur aus dem offiziellen Store.", b: "sicher"},
+      {t: "Sofias Passwort: k7#Tr!9mQ", b: "sicher"},
+      {t: "Jonas meldet einen beleidigenden Kommentar.", b: "sicher"},
+      {t: "Tim bezahlt online im WLAN eines Cafés.", b: "riskant"},
+      {t: "Annas Passwort: Anna2011", b: "riskant"},
+      {t: "Paul postet seine Adresse und Telefonnummer.", b: "riskant"},
+      {t: "Leo öffnet einen Link von einer unbekannten Nummer.", b: "riskant"}
+    ]
+  });
+
+  // Üb. 4 B: власні поради (exit ticket)
+  buildWriting('ub4-w', {
+    prompt: "Meine wichtigsten Tipps für sicheres Verhalten im Netz — 4–6 Sätze",
+    words: "40-90",
+    rows: 7,
+    must: ["weil", "damit"],
+    check: ["Дві найважливіші поради з тексту", "Чому вони найважливіші (weil …)", "Одна-дві власні поради в наказовому способі", "Одна порада з damit"]
+  });
+
+  // Фінальна панель зі штампами
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['🔐','📖','💡','🛡️']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+</script>
+</body>
+</html>
