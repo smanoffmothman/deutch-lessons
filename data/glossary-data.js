@@ -1626,5 +1626,17 @@ const GLOSSARY = [
   {de: "vertrauenswürdig", uk: "надійний, вартий довіри", klas: "9", modul: "C", lektion: 8},
   {de: "auffindbar", uk: "такий, що його можна знайти", klas: "9", modul: "C", lektion: 8},
   {de: "das Sonderzeichen (die Sonderzeichen)", uk: "спеціальний символ (у паролі)", klas: "9", modul: "C", lektion: 8},
-  {de: "preisgeben (trennbar) (Informationen preisgeben)", uk: "розголошувати (викладати інформацію про себе)", klas: "9", modul: "C", lektion: 8}
+  {de: "preisgeben (trennbar) (Informationen preisgeben)", uk: "розголошувати (викладати інформацію про себе)", klas: "9", modul: "C", lektion: 8},
+  {de: "der Actionfilm (die Actionfilme)", uk: "бойовик", klas: "9", modul: "C", lektion: 9},
+  {de: "die Wissenschaftssendung (die Wissenschaftssendungen)", uk: "науково-популярна передача", klas: "9", modul: "C", lektion: 9},
+  {de: "der Dokumentarfilm (die Dokumentarfilme)", uk: "документальний фільм", klas: "9", modul: "C", lektion: 9},
+  {de: "das Fernsehangebot (die Fernsehangebote)", uk: "вибір телепередач, телепрограма", klas: "9", modul: "C", lektion: 9},
+  {de: "zur Entspannung dienen (Das Fernsehen dient zur Entspannung.)", uk: "слугувати для відпочинку", klas: "9", modul: "C", lektion: 9},
+  {de: "pensioniert", uk: "на пенсії", klas: "9", modul: "C", lektion: 9},
+  {de: "überwiegend", uk: "переважно", klas: "9", modul: "C", lektion: 9},
+  {de: "sich (Dat.) etw. nicht vorstellen können (Ich kann mir mein Leben ohne Fernsehen nicht vorstellen.)", uk: "не уявляти чогось", klas: "9", modul: "C", lektion: 9},
+  {de: "der Messenger-Dienst (die Messenger-Dienste)", uk: "месенджер (сервіс обміну повідомленнями)", klas: "9", modul: "C", lektion: 9},
+  {de: "austauschen (trennbar) (Fotos und Dateien austauschen)", uk: "обмінюватися", klas: "9", modul: "C", lektion: 9},
+  {de: "der Nutzer / die Nutzerin (Pl. die Nutzer / die Nutzerinnen)", uk: "користувач / користувачка", klas: "9", modul: "C", lektion: 9},
+  {de: "das Gerät (die Geräte)", uk: "пристрій, прилад", klas: "9", modul: "C", lektion: 9}
 ];
