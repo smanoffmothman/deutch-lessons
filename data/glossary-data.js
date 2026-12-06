@@ -1602,5 +1602,17 @@ const GLOSSARY = [
   {de: "traurig", uk: "сумний", klas: "8", modul: "C", lektion: 15},
   {de: "funkeln", uk: "виблискувати, іскритися", klas: "8", modul: "C", lektion: 15},
   {de: "kämmen (kämmte, hat gekämmt) (das Haar kämmen)", uk: "розчісувати (розчісувати волосся)", klas: "8", modul: "C", lektion: 15},
-  {de: "verschlingen (verschlang, hat verschlungen)", uk: "поглинати", klas: "8", modul: "C", lektion: 15}
+  {de: "verschlingen (verschlang, hat verschlungen)", uk: "поглинати", klas: "8", modul: "C", lektion: 15},
+  {de: "der Reiseblog (die Reiseblogs)", uk: "блог про подорожі", klas: "9", modul: "C", lektion: 7},
+  {de: "das Nachrichtenportal (die Nachrichtenportale)", uk: "новинний портал", klas: "9", modul: "C", lektion: 7},
+  {de: "der Onlinekurs (die Onlinekurse)", uk: "онлайн-курс", klas: "9", modul: "C", lektion: 7},
+  {de: "der Onlineshop (die Onlineshops)", uk: "інтернет-магазин", klas: "9", modul: "C", lektion: 7},
+  {de: "das Verkehrsunternehmen (die Verkehrsunternehmen)", uk: "транспортна компанія, перевізник", klas: "9", modul: "C", lektion: 7},
+  {de: "das mobile Internet", uk: "мобільний інтернет", klas: "9", modul: "C", lektion: 7},
+  {de: "ohne etwas auskommen (trennbar) (ohne Internet auskommen)", uk: "обходитися без (обходитися без інтернету)", klas: "9", modul: "C", lektion: 7},
+  {de: "erweitern (seine Fremdsprachenkenntnisse erweitern)", uk: "розширювати (поглиблювати знання іноземних мов)", klas: "9", modul: "C", lektion: 7},
+  {de: "die Ankunft (die Ankünfte)", uk: "прибуття, приліт", klas: "9", modul: "C", lektion: 7},
+  {de: "die Reiseroute (die Reiserouten)", uk: "маршрут подорожі", klas: "9", modul: "C", lektion: 7},
+  {de: "selten (Ja, aber selten.)", uk: "рідко (Так, але рідко.)", klas: "9", modul: "C", lektion: 7},
+  {de: "der Gesprächspartner / die Gesprächspartnerin", uk: "співрозмовник / співрозмовниця", klas: "9", modul: "C", lektion: 7}
 ];

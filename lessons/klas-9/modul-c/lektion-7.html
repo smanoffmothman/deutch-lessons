@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 7 · Modul C · Die Rolle des Internets in unserem Leben</title>
+<link rel="stylesheet" href="../../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../../assets/site-nav.js"></script>
+<script>
+  renderSiteNav('siteNav', { root: '../../../', active: 'klasy' });
+  renderCrumbs('crumbs', [
+    {label: 'Головна', href: '../../../index.html'},
+    {label: 'Уроки', href: '../../../klasy/index.html'},
+    {label: 'Клас 9'},
+    {label: 'Урок 7: Die Rolle des Internets in unserem Leben'}
+  ]);
+</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">LEKTION 7 · MODUL C</span>
+        <h1>Die Rolle des Internets in unserem Leben</h1>
+        <p class="sub">Роль інтернету в нашому житті: з'ясовуємо, навіщо відвідують різні сайти, підбираємо сайт до життєвої ситуації, опитуємо одне одного про улюблені сайти й пишемо, навіщо і як часто ми самі користуємося інтернетом.</p>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="start" aria-selected="true">Start</button>
+    <button class="tab-btn" data-tab="dz">Hausaufgabe</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Was für Websites?</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Wer braucht was?</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Umfrage</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Und du?</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== ПАНЕЛЬ: вступ ===== -->
+    <section class="panel active" id="panel-start">
+      <p class="section-label">Willkommen an Bord</p>
+      <h2 class="panel-title">Worum geht es heute?</h2>
+      <div class="card">
+        <p>Das Internet ist ein Teil unseres Alltags: Wir lesen Nachrichten, kaufen ein, lernen, planen Reisen und chatten mit Freunden. Heute lernen wir verschiedene Arten von Websites kennen – Reiseblogs, Nachrichtenportale, Onlinekurse, Onlineshops und andere – und sagen, wozu man sie besucht. Wir finden passende Websites für verschiedene Personen, machen eine kleine Umfrage in der Klasse und schreiben zum Schluss: Wozu und wie oft benutzt du selbst das Internet?</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Інтернет — частина нашого повсякдення: ми читаємо новини, робимо покупки, навчаємося, плануємо подорожі й переписуємося з друзями. Сьогодні познайомимося з різними видами сайтів — блогами про подорожі, новинними порталами, онлайн-курсами, інтернет-магазинами тощо — і скажемо, навіщо їх відвідують. Підберемо потрібні сайти для різних людей, проведемо невелике опитування в класі, а наприкінці напишемо: навіщо і як часто ти сам/сама користуєшся інтернетом?
+        </div>
+      </div>
+
+      <div id="hook"></div>
+      <div id="lz-start"></div>
+
+      <div class="dog-tip">
+        <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#DE9E3B"/></svg>
+        <p class="bubble">Natürlich nutze ich das Internet! Meistens brauche ich es für … Na, das verrate ich dir in Üb. 4. 🐾</p>
+      </div>
+    </section>
+
+    <!-- ===== ПАНЕЛЬ: перевірка ДЗ (dz уроку 9-C-6: Mini-JIM-Studie) ===== -->
+    <section class="panel" id="panel-dz">
+      <p class="section-label">Hausaufgabenkontrolle</p>
+      <h2 class="panel-title">Перевірка домашнього завдання</h2>
+      <div class="ua-note">
+        Минулого уроку було задано: наше міні-дослідження JIM — запитати щонайменше шістьох людей, скільки годин на день вони онлайн, що найбільше роблять в інтернеті (соцмережі, відео й фільми, ігри, навчання, покупки) і чи читають ще друковані газети або книжки; зробити інфографіку (А4) з числами, відсотками або дробами й діаграмою; написати до неї 5–6 речень (Fast die Hälfte der Befragten …, Etwa zwei Drittel …, Nur eine Person …); одне речення з «um … zu» і одне зі «statt … zu» або «ohne … zu»; вивчити слова з уроку.
+      </div>
+      <div id="dz-check">
+        <div class="card" style="margin-top:18px;">
+          <p class="section-label" style="margin:0 0 6px;">Teil A · Sofias Infografik</p>
+          <p class="lead">Софія опитала шістьох людей. Подивись на її результати й обери правильний варіант. Потім звір зі своєю інфографікою: чи правильно ти передав(ла) числа дробами і чи узгодив(ла) дієслово (<i>ein Drittel <b>liest</b></i>, але <i>zwei Drittel <b>lesen</b></i>)?</p>
+          <table class="gtable">
+            <thead><tr><th>Frage</th><th>Ergebnis (6 Befragte)</th></tr></thead>
+            <tbody>
+              <tr><td>täglich mehr als 3 Stunden online</td><td>3 Personen</td></tr>
+              <tr><td>am meisten: soziale Netzwerke</td><td>4 Personen</td></tr>
+              <tr><td>am meisten: Videos und Filme</td><td>1 Person</td></tr>
+              <tr><td>liest noch gedruckte Bücher</td><td>2 Personen</td></tr>
+              <tr><td>liest noch eine gedruckte Zeitung</td><td>0 Personen</td></tr>
+            </tbody>
+          </table>
+          <div class="mail-window" style="margin-top:14px;">
+            <div class="mail-titlebar">Unsere Mini-JIM-Studie 📊</div>
+            <div class="mail-body" id="dz-list">
+              <div class="fill-item"><span class="num">1)</span> <select class="blank inline" data-ans="Die Hälfte" aria-label="Bruchzahl 1"><option value="">—</option><option>Ein Drittel</option><option>Die Hälfte</option><option>Zwei Drittel</option></select> der Befragten ist täglich mehr als drei Stunden online.</div>
+              <div class="fill-item"><span class="num">2)</span> <select class="blank inline" data-ans="Zwei Drittel" aria-label="Bruchzahl 2"><option value="">—</option><option>Zwei Drittel</option><option>Ein Viertel</option><option>Die Hälfte</option></select> der Befragten sind am meisten in sozialen Netzwerken.</div>
+              <div class="fill-item"><span class="num">3)</span> Nur <select class="blank inline" data-ans="ein Sechstel" aria-label="Bruchzahl 3"><option value="">—</option><option>ein Viertel</option><option>die Hälfte</option><option>ein Sechstel</option></select> der Befragten sieht am meisten Videos und Filme.</div>
+              <div class="fill-item"><span class="num">4)</span> Ein Drittel der Befragten <select class="blank inline" data-ans="liest" aria-label="Verb 4"><option value="">—</option><option>lesen</option><option>liest</option><option>lest</option></select> noch gedruckte Bücher.</div>
+              <div class="fill-item"><span class="num">5)</span> Zwei Drittel <select class="blank inline" data-ans="lesen" aria-label="Verb 5"><option value="">—</option><option>liest</option><option>lest</option><option>lesen</option></select> keine gedruckten Bücher mehr.</div>
+              <div class="fill-item"><span class="num">6)</span> Die meisten benutzen das Internet, um Videos <select class="blank inline" data-ans="anzusehen" aria-label="Verb 6"><option value="">—</option><option>anzusehen</option><option>zu ansehen</option><option>ansehen zu</option></select>.</div>
+              <div class="fill-item"><span class="num">7)</span> Statt eine Zeitung <select class="blank inline" data-ans="zu kaufen" aria-label="Verb 7"><option value="">—</option><option>kaufen zu</option><option>zu kaufen</option><option>zu kauft</option></select>, lesen alle sechs Personen Nachrichten online.</div>
+            </div>
+          </div>
+          <div class="check-bar">
+            <button class="btn" id="dz-check-btn" type="button">Prüfen</button>
+            <button class="btn secondary" id="dz-reset" type="button">Zurücksetzen</button>
+            <span class="score-pill" id="dz-score"></span>
+          </div>
+        </div>
+        <div class="card tinted-teal">
+          <p class="section-label" style="margin:0 0 6px;">Teil B · Wir und die JIM-Studie</p>
+          <p style="margin:0;">Zeigt eure Infografiken und lest eure Sätze vor. Vergleicht mit der JIM-Studie: Über 90 % der Jugendlichen in Deutschland sind täglich online, 93 % nutzen jeden Tag soziale Medien, nur noch etwa 15 % lesen Jugendzeitschriften. Sind wir genauso viel online?</p>
+          <div class="ua-note">
+            <span class="ua-label">🇺🇦 У класі</span>
+            Покажіть свої інфографіки й прочитайте речення. Порівняйте з дослідженням JIM: понад 90 % підлітків у Німеччині щодня онлайн, 93 % щодня користуються соцмережами, лише близько 15 % ще читають молодіжні журнали. Чи ми так само багато буваємо онлайн? Почни так: «Bei uns sind … online, in Deutschland …». Удома — підкресли у своїй інфографіці число, яке найбільше відрізняється від JIM.
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="dz-vocab-wrap" style="margin-top:18px;">
+        <p class="section-label" style="margin:0 0 6px;">Wörter-Check</p>
+        <p class="lead">Перевір слова з минулих уроків.</p>
+        <div id="dz-vocab"></div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 1: види сайтів ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Was für Websites sind das?</h2>
+      <p class="lead">A) Прочитай, навіщо відвідують сайти, і обери, про який вид сайтів ідеться. Перше речення — зразок.</p>
+      <div class="card" id="ub1-list">
+        <div class="fill-item"><span class="num">0)</span> <b><u>Reiseblogs</u></b> besucht man, um über Reisen zu lesen und eigene Reisen zu planen. <i>(Beispiel)</i></div>
+        <div class="fill-item"><span class="num">1)</span> <select class="blank inline" data-ans="Onlineshops" aria-label="Website 1"><option value="">—</option><option>Informationssites</option><option>Internetforen</option><option>Nachrichtenportale</option><option>Onlinekurse</option><option>Onlineshops</option><option>soziale Netzwerke</option><option>Websites von Verkehrsunternehmen</option></select> besucht man, um Waren auszuwählen und online einzukaufen.</div>
+        <div class="fill-item"><span class="num">2)</span> <select class="blank inline" data-ans="Websites von Verkehrsunternehmen" aria-label="Website 2"><option value="">—</option><option>Informationssites</option><option>Internetforen</option><option>Nachrichtenportale</option><option>Onlinekurse</option><option>Onlineshops</option><option>soziale Netzwerke</option><option>Websites von Verkehrsunternehmen</option></select> besucht man, um Fahrpläne abzurufen und Fahrkarten online zu buchen.</div>
+        <div class="fill-item"><span class="num">3)</span> <select class="blank inline" data-ans="soziale Netzwerke" aria-label="Website 3"><option value="">—</option><option>Informationssites</option><option>Internetforen</option><option>Nachrichtenportale</option><option>Onlinekurse</option><option>Onlineshops</option><option>soziale Netzwerke</option><option>Websites von Verkehrsunternehmen</option></select> besucht man, um mit Freunden zu chatten oder neue Menschen kennenzulernen, Gruppen zu gründen und Beiträge zu kommentieren.</div>
+        <div class="fill-item"><span class="num">4)</span> <select class="blank inline" data-ans="Nachrichtenportale" aria-label="Website 4"><option value="">—</option><option>Informationssites</option><option>Internetforen</option><option>Nachrichtenportale</option><option>Onlinekurse</option><option>Onlineshops</option><option>soziale Netzwerke</option><option>Websites von Verkehrsunternehmen</option></select> besucht man, um Nachrichten zu lesen und sich über Neues zu informieren.</div>
+        <div class="fill-item"><span class="num">5)</span> <select class="blank inline" data-ans="Informationssites" aria-label="Website 5"><option value="">—</option><option>Informationssites</option><option>Internetforen</option><option>Nachrichtenportale</option><option>Onlinekurse</option><option>Onlineshops</option><option>soziale Netzwerke</option><option>Websites von Verkehrsunternehmen</option></select> besucht man, um sich über etwas zu informieren, z. B. nach einem Hotel zu suchen.</div>
+        <div class="fill-item"><span class="num">6)</span> <select class="blank inline" data-ans="Internetforen" aria-label="Website 6"><option value="">—</option><option>Informationssites</option><option>Internetforen</option><option>Nachrichtenportale</option><option>Onlinekurse</option><option>Onlineshops</option><option>soziale Netzwerke</option><option>Websites von Verkehrsunternehmen</option></select> besucht man, um verschiedene Fragen zu diskutieren und Tipps zu geben.</div>
+        <div class="fill-item"><span class="num">7)</span> <select class="blank inline" data-ans="Onlinekurse" aria-label="Website 7"><option value="">—</option><option>Informationssites</option><option>Internetforen</option><option>Nachrichtenportale</option><option>Onlinekurse</option><option>Onlineshops</option><option>soziale Netzwerke</option><option>Websites von Verkehrsunternehmen</option></select> besucht man, um etwas online zu lernen, z. B. seine Fremdsprachenkenntnisse zu erweitern.</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub1-check" type="button">Prüfen</button>
+        <button class="btn secondary" id="ub1-reset" type="button">Zurücksetzen</button>
+        <span class="score-pill" id="ub1-score"></span>
+      </div>
+      <div class="merke">
+        <b>Зверни увагу:</b><br>
+        • <b>… besucht man, um … zu + Infinitiv</b> — так коротко пояснюють, навіщо потрібен сайт: <i>Onlineshops besucht man, um online einzukaufen.</i><br>
+        • У відокремлюваних дієсловах <b>zu</b> стоїть посередині: <b>auswählen → aus<u>zu</u>wählen</b>, <b>einkaufen → ein<u>zu</u>kaufen</b>, <b>abrufen → ab<u>zu</u>rufen</b>, <b>kennenlernen → kennen<u>zu</u>lernen</b>.
+      </div>
+
+      <p class="lead" style="margin-top:18px;">B) <b>der</b>, <b>die</b> чи <b>das</b>? Розклади слова. Підказка: рід складного слова — за його <b>останньою</b> частиною (<i>der Shop → der Onlineshop</i>).</p>
+      <div class="card" id="ub1-sort"></div>
+    </section>
+
+    <!-- ===== Üb. 2: ситуації → сайти ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">Welche Websites können diese Personen interessieren?</h2>
+      <p class="lead">A) Ось п'ять сайтів (A–E). Прочитай ситуації й обери, який сайт потрібен кожній людині. Два сайти зайві.</p>
+      <div class="card">
+        <table class="gtable">
+          <thead><tr><th></th><th>Website</th><th>Was gibt es dort?</th></tr></thead>
+          <tbody>
+            <tr><td><b>A</b></td><td>„Lenas Weltreise“ – ein Reiseblog</td><td>Reiseberichte mit Fotos: Feenwälder, die Musik von San Francisco, allein unterwegs am Meer …</td></tr>
+            <tr><td><b>B</b></td><td>„Star-Forum“</td><td>Man diskutiert über Lieblingsstars, Filme und Fernsehserien und schreibt Beiträge.</td></tr>
+            <tr><td><b>C</b></td><td>„Sprachen online“</td><td>Onlinekurse: Italienisch lernen, Japanisch lernen, Koreanisch lernen …</td></tr>
+            <tr><td><b>D</b></td><td>die Website eines Flughafens</td><td>Ankünfte, Abflüge, Flugbuchung: Man sieht, ob ein Flug pünktlich ist, Verspätung hat oder schon gelandet ist.</td></tr>
+            <tr><td><b>E</b></td><td>„Gesund leben“</td><td>Artikel über Gesundheit: Sport, Schlaf, Rückenschmerzen vom Handy …</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div id="ub2-quiz"></div>
+
+      <p class="lead" style="margin-top:18px;">B) Розкажи про цих людей. Напиши дієслово з дужок разом із <b>zu</b>.</p>
+      <div class="card" id="ub2b-list">
+        <div class="fill-item"><span class="num">1)</span> Frau Schuhmann besucht die Website des Flughafens, um sich über den Flug <input type="text" class="blank-input inline wide" data-ans="zu informieren" aria-label="Verb 1"> (informieren).</div>
+        <div class="fill-item"><span class="num">2)</span> Sie will wissen, wann das Flugzeug landet, um ihren Sohn pünktlich vom Flughafen <input type="text" class="blank-input inline wide" data-ans="abzuholen" aria-label="Verb 2"> (abholen).</div>
+        <div class="fill-item"><span class="num">3)</span> Jan sucht einen Onlinekurs, um seine Italienischkenntnisse <input type="text" class="blank-input inline wide" data-ans="zu erweitern" aria-label="Verb 3"> (erweitern).</div>
+        <div class="fill-item"><span class="num">4)</span> Online kann er auch am Wochenende lernen, ohne in die Sprachschule <input type="text" class="blank-input inline wide" data-ans="zu fahren|zu gehen" aria-label="Verb 4"> (fahren).</div>
+        <div class="fill-item"><span class="num">5)</span> Katja liest Reiseblogs, um eine neue Reiseroute durch Europa <input type="text" class="blank-input inline wide" data-ans="zu planen" aria-label="Verb 5"> (planen).</div>
+        <div class="fill-item"><span class="num">6)</span> Statt einen teuren Reiseführer <input type="text" class="blank-input inline wide" data-ans="zu kaufen" aria-label="Verb 6"> (kaufen), liest sie Tipps von anderen Reisenden.</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub2b-check" type="button">Prüfen</button>
+        <button class="btn secondary" id="ub2b-reset" type="button">Zurücksetzen</button>
+        <span class="score-pill" id="ub2b-score"></span>
+      </div>
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">Jetzt du! · Und die Websites B und E?</p>
+        <p style="margin:0;">Wer könnte die Websites B und E besuchen? Denk dir eine Person aus und sag, wozu sie die Website besucht, z. B.: „Mein Opa besucht die Website E, um …“</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 У класі</span>
+          Хто міг би відвідувати сайти B і E? Придумай людину й скажи, навіщо вона відвідує цей сайт, напр.: «Mein Opa besucht die Website E, um Tipps gegen Rückenschmerzen zu finden.» А який із п'яти сайтів цікавий тобі? Удома — запиши два такі речення в зошит.
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 3: опитування ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Welche Websites findet ihr interessant?</h2>
+      <p class="lead">A) Макс опитує однокласників. Відповідай йому — обирай доречну репліку.</p>
+      <div class="card" id="ub3-chat"></div>
+      <div class="merke">
+        <b>Як часто? Як охоче?</b><br>
+        • <b>immer</b> — <b>(sehr) oft</b> — <b>manchmal</b> — <b>selten</b> — <b>nie</b><br>
+        • Ich besuche Onlineshops <b>(sehr) gern</b> / <b>nicht gern</b>.<br>
+        • <b>kein / keine</b> — заперечує іменник: Ich besuche <b>keine</b> Internetforen. Ich habe <b>keinen</b> Internetanschluss.<br>
+        • <b>nicht</b> — заперечує дієслово чи прислівник: Ich besuche Nachrichtenportale <b>nicht</b> gern.
+      </div>
+
+      <p class="lead" style="margin-top:18px;">B) <b>kein</b> чи <b>nicht</b>? Обери правильне слово.</p>
+      <div class="card" id="ub3b-list">
+        <div class="fill-item"><span class="num">1)</span> Besuchst du Internetforen? – Nein, ich besuche <select class="blank inline" data-ans="keine" aria-label="Wort 1"><option value="">—</option><option>kein</option><option>keine</option><option>nicht</option></select> Internetforen.</div>
+        <div class="fill-item"><span class="num">2)</span> Zu Hause haben wir <select class="blank inline" data-ans="keinen" aria-label="Wort 2"><option value="">—</option><option>keinen</option><option>kein</option><option>nicht</option></select> Internetanschluss, ich nutze das mobile Internet.</div>
+        <div class="fill-item"><span class="num">3)</span> Nachrichtenportale besuche ich <select class="blank inline" data-ans="nicht" aria-label="Wort 3"><option value="">—</option><option>keine</option><option>nicht</option><option>kein</option></select> gern.</div>
+        <div class="fill-item"><span class="num">4)</span> Mein Opa hat <select class="blank inline" data-ans="kein" aria-label="Wort 4"><option value="">—</option><option>nicht</option><option>keine</option><option>kein</option></select> Smartphone.</div>
+        <div class="fill-item"><span class="num">5)</span> Ohne Internet kann ich <select class="blank inline" data-ans="nicht" aria-label="Wort 5"><option value="">—</option><option>kein</option><option>nicht</option><option>keinen</option></select> auskommen.</div>
+        <div class="fill-item"><span class="num">6)</span> Ich mache <select class="blank inline" data-ans="keine" aria-label="Wort 6"><option value="">—</option><option>keine</option><option>nicht</option><option>kein</option></select> Onlinekurse, ich lerne lieber mit einem Buch.</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub3b-check" type="button">Prüfen</button>
+        <button class="btn secondary" id="ub3b-reset" type="button">Zurücksetzen</button>
+        <span class="score-pill" id="ub3b-score"></span>
+      </div>
+
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">Jetzt du! · Unsere Umfrage</p>
+        <p style="margin:0 0 10px;">Befragt einander und notiert die Antworten in einer Tabelle:</p>
+        <table class="gtable">
+          <thead><tr><th>ich</th><th>mein/e Gesprächspartner/in</th></tr></thead>
+          <tbody>
+            <tr><td>Internetforen: nein</td><td>Internetforen: ja, aber selten</td></tr>
+            <tr><td>soziale Netzwerke: …</td><td>soziale Netzwerke: …</td></tr>
+            <tr><td>…</td><td>…</td></tr>
+          </tbody>
+        </table>
+        <p style="margin:10px 0 0;"><b>A:</b> Besuchst du …? &nbsp;·&nbsp; <b>B:</b> Ja, … besuche ich (sehr) gern / (sehr) oft / manchmal. – Nein, ich besuche … nicht gern / keine … . Und du? &nbsp;·&nbsp; <b>A:</b> Ja / Nein, … .</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 У класі</span>
+          Опитайте одне одного про всі сім видів сайтів з Üb. 1 і запишіть відповіді в таблицю. Потім розкажіть класу: «Mein Partner besucht sehr oft …, aber keine …». Удома — опитай так когось із рідних.
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 4: зразок + власний текст ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Wozu und wie oft benutzt du das Internet?</h2>
+      <p class="lead">A) Песик розповідає, як він користується інтернетом. Встав слова з карток (дві картки зайві).</p>
+      <div class="card" id="ub4-bank"></div>
+
+      <p class="lead" style="margin-top:18px;">B) А тепер ти! Напиши 6–8 речень: навіщо і як часто ти користуєшся інтернетом. Можеш розповісти про такі пункти:</p>
+      <div class="card">
+        <ul style="margin:0;">
+          <li>Wozu nutzt du meistens das Internet?</li>
+          <li>Brauchst du es auch für das Lernen?</li>
+          <li>Wie oft und wie viel Zeit bist du online?</li>
+          <li>Hast du einen Internetanschluss zu Hause oder nutzt du das mobile Internet?</li>
+          <li>Kannst du ohne Internet auskommen?</li>
+        </ul>
+      </div>
+      <div class="card" id="ub4-w"></div>
+      <div class="ua-note">
+        Вставка тексту в це поле вимкнена — набирай речення сам(а). Почати можна, як песик: <i>Natürlich nutze ich das Internet. Meistens brauche ich es für …</i> Не забудь хоча б одне речення з <b>um … zu</b>.
+      </div>
+    </section>
+
+    <!-- ===== ПРИКІНЦЕВА ПАНЕЛЬ ===== -->
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+      <div id="lz-check"></div>
+
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">Hausaufgabe für nächstes Mal</p>
+        <p>Mein Website-Tipp für die Klasse: 1) Wähle eine Website (oder App), die du oft besuchst und die auch für deine Mitschüler nützlich sein kann – zum Beispiel einen Onlinekurs, ein Nachrichtenportal, einen Reiseblog oder eine Informationssite. 2) Mach eine Karte (A5) mit einem Steckbrief: Name der Website, Art der Website (wie in Üb. 1), Wozu besucht man sie?, Wie oft besuchst du sie?, Was gefällt dir dort besonders? 3) Schreib dazu 5–6 Sätze. Benutze „Man besucht diese Website, um … zu …“, einen Satz mit „statt … zu“ oder „ohne … zu“ und Wörter wie „meistens, oft, manchmal, selten“. 4) Bonus: Denk an die Personen aus Üb. 2. Welche ukrainische Website oder App würdest du Frau Schuhmann, Jan oder Katja empfehlen? Schreib einen Satz. 5) Lern die Wörter aus der Stunde. Nächstes Mal machen wir eine Wandzeitung „Unsere Website-Tipps“ und wählen gemeinsam die nützlichste Website.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Мій сайт-порада для класу: 1) Обери сайт (або застосунок), який ти часто відвідуєш і який може бути корисним і для однокласників, — наприклад, онлайн-курс, новинний портал, блог про подорожі чи інформаційний сайт. 2) Зроби картку (А5) з «анкетою»: назва сайту, вид сайту (як в Üb. 1), навіщо його відвідують?, як часто ти його відвідуєш?, що тобі там найбільше подобається? 3) Напиши до неї 5–6 речень. Використай «Man besucht diese Website, um … zu …», одне речення зі «statt … zu» або «ohne … zu» і слова «meistens, oft, manchmal, selten». 4) Бонус: згадай людей з Üb. 2. Який український сайт чи застосунок ти порадив(ла) б пані Шуман, Янові чи Каті? Напиши одне речення. 5) Вивчи слова з уроку. Наступного разу зробимо стіннівку «Наші поради сайтів» і разом оберемо найкорисніший сайт.
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Wörter zum Lernen</p>
+        <div class="chip-row" id="vocabChips"></div>
+      </div>
+
+      <div class="card" id="lessonGramWrap">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="lessonGram"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script src="../../../data/glossary-data.js"></script>
+<script src="../../../data/lessons-data.js"></script>
+<script src="../../../data/grammar-data.js"></script>
+<script src="../../../assets/lesson-interactions.js"></script>
+<script>
+  // ===== Слова цього уроку у вкладці Fertig =====
+  const LEKTION_KLAS = "9", LEKTION_MODUL = "C", LEKTION_LEKTION = 7;
+  const LEKTION_PREV_LEKTION = 6;
+
+  // ===== Цілі уроку «Ich kann …» (Start) + самооцінка-світлофор (Fertig!) =====
+  const LERNZIELE = [
+    {de: "Ich kann sagen, wozu man verschiedene Websites besucht.", uk: "Я можу сказати, навіщо відвідують різні сайти."},
+    {de: "Ich kann andere fragen, welche Websites sie besuchen, und selbst darauf antworten.", uk: "Я можу запитати інших, які сайти вони відвідують, і сам(а) відповісти на такі запитання."},
+    {de: "Ich kann einen kurzen Text darüber schreiben, wozu und wie oft ich das Internet benutze.", uk: "Я можу написати короткий текст про те, навіщо і як часто я користуюся інтернетом."}
+  ];
+  buildLernziele('lz-start', 'lz-check', LERNZIELE);
+
+  // ===== Хук входу: undu (9-C-3 — undu, 9-C-4 — fehler, 9-C-5 — prognose, 9-C-6 — fakt) =====
+  buildHook('hook', {type: 'undu', q: "Welche Website oder App hast du heute schon benutzt? Wozu?",
+    uk: "Яким сайтом чи застосунком ти вже сьогодні користувався / користувалася? Для чого?", words: "8"});
+
+  (function renderLessonVocab(){
+    const box = document.getElementById('vocabChips');
+    if (!box || typeof GLOSSARY === 'undefined') return;
+    const words = GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_LEKTION
+    );
+    if (words.length === 0){
+      box.innerHTML = '<p class="empty-note">Слова для цього уроку ще не додані в глосарій.</p>';
+      return;
+    }
+    box.innerHTML = words.map(w =>
+      '<span class="chip static">' + w.de + ' — ' + w.uk + '</span>'
+    ).join('');
+  })();
+
+  // ===== Граматика до цього уроку у вкладці Fertig (поле gram у lessons-data.js) =====
+  (function renderLessonGrammar(){
+    const wrap = document.getElementById('lessonGramWrap');
+    const box = document.getElementById('lessonGram');
+    if (!wrap || !box) return;
+    const hide = () => { wrap.style.display = 'none'; };
+    if (typeof LESSONS === 'undefined' || typeof GRAMMAR === 'undefined') return hide();
+    const me = LESSONS.find(l => l.klas === LEKTION_KLAS && l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+    const topics = ((me && me.gram) || []).map(id => GRAMMAR.find(t => t.id === id)).filter(t => t && t.opublikovano > 0);
+    if (topics.length === 0) return hide();
+    const src = document.querySelector('script[src$="data/grammar-data.js"]').getAttribute('src');
+    const root = src.slice(0, src.length - 'data/grammar-data.js'.length);
+    box.innerHTML = topics.map(t =>
+      '<a class="gram-link" href="' + root + 'gramatyka/temy/' + t.id + '.html">'
+      + '<span class="k">' + t.uk + '</span>' + t.tema + '</a>'
+    ).join('');
+  })();
+
+  // ===== Wörter-Check у вкладці Hausaufgabe =====
+  function guessPos(de){
+    var base = (de || '').replace(/\([^)]*\)/g, '').trim();
+    if(/^(der|die|das)(\/(der|die|das))?\s/.test(base)) return 'noun';
+    if(/^sich\s/.test(base)) return 'verb';
+    if(/^am\s/.test(base)) return 'other'; // "am liebsten", "am besten" — прислівникова найвища форма, не дієслово
+    if(/\(\+(Gen|Dat|Akk)\.?\)/.test(de)) return 'prep';
+    var words = base.split(/\s+/);
+    var last = words[words.length - 1];
+    if(/(en|ern|eln)$/.test(last) && last === last.toLowerCase()) return 'verb';
+    return 'other'; // прикметники / прислівники / сталі вирази
+  }
+
+  (function renderDzVocabCheck(){
+    const wrap = document.getElementById('dz-vocab-wrap');
+    const box = document.getElementById('dz-vocab');
+    if (!wrap || !box || typeof GLOSSARY === 'undefined') return;
+    const same = (w, l) => w.klas === l.klas && w.modul === l.modul && w.lektion === l.lektion;
+    const prevWords = LEKTION_PREV_LEKTION ? GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_PREV_LEKTION
+    ) : [];
+    let olderWords = [];
+    if (typeof LESSONS !== 'undefined'){
+      const mine = LESSONS.filter(l => l.klas === LEKTION_KLAS);
+      const idx = mine.findIndex(l => l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+      if (idx > 0){
+        const older = mine.slice(Math.max(0, idx - 5), idx)
+          .filter(l => !(l.modul === LEKTION_MODUL && l.lektion === LEKTION_PREV_LEKTION));
+        olderWords = GLOSSARY.filter(w => older.some(l => same(w, l)));
+      }
+    }
+    const fromPrev = shuffleArray(prevWords).slice(0, olderWords.length ? 4 : 6);
+    const pool = shuffleArray(fromPrev.concat(shuffleArray(olderWords).slice(0, 6 - fromPrev.length)));
+    if (pool.length < 3){ wrap.style.display = 'none'; return; }
+
+    const quizData = pool.map(w => {
+      // Пастки — тієї самої частини мови, що й правильне слово (guessPos вище),
+      // інакше учень вгадує за формою відповіді, а не за її значенням.
+      const pos = guessPos(w.de);
+      let sameKind = GLOSSARY.filter(g => g.uk !== w.uk && guessPos(g.de) === pos);
+      if(sameKind.length < 2) sameKind = GLOSSARY.filter(g => g.uk !== w.uk); // запасний варіант, якщо слів цієї частини мови замало
+      const distractors = shuffleArray(sameKind).slice(0, 2).map(g => g.uk);
+      return { q: w.de, opts: [w.uk, ...distractors], correct: w.uk };
+    });
+    buildQuiz('dz-vocab', quizData);
+  })();
+
+  // Hausaufgabe: Sofias Infografik
+  setTotal(document.querySelectorAll('#dz-list .blank-input, #dz-list select.blank').length);
+  document.getElementById('dz-check-btn').addEventListener('click', () => checkBlanks('dz-list', 'dz-score', 'dz'));
+  document.getElementById('dz-reset').addEventListener('click', () => resetBlanks('dz-list', 'dz-score', 'dz'));
+
+  // Üb. 1 A: види сайтів
+  wireBlanks('ub1');
+
+  // Üb. 1 B: der / die / das
+  buildSort('ub1-sort', {
+    buckets: ["der", "die", "das"],
+    items: [
+      {t: "Reiseblog", b: "der"},
+      {t: "Onlinekurs", b: "der"},
+      {t: "Onlineshop", b: "der"},
+      {t: "Website", b: "die"},
+      {t: "Informationssite", b: "die"},
+      {t: "Fahrkarte", b: "die"},
+      {t: "Nachrichtenportal", b: "das"},
+      {t: "Internetforum", b: "das"},
+      {t: "Netzwerk", b: "das"},
+      {t: "Verkehrsunternehmen", b: "das"}
+    ]
+  });
+
+  // Üb. 2 A: ситуація → сайт (позиції correct у даних: 2-0-1)
+  buildQuiz('ub2-quiz', [
+    {q: "Bald besucht Frau Schuhmann ihren Sohn. Er studiert seit zwei Jahren in München. Frau Schuhmann will sich über den Flug informieren, um ihren Sohn am Flughafen abzuholen.",
+      opts: ["A – der Reiseblog", "E – „Gesund leben“", "D – die Website des Flughafens"], correct: "D – die Website des Flughafens"},
+    {q: "Jan lernt gern Fremdsprachen. Vor Kurzem hat er mit Italienisch begonnen und geht zweimal pro Woche zum Unterricht. Dazu möchte er einen Internetkurs besuchen, um seine Kenntnisse online zu erweitern.",
+      opts: ["C – „Sprachen online“", "B – „Star-Forum“", "D – die Website des Flughafens"], correct: "C – „Sprachen online“"},
+    {q: "Katjas Hobby ist Reisen. Sie reist sehr gern mit ihrer Familie oder mit Freunden. Jetzt liest sie spannende Beiträge auf Reiseblogs, um eine neue Reiseroute durch Europa zu planen.",
+      opts: ["B – „Star-Forum“", "A – der Reiseblog", "C – „Sprachen online“"], correct: "A – der Reiseblog"}
+  ]);
+
+  // Üb. 2 B: zu + Infinitiv
+  wireBlanks('ub2b');
+
+  // Üb. 3 A: опитування в чаті
+  buildChat('ub3-chat', {
+    partner: "Max",
+    steps: [
+      {them: "Hallo! Wir machen eine Umfrage in der Klasse. Besuchst du Internetforen?"},
+      {you: ["Ja, aber selten. Und du?", "Ja, ich bin oft Internetforen.", "Nein, ich besuche nicht Internetforen."], correct: 0, hint: "скажи, що відвідуєш, але рідко"},
+      {them: "Nein, ich besuche keine Internetforen. Und Onlineshops? Kaufst du oft online ein?"},
+      {you: ["Ja, ich einkaufe manchmal online.", "Ja, manchmal kaufe ich online ein, zum Beispiel Bücher.", "Nein, ich kaufe online ein nie."], correct: 1},
+      {them: "Und soziale Netzwerke?"},
+      {you: ["Soziale Netzwerke besuche ich keine gern.", "Ich besuche gern, fast jeden Tag.", "Soziale Netzwerke besuche ich sehr oft, fast jeden Tag."], correct: 2},
+      {them: "Und Nachrichtenportale?"},
+      {you: ["Nein, ich besuche Nachrichtenportale nicht gern. Ich sehe Nachrichten lieber im Fernsehen.", "Nein, ich besuche nicht gern keine Nachrichtenportale.", "Nein, ich besuche kein Nachrichtenportale gern."], correct: 0},
+      {them: "Und machst du auch Onlinekurse?"},
+      {you: ["Ja, manchmal – um Englisch lernen zu.", "Ja, manchmal – für Englisch zu lernen.", "Ja, manchmal – um Englisch zu lernen."], correct: 2},
+      {them: "Danke für das Interview! 😊"}
+    ]
+  });
+
+  // Üb. 3 B: kein / nicht
+  wireBlanks('ub3b');
+
+  // Üb. 4 A: зразок песика (банк карток)
+  buildWordBank('ub4-bank', {
+    text: "Natürlich nutze ich das Internet. [Meistens] brauche ich es für die Kommunikation: Ich chatte mit meinen Freunden, um mit ihnen in [Kontakt] zu bleiben. Ich brauche es auch für das [Lernen]: Ich suche Infos für Referate und mache einen [Onlinekurs] in Englisch.\n\nIch bin jeden Tag etwa drei Stunden [online]. Zu Hause haben wir einen [Internetanschluss], und unterwegs nutze ich das [mobile] Internet.\n\nOhne Internet kann ich nur schwer [auskommen] – aber am Sonntag mache ich manchmal einen Tag ohne Handy!",
+    extra: ["selten", "Fahrplan"]
+  });
+
+  // Üb. 4 B: власний текст (exit ticket)
+  buildWriting('ub4-w', {
+    prompt: "Wozu und wie oft benutzt du das Internet? — 6–8 Sätze",
+    words: "50-100",
+    rows: 8,
+    must: ["um", "meistens/oft/manchmal/selten"],
+    check: ["Навіщо ти користуєшся інтернетом (речення з um … zu)", "Як часто й скільки часу ти онлайн", "Інтернет для навчання", "Internetanschluss чи mobiles Internet", "Чи можеш ти обійтися без інтернету"]
+  });
+
+  // Фінальна панель зі штампами
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['🌐','🧭','💬','✍️']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+</script>
+</body>
+</html>
