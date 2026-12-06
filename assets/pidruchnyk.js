@@ -444,6 +444,36 @@ function knInjectWords(words){
     document.body.appendChild(host);
   }
 }
+/* «🔗 Посилання для учнів» (з 2026-12-06) — бейдж у hero розділу.
+   Учитель натискає — у буфері адреса цього розділу (без #… і ?…), яку
+   можна вставити в Classroom, Viber, електронний журнал. На телефоні
+   (сенсорний екран + navigator.share) — системне меню «Поділитися».
+   Якщо буфер недоступний — адреса з'являється виділеним текстом поруч. */
+function knWireShare(btn, book, n){
+  if(!btn) return;
+  const label = btn.textContent;
+  const url = location.href.split('#')[0].split('?')[0];
+  const title = [book.nazvaKorotko || book.nazva, n.nazva].filter(Boolean).join(' · ');
+  const flash = txt => { btn.textContent = txt; clearTimeout(btn._t); btn._t = setTimeout(() => { btn.textContent = label; }, 2200); };
+  const showUrl = () => {
+    if(btn.nextElementSibling && btn.nextElementSibling.classList.contains('kn-share-url')) return;
+    const inp = document.createElement('input');
+    inp.className = 'kn-share-url'; inp.readOnly = true; inp.value = url;
+    inp.setAttribute('aria-label', 'Посилання на розділ');
+    btn.insertAdjacentElement('afterend', inp);
+    inp.focus(); inp.select();
+  };
+  btn.addEventListener('click', () => {
+    const touch = window.matchMedia && window.matchMedia('(pointer:coarse)').matches;
+    if(touch && navigator.share){
+      navigator.share({title: title, url: url}).catch(() => {});
+      return;
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(() => flash('✓ Скопійовано'), showUrl);
+    } else showUrl();
+  });
+}
 function initBookUnit(bookId, unitId, opts){
   opts = opts || {};
   const root = opts.root || '../../';
@@ -469,7 +499,9 @@ function initBookUnit(bookId, unitId, opts){
     if(n.storinky) bits.push('<span class="kn-chip">' + knEsc(knPages_s(n.storinky)) + '</span>');
     if(n.typ && n.typ !== 'vpravy' && KN_TYP[n.typ]) bits.push('<span class="kn-chip">' + KN_TYP[n.typ].icon + ' ' + KN_TYP[n.typ].uk + '</span>');
     if(words.length) bits.push('<span class="kn-chip">' + words.length + ' ' + knPlural(words.length, 'слово', 'слова', 'слів') + '</span>');
+    bits.push('<button type="button" class="kn-chip kn-share" title="Скопіювати посилання на цей розділ, щоб надіслати учням">🔗 Посилання для учнів</button>');
     meta.innerHTML = bits.join('');
+    knWireShare(meta.querySelector('.kn-share'), book, n);
   }
   knRenderAudio(document.getElementById('knAudio'), book, n);
   const disc = document.getElementById('knDisclaimer');
