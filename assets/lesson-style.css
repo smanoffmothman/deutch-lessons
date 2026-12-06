@@ -198,6 +198,22 @@ h2.panel-title{
 .ua-note dt::after{content:" — ";}
 .ua-note dd{margin:0 0 6px; display:inline;}
 .ua-note dd::after{content:"\A"; white-space:pre;}
+/* згорнутий переклад інструкції в уроках (lesson-interactions.js → initUaFold) */
+.ua-note.ua-fold:not(.is-open){background:transparent; border-left:none; padding:0;}
+.ua-note.ua-fold:not(.is-open) .ua-body{display:none;}
+.ua-note.ua-fold .ua-label{cursor:pointer; user-select:none;}
+.ua-note.ua-fold .ua-label::after{content:" ▸"; font-size:11px;}
+.ua-note.ua-fold.is-open .ua-label::after{content:" ▾";}
+.ua-note.ua-fold:not(.is-open) .ua-label{
+  display:inline-block; margin:0; padding:4px 11px;
+  background:#fff; border:1px dashed var(--forest); border-radius:999px;
+}
+.ua-note.ua-fold:not(.is-open) .ua-label:hover{background:var(--forest-soft);}
+.ua-note.ua-fold .ua-label:focus-visible{outline:2px solid var(--mustard); outline-offset:2px;}
+@media print{
+  .ua-note.ua-fold .ua-body{display:block !important;}
+  .ua-note.ua-fold .ua-label::after{content:"";}
+}
 
 p{margin:0 0 12px;}
 .lead{font-size:16px; color:var(--ink-soft);}

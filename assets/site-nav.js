@@ -77,6 +77,14 @@ var NAV_MENU_CSS = `
   .site-nav .nav-menu a.nav-link:hover{ background:rgba(245,239,222,.06); }
   .site-nav .nav-menu a.nav-link.active{ border-left-color:var(--mustard, #DE9E3B); background:rgba(245,239,222,.08); }
 }
+/* «Повідомити про помилку» (sitePageExtras) */
+.report-bug{
+  max-width:860px; margin:28px auto 18px; padding:0 18px;
+  font:500 13.5px/1.5 var(--sans, sans-serif); color:var(--ink-soft, #6b6257); text-align:center;
+}
+.report-bug a{ color:var(--teal, #1F5C56); font-weight:700; text-decoration:underline; text-underline-offset:2px; }
+.report-bug a:hover{ color:var(--brick, #B5462F); }
+@media print{ .report-bug{ display:none; } }
 `;
 
 /* Іконка сайту для сторінок, у яких її немає в <head> (старі уроки, теми,
@@ -139,6 +147,76 @@ function ensureStats(){
    Плитка на головній вмикається сама (home.js), без цього прапорця. */
 var NAV_SHOW_PIDRUCHNYKY = true;
 
+/* ---------- Навчальні сторінки: «останнє відкрите» і «Повідомити про помилку» (з 2026-12-06) ----------
+   renderSiteNav сам викликає sitePageExtras(root) — у сторінки й шаблони
+   нічого вписувати не треба. Працює лише на НАВЧАЛЬНИХ сторінках:
+   уроки (lessons/klas-N/…), теми граматики (gramatyka/temy/…), статті
+   (materialy/statti/…), розділи підручників (pidruchnyky/<книга>/<розділ>.html);
+   шаблони, превʼю й index.html сторінок-каталогів не рахуються.
+   1) localStorage 'dmu:recent' — до 5 останніх навчальних сторінок
+      [{p: шлях від кореня сайту, t: назва, at}], найновіша перша. Читає
+      головна (home.js → «Продовжити»). Для уроку ще й 'dmu:klas' — клас,
+      який каталог klasy/ відкриває за замовчуванням (site.js).
+   2) Внизу сторінки — рядок «Помітили помилку? Напишіть нам»: лист на
+      REPORT_EMAIL з назвою й адресою сторінки в темі/тексті. Порожній
+      REPORT_EMAIL — рядок не показується. */
+var REPORT_EMAIL = 'smanoff.mothman@gmail.com';
+var STUDY_PAGE_RE = /^(lessons\/klas-\d+\/.+|gramatyka\/temy\/[^\/]+|materialy\/statti\/[^\/]+|pidruchnyky\/[^\/]+\/[^\/]+)\.html$/;
+
+function sitePagePath(root){
+  const depth = (String(root || '').match(/\.\.\//g) || []).length;
+  let segs = location.pathname.split('/').filter(Boolean);
+  try { segs = segs.map(decodeURIComponent); } catch(_) {}
+  return segs.slice(-(depth + 1)).join('/');
+}
+
+function isStudyPage(path){
+  return STUDY_PAGE_RE.test(path)
+    && !/(^|\/)index\.html$/.test(path)
+    && !/-(template|preview)\.html$/.test(path)
+    && !/^pidruchnyky\/shablon\//.test(path);
+}
+
+function sitePageTitle(){
+  return String(document.title || '').replace(/\s*[—–|·-]\s*DeutschHeft\s*$/i, '').trim();
+}
+
+function rememberVisit(path){
+  try {
+    let list = [];
+    try { list = JSON.parse(localStorage.getItem('dmu:recent')) || []; } catch(_) {}
+    if(!Array.isArray(list)) list = [];
+    list = list.filter(x => x && x.p !== path);
+    list.unshift({p: path, t: sitePageTitle(), at: Date.now()});
+    localStorage.setItem('dmu:recent', JSON.stringify(list.slice(0, 5)));
+    const m = path.match(/^lessons\/klas-(\d+)\//);
+    if(m) localStorage.setItem('dmu:klas', m[1]);
+  } catch(_) { /* без localStorage — нічого не пам'ятаємо */ }
+}
+
+function addReportLink(){
+  if(!REPORT_EMAIL || document.querySelector('.report-bug')) return;
+  const title = sitePageTitle() || 'DeutschHeft';
+  const url = location.href.split('#')[0];
+  const href = 'mailto:' + REPORT_EMAIL
+    + '?subject=' + encodeURIComponent('DeutschHeft: помилка — ' + title)
+    + '&body=' + encodeURIComponent('Сторінка: ' + url + '\n\nЩо не так (і де саме на сторінці):\n\n');
+  const p = document.createElement('p');
+  p.className = 'report-bug';
+  p.innerHTML = 'Помітили помилку на цій сторінці? <a href="' + href + '">Напишіть нам</a>';
+  document.body.appendChild(p);
+}
+
+function sitePageExtras(root){
+  if(window.__dhExtras) return;
+  window.__dhExtras = true;
+  const path = sitePagePath(root);
+  if(!isStudyPage(path)) return;
+  rememberVisit(path);
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addReportLink);
+  else addReportLink();
+}
+
 function injectNavMenuCss(){
   if(document.getElementById('siteNavMenuCss')) return;
   const st = document.createElement('style');
@@ -152,6 +230,7 @@ function renderSiteNav(containerId, opts){
   const root = opts.root || '';
   const active = opts.active || null;
   try { ensureStats(); } catch(_) {}
+  try { sitePageExtras(root); } catch(_) {}
 
   const links = [
     {key: 'klasy',     label: 'Уроки',     href: root + 'klasy/index.html'},

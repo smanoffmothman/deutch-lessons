@@ -3808,6 +3808,52 @@ function initTableScroll(){
 }
 
 document.addEventListener('DOMContentLoaded', initTabs);
+
+/* ---------- Український переклад інструкцій — згорнутий (з 2026-12-06) ----------
+   Лише на сторінках УРОКІВ (є LEKTION_KLAS): блок .ua-note, що є ПЕРЕКЛАДОМ
+   німецького тексту поруч (мітки «🇺🇦 Українською», «🇺🇦 У класі»,
+   «🇺🇦 У парах», «🇺🇦 Усно»), показується згорнутим — лише кнопка-мітка ▸;
+   переклад відкривається натисканням. Так сильніші учні спершу читають
+   німецьку, а слабші мають переклад за один дотик. Інші .ua-note
+   («Підказка», «Запам'ятай», «Правило», без мітки тощо) — НЕ згортаються:
+   це не переклад, а самостійний зміст. Теми граматики й статті не
+   зачіпаються. HTML уроків і шаблон не змінюються; блоки, які вправи
+   малюють пізніше (напр. buildHook), підхоплює MutationObserver. */
+const UA_FOLD_LABEL_RE = /^\s*🇺🇦\s*(Українською|У класі|У парах|Усно)\s*$/;
+function foldUaNote(note){
+  if(note.classList.contains('ua-fold')) return;
+  const label = note.querySelector(':scope > .ua-label');
+  if(!label || !UA_FOLD_LABEL_RE.test(label.textContent)) return;
+  const body = document.createElement('div');
+  body.className = 'ua-body';
+  Array.from(note.childNodes).forEach(n => { if(n !== label) body.appendChild(n); });
+  note.appendChild(body);
+  note.classList.add('ua-fold');
+  label.setAttribute('role', 'button');
+  label.setAttribute('tabindex', '0');
+  label.setAttribute('aria-expanded', 'false');
+  label.title = 'Показати переклад';
+  const toggle = () => {
+    const open = note.classList.toggle('is-open');
+    label.setAttribute('aria-expanded', open ? 'true' : 'false');
+  };
+  label.addEventListener('click', toggle);
+  label.addEventListener('keydown', e => {
+    if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); toggle(); }
+  });
+}
+function initUaFold(){
+  if(typeof LEKTION_KLAS === 'undefined') return;
+  document.querySelectorAll('.ua-note').forEach(foldUaNote);
+  if(typeof MutationObserver === 'undefined') return;
+  new MutationObserver(muts => muts.forEach(m => m.addedNodes.forEach(n => {
+    if(n.nodeType !== 1) return;
+    if(n.matches('.ua-note')) foldUaNote(n);
+    n.querySelectorAll && n.querySelectorAll('.ua-note').forEach(foldUaNote);
+  }))).observe(document.body, {childList: true, subtree: true});
+}
+if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initUaFold);
+else initUaFold();
 document.addEventListener('DOMContentLoaded', initTableScroll);
 document.addEventListener('DOMContentLoaded', initNoPaste);
 document.addEventListener('DOMContentLoaded', initWritingAids);
