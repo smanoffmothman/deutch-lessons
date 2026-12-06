@@ -164,6 +164,10 @@ function isScored(containerId){
   // розминка (з 2026-11-03): вправа всередині [data-warmup] — напр. хук входу
   // buildHook — не йде ні в бал, ні в літак, і не закривається в контрольній
   if(el && el.closest('[data-warmup]')) return false;
+  // Zusatz (з 2026-12-06): вкладка-панель з атрибутом data-zusatz — додаткові
+  // вправи понад обов'язкове ядро уроку. Працюють як звичайні (перевірка,
+  // кольори), але не йдуть ні в літак, ні в бал, ні в контрольну.
+  if(el && el.closest('[data-zusatz]')) return false;
   if(!testMode.on) return true;
   return !(el && testMode.exclude.some(p => el.closest('#' + p)));
 }
@@ -3400,9 +3404,17 @@ function rpBuildUnits(name){
     const rows = rpCollectPanel(panel);
     if(!rows.length) return;
     const tab = document.querySelector('.tab-btn[data-tab="' + panel.id.replace(/^panel-/, '') + '"]');
-    const title = rpText(tab) || rpText(panel.querySelector('.panel-title')) || panel.id;
-    let ok = 0, n = 0;
-    rows.forEach(r => { if(!r.sub){ ok += r.ok || 0; n += r.n || 0; emptyAll += r.empty || 0; } });
+    const zusatz = panel.hasAttribute('data-zusatz');
+    const title = (rpText(tab) || rpText(panel.querySelector('.panel-title')) || panel.id) + (zusatz ? ' · Zusatz' : '');
+    let ok = 0, n = 0, empty = 0;
+    rows.forEach(r => { if(!r.sub){ ok += r.ok || 0; n += r.n || 0; empty += r.empty || 0; } });
+    if(zusatz){
+      // Zusatz — не в загальний результат; не робив зовсім — блоку у звіті немає
+      if(n && empty >= n) return;
+      blocks.push({title: title, rows: rows, ok: ok, n: n});
+      return;
+    }
+    emptyAll += empty;
     total += n; okAll += ok;
     blocks.push({title: title, rows: rows, ok: ok, n: n});
   });
@@ -3808,6 +3820,36 @@ function initTableScroll(){
 }
 
 document.addEventListener('DOMContentLoaded', initTabs);
+
+/* ---------- Zusatz: додаткові вкладки уроку (з 2026-12-06) ----------
+   Розмітка — лише атрибут на панелі:  <section class="panel" id="panel-ub5" data-zusatz>
+   Решту робить цей блок: вкладка отримує позначку «Zusatz» (span.zusatz-tag,
+   текст — у CSS ::before, тож textContent кнопки не змінюється), а на початку панелі — коротке пояснення.
+   Вправи всередині не рахуються (isScored → false), у звіті-PDF вкладка
+   окремим блоком з позначкою «Zusatz» і лише якщо учень щось у ній робив.
+   Обов'язкове ядро уроку = усе, що НЕ Zusatz (правила — STYLE-BRIEF). */
+function initZusatz(){
+  document.querySelectorAll('.panel[data-zusatz]').forEach(panel => {
+    const name = panel.id.replace(/^panel-/, '');
+    const btn = document.querySelector('.tab-btn[data-tab="' + name + '"]');
+    if(btn && !btn.classList.contains('tab-zusatz')){
+      btn.classList.add('tab-zusatz');
+      btn.title = 'Zusatz — додаткове завдання, не впливає на результат';
+      const tag = document.createElement('span'); // текст мітки — у CSS (::before), щоб textContent кнопки не мінявся
+      tag.className = 'zusatz-tag'; tag.setAttribute('aria-hidden', 'true');
+      btn.appendChild(tag);
+    }
+    if(panel.querySelector('.zusatz-note')) return;
+    const note = document.createElement('p');
+    note.className = 'zusatz-note';
+    note.innerHTML = '<b>Zusatz</b> — додаткове завдання для тих, хто хоче більше. На результат уроку не впливає.';
+    const title = panel.querySelector('.panel-title');
+    if(title) title.insertAdjacentElement('afterend', note);
+    else panel.insertBefore(note, panel.firstChild);
+  });
+}
+if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initZusatz);
+else initZusatz();
 
 /* ---------- Український переклад інструкцій — згорнутий (з 2026-12-06) ----------
    Лише на сторінках УРОКІВ (є LEKTION_KLAS): блок .ua-note, що є ПЕРЕКЛАДОМ

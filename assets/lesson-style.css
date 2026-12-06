@@ -198,6 +198,17 @@ h2.panel-title{
 .ua-note dt::after{content:" — ";}
 .ua-note dd{margin:0 0 6px; display:inline;}
 .ua-note dd::after{content:"\A"; white-space:pre;}
+/* Zusatz — додаткова вкладка уроку (lesson-interactions.js → initZusatz) */
+.tab-btn.tab-zusatz{border-style:dashed;}
+.tab-btn .zusatz-tag::before{
+  content:"Zusatz"; margin-left:6px; padding:1px 7px; border-radius:999px;
+  font-size:10.5px; font-weight:700; letter-spacing:.02em; vertical-align:1px;
+  background:var(--mustard-soft); color:var(--ink);
+}
+.zusatz-note{
+  margin:-4px 0 16px; padding:8px 12px; border-radius:10px;
+  background:var(--mustard-soft); font-size:14px; line-height:1.5;
+}
 /* згорнутий переклад інструкції в уроках (lesson-interactions.js → initUaFold) */
 .ua-note.ua-fold:not(.is-open){background:transparent; border-left:none; padding:0;}
 .ua-note.ua-fold:not(.is-open) .ua-body{display:none;}
