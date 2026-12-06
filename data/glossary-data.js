@@ -1614,5 +1614,17 @@ const GLOSSARY = [
   {de: "die Ankunft (die Ankünfte)", uk: "прибуття, приліт", klas: "9", modul: "C", lektion: 7},
   {de: "die Reiseroute (die Reiserouten)", uk: "маршрут подорожі", klas: "9", modul: "C", lektion: 7},
   {de: "selten (Ja, aber selten.)", uk: "рідко (Так, але рідко.)", klas: "9", modul: "C", lektion: 7},
-  {de: "der Gesprächspartner / die Gesprächspartnerin", uk: "співрозмовник / співрозмовниця", klas: "9", modul: "C", lektion: 7}
+  {de: "der Gesprächspartner / die Gesprächspartnerin", uk: "співрозмовник / співрозмовниця", klas: "9", modul: "C", lektion: 7},
+  {de: "der Datenschutz", uk: "захист даних", klas: "9", modul: "C", lektion: 8},
+  {de: "der Diebstahl (die Diebstähle)", uk: "крадіжка", klas: "9", modul: "C", lektion: 8},
+  {de: "der Betrüger (die Betrüger)", uk: "шахрай", klas: "9", modul: "C", lektion: 8},
+  {de: "das Passwort (die Passwörter)", uk: "пароль", klas: "9", modul: "C", lektion: 8},
+  {de: "hochladen (trennbar) (Fotos hochladen)", uk: "завантажувати в мережу (завантажувати фото)", klas: "9", modul: "C", lektion: 8},
+  {de: "löschen", uk: "видаляти, стирати", klas: "9", modul: "C", lektion: 8},
+  {de: "sperren", uk: "блокувати", klas: "9", modul: "C", lektion: 8},
+  {de: "melden (Verstöße melden)", uk: "повідомляти, скаржитися (повідомляти про порушення)", klas: "9", modul: "C", lektion: 8},
+  {de: "vertrauenswürdig", uk: "надійний, вартий довіри", klas: "9", modul: "C", lektion: 8},
+  {de: "auffindbar", uk: "такий, що його можна знайти", klas: "9", modul: "C", lektion: 8},
+  {de: "das Sonderzeichen (die Sonderzeichen)", uk: "спеціальний символ (у паролі)", klas: "9", modul: "C", lektion: 8},
+  {de: "preisgeben (trennbar) (Informationen preisgeben)", uk: "розголошувати (викладати інформацію про себе)", klas: "9", modul: "C", lektion: 8}
 ];

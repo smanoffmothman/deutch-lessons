@@ -1528,5 +1528,17 @@ const LESSONS = [
     gram: ["infinitiv-um-zu", "adverbien"],
     hook: "undu",
     dz: "Mein Website-Tipp für die Klasse: 1) Wähle eine Website (oder App), die du oft besuchst und die auch für deine Mitschüler nützlich sein kann – zum Beispiel einen Onlinekurs, ein Nachrichtenportal, einen Reiseblog oder eine Informationssite. 2) Mach eine Karte (A5) mit einem Steckbrief: Name der Website, Art der Website (wie in Üb. 1), Wozu besucht man sie?, Wie oft besuchst du sie?, Was gefällt dir dort besonders? 3) Schreib dazu 5–6 Sätze. Benutze „Man besucht diese Website, um … zu …“, einen Satz mit „statt … zu“ oder „ohne … zu“ und Wörter wie „meistens, oft, manchmal, selten“. 4) Bonus: Denk an die Personen aus Üb. 2. Welche ukrainische Website oder App würdest du Frau Schuhmann, Jan oder Katja empfehlen? Schreib einen Satz. 5) Lern die Wörter aus der Stunde. Nächstes Mal machen wir eine Wandzeitung „Unsere Website-Tipps“ und wählen gemeinsam die nützlichste Website."
+  },
+  {
+    klas: "9",
+    modul: "C",
+    lektion: 8,
+    nazva: "Sicher im Internet",
+    opys: "Безпека в інтернеті: читаємо текст «Es ist wichtig zu wissen» про небезпеки в мережі (Datendiebstahl, Cybermobbing, Kontaktversuche von Fremden) і визначаємо, що правда, а що ні, перетворюємо поради на наказовий спосіб (Gib dein Passwort niemandem! Lade keine privaten Fotos hoch!), пояснюємо їх із damit, розрізняємо безпечну й ризиковану поведінку онлайн і пишемо, які поради вважаємо найважливішими.",
+    file: "klas-9/modul-c/lektion-8.html",
+    nove: true,
+    gram: ["imperativ", "finalsaetze"],
+    hook: "fehler",
+    dz: "Ein Sicherheits-Plakat für die 5. Klasse: 1) Sammle mit deiner Familie weitere Tipps für eine sichere Internetnutzung – mindestens drei Tipps, die nicht im Text aus Üb. 2 stehen (z. B. zu Fotos, Onlinespielen oder Nachrichten von Fremden). 2) Mach ein Plakat (A4) „Sicher im Netz – 7 Tipps“: Schreib sieben Tipps im Imperativ (du-Form), zwei davon mit „damit“ (z. B. „Lade keine privaten Fotos hoch, damit …“). 3) Mal zu jedem Tipp ein kleines Symbol. 4) Markiere den Tipp, den du am wichtigsten findest, und schreib darunter einen Satz: „Ich finde diesen Tipp am wichtigsten, weil …“. 5) Lern die neuen Wörter. Nächstes Mal hängen wir die Plakate auf und wählen gemeinsam die sieben besten Tipps für unsere Klasse."
   }
 ];
