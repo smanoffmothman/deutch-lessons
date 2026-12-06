@@ -38,7 +38,7 @@
       <div>
         <span class="hero-badge">СОТНИКОВА · 9 КЛАС</span>
         <h1>Lektion 4 · Modul A: Natur, Klima und Wetter</h1>
-        <p class="sub">Урок про погоду й клімат: кліматичні пояси, температура, опади, прогноз погоди й народні прикмети. Умовні речення з wenn і falls, wenn чи ob. Текст і діалог з озвученням, вправи, говоріння, письмо і підсумковий тест.</p>
+        <p class="sub">Урок про погоду й клімат: кліматичні пояси, температура, опади, прогноз погоди й народні прикмети. Умовні речення з wenn і falls; wenn — «якщо» і «коли». Текст і діалог з озвученням, вправи, говоріння, письмо і підсумковий тест.</p>
         <div class="kn-meta" id="knMeta"></div>
       </div>
       <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
@@ -118,20 +118,22 @@
       </div>
 
       <div class="card">
-        <p class="section-label" style="margin:0 0 8px;">2. wenn чи ob?</p>
-        <p>Українське «чи» в непрямому питанні — це <b>ob</b>, не wenn. «Якщо» — <b>wenn</b>.</p>
+        <p class="section-label" style="margin:0 0 8px;">2. wenn: «якщо» чи «коли»?</p>
+        <p>В українській «якщо» і «коли» — різні слова. Німецьке <b>wenn</b> означає обидва, а що саме — видно з контексту. Питальне «коли?» — це <b>wann</b>.</p>
         <div class="tb-wrap"><table class="gtable">
           <tr><th>Українською</th><th>Німецькою</th></tr>
-          <tr><td>Я не знаю, <b>чи</b> буде дощ.</td><td>Ich weiß nicht, <b>ob</b> es regnet.</td></tr>
           <tr><td><b>Якщо</b> буде дощ, ми лишимося вдома.</td><td><b>Wenn</b> es regnet, bleiben wir zu Hause.</td></tr>
+          <tr><td><b>Коли</b> тиск швидко падає, скоро буде негода.</td><td><b>Wenn</b> der Luftdruck schnell fällt, kommt bald schlechtes Wetter.</td></tr>
+          <tr><td><b>Коли</b> ви їдете до озера?</td><td><b>Wann</b> fahrt ihr zum See?</td></tr>
         </table></div>
+        <div class="merke">Де можна сказати «якщо» — підійде й <b>falls</b>: <b>Falls</b> es regnet, … Де «коли» — лише <b>wenn</b>.</div>
       </div>
 
       <div class="card">
         <p class="section-label" style="margin:0 0 8px;">3. Типові помилки</p>
         <p>✗ Wenn es regnet, wir bleiben zu Hause. → ✓ Wenn es regnet, <b>bleiben wir</b> zu Hause.</p>
         <p>✗ Wenn morgen ist es sonnig, … → ✓ Wenn es morgen sonnig <b>ist</b>, …</p>
-        <p>✗ Ich weiß nicht, wenn es schneit. → ✓ Ich weiß nicht, <b>ob</b> es schneit.</p>
+        <p>✗ Wann es regnet, bleiben wir zu Hause. → ✓ <b>Wenn</b> es regnet, … <i>(wann — лише питання «коли?»)</i></p>
         <p>✗ Falls fällt der Luftdruck, … → ✓ Falls der Luftdruck <b>fällt</b>, …</p>
       </div>
       <div class="check-bar">
@@ -295,8 +297,8 @@
       <div class="card" id="test-list">
         <div class="fill-item"><span class="num">7)</span> Wenn es regnet,
           <select class="blank inline" data-ans="bleiben wir"><option value="">—</option><option>wir bleiben</option><option>bleiben wir</option><option>wir bleiben dann</option></select> zu Hause.</div>
-        <div class="fill-item"><span class="num">8)</span> Ich weiß nicht,
-          <select class="blank inline" data-ans="ob"><option value="">—</option><option>wenn</option><option>ob</option><option>falls</option></select> es morgen schneit.</div>
+        <div class="fill-item"><span class="num">8)</span> 
+          <select class="blank inline" data-ans="Wann"><option value="">—</option><option>Wenn</option><option>Wann</option><option>Falls</option></select> fahrt ihr zum See? — Am Samstag.</div>
         <div class="fill-item"><span class="num">9)</span> 
           <select class="blank inline" data-ans="Falls"><option value="">—</option><option>Falls</option><option>Ob</option><option>Wann</option></select> es Gewitter gibt, fahren wir nicht los.</div>
         <div class="fill-item"><span class="num">10)</span> Die Temperatur
@@ -421,7 +423,7 @@
     {say: "Falls es regnet, bleiben wir zu Hause.", uk: "Якщо піде дощ, ми лишимося вдома."},
     {say: "In Leipzig herrscht ein gemäßigtes Klima.", uk: "У Лейпцигу помірний клімат."},
     {say: "Die Durchschnittstemperatur beträgt zehn Grad.", uk: "Середня температура становить десять градусів."},
-    {say: "Ich weiß nicht, ob es morgen schneit.", uk: "Я не знаю, чи завтра піде сніг."}
+    {say: "Wenn es kalt ist, trage ich eine Mütze.", uk: "Коли холодно, я ношу шапку."}
   ]);
 
   // Test
@@ -436,7 +438,7 @@
   wireBlanks('test');
   buildFixError('test-fix', [
     {s: "Wenn morgen die Sonne scheinen, fahren wir Rad.", wrong: 4, fix: "scheint"},
-    {s: "Ich weiß nicht, wenn es morgen schneit.", wrong: 3, fix: "ob"},
+    {s: "Wann es regnet, bleiben wir zu Hause.", wrong: 0, fix: "Wenn"},
     {s: "Falls es Gewitter gibt, bleiben wir zu Hause.", ok: true},
     {s: "In Deutschland herrscht ein gemäßigtes Klimazone.", wrong: 5, fix: "Klima"}
   ]);
