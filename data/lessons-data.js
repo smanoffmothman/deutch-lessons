@@ -1516,5 +1516,17 @@ const LESSONS = [
     gram: ["starke-verben", "tempusformen", "relativsaetze"],
     hook: "prognose",
     dz: "Ein Plakat über die Loreley: 1) Lern die erste Strophe des Gedichts „Die Loreley“ auswendig. 2) Recherchiere zum Loreley-Felsen: Wo liegt er? Wie hoch ist er? Warum war diese Stelle am Rhein für Schiffer gefährlich? 3) Finde ein anderes Gedicht, ein Lied oder eine Geschichte über die Loreley (z. B. „Zu Bacharach am Rheine“ von Clemens Brentano oder „Der Handstand auf der Loreley“ von Erich Kästner). Schreib dazu: Titel, Autor/in, Jahr und 2–3 Sätze zum Inhalt im Präsens. 4) Mach ein Plakat oder 4–5 Folien für eine kurze Präsentation (1–2 Minuten): ein Bild vom Felsen, Infos zum Felsen, das Werk, das du gefunden hast, und deine Lieblingszeile aus Heines Gedicht. Benutze mindestens zwei Verben im Präteritum und einen Relativsatz (z. B. „Die Loreley ist eine Frau, die …“). 5) Lern die neuen Wörter. Nächstes Mal präsentieren wir die Plakate und sagen die erste Strophe auswendig auf: Wessen Plakat gefällt der Klasse am besten?"
+  },
+  {
+    klas: "9",
+    modul: "C",
+    lektion: 7,
+    nazva: "Die Rolle des Internets in unserem Leben",
+    opys: "Роль інтернету в нашому житті: з'ясовуємо, навіщо відвідують різні сайти (Onlineshops besucht man, um online einzukaufen), визначаємо рід за останньою частиною слова (der Onlineshop, das Nachrichtenportal), підбираємо сайт до ситуації й розповідаємо про людей з um … zu, statt … zu, ohne … zu, опитуємо одне одного (Besuchst du Internetforen? – Ja, aber selten.) з kein / nicht і пишемо, навіщо і як часто ми самі користуємося інтернетом.",
+    file: "klas-9/modul-c/lektion-7.html",
+    nove: true,
+    gram: ["infinitiv-um-zu", "adverbien"],
+    hook: "undu",
+    dz: "Mein Website-Tipp für die Klasse: 1) Wähle eine Website (oder App), die du oft besuchst und die auch für deine Mitschüler nützlich sein kann – zum Beispiel einen Onlinekurs, ein Nachrichtenportal, einen Reiseblog oder eine Informationssite. 2) Mach eine Karte (A5) mit einem Steckbrief: Name der Website, Art der Website (wie in Üb. 1), Wozu besucht man sie?, Wie oft besuchst du sie?, Was gefällt dir dort besonders? 3) Schreib dazu 5–6 Sätze. Benutze „Man besucht diese Website, um … zu …“, einen Satz mit „statt … zu“ oder „ohne … zu“ und Wörter wie „meistens, oft, manchmal, selten“. 4) Bonus: Denk an die Personen aus Üb. 2. Welche ukrainische Website oder App würdest du Frau Schuhmann, Jan oder Katja empfehlen? Schreib einen Satz. 5) Lern die Wörter aus der Stunde. Nächstes Mal machen wir eine Wandzeitung „Unsere Website-Tipps“ und wählen gemeinsam die nützlichste Website."
   }
 ];
