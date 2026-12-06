@@ -270,5 +270,18 @@
   {de: "sich informieren über (+ Akk.)", uk: "дізнаватися про, шукати інформацію про", r: "l3-b"},
   {de: "in Kontakt bleiben", uk: "підтримувати зв'язок", r: "l3-b"},
   {de: "sicher", uk: "безпечний, надійний; певний", r: "l3-b", note: "ein sicheres Passwort"},
-  {de: "der Spitzname, -n", uk: "прізвисько", r: "l3-b"}
+  {de: "der Spitzname, -n", uk: "прізвисько", r: "l3-b"},
+  // ---- Lektion 3 · Modul D: Geschichtenzeit ----
+  {de: "die Nachhilfe", uk: "репетиторство, додаткові заняття", r: "l3-d", note: "Nachhilfe geben / bekommen"},
+  {de: "die Klassenarbeit, -en", uk: "контрольна робота", r: "l3-d", note: "die Mathearbeit — контрольна з математики"},
+  {de: "die Bruchrechnung", uk: "дії з дробами", r: "l3-d"},
+  {de: "der Ton, -ö-e", uk: "звук", r: "l3-d"},
+  {de: "die Kamera, -s", uk: "камера", r: "l3-d"},
+  {de: "der Bildschirm, -e", uk: "екран", r: "l3-d"},
+  {de: "die Verbindung, -en", uk: "зв'язок, з'єднання", r: "l3-d"},
+  {de: "die Lernmethode, -n", uk: "метод навчання", r: "l3-d"},
+  {de: "die Unterstützung", uk: "підтримка, допомога", r: "l3-d"},
+  {de: "prüfen", uk: "перевіряти", r: "l3-d"},
+  {de: "sich lohnen", uk: "бути вартим, окупатися", r: "l3-d", note: "Das hat sich gelohnt!"},
+  {de: "bemerken", uk: "помічати", r: "l3-d"}
 ];
