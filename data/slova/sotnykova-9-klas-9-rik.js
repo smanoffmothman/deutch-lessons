@@ -359,5 +359,19 @@
   {de: "wild", uk: "дикий", r: "l4-c"},
   {de: "wertvoll", uk: "цінний", r: "l4-c"},
   {de: "entspannend", uk: "заспокійливий, що дає відпочити", r: "l4-c"},
-  {de: "der Winterschlaf", uk: "зимова сплячка", r: "l4-c"}
+  {de: "der Winterschlaf", uk: "зимова сплячка", r: "l4-c"},
+  // ---- Lektion 4 · Modul E: Geschichtenzeit ----
+  {de: "der Förster, - / die Försterin, -nen", uk: "лісник, лісничка", r: "l4-e"},
+  {de: "der Setzling, -e", uk: "саджанець", r: "l4-e"},
+  {de: "die Schaufel, -n", uk: "лопата", r: "l4-e"},
+  {de: "graben (gräbt), grub, hat gegraben", uk: "копати", r: "l4-e"},
+  {de: "das Loch, -ö-er", uk: "яма, діра", r: "l4-e"},
+  {de: "die Wurzel, -n", uk: "корінь", r: "l4-e"},
+  {de: "die Erde", uk: "земля, ґрунт", r: "l4-e"},
+  {de: "gießen, goss, hat gegossen", uk: "поливати", r: "l4-e"},
+  {de: "das Laub", uk: "опале листя", r: "l4-e"},
+  {de: "der Igel, -", uk: "їжак", r: "l4-e"},
+  {de: "der Matsch", uk: "багнюка, болото", r: "l4-e"},
+  {de: "das Schild, -er", uk: "табличка, вивіска", r: "l4-e"},
+  {de: "wachsen (wächst), wuchs, ist gewachsen", uk: "рости", r: "l4-e"}
 ];
