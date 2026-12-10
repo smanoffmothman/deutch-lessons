@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 4, Modul D: Wiederholung — Німецька мова 9 клас Сотникова · DeutschHeft</title>
+<link rel="stylesheet" href="../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/material-style.css">
+<link rel="stylesheet" href="../../assets/pidruchnyk.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../assets/site-nav.js"></script>
+<script>renderSiteNav('siteNav', { root: '../../', active: 'pidruchnyky' });</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">СОТНИКОВА · 9 КЛАС</span>
+        <h1>Lektion 4 · Modul D: Wiederholung</h1>
+        <p class="sub">Повторення всього Lektion 4: погода й клімат, охорона довкілля, тварини під загрозою. Умовні речення з wenn і falls, denn і deshalb, bedrohen + Akk. Бліц, кросворд, сортування, чат з Остапом, говоріння і тест на 18 завдань.</p>
+        <div class="kn-meta" id="knMeta"></div>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="woerter" aria-selected="true">Wörter</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Blitz</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Kreuzworträtsel</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Sortieren</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Fehler</button>
+    <button class="tab-btn" data-tab="ub5">Üb. 5 · Chat</button>
+    <button class="tab-btn" data-tab="sprechen">Sprechen</button>
+    <button class="tab-btn" data-tab="test">Test</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== WÖRTER — усі слова Lektion 4 (збираються самі) ===== -->
+    <section class="panel active" id="panel-woerter">
+      <p class="section-label">Wörter</p>
+      <h2 class="panel-title">Усі слова Lektion 4</h2>
+      <p class="lead">Тут зібрано слова всіх модулів Lektion 4. Перевір себе в «Картки ▶» і познач ☆ ті, які ще не пам'ятаєш, — їх варто повторити перед тестом.</p>
+      <div class="card"><div id="matWords"></div></div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('ub1')">Zu den Übungen</button>
+      </div>
+    </section>
+    <!-- ===== Üb. 1: бліц ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Blitz: 60 Sekunden</h2>
+      <p class="lead">Розминка на швидкість: скільки слів Lektion 4 ти перекладеш за 60 секунд? У бал не йде — це гра. Спробуй побити власний рекорд!</p>
+      <div class="card" id="ub1-blitz"></div>
+    </section>
+
+    <!-- ===== Üb. 2: кросворд ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">Kreuzworträtsel: Umwelt und Natur</h2>
+      <p class="lead">Торкнися клітинки чи підказки й пиши слово (ще раз по клітинці — інший напрямок). Артиклі писати не треба. ä ö ü — з панелі внизу.</p>
+      <div class="card" id="ub2-kw"></div>
+    </section>
+
+    <!-- ===== Üb. 3: сортування ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Wetter, Umwelt oder Tiere?</h2>
+      <p class="lead">Розклади слова по трьох кошиках: натисни слово, потім кошик.</p>
+      <div class="card" id="ub3-sort"></div>
+    </section>
+
+    <!-- ===== Üb. 4: знайди помилку ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Finde den Fehler</h2>
+      <p class="lead">Граматика всього Lektion: умовні речення з wenn і falls, denn і deshalb, bedrohen + Akk. Знайди помилку й виправ її — або натисни «Fehlerfrei».</p>
+      <div class="card" id="ub4-fix"></div>
+    </section>
+
+    <!-- ===== Üb. 5: чат ===== -->
+    <section class="panel" id="panel-ub5">
+      <p class="section-label">Üb. 5</p>
+      <h2 class="panel-title">Ostap fragt</h2>
+      <p class="lead">Остап зі Львова пише тобі: його клас готує проєкт «Клімат і довкілля в Німеччині». Вибирай правильну відповідь.</p>
+      <div class="card" id="ub5-chat"></div>
+    </section>
+
+    <!-- ===== SPRECHEN ===== -->
+    <section class="panel" id="panel-sprechen">
+      <p class="section-label">Sprechen</p>
+      <h2 class="panel-title">Sprich mal!</h2>
+      <p class="lead">Спершу вимов фрази в 🎤, потім відповідай уголос на запитання й порівнюй зі зразком.</p>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">🎤 Sprich nach</p>
+        <div id="sprechen-speak"></div>
+      </div>
+      <div class="card" data-no-report>
+        <div class="qa">
+          <label>1. Wie ist das Klima in deiner Region?</label>
+          <button class="btn secondary" type="button" data-reveal="spr1">Muster zeigen</button>
+          <div class="reveal" id="spr1">Bei uns herrscht ein gemäßigt kontinentales Klima. Die Sommer sind heiß, die Winter kalt und oft schneereich. Wenn im Frühling der Schnee schmilzt, gibt es viel Matsch.</div>
+        </div>
+        <div class="qa">
+          <label>2. Was machst du für die Umwelt? Warum?</label>
+          <button class="btn secondary" type="button" data-reveal="spr2">Muster zeigen</button>
+          <div class="reveal" id="spr2">Ich fahre mit dem Rad zur Schule, denn das ist umweltfreundlich. Zu Hause trennen wir den Müll. Ich schalte immer das Licht aus, deshalb ist unsere Stromrechnung kleiner geworden.</div>
+        </div>
+        <div class="qa">
+          <label>3. Welches Tier ist in deinem Land in Gefahr? Was bedroht es?</label>
+          <button class="btn secondary" type="button" data-reveal="spr3">Muster zeigen</button>
+          <div class="reveal" id="spr3">In der Ukraine ist zum Beispiel der Luchs in Gefahr. Man holzt seine Wälder ab, und manche Menschen jagen ihn illegal. Deshalb braucht er besonderen Schutz.</div>
+        </div>
+        <div class="qa">
+          <label>4. Was machst du, wenn das Wetter am Wochenende schlecht ist?</label>
+          <button class="btn secondary" type="button" data-reveal="spr4">Muster zeigen</button>
+          <div class="reveal" id="spr4">Wenn es am Wochenende regnet, bleibe ich zu Hause und lese. Falls es nur ein bisschen regnet, gehe ich trotzdem mit Freunden spazieren — mit einem guten Regenschirm.</div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== TEST — на весь Lektion ===== -->
+    <section class="panel" id="panel-test">
+      <p class="section-label">Test</p>
+      <h2 class="panel-title">Test zu Lektion 4</h2>
+      <p class="lead">Підсумковий тест на весь Lektion 4: 18 завдань. Кожна відповідь — з першої спроби, виправити не можна. Результат тесту — це бал у «Fertig!» і у звіті для вчителя.</p>
+      <div class="card" id="test-quiz"></div>
+      <div class="card" id="test-list">
+        <div class="fill-item"><span class="num">9)</span> Wenn es regnet,
+          <select class="blank inline" data-ans="bleiben wir"><option value="">—</option><option>wir bleiben</option><option>bleiben wir</option><option>bleiben</option></select> zu Hause.</div>
+        <div class="fill-item"><span class="num">10)</span> 
+          <select class="blank inline" data-ans="Wann"><option value="">—</option><option>Wenn</option><option>Wann</option><option>Falls</option></select> fahrt ihr zum See? — Am Samstag.</div>
+        <div class="fill-item"><span class="num">11)</span> Es schneit, deshalb
+          <select class="blank inline" data-ans="fahre ich"><option value="">—</option><option>ich fahre</option><option>fahre ich</option><option>fahre</option></select> mit der Straßenbahn.</div>
+        <div class="fill-item"><span class="num">12)</span> Ich spare Strom, denn
+          <select class="blank inline" data-ans="das ist"><option value="">—</option><option>ist das</option><option>das ist</option><option>das</option></select> gut für die Umwelt.</div>
+        <div class="fill-item"><span class="num">13)</span> Neue Straßen bedrohen
+          <select class="blank inline" data-ans="den"><option value="">—</option><option>dem</option><option>den</option><option>der</option></select> Feldhamster.</div>
+        <div class="fill-item"><span class="num">14)</span> Diese Tierart
+          <select class="blank inline" data-ans="ist"><option value="">—</option><option>hat</option><option>ist</option><option>wird</option></select> schon lange ausgestorben.</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="test-check">Prüfen</button>
+        <button class="btn secondary" id="test-reset">Zurücksetzen</button>
+        <span class="score-pill" id="test-score"></span>
+      </div>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">Finde den Fehler</p>
+        <div id="test-fix"></div>
+      </div>
+    </section>
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="knGram"></div>
+      </div>
+
+      <div class="card kn-audio-card" hidden><div class="kn-audio" id="knAudio"></div></div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">Weiter im Buch</p>
+        <div class="kn-nav" id="knNext"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+      <p class="kn-disclaimer" id="knDisclaimer"></p>
+    </section>
+  </main>
+</div>
+
+<script src="../../data/pidruchnyky-data.js"></script>
+<script src="../../data/slova/sotnykova-9-klas-9-rik.js"></script>
+<script src="../../data/grammar-data.js"></script>
+<script src="../../assets/lesson-interactions.js"></script>
+<script src="../../assets/material-reader.js"></script>
+<script src="../../assets/pidruchnyk.js"></script>
+<script>
+  const KN_BOOK = "sotnykova-9-klas-9-rik";
+  const KN_UNIT = "l4-d";
+
+  // Тест — режим контрольної; тренування й 🎤 не йдуть у бал
+  enableTestMode({exclude: ['ub1', 'ub2', 'ub3', 'ub4', 'ub5', 'sprechen']});
+
+  // Üb. 1: бліц — усі слова Lektion 4 з файлу слів (без однакових перекладів)
+  const blitzPairs = [], blitzSeen = new Set();
+  ((window.SLOVA && window.SLOVA[KN_BOOK]) || []).filter(w => /^l4-/.test(w.r)).forEach(w => {
+    const de = w.de.split(' / ')[0].split(',')[0].replace(/\s*\(.*?\)/g, '').trim();
+    const uk = w.uk.split(' / ')[0].trim();
+    const key = uk.split(/[,;]/)[0].trim().toLowerCase();
+    if (!de || /^(der|die|das)$/i.test(de) || blitzSeen.has(key)) return;
+    blitzSeen.add(key);
+    blitzPairs.push([de, uk]);
+  });
+  buildBlitz('ub1-blitz', {pairs: blitzPairs, seconds: 60, dir: "de-uk"});
+
+  // Üb. 2: кросворд
+  buildCrossword('ub2-kw', [
+    ["Klima", "клімат (das)"],
+    ["Nebel", "туман (der)"],
+    ["Gewitter", "гроза (das)"],
+    ["Strom", "електрика (der)"],
+    ["Heizung", "опалення (die)"],
+    ["Abgase", "вихлопні гази (die, Pl.)"],
+    ["Ernte", "урожай (die)"],
+    ["Feldhamster", "польовий хомʼяк (der)"],
+    ["Igel", "їжак (der)"],
+    ["Wurzel", "корінь (die)"]
+  ]);
+
+  // Üb. 3: сортування
+  buildSort('ub3-sort', {
+    buckets: ["Wetter und Klima", "Umweltschutz", "Tiere und Natur"],
+    items: [
+      {t: "der Luftdruck", b: "Wetter und Klima"}, {t: "kontinental", b: "Wetter und Klima"}, {t: "die Niederschläge", b: "Wetter und Klima"}, {t: "das Gewitter", b: "Wetter und Klima"},
+      {t: "Strom sparen", b: "Umweltschutz"}, {t: "die Mülltrennung", b: "Umweltschutz"}, {t: "die Solaranlage", b: "Umweltschutz"}, {t: "lüften", b: "Umweltschutz"},
+      {t: "die Tierart", b: "Tiere und Natur"}, {t: "der Lebensraum", b: "Tiere und Natur"}, {t: "aussterben", b: "Tiere und Natur"}, {t: "der Winterschlaf", b: "Tiere und Natur"}
+    ]
+  });
+
+  // Üb. 4: знайди помилку
+  buildFixError('ub4-fix', [
+    {s: "Wenn es schneit, bleiben wir zu Hause.", ok: true},
+    {s: "Wann es regnet, nehme ich den Bus.", wrong: 0, fix: "Wenn"},
+    {s: "Wenn morgen die Sonne scheinen, fahren wir Rad.", wrong: 4, fix: "scheint"},
+    {s: "Es schneit, denn bleibe ich zu Hause.", wrong: 2, fix: "deshalb"},
+    {s: "Ich fahre Rad, weil das ist gesund.", wrong: 3, fix: "denn"},
+    {s: "Neue Straßen bedrohen dem Feldhamster.", wrong: 3, fix: "den"},
+    {s: "Der Dodo ist schon lange ausgestorben.", ok: true}
+  ]);
+
+  // Üb. 5: чат
+  buildChat('ub5-chat', {
+    partner: "Ostap",
+    steps: [
+      {them: "Hi! Unser Projekt heißt „Klima und Umwelt in Deutschland“. Wie ist das Klima in Leipzig?"},
+      {you: ["Bei uns herrscht ein gemäßigtes Klima.", "Bei uns herrscht ein gemäßigte Klima.", "Bei uns herrscht gemäßigtes Klimazone."], correct: 0},
+      {them: "Und was macht ihr am Wochenende bei schlechtem Wetter?"},
+      {you: ["Wenn es regnet, wir gehen in die Kletterhalle.", "Wenn es regnet, gehen wir in die Kletterhalle.", "Wann es regnet, gehen wir in die Kletterhalle."], correct: 1},
+      {them: "Cool! Spart ihr in der Schule auch Energie?"},
+      {you: ["Ja, wir lüften kurz, denn das spart Energie.", "Ja, wir lüften kurz, denn spart das Energie.", "Ja, wir lüften kurz, deshalb das spart Energie."], correct: 0},
+      {them: "Und habt ihr schon Geld zurückbekommen?"},
+      {you: ["Wir haben Strom gespart, deshalb wir bekommen Geld.", "Wir haben Strom gespart, denn bekommen wir Geld.", "Wir haben Strom gespart, deshalb bekommen wir Geld."], correct: 2},
+      {them: "Letzte Frage: Welches Tier ist bei euch in Gefahr?"},
+      {you: ["Der Feldhamster. Neue Straßen bedrohen den Feldhamster.", "Der Feldhamster. Neue Straßen bedrohen dem Feldhamster.", "Der Feldhamster. Neue Straßen bedrohen auf den Feldhamster."], correct: 0},
+      {them: "Danke! Jetzt ist unser Projekt fast fertig 😊"}
+    ]
+  });
+
+  // Sprechen: 🎤
+  buildSpeak('sprechen-speak', [
+    {say: "Wenn der Luftdruck fällt, kommt Regen.", uk: "Якщо тиск падає, буде дощ."},
+    {say: "Falls es schneit, bleiben wir zu Hause.", uk: "Якщо піде сніг, ми лишимося вдома."},
+    {say: "Ich fahre Rad, denn das ist umweltfreundlich.", uk: "Я їжджу велосипедом, бо це екологічно."},
+    {say: "Es regnet, deshalb nehme ich den Bus.", uk: "Іде дощ, тому я їду автобусом."},
+    {say: "Der Feldhamster ist vom Aussterben bedroht.", uk: "Польовий хомʼяк під загрозою зникнення."}
+  ]);
+
+  // Test
+  buildQuiz('test-quiz', [
+    {q: "Wenn morgen die Sonne …, fahren wir Rad.", opts: ["scheint", "scheint sie", "scheinen"], correct: "scheint"},
+    {q: "Falls es regnet, … wir ins Kino.", opts: ["wir gehen", "gehen wir", "gehen"], correct: "gehen wir"},
+    {q: "Wir sparen Strom, … er ist teuer.", opts: ["deshalb", "denn", "weil"], correct: "denn"},
+    {q: "Die Schule spart Energie, deswegen … Geld zurück.", opts: ["sie bekommt", "bekommt sie", "bekommt"], correct: "bekommt sie"},
+    {q: "Heiße Sommer, kalte Winter — das Klima ist …", opts: ["maritim", "kontinental", "mild"], correct: "kontinental"},
+    {q: "Autos produzieren …", opts: ["Abgase", "Niederschläge", "Strom"], correct: "Abgase"},
+    {q: "Ein Tier, das bald ganz verschwinden kann, ist vom … bedroht.", opts: ["Aussterben", "Lebensraum", "Winterschlaf"], correct: "Aussterben"},
+    {q: "Bäume pflanzt man am besten im …", opts: ["Herbst", "Sommer", "Winter"], correct: "Herbst"}
+  ]);
+  wireBlanks('test');
+  buildFixError('test-fix', [
+    {s: "Die Schule spart Strom, denn bekommt sie Geld zurück.", wrong: 4, fix: "deswegen|deshalb|darum|daher"},
+    {s: "Wenn es kalt ist, trage ich eine Mütze.", ok: true},
+    {s: "Der Fuchs braucht Schutz von den Jägern.", wrong: 4, fix: "vor"},
+    {s: "In Deutschland herrscht ein gemäßigtes Klimazone.", wrong: 5, fix: "Klima"}
+  ]);
+
+  // Зразки: показати / сховати
+  document.querySelectorAll('[data-reveal]').forEach(b => b.addEventListener('click', () => {
+    document.getElementById(b.dataset.reveal).classList.toggle('show');
+  }));
+
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['⛅', '🌱', '🦔', '🏆']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+
+  initBookUnit(KN_BOOK, KN_UNIT);
+</script>
+</body>
+</html>
