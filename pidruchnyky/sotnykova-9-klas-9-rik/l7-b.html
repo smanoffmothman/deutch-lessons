@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 7, Modul B: Hier wird Deutsch gesprochen — Німецька мова 9 клас Сотникова · DeutschHeft</title>
+<link rel="stylesheet" href="../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/material-style.css">
+<link rel="stylesheet" href="../../assets/pidruchnyk.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../assets/site-nav.js"></script>
+<script>renderSiteNav('siteNav', { root: '../../', active: 'pidruchnyky' });</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">СОТНИКОВА · 9 КЛАС</span>
+        <h1>Lektion 7 · Modul B: Hier wird Deutsch gesprochen</h1>
+        <p class="sub">Урок про німецькомовні країни: листи друзів з Відня, Берна і Вадуца і радіовікторина про те, де ще говорять німецькою. Граматика — дроби (ein Drittel, die Hälfte, zwei Drittel des Landes) і підрядні речення з wo, wohin, woher, der / die / das. Текст і вікторина з озвученням, вправи, говоріння, письмо і підсумковий тест.</p>
+        <div class="kn-meta" id="knMeta"></div>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="woerter" aria-selected="true">Wörter</button>
+    <button class="tab-btn" data-tab="text">Text</button>
+    <button class="tab-btn" data-tab="gram">Grammatik</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Länderwörter</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Wie viel?</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Zwei Sätze — ein Satz</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · A, CH oder FL?</button>
+    <button class="tab-btn" data-tab="hoeren">Hören</button>
+    <button class="tab-btn" data-tab="sprechen">Sprechen</button>
+    <button class="tab-btn" data-tab="schreiben">Schreiben</button>
+    <button class="tab-btn" data-tab="test">Test</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== WÖRTER ===== -->
+    <section class="panel active" id="panel-woerter">
+      <p class="section-label">Wörter</p>
+      <h2 class="panel-title">Слова розділу</h2>
+      <p class="lead">Повтори слова перед уроком. Натисни «Картки ▶», щоб перевірити себе, і познач ☆ ті, що варто ще повторити.</p>
+      <div class="card"><div id="matWords"></div></div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('text')">Weiter zum Text</button>
+      </div>
+    </section>
+    <!-- ===== TEXT ===== -->
+    <section class="panel" id="panel-text">
+      <p class="section-label">Text</p>
+      <h2 class="panel-title">Post aus Wien, Bern und Vaduz</h2>
+      <p class="lead">9b отримала друзів з листування з Австрії, Швейцарії та Ліхтенштейну. Прочитай перші три листи. Торкнися виділеного слова, щоб побачити переклад. Потім виконай завдання під текстом.</p>
+      <div class="player">
+        <button class="play" id="play1" type="button" aria-label="Abspielen">▶</button>
+        <input type="range" id="seek1" min="0" max="100" step="0.1" value="0" aria-label="Position im Audio">
+        <span class="label" id="time1">0:00</span>
+      </div>
+      <audio id="audio1" preload="none" src="audio/l7-b-1.mp3"></audio>
+      <p class="kn-tts-note">Озвучено синтезатором мовлення — це не запис із підручника.</p>
+      <article class="mat-text" id="matText">
+        <p>Im April hat Herr Brandt für die 9b ein Projekt gestartet: Jeder bekommt einen <span class="gl" data-uk="друг (подруга) з листування" data-lemma="der Brieffreund, -e / die Brieffreundin, -nen">Brieffreund</span> oder eine Brieffreundin aus einem anderen deutschsprachigen Land. Hier sind drei der ersten Mails, die bei uns angekommen sind.</p>
+        <p>Servus aus Wien! Ich heiße Valentina und wohne in der Stadt, wo mehr als ein Fünftel aller Österreicherinnen und Österreicher lebt. Mein Lieblingsort ist ein altes <span class="gl" data-uk="кав'ярня (віденська)" data-lemma="das Kaffeehaus, -ä-er">Kaffeehaus</span>, wohin mein Opa jeden Morgen geht. Dort kann man stundenlang mit einer einzigen Tasse sitzen und Zeitung lesen — niemand schickt dich weg. Übrigens: Fast zwei Drittel der <span class="gl" data-uk="площа" data-lemma="die Fläche, -n">Fläche</span> Österreichs liegen in den <span class="gl" data-uk="Альпи" data-lemma="die Alpen (Pl.)">Alpen</span>. Im Winter fahre ich nach Tirol, woher meine Mama kommt, und fahre Ski. Ach ja, bei uns heißen Tomaten „Paradeiser“ und der Januar „Jänner“. Verwirrt? Willkommen in Österreich!</p>
+        <p>Grüezi mitenand! Ich bin Luca aus Bern. Die Schweiz hat vier <span class="gl" data-uk="державна мова" data-lemma="die Landessprache, -n">Landessprachen</span>: Deutsch, Französisch, Italienisch und Rätoromanisch. Mehr als die Hälfte der Menschen — etwa drei Fünftel — spricht Deutsch als Hauptsprache. Aber Achtung: Zu Hause sprechen wir Schweizerdeutsch, einen <span class="gl" data-uk="діалект" data-lemma="der Dialekt, -e">Dialekt</span>, den viele Deutsche kaum verstehen. In der Schule schreiben wir Hochdeutsch. In Bern gibt es einen Park, wo echte <span class="gl" data-uk="ведмідь" data-lemma="der Bär, -en">Bären</span> leben — der Bär ist das Wappentier unserer Stadt. Im Sommer schwimmen wir in der Aare, wohin halb Bern nach der Arbeit geht. Merci vielmal fürs Lesen!</p>
+        <p>Hallo aus Liechtenstein! Ich heiße Selina und wohne in Vaduz. Unser Land ist ein <span class="gl" data-uk="князівство" data-lemma="das Fürstentum, -ü-er">Fürstentum</span> und so klein, dass man es mit dem Fahrrad an einem Tag <span class="gl" data-uk="перетинати" data-lemma="durchqueren">durchqueren</span> kann. Es hat nur etwa einundvierzigtausend <span class="gl" data-uk="житель, мешканка" data-lemma="der Einwohner, - / die Einwohnerin, -nen">Einwohner</span>, und mehr als ein Drittel davon hat einen ausländischen Pass. Über Vaduz steht ein Schloss, wo die Familie des <span class="gl" data-uk="князь, княгиня" data-lemma="der Fürst, -en / die Fürstin, -nen">Fürsten</span> wohnt — besuchen kann man es leider nicht. Und noch etwas: Liechtenstein hat seit 1868 keine <span class="gl" data-uk="армія" data-lemma="die Armee, -n">Armee</span> mehr. Bezahlt wird übrigens mit Schweizer <span class="gl" data-uk="франк (валюта)" data-lemma="der Franken, -">Franken</span>.</p>
+        <p>Wir haben sofort geantwortet. Max hat Luca gefragt, ob Schweizer Schokolade wirklich die beste der Welt ist. Ayla wollte von Valentina wissen, ob man im Kaffeehaus auch Kakao bestellen kann. Und Greta hat Selina einen Comic über einen Fürsten geschickt, der sein eigenes Land mit dem Fahrrad nicht findet.</p>
+      </article>
+
+      <div class="card" id="ub-text-rf">
+        <p class="section-label" style="margin:0 0 8px;">Text verstehen</p>
+      </div>
+    </section>
+    <!-- ===== GRAMMATIK ===== -->
+    <section class="panel" id="panel-gram">
+      <p class="section-label">Grammatik</p>
+      <h2 class="panel-title">Bruchzahlen und Relativsätze</h2>
+      <p class="lead">Про країни говорять цифрами: <b>половина</b>, <b>третина</b>, <b>дві третини</b> населення. І знову допомагають підрядні речення з wo, wohin, woher.</p>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">1. Дроби</p>
+        <div class="tb-wrap"><table class="gtable">
+          <tr><th>Zahl</th><th>Deutsch</th></tr>
+          <tr><td>1/2</td><td><b>die Hälfte</b> · halb</td></tr>
+          <tr><td>1/3 · 2/3</td><td>ein Drittel · zwei Drittel</td></tr>
+          <tr><td>1/4 · 3/4</td><td>ein Viertel · drei Viertel</td></tr>
+          <tr><td>1/5 · 3/5</td><td>ein Fünftel · drei Fünftel</td></tr>
+          <tr><td>1/10</td><td>ein Zehntel</td></tr>
+        </table></div>
+        <div class="merke">Дріб = порядковий числівник + <b>-el</b>: dritt- → Drittel, viert- → Viertel. Усі дроби — <b>das</b>, пишуться з великої літери і в множині не змінюються: zwei Drittel.</div>
+      </div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">2. Дріб + Genitiv</p>
+        <p class="beispiel">zwei Drittel <b>des Landes</b> · die Hälfte <b>der Menschen</b> · ein Fünftel <b>aller Österreicher</b><br>mehr als ein Drittel <b>davon</b> · drei Viertel <b>von uns</b></p>
+        <div class="merke">Після дробу — Genitiv (української «дві третини <b>країни</b>») або von + Dativ. halb — прикметник: ein <b>halbes</b> Jahr; про частину людей — лише <b>die Hälfte</b>.</div>
+      </div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">3. Relativsätze: повторення</p>
+        <p class="beispiel">Wien ist die Stadt, <b>wo</b> Valentina wohnt. · Tirol ist die Region, <b>woher</b> ihre Mama kommt. · Die Aare ist der Fluss, <b>wohin</b> halb Bern geht. · Schweizerdeutsch ist ein Dialekt, <b>den</b> viele Deutsche kaum verstehen.</p>
+        <div class="merke">Про місце — wo / wohin / woher; про людей і речі — der / die / das (у потрібному відмінку).</div>
+      </div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">4. Типові помилки</p>
+        <p>✗ Halb der Schüler kommt aus Leipzig. → ✓ <b>Die Hälfte</b> der Schüler …</p>
+        <p>✗ zwei Dritteln des Landes → ✓ zwei <b>Drittel</b> des Landes <i>(без -n)</i></p>
+        <p>✗ zwei Drittel von Land → ✓ zwei Drittel <b>des Landes</b></p>
+        <p>✗ Das ist ein Dialekt, wo viele nicht verstehen. → ✓ …, <b>den</b> viele nicht verstehen. <i>(діалект — не місце)</i></p>
+      </div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('ub1')">Zu den Übungen</button>
+      </div>
+    </section>
+    <!-- ===== Üb. 1 ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Länderwörter</h2>
+      <p class="lead">Що означає слово? Вибери переклад.</p>
+      <div class="card" id="ub1-list"></div>
+    </section>
+
+    <!-- ===== Üb. 2 ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">Wie viel ist das?</h2>
+      <p class="lead">Вибери дріб, який відповідає числу в дужках, або правильну форму.</p>
+      <div class="card" id="ub2-list">
+        <div class="fill-item"><span class="num">1)</span> Mehr als
+          <select class="blank inline" data-ans="die Hälfte"><option value="">—</option><option>die Hälfte</option><option>halb</option><option>ein Halb</option></select> der Schweizer spricht Deutsch. (1/2)</div>
+        <div class="fill-item"><span class="num">2)</span> Fast
+          <select class="blank inline" data-ans="zwei Drittel"><option value="">—</option><option>zwei Dritte</option><option>zwei Drittel</option><option>zwei Dritteln</option></select> Österreichs liegen in den Alpen. (2/3)</div>
+        <div class="fill-item"><span class="num">3)</span> Mehr als
+          <select class="blank inline" data-ans="ein Drittel"><option value="">—</option><option>ein Drittel</option><option>ein Dritter</option><option>eine Drittel</option></select> der Einwohner Liechtensteins hat einen ausländischen Pass. (1/3)</div>
+        <div class="fill-item"><span class="num">4)</span> 
+          <select class="blank inline" data-ans="drei Viertel"><option value="">—</option><option>drei Viertel</option><option>drei Vierteln</option><option>drei Vierten</option></select> der 9b schauen jede Woche Serien online. (3/4)</div>
+        <div class="fill-item"><span class="num">5)</span> Zwei Drittel
+          <select class="blank inline" data-ans="des Landes"><option value="">—</option><option>des Landes</option><option>von Land</option><option>das Land</option></select> sind Berge.</div>
+        <div class="fill-item"><span class="num">6)</span> In Wien lebt mehr als
+          <select class="blank inline" data-ans="ein Fünftel"><option value="">—</option><option>ein Fünftel</option><option>ein Fünfte</option><option>fünf Teil</option></select> aller Österreicher. (1/5)</div>
+        <div class="fill-item"><span class="num">7)</span> Valentina hat ein
+          <select class="blank inline" data-ans="halbes"><option value="">—</option><option>halbe</option><option>halbes</option><option>Hälfte</option></select> Jahr in Bern gelebt. (1/2)</div>
+        <div class="fill-item"><span class="num">8)</span> Nur
+          <select class="blank inline" data-ans="ein Zehntel"><option value="">—</option><option>ein Zehntel</option><option>ein Zehnte</option><option>zehn Teil</option></select> der Klasse war schon in der Schweiz. (1/10)</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub2-check">Prüfen</button>
+        <button class="btn secondary" id="ub2-reset">Zurücksetzen</button>
+        <span class="score-pill" id="ub2-score"></span>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 3 ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Zwei Sätze — ein Satz</h2>
+      <p class="lead">Зʼєднай два речення: wo / wohin / woher — для місця, der / die / das — для людей і речей.</p>
+      <div class="card" id="ub3-tr"></div>
+    </section>
+
+    <!-- ===== Üb. 4 ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Österreich, Schweiz oder Liechtenstein?</h2>
+      <p class="lead">До якої країни це належить? Натисни картку, потім кошик.</p>
+      <div class="card" id="ub4-sort"></div>
+    </section>
+    <!-- ===== HÖREN ===== -->
+    <section class="panel" id="panel-hoeren">
+      <p class="section-label">Hören</p>
+      <h2 class="panel-title">Radioquiz: Hier wird Deutsch gesprochen</h2>
+      <p class="lead">Ніна проводить у шкільному радіо вікторину. Грають Макс і Лотте. Послухай (можна двічі) і дай відповіді. Текст відкривається внизу — але спершу спробуй без нього.</p>
+      <div class="player">
+        <button class="play" id="play2" type="button" aria-label="Abspielen">▶</button>
+        <input type="range" id="seek2" min="0" max="100" step="0.1" value="0" aria-label="Position im Audio">
+        <span class="label" id="time2">0:00</span>
+      </div>
+      <audio id="audio2" preload="none" src="audio/l7-b-2.mp3"></audio>
+      <p class="kn-tts-note">Озвучено синтезатором мовлення — це не запис із підручника.</p>
+      <div class="card" id="hoeren-quiz"></div>
+      <div class="qa" data-no-report>
+        <button class="btn secondary" type="button" data-reveal="hoeren-transkript">Transkript zeigen</button>
+        <div class="reveal" id="hoeren-transkript">
+          <b>Nina:</b> Willkommen zum Radioquiz „Hier wird Deutsch gesprochen“! Heute spielen Max und Lotte gegeneinander. Erste Frage: In welchem Land gibt es drei offizielle Sprachen — Luxemburgisch, Französisch und Deutsch?<br>
+          <b>Lotte:</b> Das ist Luxemburg!<br>
+          <b>Nina:</b> Richtig, ein Punkt für Lotte. Zweite Frage: Südtirol ist eine Region in Italien. Wie viele Menschen sprechen dort Deutsch als Muttersprache? Ein Viertel, die Hälfte oder zwei Drittel?<br>
+          <b>Max:</b> Hm … die Hälfte?<br>
+          <b>Nina:</b> Leider nicht. Es sind etwa zwei Drittel. Im Norden Italiens gibt es also eine Region, wo die meisten Menschen Deutsch sprechen!<br>
+          <b>Max:</b> Krass. Das wusste ich nicht.<br>
+          <b>Nina:</b> Dritte Frage: In welchem Nachbarland Deutschlands gibt es eine kleine Region im Osten, wo Deutsch offizielle Sprache ist?<br>
+          <b>Max:</b> Belgien! Mein Onkel wohnt in Aachen, und von dort fährt man ganz schnell nach Eupen.<br>
+          <b>Nina:</b> Richtig! In Ostbelgien leben etwa achtzigtausend Menschen, die Deutsch sprechen. Jetzt steht es eins zu eins. Letzte Frage: Welche Muttersprache haben die meisten Menschen in der EU?<br>
+          <b>Lotte:</b> Englisch?<br>
+          <b>Max:</b> Nein, Deutsch!<br>
+          <b>Nina:</b> Max hat recht! Deutsch ist in der Europäischen Union die Muttersprache mit den meisten Sprecherinnen und Sprechern. Max gewinnt zwei zu eins. Herzlichen Glückwunsch!<br>
+          <b>Lotte:</b> Nächstes Mal gewinne ich. Ich lerne jetzt alle Länder, wo Deutsch gesprochen wird!
+        </div>
+      </div>
+    </section>
+    <!-- ===== SPRECHEN ===== -->
+    <section class="panel" id="panel-sprechen">
+      <p class="section-label">Sprechen</p>
+      <h2 class="panel-title">Deutschsprachige Länder</h2>
+      <p class="lead">Спершу скажи речення в 🎤. Потім відповідай уголос — сам(а) або з партнером — і лише після цього відкрий зразок. Зразок — один з можливих варіантів, твоя відповідь може бути іншою.</p>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">🎤 Sprich nach</p>
+        <div id="sprechen-speak"></div>
+      </div>
+      <div class="card" data-no-report>
+        <div class="qa">
+          <label>1. In welches deutschsprachige Land möchtest du reisen? Warum?</label>
+          <button class="btn secondary" type="button" data-reveal="spr1">Muster zeigen</button>
+          <div class="reveal" id="spr1">Ich möchte gern in die Schweiz reisen, wo es hohe Berge und klare Seen gibt. Außerdem möchte ich hören, wie Schweizerdeutsch klingt.</div>
+        </div>
+        <div class="qa">
+          <label>2. Was weißt du über Österreich?</label>
+          <button class="btn secondary" type="button" data-reveal="spr2">Muster zeigen</button>
+          <div class="reveal" id="spr2">Österreich ist ein Land, wo man auch Deutsch spricht. Die Hauptstadt ist Wien. Fast zwei Drittel des Landes liegen in den Alpen, und dort kann man im Winter super Ski fahren.</div>
+        </div>
+        <div class="qa">
+          <label>3. Wie viele Schüler in deiner Klasse lernen Deutsch, Englisch, Polnisch …? Benutze Bruchzahlen.</label>
+          <button class="btn secondary" type="button" data-reveal="spr3">Muster zeigen</button>
+          <div class="reveal" id="spr3">In meiner Klasse lernen alle Englisch. Etwa zwei Drittel lernen auch Deutsch, und ein Viertel lernt Polnisch in einem Kurs.</div>
+        </div>
+        <div class="qa">
+          <label>4. Welche Wörter aus Österreich oder der Schweiz kennst du?</label>
+          <button class="btn secondary" type="button" data-reveal="spr4">Muster zeigen</button>
+          <div class="reveal" id="spr4">Ich kenne „Servus“ und „Grüezi“. Und ich weiß, dass Tomaten in Österreich „Paradeiser“ heißen.</div>
+        </div>
+        <div class="qa">
+          <label>5. Möchtest du einen Brieffreund aus einem anderen Land haben? Woher?</label>
+          <button class="btn secondary" type="button" data-reveal="spr5">Muster zeigen</button>
+          <div class="reveal" id="spr5">Ja, ich hätte gern eine Brieffreundin aus Wien. Dann könnte ich mehr über das Kaffeehaus erfahren, wohin man stundenlang gehen kann.</div>
+        </div>
+        <div class="qa">
+          <label>6. Frag deinen Partner / deine Partnerin: vier Fragen zu deutschsprachigen Ländern.</label>
+          <button class="btn secondary" type="button" data-reveal="spr6">Muster zeigen</button>
+          <div class="reveal" id="spr6">Wo spricht man Deutsch? Welche Stadt möchtest du besuchen? Woher kommen die meisten Touristen in deiner Stadt? Was weißt du über Liechtenstein?</div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== SCHREIBEN ===== -->
+    <section class="panel" id="panel-schreiben">
+      <p class="section-label">Schreiben</p>
+      <h2 class="panel-title">Antwort an einen Brieffreund</h2>
+      <p class="lead">Відповідай на один із трьох листів (Валентині, Луці чи Селіні). Розкажи про своє місто й Україну. Напиши 60–80 слів, з одним дробом і двома підрядними реченнями з wo / wohin / woher:</p>
+      <div class="card">
+        <p>1) привітання; 2) хто ти і де живеш; 3) улюблене місце (wo …); 4) один факт про Україну з дробом; 5) питання до друга; 6) прощання.</p>
+        <p class="beispiel">Hallo …! · Ich heiße … und wohne in …, wo … · Mein Lieblingsort ist …, wohin … · Wusstest du, dass … ein Drittel / die Hälfte …? · Ich habe eine Frage: … · Viele Grüße, …</p>
+        <div class="qa">
+          <label for="schreiben-text">Dein Text</label>
+          <textarea id="schreiben-text" rows="10" placeholder="Hallo Valentina!"
+            data-words="60-80"
+            data-must="wo"
+            data-check="Привітання|Хто ти і де живеш|Улюблене місце — wo / wohin|Факт з дробом|Питання|Прощання"></textarea>
+        </div>
+        <div class="qa" data-no-report>
+          <button class="btn secondary" type="button" data-reveal="schreiben-muster">Muster zeigen (erst nach dem Schreiben!)</button>
+          <div class="reveal" id="schreiben-muster">Hallo Luca! Ich heiße Mykola und wohne in Poltawa, wo es viele Parks gibt. Mein Lieblingsort ist ein kleiner See am Stadtrand, wohin ich im Sommer mit dem Fahrrad fahre. Wusstest du, dass mehr als die Hälfte der Fläche der Ukraine Ackerland ist? Deshalb nennt man sie manchmal die Kornkammer Europas. Ich habe eine Frage: Verstehst du Hochdeutsch besser oder Schweizerdeutsch? Und darf man in Bern die Bären füttern? Viele Grüße, Mykola</div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== TEST ===== -->
+    <section class="panel" id="panel-test">
+      <p class="section-label">Test</p>
+      <h2 class="panel-title">Teste dich!</h2>
+      <p class="lead">Підсумковий тест модуля. Тут кожна відповідь — з першої спроби, виправити не можна. Результат тесту — це бал у «Fertig!» і у звіті для вчителя.</p>
+      <div class="card" id="test-quiz"></div>
+      <div class="card" id="test-list">
+        <div class="fill-item"><span class="num">7)</span> 
+          <select class="blank inline" data-ans="Die Hälfte"><option value="">—</option><option>Halb</option><option>Die Hälfte</option><option>Das Halbe</option></select> der Klasse war schon in Österreich.</div>
+        <div class="fill-item"><span class="num">8)</span> Etwa
+          <select class="blank inline" data-ans="zwei Drittel"><option value="">—</option><option>zwei Dritteln</option><option>zwei Drittel</option><option>zwei Dritte</option></select> der Menschen in Südtirol sprechen Deutsch.</div>
+        <div class="fill-item"><span class="num">9)</span> Die Aare ist der Fluss,
+          <select class="blank inline" data-ans="wohin"><option value="">—</option><option>wo</option><option>wohin</option><option>woher</option></select> man im Sommer zum Schwimmen geht.</div>
+        <div class="fill-item"><span class="num">10)</span> Schweizerdeutsch ist ein Dialekt,
+          <select class="blank inline" data-ans="den"><option value="">—</option><option>wo</option><option>den</option><option>der</option></select> viele Deutsche kaum verstehen.</div>
+        <div class="fill-item"><span class="num">11)</span> Liechtenstein ist ein
+          <select class="blank inline" data-ans="Fürstentum"><option value="">—</option><option>Fürstentum</option><option>Kaffeehaus</option><option>Bundesland</option></select>.</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="test-check">Prüfen</button>
+        <button class="btn secondary" id="test-reset">Zurücksetzen</button>
+        <span class="score-pill" id="test-score"></span>
+      </div>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">Finde den Fehler</p>
+        <div id="test-fix"></div>
+      </div>
+    </section>
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="knGram"></div>
+      </div>
+
+      <div class="card kn-audio-card" hidden><div class="kn-audio" id="knAudio"></div></div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">Weiter im Buch</p>
+        <div class="kn-nav" id="knNext"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+      <p class="kn-disclaimer" id="knDisclaimer"></p>
+    </section>
+  </main>
+</div>
+
+<script src="../../data/pidruchnyky-data.js"></script>
+<script src="../../data/slova/sotnykova-9-klas-9-rik.js"></script>
+<script src="../../data/grammar-data.js"></script>
+<script src="../../assets/lesson-interactions.js"></script>
+<script src="../../assets/material-reader.js"></script>
+<script src="../../assets/pidruchnyk.js"></script>
+<script>
+  const KN_BOOK = "sotnykova-9-klas-9-rik";
+  const KN_UNIT = "l7-b";
+
+  // Тест — режим контрольної; тренування й 🎤 не йдуть у бал
+  enableTestMode({exclude: ['text', 'ub1', 'ub2', 'ub3', 'ub4', 'hoeren', 'sprechen']});
+
+  wirePlayer('audio1', 'play1', 'seek1', 'time1');
+  wirePlayer('audio2', 'play2', 'seek2', 'time2');
+
+  // Text: розуміння
+  buildRF('ub-text-rf', [
+    {s: "Herr Brandt hat das Brieffreund-Projekt gestartet.", a: "r"},
+    {s: "In Wien lebt mehr als ein Fünftel aller Österreicher.", a: "r"},
+    {s: "Valentinas Mama kommt aus Wien.", a: "f"},
+    {s: "In Österreich heißen Tomaten „Paradeiser“.", a: "r"},
+    {s: "Die Schweiz hat drei Landessprachen.", a: "f"},
+    {s: "Etwa drei Fünftel der Menschen in der Schweiz sprechen Deutsch als Hauptsprache.", a: "r"},
+    {s: "In der Schule schreibt Luca Schweizerdeutsch.", a: "f"},
+    {s: "Liechtenstein kann man an einem Tag mit dem Fahrrad durchqueren.", a: "r"},
+    {s: "Das Schloss in Vaduz kann man jeden Tag besuchen.", a: "f"},
+    {s: "In Liechtenstein bezahlt man mit Euro.", a: "f"}
+  ]);
+
+  // Üb. 1
+  buildMatch('ub1', [
+    ["die Landessprache", "державна мова"],
+    ["der Dialekt", "діалект"],
+    ["das Fürstentum", "князівство"],
+    ["der Einwohner", "житель"],
+    ["die Fläche", "площа"],
+    ["die Grenze", "кордон"],
+    ["durchqueren", "перетинати"],
+    ["das Drittel", "третина"],
+    ["die Hälfte", "половина"],
+    ["die Minderheit", "меншина"]
+  ]);
+
+  wireBlanks('ub2');
+
+  // Üb. 3
+  buildTransform('ub3-tr', [
+    {s: "Wien ist eine Stadt. Dort gibt es viele alte Kaffeehäuser.", task: "Wien ist eine Stadt, wo …", ans: "Wien ist eine Stadt, wo es viele alte Kaffeehäuser gibt."},
+    {s: "Tirol ist eine Region. Von dort kommt Valentinas Mama.", task: "Tirol ist eine Region, woher …", ans: "Tirol ist eine Region, woher Valentinas Mama kommt."},
+    {s: "Die Aare ist ein Fluss. Dorthin geht halb Bern im Sommer.", task: "Die Aare ist ein Fluss, wohin …", ans: "Die Aare ist ein Fluss, wohin halb Bern im Sommer geht."},
+    {s: "Luca ist ein Junge. Er wohnt in Bern.", task: "Luca ist ein Junge, …", ans: "Luca ist ein Junge, der in Bern wohnt."},
+    {s: "Schweizerdeutsch ist ein Dialekt. Viele Deutsche verstehen ihn kaum.", task: "Schweizerdeutsch ist ein Dialekt, …", ans: "Schweizerdeutsch ist ein Dialekt, den viele Deutsche kaum verstehen."},
+    {s: "Vaduz ist eine Stadt. Dort steht ein Schloss.", task: "Vaduz ist eine Stadt, wo …", ans: "Vaduz ist eine Stadt, wo ein Schloss steht."}
+  ]);
+
+  // Üb. 4: сортування
+  buildSort('ub4-sort', {
+    buckets: ["Österreich", "Schweiz", "Liechtenstein"],
+    items: [
+      {t: "Wien", b: "Österreich"}, {t: "Servus", b: "Österreich"}, {t: "Paradeiser", b: "Österreich"}, {t: "Jänner", b: "Österreich"},
+      {t: "Bern", b: "Schweiz"}, {t: "Grüezi", b: "Schweiz"}, {t: "vier Landessprachen", b: "Schweiz"}, {t: "Bärenpark", b: "Schweiz"},
+      {t: "Vaduz", b: "Liechtenstein"}, {t: "Fürstentum", b: "Liechtenstein"}, {t: "keine Armee seit 1868", b: "Liechtenstein"}, {t: "Schloss des Fürsten", b: "Liechtenstein"}
+    ]
+  });
+
+  // Hören
+  buildQuiz('hoeren-quiz', [
+    {q: "Wer spielt im Radioquiz?", opts: ["Max und Lotte", "Max und Greta", "Erik und Lotte"], correct: "Max und Lotte"},
+    {q: "Welches Land hat drei offizielle Sprachen: Luxemburgisch, Französisch und Deutsch?", opts: ["Belgien", "Luxemburg", "die Schweiz"], correct: "Luxemburg"},
+    {q: "Wo liegt Südtirol?", opts: ["In Österreich", "In Italien", "In der Schweiz"], correct: "In Italien"},
+    {q: "Wie viele Menschen in Südtirol sprechen Deutsch als Muttersprache?", opts: ["Ein Viertel", "Die Hälfte", "Etwa zwei Drittel"], correct: "Etwa zwei Drittel"},
+    {q: "Wo ist Deutsch auch offizielle Sprache?", opts: ["In Ostbelgien", "In Nordfrankreich", "In Westpolen"], correct: "In Ostbelgien"},
+    {q: "Wie viele Menschen sprechen in Ostbelgien Deutsch?", opts: ["Etwa achttausend", "Etwa achtzigtausend", "Etwa achthunderttausend"], correct: "Etwa achtzigtausend"},
+    {q: "Welche Muttersprache haben die meisten Menschen in der EU?", opts: ["Englisch", "Französisch", "Deutsch"], correct: "Deutsch"},
+    {q: "Wie endet das Quiz?", opts: ["Lotte gewinnt", "Max gewinnt zwei zu eins", "Es steht unentschieden"], correct: "Max gewinnt zwei zu eins"}
+  ]);
+
+  // Sprechen: 🎤
+  buildSpeak('sprechen-speak', [
+    {say: "Fast zwei Drittel Österreichs liegen in den Alpen.", uk: "Майже дві третини Австрії лежать в Альпах."},
+    {say: "Die Hälfte der Klasse war schon in Wien.", uk: "Половина класу вже була у Відні."},
+    {say: "Die Schweiz hat vier Landessprachen.", uk: "Швейцарія має чотири державні мови."},
+    {say: "Bern ist die Stadt, wo echte Bären leben.", uk: "Берн — місто, де живуть справжні ведмеді."},
+    {say: "Liechtenstein hat seit 1868 keine Armee.", uk: "Ліхтенштейн з 1868 року не має армії."}
+  ]);
+
+  // Test
+  buildQuiz('test-quiz', [
+    {q: "1/4 auf Deutsch:", opts: ["ein Viertel", "ein Vierte", "ein Vierer"], correct: "ein Viertel"},
+    {q: "Welche Form ist richtig?", opts: ["zwei Drittel des Landes", "zwei Drittel von Land", "zwei Dritteln des Landes"], correct: "zwei Drittel des Landes"},
+    {q: "Wie viele Landessprachen hat die Schweiz?", opts: ["Zwei", "Drei", "Vier"], correct: "Vier"},
+    {q: "Wie heißt die Hauptstadt von Liechtenstein?", opts: ["Bern", "Vaduz", "Salzburg"], correct: "Vaduz"},
+    {q: "In Österreich heißen Tomaten …", opts: ["Paradeiser", "Grüezi", "Jänner"], correct: "Paradeiser"},
+    {q: "Eine Sprache, die man nur in einer Region spricht, ist ein …", opts: ["Dialekt", "Fürstentum", "Franken"], correct: "Dialekt"}
+  ]);
+  wireBlanks('test');
+  buildFixError('test-fix', [
+    {s: "Halb der Schüler kommt aus Leipzig.", wrong: 0, fix: "Die Hälfte"},
+    {s: "Zwei Dritteln des Landes sind Berge.", wrong: 1, fix: "Drittel"},
+    {s: "Bern ist die Stadt, wo Luca wohnt.", ok: true},
+    {s: "Das ist ein Dialekt, wo viele nicht verstehen.", wrong: 4, fix: "den"}
+  ]);
+
+  // Зразки: показати / сховати
+  document.querySelectorAll('[data-reveal]').forEach(b => b.addEventListener('click', () => {
+    document.getElementById(b.dataset.reveal).classList.toggle('show');
+  }));
+
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['🇦🇹', '🇨🇭', '🇱🇮', '✉️']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+
+  initBookUnit(KN_BOOK, KN_UNIT);
+</script>
+</body>
+</html>

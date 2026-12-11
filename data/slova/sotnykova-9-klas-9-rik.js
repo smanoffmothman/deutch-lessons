@@ -523,5 +523,22 @@
   {de: "der Hafen, -ä-", uk: "порт", r: "l7-a"},
   {de: "der Fischmarkt, -ä-e", uk: "рибний ринок", r: "l7-a"},
   {de: "der Krieg, -e", uk: "війна", r: "l7-a"},
-  {de: "die Kirsche, -n", uk: "вишня, черешня", r: "l7-a"}
+  {de: "die Kirsche, -n", uk: "вишня, черешня", r: "l7-a"},
+  // ---- Lektion 7 · Modul B: Hier wird Deutsch gesprochen ----
+  {de: "die Landessprache, -n", uk: "державна мова", r: "l7-b"},
+  {de: "der Einwohner, - / die Einwohnerin, -nen", uk: "житель, мешканка", r: "l7-b"},
+  {de: "das Fürstentum, -ü-er", uk: "князівство", r: "l7-b"},
+  {de: "der Fürst, -en / die Fürstin, -nen", uk: "князь, княгиня", r: "l7-b"},
+  {de: "die Armee, -n", uk: "армія", r: "l7-b"},
+  {de: "der Franken, -", uk: "франк (валюта)", r: "l7-b"},
+  {de: "das Kaffeehaus, -ä-er", uk: "кав'ярня (віденська)", r: "l7-b"},
+  {de: "der Dialekt, -e", uk: "діалект", r: "l7-b"},
+  {de: "die Alpen (Pl.)", uk: "Альпи", r: "l7-b"},
+  {de: "der Brieffreund, -e / die Brieffreundin, -nen", uk: "друг (подруга) з листування", r: "l7-b"},
+  {de: "die Grenze, -n", uk: "кордон", r: "l7-b"},
+  {de: "durchqueren", uk: "перетинати", r: "l7-b"},
+  {de: "die Fläche, -n", uk: "площа", r: "l7-b"},
+  {de: "offiziell", uk: "офіційний", r: "l7-b"},
+  {de: "die Minderheit, -en", uk: "меншина", r: "l7-b"},
+  {de: "der Bär, -en", uk: "ведмідь", r: "l7-b"}
 ];
