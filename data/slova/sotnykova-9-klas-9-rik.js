@@ -423,5 +423,17 @@
   {de: "die Tube, -n", uk: "тюбик", r: "l5-b"},
   {de: "der Teebeutel, -", uk: "чайний пакетик", r: "l5-b"},
   {de: "weltberühmt", uk: "всесвітньо відомий", r: "l5-b"},
-  {de: "träumen von + Dat.", uk: "мріяти про", r: "l5-b"}
+  {de: "träumen von + Dat.", uk: "мріяти про", r: "l5-b"},
+  // ---- Lektion 5 · Modul D: Geschichtenzeit ----
+  {de: "der Setzer, - / die Setzerin, -nen", uk: "складач (друкар, що набирає текст)", r: "l5-d"},
+  {de: "der Holzbuchstabe, -n", uk: "дерев'яна літера", r: "l5-d"},
+  {de: "der Kasten, -ä-", uk: "ящик, скринька", r: "l5-d"},
+  {de: "das Messer, -", uk: "ніж", r: "l5-d"},
+  {de: "schnitzen", uk: "вирізати (з дерева, лінолеуму)", r: "l5-d"},
+  {de: "schief", uk: "кривий, похилий", r: "l5-d"},
+  {de: "das Exemplar, -e", uk: "примірник", r: "l5-d"},
+  {de: "aufhängen", uk: "вішати, розвішувати", r: "l5-d"},
+  {de: "die Premiere, -n", uk: "прем'єра", r: "l5-d"},
+  {de: "die Bühne, -n", uk: "сцена", r: "l5-d"},
+  {de: "versprechen (verspricht), versprach, hat versprochen", uk: "обіцяти", r: "l5-d"}
 ];
