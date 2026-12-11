@@ -458,5 +458,25 @@
   {de: "löten", uk: "паяти", r: "l6-a"},
   {de: "der Kunde, -n / die Kundin, -nen", uk: "клієнт, клієнтка", r: "l6-a"},
   {de: "der Arzt, -ä-e / die Ärztin, -nen", uk: "лікар, лікарка", r: "l6-a"},
-  {de: "der Kaufmann, -leute / die Kauffrau, -en", uk: "торговий працівник, комерсант(ка)", r: "l6-a"}
+  {de: "der Kaufmann, -leute / die Kauffrau, -en", uk: "торговий працівник, комерсант(ка)", r: "l6-a"},
+  // ---- Lektion 6 · Modul B: Berufswünsche ----
+  {de: "der Traumberuf, -e", uk: "професія мрії", r: "l6-b"},
+  {de: "der Wunsch, -ü-e", uk: "бажання", r: "l6-b"},
+  {de: "die Berufsberatung", uk: "профорієнтація, консультація з вибору професії", r: "l6-b"},
+  {de: "der Berufsberater, - / die Berufsberaterin, -nen", uk: "консультант(ка) з профорієнтації", r: "l6-b"},
+  {de: "der Illustrator, -en / die Illustratorin, -nen", uk: "ілюстратор(ка)", r: "l6-b"},
+  {de: "der Ingenieur, -e / die Ingenieurin, -nen", uk: "інженер(ка)", r: "l6-b"},
+  {de: "der Schauspieler, - / die Schauspielerin, -nen", uk: "актор, акторка", r: "l6-b"},
+  {de: "der Journalist, -en / die Journalistin, -nen", uk: "журналіст(ка)", r: "l6-b"},
+  {de: "der Maßschneider, - / die Maßschneiderin, -nen", uk: "кравець, кравчиня (на замовлення)", r: "l6-b"},
+  {de: "verdienen", uk: "заробляти", r: "l6-b"},
+  {de: "sich entscheiden, entschied sich, hat sich entschieden", uk: "вирішувати, робити вибір", r: "l6-b"},
+  {de: "raten (rät), riet, hat geraten + Dat.", uk: "радити", r: "l6-b"},
+  {de: "mutig", uk: "сміливий", r: "l6-b"},
+  {de: "der Berufsfeuerwehrmann, -männer / die Berufsfeuerwehrfrau, -en", uk: "професійний пожежник", r: "l6-b"},
+  {de: "die Bewerbung, -en", uk: "заява (на роботу, навчання)", r: "l6-b"},
+  {de: "das Gehalt, -ä-er", uk: "зарплата", r: "l6-b"},
+  {de: "nebenbei", uk: "паралельно, між іншим", r: "l6-b"},
+  {de: "der Rat", uk: "порада", r: "l6-b"},
+  {de: "höflich", uk: "ввічливий", r: "l6-b"}
 ];
