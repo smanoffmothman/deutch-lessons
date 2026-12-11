@@ -478,5 +478,22 @@
   {de: "das Gehalt, -ä-er", uk: "зарплата", r: "l6-b"},
   {de: "nebenbei", uk: "паралельно, між іншим", r: "l6-b"},
   {de: "der Rat", uk: "порада", r: "l6-b"},
-  {de: "höflich", uk: "ввічливий", r: "l6-b"}
+  {de: "höflich", uk: "ввічливий", r: "l6-b"},
+  // ---- Lektion 6 · Modul C: Erfolgreich im Beruf ----
+  {de: "der Praktikant, -en / die Praktikantin, -nen", uk: "практикант(ка)", r: "l6-c"},
+  {de: "die Schutzbrille, -n", uk: "захисні окуляри", r: "l6-c"},
+  {de: "der Lötkolben, -", uk: "паяльник", r: "l6-c"},
+  {de: "das Bauteil, -e", uk: "деталь, компонент", r: "l6-c"},
+  {de: "verkehrt herum", uk: "навпаки, догори дриґом", r: "l6-c"},
+  {de: "der Chef, -s / die Chefin, -nen", uk: "начальник, начальниця", r: "l6-c"},
+  {de: "loben", uk: "хвалити", r: "l6-c"},
+  {de: "erfolgreich", uk: "успішний", r: "l6-c"},
+  {de: "zugeben (gibt zu), gab zu, hat zugegeben", uk: "визнавати (провину, помилку)", r: "l6-c"},
+  {de: "die Bescheinigung, -en", uk: "довідка, посвідчення", r: "l6-c"},
+  {de: "die Lehre, -n", uk: "навчання на робітничу професію", r: "l6-c"},
+  {de: "der Meister, - / die Meisterin, -nen", uk: "майстер (кваліфікація)", r: "l6-c"},
+  {de: "die Druckerei, -en", uk: "друкарня", r: "l6-c"},
+  {de: "beenden", uk: "закінчувати", r: "l6-c"},
+  {de: "sich umschulen lassen", uk: "перекваліфіковуватися", r: "l6-c"},
+  {de: "der Mediengestalter, - / die Mediengestalterin, -nen", uk: "медіадизайнер(ка)", r: "l6-c"}
 ];

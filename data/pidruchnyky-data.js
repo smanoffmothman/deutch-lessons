@@ -482,7 +482,7 @@ const PIDRUCHNYKY = [
       { id: "l6", label: "6", nazva: "Die Welt der Berufe", storinky: "125–154", dity: [
         { id: "l6-a", label: "A", nazva: "Verschiedene Berufe", storinky: "128–133", typ: "vpravy", gram: ["passiv"], opublikovano: 24 },
         { id: "l6-b", label: "B", nazva: "Berufswünsche", storinky: "134–140", typ: "vpravy", gram: ["konjunktiv-2-formen", "konjunktiv-2-gebrauch"], opublikovano: 25 },
-        { id: "l6-c", label: "C", nazva: "Erfolgreich im Beruf", storinky: "141–148", typ: "vpravy", gram: ["perfekt-plusquamperfekt", "temporalsaetze"] },
+        { id: "l6-c", label: "C", nazva: "Erfolgreich im Beruf", storinky: "141–148", typ: "vpravy", gram: ["perfekt-plusquamperfekt", "temporalsaetze"], opublikovano: 26 },
         { id: "l6-d", label: "D", nazva: "Wiederholung", storinky: "149–151", typ: "povtorennya", gram: ["passiv", "konjunktiv-2-gebrauch", "perfekt-plusquamperfekt"] },
         { id: "l6-e", label: "E", nazva: "Geschichtenzeit", storinky: "152", typ: "chytannya" },
         { id: "l6-f", label: "F", nazva: "Projektarbeit", storinky: "153", typ: "bez-storinky" },
