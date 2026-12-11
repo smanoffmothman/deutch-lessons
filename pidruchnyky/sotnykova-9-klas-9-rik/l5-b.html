@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 5, Modul B: Weltberühmte Forscher und Erfinder — Німецька мова 9 клас Сотникова · DeutschHeft</title>
+<link rel="stylesheet" href="../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/material-style.css">
+<link rel="stylesheet" href="../../assets/pidruchnyk.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../assets/site-nav.js"></script>
+<script>renderSiteNav('siteNav', { root: '../../', active: 'pidruchnyky' });</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">СОТНИКОВА · 9 КЛАС</span>
+        <h1>Lektion 5 · Modul B: Weltberühmte Forscher und Erfinder</h1>
+        <p class="sub">Урок про відомих винахідників і дослідників: Мелітта Бенц і кавовий фільтр, Вільгельм Конрад Рентген, Ігор Сікорський з Києва і дрезденські винаходи. Граматика — Präteritum Passiv (wurde + Partizip II, wurde … geboren) і сильні дієслова. Текст і діалог з озвученням, вправи, говоріння, письмо і підсумковий тест.</p>
+        <div class="kn-meta" id="knMeta"></div>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="woerter" aria-selected="true">Wörter</button>
+    <button class="tab-btn" data-tab="text">Text</button>
+    <button class="tab-btn" data-tab="gram">Grammatik</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Forscherwörter</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · wurde oder wurden?</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Aktiv → Passiv</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Starke Verben</button>
+    <button class="tab-btn" data-tab="hoeren">Hören</button>
+    <button class="tab-btn" data-tab="sprechen">Sprechen</button>
+    <button class="tab-btn" data-tab="schreiben">Schreiben</button>
+    <button class="tab-btn" data-tab="test">Test</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== WÖRTER ===== -->
+    <section class="panel active" id="panel-woerter">
+      <p class="section-label">Wörter</p>
+      <h2 class="panel-title">Слова розділу</h2>
+      <p class="lead">Повтори слова перед уроком. Натисни «Картки ▶», щоб перевірити себе, і познач ☆ ті, що варто ще повторити.</p>
+      <div class="card"><div id="matWords"></div></div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('text')">Weiter zum Text</button>
+      </div>
+    </section>
+    <!-- ===== TEXT ===== -->
+    <section class="panel" id="panel-text">
+      <p class="section-label">Text</p>
+      <h2 class="panel-title">Köpfe, die die Welt verändert haben</h2>
+      <p class="lead">Дарина пише для «Pausenhof» про виставку 9b у шкільному фоє: кожна пара зробила плакат про справжнього винахідника чи дослідника. Послухай і прочитай її статтю. Торкнися виділеного слова, щоб побачити переклад. Потім виконай завдання під текстом.</p>
+      <div class="player">
+        <button class="play" id="play1" type="button" aria-label="Abspielen">▶</button>
+        <input type="range" id="seek1" min="0" max="100" step="0.1" value="0" aria-label="Position im Audio">
+        <span class="label" id="time1">0:00</span>
+      </div>
+      <audio id="audio1" preload="none" src="audio/l5-b-1.mp3"></audio>
+      <p class="kn-tts-note">Озвучено синтезатором мовлення — це не запис із підручника.</p>
+      <article class="mat-text" id="matText">
+        <p>Im Foyer unserer Schule hängt seit Montag eine neue <span class="gl" data-uk="виставка" data-lemma="die Ausstellung, -en">Ausstellung</span>. Für das Fach Physik hat jedes Paar aus der 9b ein Plakat über einen <span class="gl" data-uk="винахідник, винахідниця" data-lemma="der Erfinder, - / die Erfinderin, -nen">Erfinder</span> oder einen <span class="gl" data-uk="дослідник, дослідниця" data-lemma="der Forscher, - / die Forscherin, -nen">Forscher</span> gemacht. Hier sind drei davon — meine Lieblinge.</p>
+        <p>Greta und Ayla haben Melitta Bentz gewählt. Die Hausfrau aus Dresden ärgerte sich jeden Tag über den bitteren <span class="gl" data-uk="кавова гуща" data-lemma="der Kaffeesatz">Kaffeesatz</span> in der Tasse. 1908 nahm sie einen <span class="gl" data-uk="латунний горщик" data-lemma="der Messingtopf, -ö-e">Messingtopf</span> und schlug mit Hammer und <span class="gl" data-uk="цвях" data-lemma="der Nagel, -ä-">Nagel</span> Löcher in den Boden. Dann legte sie ein Blatt <span class="gl" data-uk="промокальний папір" data-lemma="das Löschpapier">Löschpapier</span> aus dem Schulheft ihres Sohnes hinein. So wurde der Kaffeefilter erfunden! Noch im selben Jahr wurde er beim Patentamt <span class="gl" data-uk="реєструвати, подавати заявку" data-lemma="anmelden">angemeldet</span>. Die Firma wurde zuerst in ihrer Wohnung gegründet. Heute kennt man den Namen „Melitta“ auf der ganzen Welt.</p>
+        <p>Erik und Max haben über Wilhelm Conrad Röntgen geschrieben. 1895 machte der Physiker in Würzburg ein <span class="gl" data-uk="експеримент, дослід" data-lemma="das Experiment, -e">Experiment</span> mit Strom und einer <span class="gl" data-uk="скляна трубка" data-lemma="die Glasröhre, -n">Glasröhre</span>. Die Röhre war mit schwarzem Papier abgedeckt. Trotzdem <span class="gl" data-uk="світитися" data-lemma="leuchten">leuchtete</span> plötzlich etwas in der Nähe. So wurden ganz <span class="gl" data-uk="випадково" data-lemma="zufällig">zufällig</span> neue <span class="gl" data-uk="промінь" data-lemma="der Strahl, -en">Strahlen</span> <span class="gl" data-uk="відкривати (щось нове)" data-lemma="entdecken">entdeckt</span>. Auf dem ersten Bild sah man die Knochen in der Hand seiner Frau — und ihren <span class="gl" data-uk="обручка" data-lemma="der Ehering, -e">Ehering</span>. 1901 wurde Röntgen der erste <span class="gl" data-uk="Нобелівська премія" data-lemma="der Nobelpreis, -e">Nobelpreis</span> für Physik <span class="gl" data-uk="присуджувати, вручати" data-lemma="verleihen, verlieh, hat verliehen">verliehen</span>. Ein <span class="gl" data-uk="патент" data-lemma="das Patent, -e">Patent</span> wollte er nicht: Seine Entdeckung sollte allen Menschen helfen.</p>
+        <p>Noah und ich haben Ihor Sikorskyj gewählt, denn ich wollte unbedingt einen Erfinder aus der Ukraine vorstellen. Er wurde 1889 in Kyjiw geboren. Schon als Kind <span class="gl" data-uk="мріяти про" data-lemma="träumen von + Dat.">träumte</span> er von einer Maschine, die senkrecht in die Luft steigt. 1909 wurde in Kyjiw sein erster <span class="gl" data-uk="гелікоптер, вертоліт" data-lemma="der Hubschrauber, -">Hubschrauber</span> gebaut. Aber er flog nicht. 1919 <span class="gl" data-uk="емігрувати" data-lemma="auswandern">wanderte</span> Sikorskyj in die USA <span class="gl" data-uk="емігрувати" data-lemma="auswandern">aus</span>. Dort wurde 1939 endlich sein Hubschrauber VS-300 getestet — und er flog! Heute trägt das Polytechnische Institut in Kyjiw seinen Namen.</p>
+        <p>Am Ende stellte Erik noch etwas Besonderes <span class="gl" data-uk="виставляти" data-lemma="ausstellen">aus</span>: den Griff für Oma Ursulas Kaffeemaschine aus dem 3D-Drucker — direkt neben dem Plakat über Melitta Bentz. Greta schrieb ein kleines Schild dazu: „Kaffee verbindet Erfinder. Damals wie heute.“ Vor diesem Tisch standen in den Pausen die meisten Leute.</p>
+      </article>
+
+      <div class="card" id="ub-text-rf">
+        <p class="section-label" style="margin:0 0 8px;">Text verstehen</p>
+      </div>
+    </section>
+    <!-- ===== GRAMMATIK ===== -->
+    <section class="panel" id="panel-gram">
+      <p class="section-label">Grammatik</p>
+      <h2 class="panel-title">Präteritum Passiv: wurde + Partizip II</h2>
+      <p class="lead">Про історію винаходів розповідають у минулому часі — і дуже часто пасивом: важливо, <b>що</b> винайшли, а не хто тримав молоток. Замість <b>wird</b> — <b>wurde</b>.</p>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">1. Утворення</p>
+        <div class="tb-wrap"><table class="gtable">
+          <tr><th>Особа</th><th>wurde-</th><th>Partizip II — у кінці</th></tr>
+          <tr><td>ich</td><td><b>wurde</b></td><td>gefragt</td></tr>
+          <tr><td>du</td><td><b>wurdest</b></td><td>gefragt</td></tr>
+          <tr><td>er / sie / es</td><td><b>wurde</b></td><td>erfunden</td></tr>
+          <tr><td>wir</td><td><b>wurden</b></td><td>gefragt</td></tr>
+          <tr><td>ihr</td><td><b>wurdet</b></td><td>gefragt</td></tr>
+          <tr><td>sie / Sie</td><td><b>wurden</b></td><td>entdeckt</td></tr>
+        </table></div>
+        <div class="merke">Präsens: Der Filter <b>wird</b> hergestellt. → Präteritum: Der Filter <b>wurde</b> 1908 <b>erfunden</b>. Рамка та сама: wurde — на другому місці, Partizip II — у кінці.</div>
+      </div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">2. «Народився» — wurde geboren</p>
+        <div class="tb-wrap"><table class="gtable">
+          <tr><th>Хто</th><th>Beispiel</th></tr>
+          <tr><td>людина, яка вже померла</td><td>Sikorskyj <b>wurde</b> 1889 in Kyjiw <b>geboren</b>.</td></tr>
+          <tr><td>людина, яка живе</td><td>Ich <b>bin</b> 2011 in Charkiw <b>geboren</b>.</td></tr>
+        </table></div>
+        <div class="merke">Про історичних осіб кажемо лише <b>wurde … geboren</b>.</div>
+      </div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">3. Сильні дієслова: три форми</p>
+        <div class="tb-wrap"><table class="gtable">
+          <tr><th>Infinitiv</th><th>Präteritum</th><th>Partizip II</th></tr>
+          <tr><td>erfinden</td><td>erfand</td><td>erfunden</td></tr>
+          <tr><td>finden</td><td>fand</td><td>gefunden</td></tr>
+          <tr><td>nehmen</td><td>nahm</td><td>genommen</td></tr>
+          <tr><td>schlagen</td><td>schlug</td><td>geschlagen</td></tr>
+          <tr><td>fliegen</td><td>flog</td><td>geflogen</td></tr>
+          <tr><td>verleihen</td><td>verlieh</td><td>verliehen</td></tr>
+          <tr><td>schreiben</td><td>schrieb</td><td>geschrieben</td></tr>
+          <tr><td>sehen</td><td>sah</td><td>gesehen</td></tr>
+        </table></div>
+        <div class="merke">У сильних дієслів у Präteritum змінюється корінь і немає <b>-te</b>: er erf<b>a</b>nd (не «erfindete»). Partizip II закінчується на <b>-en</b>.</div>
+      </div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">4. Типові помилки</p>
+        <p>✗ Röntgen ist 1845 geboren. → ✓ Röntgen <b>wurde</b> 1845 geboren. <i>(людина вже померла)</i></p>
+        <p>✗ Die Strahlen wurde entdeckt. → ✓ Die Strahlen <b>wurden</b> entdeckt.</p>
+        <p>✗ Gutenberg erfindete den Buchdruck. → ✓ Gutenberg <b>erfand</b> den Buchdruck.</p>
+        <p>✗ Der Filter wurde erfindet. → ✓ Der Filter wurde <b>erfunden</b>.</p>
+      </div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('ub1')">Zu den Übungen</button>
+      </div>
+    </section>
+    <!-- ===== Üb. 1 ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Forscherwörter</h2>
+      <p class="lead">Що означає слово? Вибери переклад.</p>
+      <div class="card" id="ub1-list"></div>
+    </section>
+
+    <!-- ===== Üb. 2 ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">wurde oder wurden?</h2>
+      <p class="lead">Вибери правильну форму.</p>
+      <div class="card" id="ub2-list">
+        <div class="fill-item"><span class="num">1)</span> Der Kaffeefilter
+          <select class="blank inline" data-ans="wurde"><option value="">—</option><option>wurde</option><option>wurden</option><option>wird</option></select> 1908 in Dresden erfunden.</div>
+        <div class="fill-item"><span class="num">2)</span> 1895
+          <select class="blank inline" data-ans="wurden"><option value="">—</option><option>wurde</option><option>wurden</option><option>wurdet</option></select> zufällig neue Strahlen entdeckt.</div>
+        <div class="fill-item"><span class="num">3)</span> Sikorskyj wurde 1889 in Kyjiw
+          <select class="blank inline" data-ans="geboren"><option value="">—</option><option>geboren</option><option>gebärt</option><option>gebären</option></select>.</div>
+        <div class="fill-item"><span class="num">4)</span> Melitta Bentz
+          <select class="blank inline" data-ans="wurde"><option value="">—</option><option>ist</option><option>wurde</option><option>hat</option></select> 1873 in Dresden geboren.</div>
+        <div class="fill-item"><span class="num">5)</span> Ihr
+          <select class="blank inline" data-ans="wurdet"><option value="">—</option><option>wurden</option><option>wurdet</option><option>wurdest</option></select> gestern im Foyer fotografiert.</div>
+        <div class="fill-item"><span class="num">6)</span> 1901 wurde Röntgen der Nobelpreis
+          <select class="blank inline" data-ans="verliehen"><option value="">—</option><option>verleiht</option><option>verliehen</option><option>verleihen</option></select>.</div>
+        <div class="fill-item"><span class="num">7)</span> 1929
+          <select class="blank inline" data-ans="wurden"><option value="">—</option><option>wurde</option><option>wurden</option><option>werden</option></select> die ersten Teebeutel in einer Fabrik hergestellt.</div>
+        <div class="fill-item"><span class="num">8)</span> 1909 wurde in Kyjiw der erste Hubschrauber
+          <select class="blank inline" data-ans="gebaut"><option value="">—</option><option>gebaut</option><option>baute</option><option>gebauen</option></select>.</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub2-check">Prüfen</button>
+        <button class="btn secondary" id="ub2-reset">Zurücksetzen</button>
+        <span class="score-pill" id="ub2-score"></span>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 3 ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Aktiv → Passiv im Präteritum</h2>
+      <p class="lead">Перебудуй речення в Präteritum Passiv. Виконавця (man) не називай.</p>
+      <div class="card" id="ub3-tr"></div>
+    </section>
+
+    <!-- ===== Üb. 4 ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Starke Verben</h2>
+      <p class="lead">Вибери правильну форму Präteritum.</p>
+      <div class="card" id="ub4-list">
+        <div class="fill-item"><span class="num">1)</span> Gutenberg
+          <select class="blank inline" data-ans="erfand"><option value="">—</option><option>erfindete</option><option>erfand</option><option>erfund</option></select> den Buchdruck.</div>
+        <div class="fill-item"><span class="num">2)</span> Melitta Bentz
+          <select class="blank inline" data-ans="nahm"><option value="">—</option><option>nahm</option><option>nehmte</option><option>nimmte</option></select> einen Messingtopf.</div>
+        <div class="fill-item"><span class="num">3)</span> Sie
+          <select class="blank inline" data-ans="schlug"><option value="">—</option><option>schlagte</option><option>schlug</option><option>schlog</option></select> Löcher in den Boden.</div>
+        <div class="fill-item"><span class="num">4)</span> Der erste Hubschrauber
+          <select class="blank inline" data-ans="flog"><option value="">—</option><option>fliegte</option><option>flog</option><option>flug</option></select> nicht.</div>
+        <div class="fill-item"><span class="num">5)</span> Auf dem Bild
+          <select class="blank inline" data-ans="sah"><option value="">—</option><option>sah</option><option>sehte</option><option>sieh</option></select> man die Hand seiner Frau.</div>
+        <div class="fill-item"><span class="num">6)</span> Erik
+          <select class="blank inline" data-ans="fand"><option value="">—</option><option>findete</option><option>fand</option><option>fund</option></select> die Ausstellung super.</div>
+        <div class="fill-item"><span class="num">7)</span> Greta
+          <select class="blank inline" data-ans="schrieb"><option value="">—</option><option>schreibte</option><option>schrieb</option><option>schrob</option></select> ein kleines Schild.</div>
+        <div class="fill-item"><span class="num">8)</span> 1919
+          <select class="blank inline" data-ans="ging"><option value="">—</option><option>gehte</option><option>ging</option><option>gang</option></select> Sikorskyj in die USA.</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub4-check">Prüfen</button>
+        <button class="btn secondary" id="ub4-reset">Zurücksetzen</button>
+        <span class="score-pill" id="ub4-score"></span>
+      </div>
+    </section>
+    <!-- ===== HÖREN ===== -->
+    <section class="panel" id="panel-hoeren">
+      <p class="section-label">Hören</p>
+      <h2 class="panel-title">Alles fürs Frühstück</h2>
+      <p class="lead">Дідусь Гельмут виріс у Дрездені — і знає, що там винайшли не лише кавовий фільтр. Послухай діалог (можна двічі) і дай відповіді. Текст діалогу відкривається внизу — але спершу спробуй без нього.</p>
+      <div class="player">
+        <button class="play" id="play2" type="button" aria-label="Abspielen">▶</button>
+        <input type="range" id="seek2" min="0" max="100" step="0.1" value="0" aria-label="Position im Audio">
+        <span class="label" id="time2">0:00</span>
+      </div>
+      <audio id="audio2" preload="none" src="audio/l5-b-2.mp3"></audio>
+      <p class="kn-tts-note">Озвучено синтезатором мовлення — це не запис із підручника.</p>
+      <div class="card" id="hoeren-quiz"></div>
+      <div class="qa" data-no-report>
+        <button class="btn secondary" type="button" data-reveal="hoeren-transkript">Transkript zeigen</button>
+        <div class="reveal" id="hoeren-transkript">
+          <b>Opa Helmut:</b> Na, Erik? Wie war eure Ausstellung?<br>
+          <b>Erik:</b> Super! Und weißt du was, Opa? Greta und Ayla haben über Melitta Bentz geschrieben. Der Kaffeefilter wurde in Dresden erfunden!<br>
+          <b>Opa Helmut:</b> Das weiß ich doch! Ich bin in Dresden aufgewachsen. In Dresden wurde noch viel mehr erfunden, mein Junge.<br>
+          <b>Erik:</b> Echt? Was denn?<br>
+          <b>Opa Helmut:</b> Putzt du dir morgens die Zähne?<br>
+          <b>Erik:</b> Natürlich, Opa.<br>
+          <b>Opa Helmut:</b> Siehst du. 1907 wurde in Dresden zum ersten Mal in Deutschland Zahnpasta in Tuben verkauft. Sie hieß „Chlorodont“. Ein Apotheker am Altmarkt hatte die Idee.<br>
+          <b>Erik:</b> Und vorher? Wie hat man sich da die Zähne geputzt?<br>
+          <b>Opa Helmut:</b> Mit Zahnpulver aus einer Dose. Nicht sehr praktisch. Und noch etwas: 1929 wurden in Dresden die ersten Teebeutel in einer Fabrik hergestellt — mit einer Maschine.<br>
+          <b>Erik:</b> Kaffeefilter, Zahnpasta, Teebeutel … Alles fürs Frühstück!<br>
+          <b>Opa Helmut:</b> Genau. Die Dresdner waren praktische Leute. Weißt du was? Im Frühling fahren wir zusammen nach Dresden. Ich zeige dir die Stadt.<br>
+          <b>Erik:</b> Gern! Aber zuerst schreibe ich das alles für die Ausstellung auf. Dann bekommt Dresden noch ein eigenes Plakat.
+        </div>
+      </div>
+    </section>
+    <!-- ===== SPRECHEN ===== -->
+    <section class="panel" id="panel-sprechen">
+      <p class="section-label">Sprechen</p>
+      <h2 class="panel-title">Forscher und Erfinder</h2>
+      <p class="lead">Спершу скажи речення в 🎤. Потім відповідай уголос — сам(а) або з партнером — і лише після цього відкрий зразок. Зразок — один з можливих варіантів, твоя відповідь може бути іншою.</p>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">🎤 Sprich nach</p>
+        <div id="sprechen-speak"></div>
+      </div>
+      <div class="card" data-no-report>
+        <div class="qa">
+          <label>1. Über welchen Erfinder oder welche Forscherin möchtest du ein Plakat machen? Warum?</label>
+          <button class="btn secondary" type="button" data-reveal="spr1">Muster zeigen</button>
+          <div class="reveal" id="spr1">Ich möchte ein Plakat über Melitta Bentz machen, denn ihre Idee war ganz einfach, aber genial. Außerdem war sie eine der ersten Frauen in Deutschland mit einer eigenen Erfindung.</div>
+        </div>
+        <div class="qa">
+          <label>2. Welche Erfindung wurde zufällig gemacht?</label>
+          <button class="btn secondary" type="button" data-reveal="spr2">Muster zeigen</button>
+          <div class="reveal" id="spr2">Die Röntgenstrahlen wurden 1895 zufällig entdeckt. Röntgen machte ein Experiment, und plötzlich leuchtete etwas. Heute werden Röntgenbilder in jedem Krankenhaus gemacht.</div>
+        </div>
+        <div class="qa">
+          <label>3. Kennst du eine Erfinderin oder einen Forscher aus der Ukraine?</label>
+          <button class="btn secondary" type="button" data-reveal="spr3">Muster zeigen</button>
+          <div class="reveal" id="spr3">Ja, Ihor Sikorskyj. Er wurde 1889 in Kyjiw geboren. In den USA wurde sein Hubschrauber gebaut. Das Polytechnische Institut in Kyjiw trägt heute seinen Namen.</div>
+        </div>
+        <div class="qa">
+          <label>4. Was wurde in deiner Stadt oder Region erfunden oder gebaut?</label>
+          <button class="btn secondary" type="button" data-reveal="spr4">Muster zeigen</button>
+          <div class="reveal" id="spr4">In meiner Stadt wurde vor hundert Jahren ein großer Bahnhof gebaut. Was dort erfunden wurde, weiß ich nicht — das muss ich meine Großeltern fragen.</div>
+        </div>
+        <div class="qa">
+          <label>5. Was möchtest du gern erfinden?</label>
+          <button class="btn secondary" type="button" data-reveal="spr5">Muster zeigen</button>
+          <div class="reveal" id="spr5">Ich möchte gern eine Maschine erfinden, die mein Zimmer aufräumt. Dann habe ich mehr Zeit für Sport und Freunde.</div>
+        </div>
+        <div class="qa">
+          <label>6. Frag deinen Partner / deine Partnerin: vier Fragen zu berühmten Erfindern.</label>
+          <button class="btn secondary" type="button" data-reveal="spr6">Muster zeigen</button>
+          <div class="reveal" id="spr6">Welchen Erfinder findest du am interessantesten? Wann wurde das Telefon erfunden? Wer hat den Buchdruck erfunden? Was möchtest du selbst erfinden?</div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== SCHREIBEN ===== -->
+    <section class="panel" id="panel-schreiben">
+      <p class="section-label">Schreiben</p>
+      <h2 class="panel-title">Ein Plakat für die Ausstellung</h2>
+      <p class="lead">Зроби текст для плаката 9b: розкажи про справжнього винахідника або дослідницю (не з цього уроку). Напиши 60–80 слів, з <b>wurde … geboren</b> і щонайменше двома реченнями в Präteritum Passiv:</p>
+      <div class="card">
+        <p>1) ім'я, коли й де народився(-лася); 2) ким працював(-ла); 3) що винайшов(-ла) або відкрив(-ла) і коли; 4) як це сталося; 5) чому це важливо сьогодні.</p>
+        <p class="beispiel">… wurde … in … geboren. · Er / Sie arbeitete als … · … wurde … erfunden / entdeckt. · … · Heute …</p>
+        <div class="qa">
+          <label for="schreiben-text">Dein Text</label>
+          <textarea id="schreiben-text" rows="10" placeholder="… wurde … geboren."
+            data-words="60-80"
+            data-must="wurde"
+            data-check="Ім'я, коли й де народився(-лася) — wurde geboren|Професія|Що й коли — Präteritum Passiv|Як це сталося|Чому важливо сьогодні"></textarea>
+        </div>
+        <div class="qa" data-no-report>
+          <button class="btn secondary" type="button" data-reveal="schreiben-muster">Muster zeigen (erst nach dem Schreiben!)</button>
+          <div class="reveal" id="schreiben-muster">Margarete Steiff wurde 1847 in Giengen an der Brenz geboren. Als Kind wurde sie sehr krank und konnte nie wieder laufen. Trotzdem lernte sie nähen und arbeitete als Schneiderin. 1880 nähte sie einen kleinen Elefanten aus Filz. Bald wurden ihre Stofftiere als Spielzeug verkauft. 1903 wurde auf der Spielwarenmesse in Leipzig ein Bär aus Stoff gezeigt. Ein Händler aus Amerika bestellte sofort 3000 Stück. Heute werden Teddybären in der ganzen Welt geliebt.</div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== TEST ===== -->
+    <section class="panel" id="panel-test">
+      <p class="section-label">Test</p>
+      <h2 class="panel-title">Teste dich!</h2>
+      <p class="lead">Підсумковий тест модуля. Тут кожна відповідь — з першої спроби, виправити не можна. Результат тесту — це бал у «Fertig!» і у звіті для вчителя.</p>
+      <div class="card" id="test-quiz"></div>
+      <div class="card" id="test-list">
+        <div class="fill-item"><span class="num">7)</span> Die Plakate
+          <select class="blank inline" data-ans="wurden"><option value="">—</option><option>wurde</option><option>wurden</option><option>wurdet</option></select> am Montag im Foyer aufgehängt.</div>
+        <div class="fill-item"><span class="num">8)</span> Der Kaffeefilter wurde von Melitta Bentz
+          <select class="blank inline" data-ans="erfunden"><option value="">—</option><option>erfindet</option><option>erfunden</option><option>erfand</option></select>.</div>
+        <div class="fill-item"><span class="num">9)</span> Wilhelm Conrad Röntgen
+          <select class="blank inline" data-ans="wurde"><option value="">—</option><option>ist</option><option>wurde</option><option>hat</option></select> 1845 geboren.</div>
+        <div class="fill-item"><span class="num">10)</span> 1939
+          <select class="blank inline" data-ans="flog"><option value="">—</option><option>fliegte</option><option>flog</option><option>geflogen</option></select> der Hubschrauber VS-300 zum ersten Mal.</div>
+        <div class="fill-item"><span class="num">11)</span> Die Strahlen wurden ganz
+          <select class="blank inline" data-ans="zufällig"><option value="">—</option><option>zufällig</option><option>weltberühmt</option><option>pünktlich</option></select> entdeckt — Röntgen suchte sie gar nicht.</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="test-check">Prüfen</button>
+        <button class="btn secondary" id="test-reset">Zurücksetzen</button>
+        <span class="score-pill" id="test-score"></span>
+      </div>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">Finde den Fehler</p>
+        <div id="test-fix"></div>
+      </div>
+    </section>
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="knGram"></div>
+      </div>
+
+      <div class="card kn-audio-card" hidden><div class="kn-audio" id="knAudio"></div></div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">Weiter im Buch</p>
+        <div class="kn-nav" id="knNext"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+      <p class="kn-disclaimer" id="knDisclaimer"></p>
+    </section>
+  </main>
+</div>
+
+<script src="../../data/pidruchnyky-data.js"></script>
+<script src="../../data/slova/sotnykova-9-klas-9-rik.js"></script>
+<script src="../../data/grammar-data.js"></script>
+<script src="../../assets/lesson-interactions.js"></script>
+<script src="../../assets/material-reader.js"></script>
+<script src="../../assets/pidruchnyk.js"></script>
+<script>
+  const KN_BOOK = "sotnykova-9-klas-9-rik";
+  const KN_UNIT = "l5-b";
+
+  // Тест — режим контрольної; тренування й 🎤 не йдуть у бал
+  enableTestMode({exclude: ['text', 'ub1', 'ub2', 'ub3', 'ub4', 'hoeren', 'sprechen']});
+
+  wirePlayer('audio1', 'play1', 'seek1', 'time1');
+  wirePlayer('audio2', 'play2', 'seek2', 'time2');
+
+  // Text: розуміння
+  buildRF('ub-text-rf', [
+    {s: "Die Plakate wurden für das Fach Physik gemacht.", a: "r"},
+    {s: "Melitta Bentz ärgerte sich über den Kaffeesatz in der Tasse.", a: "r"},
+    {s: "Für den ersten Filter nahm sie Papier aus einer Zeitung.", a: "f"},
+    {s: "Die Firma Melitta wurde zuerst in einer großen Fabrik gegründet.", a: "f"},
+    {s: "Röntgen hat die neuen Strahlen ganz zufällig entdeckt.", a: "r"},
+    {s: "Auf dem ersten Röntgenbild sah man die Hand von Röntgen selbst.", a: "f"},
+    {s: "Röntgen wollte mit einem Patent viel Geld verdienen.", a: "f"},
+    {s: "Sikorskyjs erster Hubschrauber wurde in Kyjiw gebaut.", a: "r"},
+    {s: "Der Hubschrauber VS-300 wurde 1939 in den USA getestet.", a: "r"},
+    {s: "Vor Eriks Tisch standen in den Pausen die meisten Leute.", a: "r"}
+  ]);
+
+  // Üb. 1
+  buildMatch('ub1', [
+    ["entdecken", "відкривати (щось нове)"],
+    ["die Entdeckung", "відкриття"],
+    ["der Forscher", "дослідник"],
+    ["die Ausstellung", "виставка"],
+    ["zufällig", "випадково"],
+    ["der Strahl", "промінь"],
+    ["anmelden", "реєструвати"],
+    ["verleihen", "присуджувати"],
+    ["der Hubschrauber", "гелікоптер"],
+    ["auswandern", "емігрувати"]
+  ]);
+
+  wireBlanks('ub2');
+
+  // Üb. 3: Aktiv → Passiv Präteritum
+  buildTransform('ub3-tr', [
+    {s: "Man erfand den Kaffeefilter 1908.", task: "Der Kaffeefilter …", ans: "Der Kaffeefilter wurde 1908 erfunden."},
+    {s: "Man entdeckte die Strahlen 1895.", task: "Die Strahlen …", ans: "Die Strahlen wurden 1895 entdeckt."},
+    {s: "Man meldete den Filter beim Patentamt an.", task: "Der Filter …", ans: "Der Filter wurde beim Patentamt angemeldet."},
+    {s: "Man baute 1909 in Kyjiw einen Hubschrauber.", task: "1909 …", ans: "1909 wurde in Kyjiw ein Hubschrauber gebaut."},
+    {s: "Man testete den VS-300 im Jahr 1939.", task: "Der VS-300 …", ans: "Der VS-300 wurde im Jahr 1939 getestet."},
+    {s: "Man stellte die ersten Teebeutel in Dresden her.", task: "Die ersten Teebeutel …", ans: "Die ersten Teebeutel wurden in Dresden hergestellt."}
+  ]);
+
+  wireBlanks('ub4');
+
+  // Hören
+  buildQuiz('hoeren-quiz', [
+    {q: "Wo ist Opa Helmut aufgewachsen?", opts: ["In Leipzig", "In Dresden", "In Würzburg"], correct: "In Dresden"},
+    {q: "Was wurde 1907 in Dresden in Tuben verkauft?", opts: ["Zahnpasta", "Kaffee", "Farbe"], correct: "Zahnpasta"},
+    {q: "Wie hieß diese Zahnpasta?", opts: ["Melitta", "Chlorodont", "Teekanne"], correct: "Chlorodont"},
+    {q: "Wer hatte die Idee?", opts: ["Ein Lehrer", "Ein Apotheker", "Ein Bäcker"], correct: "Ein Apotheker"},
+    {q: "Womit putzte man sich vorher die Zähne?", opts: ["Mit Zahnpulver aus einer Dose", "Mit Salz", "Nur mit Wasser"], correct: "Mit Zahnpulver aus einer Dose"},
+    {q: "Was wurde 1929 in Dresden in einer Fabrik hergestellt?", opts: ["Die ersten Kaffeefilter", "Die ersten Teebeutel", "Die ersten Zahnbürsten"], correct: "Die ersten Teebeutel"},
+    {q: "Was plant Opa für den Frühling?", opts: ["Eine Reise nach Dresden mit Erik", "Eine eigene Ausstellung", "Einen Besuch in Würzburg"], correct: "Eine Reise nach Dresden mit Erik"},
+    {q: "Was will Erik zuerst machen?", opts: ["Zahnpasta kaufen", "Ein Plakat über Dresden schreiben", "Tee kochen"], correct: "Ein Plakat über Dresden schreiben"}
+  ]);
+
+  // Sprechen: 🎤
+  buildSpeak('sprechen-speak', [
+    {say: "Der Kaffeefilter wurde 1908 in Dresden erfunden.", uk: "Кавовий фільтр винайшли 1908 року в Дрездені."},
+    {say: "Die Strahlen wurden zufällig entdeckt.", uk: "Промені відкрили випадково."},
+    {say: "Sikorskyj wurde in Kyjiw geboren.", uk: "Сікорський народився в Києві."},
+    {say: "Röntgen wurde der erste Nobelpreis für Physik verliehen.", uk: "Рентгенові присудили першу Нобелівську премію з фізики."},
+    {say: "Der erste Hubschrauber flog nicht.", uk: "Перший гелікоптер не полетів."}
+  ]);
+
+  // Test
+  buildQuiz('test-quiz', [
+    {q: "Die Zahnpasta „Chlorodont“ … 1907 in Dresden in Tuben verkauft.", opts: ["wurde", "wurden", "wird"], correct: "wurde"},
+    {q: "Die ersten Teebeutel … 1929 hergestellt.", opts: ["wurde", "wurden", "werden"], correct: "wurden"},
+    {q: "Präteritum von „erfinden“:", opts: ["erfindete", "erfand", "erfunden"], correct: "erfand"},
+    {q: "Melitta Bentz … 1873 in Dresden geboren.", opts: ["ist", "wurde", "hat"], correct: "wurde"},
+    {q: "Für seine Entdeckung bekam Röntgen 1901 den …", opts: ["Nobelpreis", "Patent", "Strahl"], correct: "Nobelpreis"},
+    {q: "Eine Maschine, die senkrecht in die Luft steigt, ist ein …", opts: ["Flugzeug", "Hubschrauber", "Ballon"], correct: "Hubschrauber"}
+  ]);
+  wireBlanks('test');
+  buildFixError('test-fix', [
+    {s: "Die neuen Strahlen wurde 1895 entdeckt.", wrong: 3, fix: "wurden"},
+    {s: "Sikorskyj ist 1889 in Kyjiw geboren.", wrong: 1, fix: "wurde"},
+    {s: "Der Filter wurde beim Patentamt angemeldet.", ok: true},
+    {s: "Gutenberg erfindete den Buchdruck.", wrong: 1, fix: "erfand"}
+  ]);
+
+  // Зразки: показати / сховати
+  document.querySelectorAll('[data-reveal]').forEach(b => b.addEventListener('click', () => {
+    document.getElementById(b.dataset.reveal).classList.toggle('show');
+  }));
+
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['🔬', '🚁', '☕', '🏅']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+
+  initBookUnit(KN_BOOK, KN_UNIT);
+</script>
+</body>
+</html>
