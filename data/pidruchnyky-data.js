@@ -474,8 +474,8 @@ const PIDRUCHNYKY = [
       { id: "l5", label: "5", nazva: "Wissen bewegt die Welt", storinky: "103–124", dity: [
         { id: "l5-a", label: "A", nazva: "Wichtige Erfindungen", storinky: "106–112", typ: "vpravy", gram: ["passiv"], opublikovano: 20 },
         { id: "l5-b", label: "B", nazva: "Weltberühmte Forscher und Erfinder", storinky: "113–119", typ: "vpravy", gram: ["passiv", "starke-verben"], opublikovano: 21 },
-        { id: "l5-c", label: "C", nazva: "Wiederholung", storinky: "120–121", typ: "povtorennya", gram: ["passiv", "starke-verben"] },
-        { id: "l5-d", label: "D", nazva: "Geschichtenzeit", storinky: "122", typ: "chytannya" },
+        { id: "l5-c", label: "C", nazva: "Wiederholung", storinky: "120–121", typ: "povtorennya", gram: ["passiv", "starke-verben"], opublikovano: 22 },
+        { id: "l5-d", label: "D", nazva: "Geschichtenzeit", storinky: "122", typ: "chytannya", opublikovano: 23 },
         { id: "l5-e", label: "E", nazva: "Projektarbeit", storinky: "123", typ: "bez-storinky" },
         { id: "l5-selbst", label: "", nazva: "Selbsteinschätzung", storinky: "124", typ: "bez-storinky" }
       ] },

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 5, Modul C: Wiederholung — Німецька мова 9 клас Сотникова · DeutschHeft</title>
+<link rel="stylesheet" href="../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/material-style.css">
+<link rel="stylesheet" href="../../assets/pidruchnyk.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../assets/site-nav.js"></script>
+<script>renderSiteNav('siteNav', { root: '../../', active: 'pidruchnyky' });</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">СОТНИКОВА · 9 КЛАС</span>
+        <h1>Lektion 5 · Modul C: Wiederholung</h1>
+        <p class="sub">Повторення всього Lektion 5: винаходи, книгодрукування, відомі винахідники й дослідники. Präsens і Präteritum Passiv, wurde … geboren, сильні дієслова. Бліц, кросворд, сортування, чат із Соломією, говоріння і тест на 18 завдань.</p>
+        <div class="kn-meta" id="knMeta"></div>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="woerter" aria-selected="true">Wörter</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Blitz</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Kreuzworträtsel</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Sortieren</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Fehler</button>
+    <button class="tab-btn" data-tab="ub5">Üb. 5 · Chat</button>
+    <button class="tab-btn" data-tab="sprechen">Sprechen</button>
+    <button class="tab-btn" data-tab="test">Test</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== WÖRTER — усі слова Lektion 5 (збираються самі) ===== -->
+    <section class="panel active" id="panel-woerter">
+      <p class="section-label">Wörter</p>
+      <h2 class="panel-title">Усі слова Lektion 5</h2>
+      <p class="lead">Тут зібрано слова всіх модулів Lektion 5. Перевір себе в «Картки ▶» і познач ☆ ті, які ще не пам'ятаєш, — їх варто повторити перед тестом.</p>
+      <div class="card"><div id="matWords"></div></div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('ub1')">Zu den Übungen</button>
+      </div>
+    </section>
+    <!-- ===== Üb. 1: бліц ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Blitz: 60 Sekunden</h2>
+      <p class="lead">Розминка на швидкість: скільки слів Lektion 5 ти перекладеш за 60 секунд? У бал не йде — це гра. Спробуй побити власний рекорд!</p>
+      <div class="card" id="ub1-blitz"></div>
+    </section>
+
+    <!-- ===== Üb. 2: кросворд ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">Kreuzworträtsel: Erfindungen</h2>
+      <p class="lead">Торкнися клітинки чи підказки й пиши слово (ще раз по клітинці — інший напрямок). Артиклі писати не треба. ä ö ü — з панелі внизу.</p>
+      <div class="card" id="ub2-kw"></div>
+    </section>
+
+    <!-- ===== Üb. 3: сортування ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Stark oder schwach?</h2>
+      <p class="lead">Це форми Präteritum. Яке дієслово сильне (змінюється корінь, немає -te), а яке слабке? Натисни слово, потім кошик.</p>
+      <div class="card" id="ub3-sort"></div>
+    </section>
+
+    <!-- ===== Üb. 4: знайди помилку ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Finde den Fehler</h2>
+      <p class="lead">Граматика всього Lektion: Präsens і Präteritum Passiv, wurde … geboren, сильні дієслова. Знайди помилку й виправ її — або натисни «Fehlerfrei».</p>
+      <div class="card" id="ub4-fix"></div>
+    </section>
+
+    <!-- ===== Üb. 5: чат ===== -->
+    <section class="panel" id="panel-ub5">
+      <p class="section-label">Üb. 5</p>
+      <h2 class="panel-title">Solomija fragt</h2>
+      <p class="lead">Соломія зі Львова пише тобі: її клас готує проєкт про винахідників. Вибирай правильну відповідь.</p>
+      <div class="card" id="ub5-chat"></div>
+    </section>
+
+    <!-- ===== SPRECHEN ===== -->
+    <section class="panel" id="panel-sprechen">
+      <p class="section-label">Sprechen</p>
+      <h2 class="panel-title">Sprich mal!</h2>
+      <p class="lead">Спершу вимов фрази в 🎤, потім відповідай уголос на запитання й порівнюй зі зразком.</p>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">🎤 Sprich nach</p>
+        <div id="sprechen-speak"></div>
+      </div>
+      <div class="card" data-no-report>
+        <div class="qa">
+          <label>1. Welche Erfindung ist für dich am wichtigsten?</label>
+          <button class="btn secondary" type="button" data-reveal="spr1">Muster zeigen</button>
+          <div class="reveal" id="spr1">Für mich ist der Buchdruck am wichtigsten. Ohne ihn wurden Bücher mit der Hand abgeschrieben, und nur wenige Menschen konnten lesen. Heute wird jedes Schulbuch gedruckt.</div>
+        </div>
+        <div class="qa">
+          <label>2. Wie wird bei euch zu Hause etwas repariert?</label>
+          <button class="btn secondary" type="button" data-reveal="spr2">Muster zeigen</button>
+          <div class="reveal" id="spr2">Bei uns wird fast alles von meinem Vater repariert. Letzte Woche wurde mein Fahrrad repariert: Der Reifen wurde geflickt. Kaputte Handys werden in eine Werkstatt gebracht.</div>
+        </div>
+        <div class="qa">
+          <label>3. Erzähl über einen berühmten Erfinder oder eine Forscherin.</label>
+          <button class="btn secondary" type="button" data-reveal="spr3">Muster zeigen</button>
+          <div class="reveal" id="spr3">Wilhelm Conrad Röntgen wurde 1845 geboren. 1895 wurden von ihm in Würzburg ganz zufällig neue Strahlen entdeckt. 1901 bekam er den ersten Nobelpreis für Physik. Heute werden Röntgenbilder in jedem Krankenhaus gemacht.</div>
+        </div>
+        <div class="qa">
+          <label>4. Was möchtest du gern erfinden? Warum?</label>
+          <button class="btn secondary" type="button" data-reveal="spr4">Muster zeigen</button>
+          <div class="reveal" id="spr4">Ich möchte ein Gerät erfinden, das Müll automatisch trennt. Dann wird nichts mehr falsch weggeworfen, und die Umwelt wird geschützt.</div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== TEST — на весь Lektion ===== -->
+    <section class="panel" id="panel-test">
+      <p class="section-label">Test</p>
+      <h2 class="panel-title">Test zu Lektion 5</h2>
+      <p class="lead">Підсумковий тест на весь Lektion 5: 18 завдань. Кожна відповідь — з першої спроби, виправити не можна. Результат тесту — це бал у «Fertig!» і у звіті для вчителя.</p>
+      <div class="card" id="test-quiz"></div>
+      <div class="card" id="test-list">
+        <div class="fill-item"><span class="num">9)</span> Die Plakate
+          <select class="blank inline" data-ans="werden"><option value="">—</option><option>wird</option><option>werden</option><option>wurdet</option></select> jetzt im Museum gedruckt.</div>
+        <div class="fill-item"><span class="num">10)</span> Der Kaffeefilter wurde von Melitta Bentz
+          <select class="blank inline" data-ans="erfunden"><option value="">—</option><option>erfindet</option><option>erfunden</option><option>erfand</option></select>.</div>
+        <div class="fill-item"><span class="num">11)</span> 1919
+          <select class="blank inline" data-ans="ging"><option value="">—</option><option>ging</option><option>gehte</option><option>gang</option></select> Sikorskyj in die USA.</div>
+        <div class="fill-item"><span class="num">12)</span> Das Modell wird
+          <select class="blank inline" data-ans="von"><option value="">—</option><option>von</option><option>mit</option><option>bei</option></select> Erik gezeichnet.</div>
+        <div class="fill-item"><span class="num">13)</span> Matteo
+          <select class="blank inline" data-ans="nahm"><option value="">—</option><option>nahm</option><option>nehmte</option><option>nahmt</option></select> viel zu viel Farbe.</div>
+        <div class="fill-item"><span class="num">14)</span> Gestern
+          <select class="blank inline" data-ans="wurde"><option value="">—</option><option>wird</option><option>wurde</option><option>werden</option></select> die Ausstellung im Foyer eröffnet.</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="test-check">Prüfen</button>
+        <button class="btn secondary" id="test-reset">Zurücksetzen</button>
+        <span class="score-pill" id="test-score"></span>
+      </div>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">Finde den Fehler</p>
+        <div id="test-fix"></div>
+      </div>
+    </section>
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="knGram"></div>
+      </div>
+
+      <div class="card kn-audio-card" hidden><div class="kn-audio" id="knAudio"></div></div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">Weiter im Buch</p>
+        <div class="kn-nav" id="knNext"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+      <p class="kn-disclaimer" id="knDisclaimer"></p>
+    </section>
+  </main>
+</div>
+
+<script src="../../data/pidruchnyky-data.js"></script>
+<script src="../../data/slova/sotnykova-9-klas-9-rik.js"></script>
+<script src="../../data/grammar-data.js"></script>
+<script src="../../assets/lesson-interactions.js"></script>
+<script src="../../assets/material-reader.js"></script>
+<script src="../../assets/pidruchnyk.js"></script>
+<script>
+  const KN_BOOK = "sotnykova-9-klas-9-rik";
+  const KN_UNIT = "l5-c";
+
+  // Тест — режим контрольної; тренування й 🎤 не йдуть у бал
+  enableTestMode({exclude: ['ub1', 'ub2', 'ub3', 'ub4', 'ub5', 'sprechen']});
+
+  // Üb. 1: бліц — усі слова Lektion 5 з файлу слів (без однакових перекладів)
+  const blitzPairs = [], blitzSeen = new Set();
+  ((window.SLOVA && window.SLOVA[KN_BOOK]) || []).filter(w => /^l5-/.test(w.r)).forEach(w => {
+    const de = w.de.split(' / ')[0].split(',')[0].replace(/\s*\(.*?\)/g, '').trim();
+    const uk = w.uk.split(' / ')[0].trim();
+    const key = uk.split(/[,;]/)[0].trim().toLowerCase();
+    if (!de || /^(der|die|das)$/i.test(de) || blitzSeen.has(key)) return;
+    blitzSeen.add(key);
+    blitzPairs.push([de, uk]);
+  });
+  buildBlitz('ub1-blitz', {pairs: blitzPairs, seconds: 60, dir: "de-uk"});
+
+  // Üb. 2: кросворд
+  buildCrossword('ub2-kw', [
+    ["Erfindung", "винахід (die)"],
+    ["Buchstabe", "літера (der)"],
+    ["Plakat", "плакат, афіша (das)"],
+    ["Ersatzteil", "запчастина (das)"],
+    ["Kunststoff", "пластмаса (der)"],
+    ["Hubschrauber", "гелікоптер (der)"],
+    ["Strahl", "промінь (der)"],
+    ["Patent", "патент (das)"],
+    ["Ausstellung", "виставка (die)"],
+    ["Forscher", "дослідник (der)"]
+  ]);
+
+  // Üb. 3: сортування
+  buildSort('ub3-sort', {
+    buckets: ["starkes Verb", "schwaches Verb"],
+    items: [
+      {t: "erfand", b: "starkes Verb"}, {t: "flog", b: "starkes Verb"}, {t: "nahm", b: "starkes Verb"},
+      {t: "schlug", b: "starkes Verb"}, {t: "sah", b: "starkes Verb"}, {t: "ging", b: "starkes Verb"},
+      {t: "baute", b: "schwaches Verb"}, {t: "testete", b: "schwaches Verb"}, {t: "druckte", b: "schwaches Verb"},
+      {t: "entdeckte", b: "schwaches Verb"}, {t: "legte", b: "schwaches Verb"}, {t: "träumte", b: "schwaches Verb"}
+    ]
+  });
+
+  // Üb. 4: знайди помилку
+  buildFixError('ub4-fix', [
+    {s: "Das Plakat wird im Museum gedruckt.", ok: true},
+    {s: "Die Buchstaben wird einzeln gesetzt.", wrong: 2, fix: "werden"},
+    {s: "Der Filter wurde 1908 erfindet.", wrong: 4, fix: "erfunden"},
+    {s: "Röntgen ist 1845 in Lennep geboren.", wrong: 1, fix: "wurde"},
+    {s: "Den Griff wird zuerst gemessen.", wrong: 0, fix: "Der"},
+    {s: "Melitta Bentz nehmte einen Messingtopf.", wrong: 2, fix: "nahm"},
+    {s: "Die ersten Teebeutel wurden in einer Fabrik hergestellt.", ok: true}
+  ]);
+
+  // Üb. 5: чат
+  buildChat('ub5-chat', {
+    partner: "Solomija",
+    steps: [
+      {them: "Hi! Unsere Klasse macht ein Projekt über Erfindungen. Wer hat den Buchdruck erfunden?"},
+      {you: ["Der Buchdruck wurde von Gutenberg erfunden.", "Der Buchdruck wurde mit Gutenberg erfunden.", "Der Buchdruck wurde von Gutenberg erfindet."], correct: 0},
+      {them: "Und wann war das?"},
+      {you: ["Er erfindete ihn um 1450 in Mainz.", "Er erfand ihn um 1450 in Mainz.", "Er erfund ihn um 1450 in Mainz."], correct: 1},
+      {them: "Wir schreiben auch über Sikorskyj. Wo wurde er geboren?"},
+      {you: ["Er ist 1889 in Kyjiw geboren.", "Er wurde 1889 in Kyjiw gebären.", "Er wurde 1889 in Kyjiw geboren."], correct: 2},
+      {them: "Cool! Und was macht ihr gerade in der Schule?"},
+      {you: ["Unsere Theaterplakate werden im Museum gedruckt.", "Unsere Theaterplakate wird im Museum gedruckt.", "Unsere Theaterplakate werden im Museum druckt."], correct: 0},
+      {them: "Wow! Und wer druckt sie?"},
+      {you: ["Sie werden mit uns selbst gedruckt.", "Sie werden von uns selbst gedruckt.", "Sie werden von wir selbst gedruckt."], correct: 1},
+      {them: "Super, schick mir ein Foto vom Plakat! 😊"}
+    ]
+  });
+
+  // Sprechen: 🎤
+  buildSpeak('sprechen-speak', [
+    {say: "Das Plakat wird im Museum gedruckt.", uk: "Плакат друкують у музеї."},
+    {say: "Der Kaffeefilter wurde 1908 erfunden.", uk: "Кавовий фільтр винайшли 1908 року."},
+    {say: "Die Strahlen wurden zufällig entdeckt.", uk: "Промені відкрили випадково."},
+    {say: "Sikorskyj wurde in Kyjiw geboren.", uk: "Сікорський народився в Києві."},
+    {say: "Gutenberg erfand den Buchdruck.", uk: "Гутенберг винайшов книгодрукування."}
+  ]);
+
+  // Test
+  buildQuiz('test-quiz', [
+    {q: "Das Museum … von vielen Schulklassen besucht.", opts: ["wird", "werden", "wurden"], correct: "wird"},
+    {q: "1895 … neue Strahlen entdeckt.", opts: ["wurde", "wurden", "werden"], correct: "wurden"},
+    {q: "Präteritum von „fliegen“:", opts: ["fliegte", "flog", "flug"], correct: "flog"},
+    {q: "Der Filter wurde 1908 beim Patentamt …", opts: ["angemeldet", "anmeldet", "angemelden"], correct: "angemeldet"},
+    {q: "Ein Teil, das man für eine kaputte Maschine braucht, ist ein …", opts: ["Ersatzteil", "Kunststoff", "Modell"], correct: "Ersatzteil"},
+    {q: "Röntgen suchte die Strahlen nicht. Er entdeckte sie …", opts: ["zufällig", "weltberühmt", "beweglich"], correct: "zufällig"},
+    {q: "Melitta Bentz … 1873 in Dresden geboren.", opts: ["ist", "wurde", "hat"], correct: "wurde"},
+    {q: "Ein 3D-Drucker druckt ein Teil …", opts: ["Schicht für Schicht", "Buchstabe für Buchstabe", "Strahl für Strahl"], correct: "Schicht für Schicht"}
+  ]);
+  wireBlanks('test');
+  buildFixError('test-fix', [
+    {s: "Die Strahlen wurde zufällig entdeckt.", wrong: 2, fix: "wurden"},
+    {s: "Gutenberg erfindete den Buchdruck.", wrong: 1, fix: "erfand"},
+    {s: "Das Plakat wird im Museum gedruckt.", ok: true},
+    {s: "Das Modell wird mit Erik gezeichnet.", wrong: 3, fix: "von"}
+  ]);
+
+  // Зразки: показати / сховати
+  document.querySelectorAll('[data-reveal]').forEach(b => b.addEventListener('click', () => {
+    document.getElementById(b.dataset.reveal).classList.toggle('show');
+  }));
+
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['🖨️', '🔬', '🚁', '🏆']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+
+  initBookUnit(KN_BOOK, KN_UNIT);
+</script>
+</body>
+</html>
