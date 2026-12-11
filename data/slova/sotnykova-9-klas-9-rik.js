@@ -558,5 +558,14 @@
   {de: "die Aussicht, -en", uk: "краєвид, вид", r: "l7-c"},
   {de: "der Stein, -e", uk: "камінь", r: "l7-c"},
   {de: "während + Gen.", uk: "під час; поки", r: "l7-c"},
-  {de: "das Mahnmal, -e", uk: "пам'ятник-пересторога", r: "l7-c"}
+  {de: "das Mahnmal, -e", uk: "пам'ятник-пересторога", r: "l7-c"},
+  // ---- Lektion 7 · Modul E: Geschichtenzeit ----
+  {de: "das Zeugnis, -se", uk: "табель, свідоцтво", r: "l7-e"},
+  {de: "der Sonnenuntergang, -ä-e", uk: "захід сонця", r: "l7-e"},
+  {de: "die Mappe, -n", uk: "папка", r: "l7-e"},
+  {de: "der Ferienjob, -s", uk: "підробіток на канікулах", r: "l7-e"},
+  {de: "das Stadtfest, -e", uk: "міське свято", r: "l7-e"},
+  {de: "sich spiegeln", uk: "відображатися", r: "l7-e"},
+  {de: "das Handtuch, -ü-er", uk: "рушник", r: "l7-e"},
+  {de: "stolz", uk: "гордий", r: "l7-e"}
 ];
