@@ -503,5 +503,25 @@
   {de: "sich verbeugen", uk: "вклонятися", r: "l6-e"},
   {de: "der Applaus", uk: "оплески", r: "l6-e"},
   {de: "die Vorstellung, -en", uk: "вистава", r: "l6-e"},
-  {de: "der Techniker, - / die Technikerin, -nen", uk: "технік", r: "l6-e"}
+  {de: "der Techniker, - / die Technikerin, -nen", uk: "технік", r: "l6-e"},
+  // ---- Lektion 7 · Modul A: Das ist meine Heimat ----
+  {de: "die Heimat", uk: "батьківщина, рідний край", r: "l7-a"},
+  {de: "das Heimweh", uk: "туга за домом", r: "l7-a"},
+  {de: "stammen aus + Dat.", uk: "походити з", r: "l7-a"},
+  {de: "vermissen", uk: "сумувати за, скучати", r: "l7-a"},
+  {de: "aufwachsen (wächst auf), wuchs auf, ist aufgewachsen", uk: "виростати", r: "l7-a"},
+  {de: "die Erinnerung, -en", uk: "спогад", r: "l7-a"},
+  {de: "sich zu Hause fühlen", uk: "почуватися як удома", r: "l7-a"},
+  {de: "fremd", uk: "чужий, незнайомий", r: "l7-a"},
+  {de: "vertraut", uk: "знайомий, рідний", r: "l7-a"},
+  {de: "der Geruch, -ü-e", uk: "запах", r: "l7-a"},
+  {de: "das Zuhause", uk: "дім, домівка", r: "l7-a"},
+  {de: "die Muttersprache, -n", uk: "рідна мова", r: "l7-a"},
+  {de: "zweisprachig", uk: "двомовний", r: "l7-a"},
+  {de: "der Aufsatz, -ä-e", uk: "твір", r: "l7-a"},
+  {de: "der Wettbewerb, -e", uk: "конкурс", r: "l7-a"},
+  {de: "der Hafen, -ä-", uk: "порт", r: "l7-a"},
+  {de: "der Fischmarkt, -ä-e", uk: "рибний ринок", r: "l7-a"},
+  {de: "der Krieg, -e", uk: "війна", r: "l7-a"},
+  {de: "die Kirsche, -n", uk: "вишня, черешня", r: "l7-a"}
 ];
