@@ -499,7 +499,7 @@ const PIDRUCHNYKY = [
       ] },
       { id: "anhang", label: "", nazva: "Anhang", storinky: "183–223", dity: [
         { id: "anhang-grammatik", label: "", nazva: "Grammatik", storinky: "183–199", typ: "bez-storinky" },
-        { id: "anhang-verben", label: "", nazva: "Unregelmäßige Verben", storinky: "200–202", typ: "gramatyka", gram: ["starke-verben", "tempusformen"] },
+        { id: "anhang-verben", label: "", nazva: "Unregelmäßige Verben", storinky: "200–202", typ: "gramatyka", gram: ["starke-verben", "tempusformen"], opublikovano: 34 },
         { id: "anhang-woerter", label: "", nazva: "Wörterverzeichnis Deutsch-Ukrainisch", storinky: "203–223", typ: "bez-storinky" }
       ] }
     ]
