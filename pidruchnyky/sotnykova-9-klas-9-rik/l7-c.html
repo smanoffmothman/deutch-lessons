@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 7, Modul C: Wir besuchen Deutschland — Німецька мова 9 клас Сотникова · DeutschHeft</title>
+<link rel="stylesheet" href="../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/material-style.css">
+<link rel="stylesheet" href="../../assets/pidruchnyk.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../assets/site-nav.js"></script>
+<script>renderSiteNav('siteNav', { root: '../../', active: 'pidruchnyky' });</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">СОТНИКОВА · 9 КЛАС</span>
+        <h1>Lektion 7 · Modul C: Wir besuchen Deutschland</h1>
+        <p class="sub">Урок про подорожі Німеччиною: два дні в Дрездені з дідусем (Фрауенкірхе, Фюрстенцуг, пароплав по Ельбі) і поради, що подивитися в Лейпцигу. Граматика — сполучники часу als, wenn, nachdem, bevor, während, Plusquamperfekt і Präteritum Passiv. Текст і діалог з озвученням, вправи, говоріння, письмо і підсумковий тест.</p>
+        <div class="kn-meta" id="knMeta"></div>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="woerter" aria-selected="true">Wörter</button>
+    <button class="tab-btn" data-tab="text">Text</button>
+    <button class="tab-btn" data-tab="gram">Grammatik</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Reisewörter</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · als, wenn, nachdem …</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Passiv</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Reiseplan</button>
+    <button class="tab-btn" data-tab="hoeren">Hören</button>
+    <button class="tab-btn" data-tab="sprechen">Sprechen</button>
+    <button class="tab-btn" data-tab="schreiben">Schreiben</button>
+    <button class="tab-btn" data-tab="test">Test</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== WÖRTER ===== -->
+    <section class="panel active" id="panel-woerter">
+      <p class="section-label">Wörter</p>
+      <h2 class="panel-title">Слова розділу</h2>
+      <p class="lead">Повтори слова перед уроком. Натисни «Картки ▶», щоб перевірити себе, і познач ☆ ті, що варто ще повторити.</p>
+      <div class="card"><div id="matWords"></div></div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('text')">Weiter zum Text</button>
+      </div>
+    </section>
+    <!-- ===== TEXT ===== -->
+    <section class="panel" id="panel-text">
+      <p class="section-label">Text</p>
+      <h2 class="panel-title">Zwei Tage Dresden mit Opa</h2>
+      <p class="lead">Дідусь Гельмут дотримав слова: на початку травня він повіз Еріка до Дрездена, де виріс. Прочитай звіт Еріка про ці два дні. Торкнися виділеного слова, щоб побачити переклад. Потім виконай завдання під текстом.</p>
+      <div class="player">
+        <button class="play" id="play1" type="button" aria-label="Abspielen">▶</button>
+        <input type="range" id="seek1" min="0" max="100" step="0.1" value="0" aria-label="Position im Audio">
+        <span class="label" id="time1">0:00</span>
+      </div>
+      <audio id="audio1" preload="none" src="audio/l7-c-1.mp3"></audio>
+      <p class="kn-tts-note">Озвучено синтезатором мовлення — це не запис із підручника.</p>
+      <article class="mat-text" id="matText">
+        <p>Im Winter hatte Opa Helmut es versprochen, und Anfang Mai war es so weit: zwei Tage Dresden, nur er und ich. Nachdem wir am Samstag um acht in Leipzig in den Zug gestiegen waren, erzählte Opa die ganze Fahrt Geschichten aus seiner Kindheit. Nach etwas mehr als einer Stunde waren wir da.</p>
+        <p>Unser erstes Ziel war die Frauenkirche. Als Opa ein Kind war, stand hier nur eine <span class="gl" data-uk="руїна" data-lemma="die Ruine, -n">Ruine</span>. Die Kirche wurde im Februar 1945 bei den Bombenangriffen <span class="gl" data-uk="руйнувати" data-lemma="zerstören">zerstört</span>. In der DDR wurde die Ruine nicht weggeräumt — sie blieb fast fünfzig Jahre als <span class="gl" data-uk="пам'ятник-пересторога" data-lemma="das Mahnmal, -e">Mahnmal</span> gegen den Krieg stehen. Erst ab 1994 wurde die Kirche <span class="gl" data-uk="відбудовувати" data-lemma="wieder aufbauen">wieder aufgebaut</span>, und 2005 wurde sie neu geweiht. Man sieht noch heute viele alte, dunkle <span class="gl" data-uk="камінь" data-lemma="der Stein, -e">Steine</span> zwischen den hellen neuen.</p>
+        <p>Opa zeigte mir das goldene <span class="gl" data-uk="хрест" data-lemma="das Kreuz, -e">Kreuz</span> auf der <span class="gl" data-uk="купол" data-lemma="die Kuppel, -n">Kuppel</span>. „Weißt du, wer es gemacht hat?“ Es wurde von einem <span class="gl" data-uk="срібляр (майстер)" data-lemma="der Silberschmied, -e">Silberschmied</span> aus London gemacht. Sein Vater war 1945 als Soldat beim Angriff auf Dresden dabei gewesen. „Das nennt man <span class="gl" data-uk="примирення" data-lemma="die Versöhnung">Versöhnung</span>“, sagte Opa leise. Danach stiegen wir auf die Kuppel. Die <span class="gl" data-uk="краєвид, вид" data-lemma="die Aussicht, -en">Aussicht</span> über die <span class="gl" data-uk="старе місто" data-lemma="die Altstadt, -ä-e">Altstadt</span> und die Elbe war fantastisch.</p>
+        <p>Nachdem wir am Fürstenzug vorbeigelaufen waren — einem über hundert Meter langen Bild aus Porzellan<span class="gl" data-uk="кахлина, плитка" data-lemma="die Fliese, -n">fliesen</span> —, gingen wir zum Altmarkt. Opa zeigte auf eine Ecke: „Irgendwo hier wurde die Zahnpasta-Tube berühmt. Siehst du? Alles fürs Frühstück.“ Am Abend zeigte er mir die Straße in der Neustadt, wo er aufgewachsen ist. Sein altes Haus steht noch. Wir <span class="gl" data-uk="ночувати" data-lemma="übernachten">übernachteten</span> bei Herrn Richter, einem Schulfreund von Opa. Die beiden lachten bis Mitternacht.</p>
+        <p>Am Sonntag fuhren wir mit einem alten <span class="gl" data-uk="колісний пароплав" data-lemma="der Raddampfer, -">Raddampfer</span> auf der Elbe bis zum „Blauen Wunder“. Die Brücke wurde 1893 gebaut, und sie ist gar nicht blau, sondern grünlich. Während wir am <span class="gl" data-uk="берег" data-lemma="das Ufer, -">Ufer</span> Eis aßen, fragte ich Opa, warum er nach Leipzig gezogen ist. „Wegen deiner Oma“, sagte er. „Aber ein Stück Herz ist hier geblieben.“</p>
+        <p>Bevor wir abends in den Zug stiegen, kaufte Opa noch einen Dresdner Stollen — im Mai! „Für Oma Christa. Sonst glaubt sie nicht, dass wir hier waren.“ Mein Plakat über Dresden für die Ausstellung ist jetzt fertig. Und mein Fazit: Mit Opa ist jede Stadt eine Zeitreise.</p>
+      </article>
+
+      <div class="card" id="ub-text-rf">
+        <p class="section-label" style="margin:0 0 8px;">Text verstehen</p>
+      </div>
+    </section>
+    <!-- ===== GRAMMATIK ===== -->
+    <section class="panel" id="panel-gram">
+      <p class="section-label">Grammatik</p>
+      <h2 class="panel-title">Zeit im Reisebericht: Temporalsätze, Plusquamperfekt, Passiv</h2>
+      <p class="lead">У звіті про подорож важливо, <b>коли</b> і <b>в якому порядку</b> щось сталося. Тут збирається вся граматика минулого часу з 9 класу.</p>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">1. Сполучники часу</p>
+        <div class="tb-wrap"><table class="gtable">
+          <tr><th>Сполучник</th><th>Beispiel</th></tr>
+          <tr><td><b>als</b> — коли (один раз у минулому)</td><td><b>Als</b> Opa ein Kind war, stand hier eine Ruine.</td></tr>
+          <tr><td><b>wenn</b> — коли (щоразу / у теперішньому чи майбутньому)</td><td><b>Wenn</b> du oben bist, siehst du die ganze Stadt.</td></tr>
+          <tr><td><b>nachdem</b> — після того як</td><td><b>Nachdem</b> wir eingestiegen waren, erzählte Opa Geschichten.</td></tr>
+          <tr><td><b>bevor</b> — перед тим як</td><td><b>Bevor</b> wir in den Zug stiegen, kaufte Opa Stollen.</td></tr>
+          <tr><td><b>während</b> — поки, тоді як</td><td><b>Während</b> wir Eis aßen, fragte ich Opa …</td></tr>
+        </table></div>
+        <div class="merke">Дієслово в підрядному реченні — у кінці. Українське «коли» про одну подію в минулому — <b>als</b>, про повторювані події — <b>wenn</b>.</div>
+      </div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">2. Пасив в історії міста</p>
+        <p class="beispiel">Die Kirche <b>wurde</b> 1945 <b>zerstört</b>. · Ab 1994 <b>wurde</b> sie wieder <b>aufgebaut</b>. · Die Brücke <b>wurde</b> 1893 <b>gebaut</b>. · Das Denkmal <b>wurde</b> 1913 <b>eröffnet</b>.</p>
+        <div class="merke">Про історію пам'яток майже завжди говорять пасивом у Präteritum: важливо, що сталося з будівлею.</div>
+      </div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">3. Типові помилки</p>
+        <p>✗ Wenn Opa ein Kind war, stand hier eine Ruine. → ✓ <b>Als</b> Opa ein Kind war, … <i>(один раз у минулому)</i></p>
+        <p>✗ Nachdem wir eingestiegen sind, erzählte Opa … → ✓ … eingestiegen <b>waren</b>, …</p>
+        <p>✗ Die Kirche hat 1945 zerstört. → ✓ Die Kirche <b>wurde</b> 1945 zerstört. <i>(церква нічого не робила — пасив)</i></p>
+        <p>✗ Bevor wir stiegen in den Zug, … → ✓ Bevor wir in den Zug <b>stiegen</b>, …</p>
+      </div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('ub1')">Zu den Übungen</button>
+      </div>
+    </section>
+    <!-- ===== Üb. 1 ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Reisewörter</h2>
+      <p class="lead">Що означає слово? Вибери переклад.</p>
+      <div class="card" id="ub1-list"></div>
+    </section>
+
+    <!-- ===== Üb. 2 ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">als, wenn, nachdem, bevor oder während?</h2>
+      <p class="lead">Вибери сполучник, який пасує.</p>
+      <div class="card" id="ub2-list">
+        <div class="fill-item"><span class="num">1)</span> 
+          <select class="blank inline" data-ans="Als"><option value="">—</option><option>Als</option><option>Wenn</option><option>Bevor</option></select> Opa ein Kind war, war die Frauenkirche eine Ruine.</div>
+        <div class="fill-item"><span class="num">2)</span> 
+          <select class="blank inline" data-ans="Wenn"><option value="">—</option><option>Als</option><option>Wenn</option><option>Nachdem</option></select> man auf die Kuppel steigt, sieht man die ganze Altstadt.</div>
+        <div class="fill-item"><span class="num">3)</span> 
+          <select class="blank inline" data-ans="Nachdem"><option value="">—</option><option>Nachdem</option><option>Bevor</option><option>Während</option></select> wir eingestiegen waren, erzählte Opa Geschichten.</div>
+        <div class="fill-item"><span class="num">4)</span> 
+          <select class="blank inline" data-ans="Bevor"><option value="">—</option><option>Nachdem</option><option>Bevor</option><option>Als</option></select> wir nach Hause fuhren, kaufte Opa einen Stollen.</div>
+        <div class="fill-item"><span class="num">5)</span> 
+          <select class="blank inline" data-ans="Während"><option value="">—</option><option>Während</option><option>Nachdem</option><option>Bevor</option></select> wir am Ufer Eis aßen, erzählte Opa von Oma.</div>
+        <div class="fill-item"><span class="num">6)</span> Immer
+          <select class="blank inline" data-ans="wenn"><option value="">—</option><option>als</option><option>wenn</option><option>nachdem</option></select> Opa nach Dresden fährt, besucht er Herrn Richter.</div>
+        <div class="fill-item"><span class="num">7)</span> Opa war sehr glücklich,
+          <select class="blank inline" data-ans="als"><option value="">—</option><option>als</option><option>wenn</option><option>bevor</option></select> die Kirche 2005 neu geweiht wurde.</div>
+        <div class="fill-item"><span class="num">8)</span> Nachdem wir auf die Kuppel gestiegen
+          <select class="blank inline" data-ans="waren"><option value="">—</option><option>waren</option><option>sind</option><option>hatten</option></select>, machten wir Fotos.</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub2-check">Prüfen</button>
+        <button class="btn secondary" id="ub2-reset">Zurücksetzen</button>
+        <span class="score-pill" id="ub2-score"></span>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 3 ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Stadtgeschichte im Passiv</h2>
+      <p class="lead">Перебудуй речення в Präteritum Passiv. Виконавця (man) не називай.</p>
+      <div class="card" id="ub3-tr"></div>
+    </section>
+
+    <!-- ===== Üb. 4 ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Der Reiseplan</h2>
+      <p class="lead">Розстав події поїздки Еріка в правильному порядку.</p>
+      <div class="card" id="ub4-seq"></div>
+    </section>
+    <!-- ===== HÖREN ===== -->
+    <section class="panel" id="panel-hoeren">
+      <p class="section-label">Hören</p>
+      <h2 class="panel-title">Zwei Tage Leipzig</h2>
+      <p class="lead">Валентина з Відня влітку приїде до Лейпцига. Айла по телефону радить їй, що подивитися. Послухай розмову (можна двічі) і дай відповіді. Текст відкривається внизу — але спершу спробуй без нього.</p>
+      <div class="player">
+        <button class="play" id="play2" type="button" aria-label="Abspielen">▶</button>
+        <input type="range" id="seek2" min="0" max="100" step="0.1" value="0" aria-label="Position im Audio">
+        <span class="label" id="time2">0:00</span>
+      </div>
+      <audio id="audio2" preload="none" src="audio/l7-c-2.mp3"></audio>
+      <p class="kn-tts-note">Озвучено синтезатором мовлення — це не запис із підручника.</p>
+      <div class="card" id="hoeren-quiz"></div>
+      <div class="qa" data-no-report>
+        <button class="btn secondary" type="button" data-reveal="hoeren-transkript">Transkript zeigen</button>
+        <div class="reveal" id="hoeren-transkript">
+          <b>Valentina:</b> Hallo Ayla! Im Juli komme ich mit meinen Eltern für zwei Tage nach Leipzig. Was sollten wir unbedingt sehen?<br>
+          <b>Ayla:</b> Super! Also, zuerst das Völkerschlachtdenkmal. Es wurde 1913 eröffnet und ist einundneunzig Meter hoch. Wenn du oben bist, siehst du die ganze Stadt.<br>
+          <b>Valentina:</b> Wie viele Stufen sind das?<br>
+          <b>Ayla:</b> Ziemlich viele! Nimm Wasser mit. Danach würde ich in die Innenstadt fahren, zur Thomaskirche. Dort hat Johann Sebastian Bach siebenundzwanzig Jahre lang gearbeitet.<br>
+          <b>Valentina:</b> Mein Opa liebt Bach! Und was noch?<br>
+          <b>Ayla:</b> Die Nikolaikirche ist ganz in der Nähe. 1989 haben sich dort jeden Montag Menschen getroffen. Nachdem sie in der Kirche gebetet hatten, gingen sie auf die Straße und demonstrierten für Freiheit — ganz friedlich. Am 9. Oktober waren es etwa siebzigtausend Menschen.<br>
+          <b>Valentina:</b> Davon habe ich im Geschichtsunterricht gehört! Die Friedliche Revolution, oder?<br>
+          <b>Ayla:</b> Genau. Und am Abend esst ihr im Auerbachs Keller. Goethe hat dort als Student gegessen, und eine Szene in seinem „Faust“ spielt in diesem Keller.<br>
+          <b>Valentina:</b> Und am zweiten Tag?<br>
+          <b>Ayla:</b> Wenn das Wetter schön ist, fahren wir zusammen mit dem Fahrrad zum Cospudener See. Dort kann man schwimmen. Und wenn es regnet, gehen wir in den Zoo — der ist riesig.<br>
+          <b>Valentina:</b> Perfekt! Und gibt es in Leipzig auch Kaffeehäuser?<br>
+          <b>Ayla:</b> Natürlich, viele! Aber ich warne dich: So lange wie in Wien bleibt hier niemand mit einer Tasse sitzen.
+        </div>
+      </div>
+    </section>
+    <!-- ===== SPRECHEN ===== -->
+    <section class="panel" id="panel-sprechen">
+      <p class="section-label">Sprechen</p>
+      <h2 class="panel-title">Reisen in Deutschland</h2>
+      <p class="lead">Спершу скажи речення в 🎤. Потім відповідай уголос — сам(а) або з партнером — і лише після цього відкрий зразок. Зразок — один з можливих варіантів, твоя відповідь може бути іншою.</p>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">🎤 Sprich nach</p>
+        <div id="sprechen-speak"></div>
+      </div>
+      <div class="card" data-no-report>
+        <div class="qa">
+          <label>1. Welche deutsche Stadt möchtest du besuchen? Was würdest du dort besichtigen?</label>
+          <button class="btn secondary" type="button" data-reveal="spr1">Muster zeigen</button>
+          <div class="reveal" id="spr1">Ich möchte gern Dresden besuchen. Ich würde die Frauenkirche besichtigen und auf die Kuppel steigen. Außerdem würde ich gern mit einem Raddampfer fahren.</div>
+        </div>
+        <div class="qa">
+          <label>2. Erzähl von einer Reise. Was hast du gemacht, nachdem du angekommen warst?</label>
+          <button class="btn secondary" type="button" data-reveal="spr2">Muster zeigen</button>
+          <div class="reveal" id="spr2">Letzten Sommer war ich in Lwiw. Nachdem wir angekommen waren, gingen wir sofort in die Altstadt. Bevor wir nach Hause fuhren, kauften wir Schokolade für die ganze Familie.</div>
+        </div>
+        <div class="qa">
+          <label>3. Welche Sehenswürdigkeit in deiner Stadt wurde wieder aufgebaut oder restauriert?</label>
+          <button class="btn secondary" type="button" data-reveal="spr3">Muster zeigen</button>
+          <div class="reveal" id="spr3">In meiner Stadt wurde vor ein paar Jahren das alte Theater restauriert. Es wurde 1900 gebaut. Jetzt ist es wieder wunderschön.</div>
+        </div>
+        <div class="qa">
+          <label>4. Mit wem reist du am liebsten? Warum?</label>
+          <button class="btn secondary" type="button" data-reveal="spr4">Muster zeigen</button>
+          <div class="reveal" id="spr4">Am liebsten reise ich mit meiner Oma, denn sie kennt viele Geschichten. Wenn wir zusammen unterwegs sind, wird es nie langweilig.</div>
+        </div>
+        <div class="qa">
+          <label>5. Was gehört für dich zu einer guten Reise?</label>
+          <button class="btn secondary" type="button" data-reveal="spr5">Muster zeigen</button>
+          <div class="reveal" id="spr5">Für mich gehören gutes Essen, eine schöne Aussicht und nette Menschen dazu. Und ein kleines Souvenir für die Familie.</div>
+        </div>
+        <div class="qa">
+          <label>6. Frag deinen Partner / deine Partnerin: vier Fragen zu einer Reise.</label>
+          <button class="btn secondary" type="button" data-reveal="spr6">Muster zeigen</button>
+          <div class="reveal" id="spr6">Wohin bist du zuletzt gereist? Was hast du dort besichtigt? Was hast du gemacht, nachdem du angekommen warst? Wohin möchtest du als Nächstes fahren?</div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== SCHREIBEN ===== -->
+    <section class="panel" id="panel-schreiben">
+      <p class="section-label">Schreiben</p>
+      <h2 class="panel-title">Mein Reisebericht</h2>
+      <p class="lead">Напиши короткий звіт про подорож (справжню чи уявну) до міста в Німеччині або в Україні. 60–80 слів, з реченнями з als, nachdem і bevor та одним реченням у пасиві:</p>
+      <div class="card">
+        <p>1) куди, коли і з ким; 2) як ви доїхали; 3) що ви оглянули (Passiv: … wurde … gebaut / zerstört …); 4) найкращий момент; 5) що ви зробили перед від'їздом (bevor); 6) твій висновок.</p>
+        <p class="beispiel">Im … fuhr ich mit … nach … · Nachdem wir angekommen waren, … · Als wir … sahen, … · … wurde … gebaut. · Bevor wir nach Hause fuhren, … · Mein Fazit: …</p>
+        <div class="qa">
+          <label for="schreiben-text">Dein Text</label>
+          <textarea id="schreiben-text" rows="10" placeholder="Im … fuhr ich mit … nach …"
+            data-words="60-80"
+            data-must="nachdem"
+            data-check="Куди, коли, з ким|Як доїхали|Що оглянули — Passiv|Найкращий момент|Перед від'їздом — bevor|Висновок"></textarea>
+        </div>
+        <div class="qa" data-no-report>
+          <button class="btn secondary" type="button" data-reveal="schreiben-muster">Muster zeigen (erst nach dem Schreiben!)</button>
+          <div class="reveal" id="schreiben-muster">Im Sommer fuhr ich mit meiner Familie nach Berlin. Nachdem wir mit dem Zug angekommen waren, gingen wir zum Brandenburger Tor. Es wurde vor über zweihundert Jahren gebaut. Als wir auf der Kuppel des Reichstags standen, konnten wir die ganze Stadt sehen. Das war der beste Moment. Am zweiten Tag besuchten wir die Museumsinsel. Bevor wir nach Hause fuhren, kauften wir einen kleinen Teddybären für meine Schwester. Mein Fazit: Berlin ist laut, aber spannend.</div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== TEST ===== -->
+    <section class="panel" id="panel-test">
+      <p class="section-label">Test</p>
+      <h2 class="panel-title">Teste dich!</h2>
+      <p class="lead">Підсумковий тест модуля. Тут кожна відповідь — з першої спроби, виправити не можна. Результат тесту — це бал у «Fertig!» і у звіті для вчителя.</p>
+      <div class="card" id="test-quiz"></div>
+      <div class="card" id="test-list">
+        <div class="fill-item"><span class="num">7)</span> 
+          <select class="blank inline" data-ans="Als"><option value="">—</option><option>Als</option><option>Wenn</option><option>Bevor</option></select> Opa ein Kind war, stand hier eine Ruine.</div>
+        <div class="fill-item"><span class="num">8)</span> Die Frauenkirche
+          <select class="blank inline" data-ans="wurde"><option value="">—</option><option>hat</option><option>wurde</option><option>war</option></select> 1945 zerstört.</div>
+        <div class="fill-item"><span class="num">9)</span> Die Brücke „Blaues Wunder“ wurde 1893
+          <select class="blank inline" data-ans="gebaut"><option value="">—</option><option>gebaut</option><option>baute</option><option>bauen</option></select>.</div>
+        <div class="fill-item"><span class="num">10)</span> Nachdem wir in Dresden angekommen
+          <select class="blank inline" data-ans="waren"><option value="">—</option><option>sind</option><option>waren</option><option>hatten</option></select>, gingen wir zur Frauenkirche.</div>
+        <div class="fill-item"><span class="num">11)</span> 
+          <select class="blank inline" data-ans="Bevor"><option value="">—</option><option>Nachdem</option><option>Bevor</option><option>Während</option></select> wir nach Hause fuhren, kaufte Opa einen Stollen.</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="test-check">Prüfen</button>
+        <button class="btn secondary" id="test-reset">Zurücksetzen</button>
+        <span class="score-pill" id="test-score"></span>
+      </div>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">Finde den Fehler</p>
+        <div id="test-fix"></div>
+      </div>
+    </section>
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="knGram"></div>
+      </div>
+
+      <div class="card kn-audio-card" hidden><div class="kn-audio" id="knAudio"></div></div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">Weiter im Buch</p>
+        <div class="kn-nav" id="knNext"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+      <p class="kn-disclaimer" id="knDisclaimer"></p>
+    </section>
+  </main>
+</div>
+
+<script src="../../data/pidruchnyky-data.js"></script>
+<script src="../../data/slova/sotnykova-9-klas-9-rik.js"></script>
+<script src="../../data/grammar-data.js"></script>
+<script src="../../assets/lesson-interactions.js"></script>
+<script src="../../assets/material-reader.js"></script>
+<script src="../../assets/pidruchnyk.js"></script>
+<script>
+  const KN_BOOK = "sotnykova-9-klas-9-rik";
+  const KN_UNIT = "l7-c";
+
+  // Тест — режим контрольної; тренування й 🎤 не йдуть у бал
+  enableTestMode({exclude: ['text', 'ub1', 'ub2', 'ub3', 'ub4', 'hoeren', 'sprechen']});
+
+  wirePlayer('audio1', 'play1', 'seek1', 'time1');
+  wirePlayer('audio2', 'play2', 'seek2', 'time2');
+
+  // Text: розуміння
+  buildRF('ub-text-rf', [
+    {s: "Erik und Opa Helmut fuhren mit dem Zug nach Dresden.", a: "r"},
+    {s: "Als Opa ein Kind war, war die Frauenkirche schon wieder aufgebaut.", a: "f"},
+    {s: "In der DDR blieb die Ruine als Mahnmal stehen.", a: "r"},
+    {s: "Die Kirche wurde 2005 neu geweiht.", a: "r"},
+    {s: "Das Kreuz auf der Kuppel wurde in Dresden gemacht.", a: "f"},
+    {s: "Erik und Opa stiegen auf die Kuppel.", a: "r"},
+    {s: "Opas altes Haus in der Neustadt gibt es nicht mehr.", a: "f"},
+    {s: "Die Brücke „Blaues Wunder“ ist ganz blau.", a: "f"},
+    {s: "Opa ist wegen Oma Christa nach Leipzig gezogen.", a: "r"},
+    {s: "Opa kaufte einen Stollen für Oma Christa.", a: "r"}
+  ]);
+
+  // Üb. 1
+  buildMatch('ub1', [
+    ["die Sehenswürdigkeit", "визначне місце"],
+    ["besichtigen", "оглядати"],
+    ["die Ruine", "руїна"],
+    ["zerstören", "руйнувати"],
+    ["wieder aufbauen", "відбудовувати"],
+    ["die Kuppel", "купол"],
+    ["die Versöhnung", "примирення"],
+    ["das Denkmal", "пам'ятник"],
+    ["das Ufer", "берег"],
+    ["die Aussicht", "краєвид"]
+  ]);
+
+  wireBlanks('ub2');
+
+  // Üb. 3
+  buildTransform('ub3-tr', [
+    {s: "Man zerstörte die Frauenkirche 1945.", task: "Die Frauenkirche …", ans: "Die Frauenkirche wurde 1945 zerstört."},
+    {s: "Man baute die Kirche ab 1994 wieder auf.", task: "Die Kirche …", ans: "Die Kirche wurde ab 1994 wieder aufgebaut."},
+    {s: "Man weihte die Kirche 2005 neu.", task: "Die Kirche …", ans: "Die Kirche wurde 2005 neu geweiht."},
+    {s: "Man baute die Brücke 1893.", task: "Die Brücke …", ans: "Die Brücke wurde 1893 gebaut."},
+    {s: "Man eröffnete das Völkerschlachtdenkmal 1913.", task: "Das Völkerschlachtdenkmal …", ans: "Das Völkerschlachtdenkmal wurde 1913 eröffnet."},
+    {s: "Man räumte die Ruine in der DDR nicht weg.", task: "Die Ruine …", ans: "Die Ruine wurde in der DDR nicht weggeräumt."}
+  ]);
+
+  // Üb. 4: порядок
+  buildSequence('ub4-seq', [
+    "Erik und Opa steigen in Leipzig in den Zug.",
+    "Sie besichtigen die Frauenkirche.",
+    "Sie steigen auf die Kuppel.",
+    "Sie laufen am Fürstenzug vorbei zum Altmarkt.",
+    "Opa zeigt Erik die Straße, wo er aufgewachsen ist.",
+    "Sie übernachten bei Herrn Richter.",
+    "Sie fahren mit dem Raddampfer zum „Blauen Wunder“.",
+    "Opa kauft einen Stollen für Oma Christa."
+  ]);
+
+  // Hören
+  buildQuiz('hoeren-quiz', [
+    {q: "Wann kommt Valentina nach Leipzig?", opts: ["Im Mai", "Im Juli", "Im Oktober"], correct: "Im Juli"},
+    {q: "Wann wurde das Völkerschlachtdenkmal eröffnet?", opts: ["1813", "1913", "1989"], correct: "1913"},
+    {q: "Wie hoch ist das Denkmal?", opts: ["Einundneunzig Meter", "Neunzehn Meter", "Hundertneunzig Meter"], correct: "Einundneunzig Meter"},
+    {q: "Wer hat in der Thomaskirche gearbeitet?", opts: ["Goethe", "Johann Sebastian Bach", "Gutenberg"], correct: "Johann Sebastian Bach"},
+    {q: "Was passierte 1989 nach den Gebeten in der Nikolaikirche?", opts: ["Konzerte", "Friedliche Demonstrationen", "Ein Fest"], correct: "Friedliche Demonstrationen"},
+    {q: "Wie viele Menschen waren am 9. Oktober 1989 auf der Straße?", opts: ["Etwa siebentausend", "Etwa siebzigtausend", "Etwa siebenhunderttausend"], correct: "Etwa siebzigtausend"},
+    {q: "Wer hat als Student im Auerbachs Keller gegessen?", opts: ["Bach", "Goethe", "Luther"], correct: "Goethe"},
+    {q: "Was machen sie am zweiten Tag, wenn es regnet?", opts: ["Sie gehen in den Zoo", "Sie fahren zum See", "Sie bleiben zu Hause"], correct: "Sie gehen in den Zoo"}
+  ]);
+
+  // Sprechen: 🎤
+  buildSpeak('sprechen-speak', [
+    {say: "Als Opa ein Kind war, stand hier eine Ruine.", uk: "Коли дідусь був дитиною, тут стояла руїна."},
+    {say: "Die Frauenkirche wurde 1945 zerstört.", uk: "Фрауенкірхе зруйнували 1945 року."},
+    {say: "Ab 1994 wurde sie wieder aufgebaut.", uk: "З 1994 року її відбудовували."},
+    {say: "Nachdem wir angekommen waren, gingen wir zur Kirche.", uk: "Після того як ми приїхали, ми пішли до церкви."},
+    {say: "Bevor wir nach Hause fuhren, kaufte Opa einen Stollen.", uk: "Перед тим як поїхати додому, дідусь купив штолен."}
+  ]);
+
+  // Test
+  buildQuiz('test-quiz', [
+    {q: "… ich zehn war, fuhr ich zum ersten Mal nach Deutschland.", opts: ["Als", "Wenn", "Nachdem"], correct: "Als"},
+    {q: "Immer … ich in Dresden bin, esse ich Eis an der Elbe.", opts: ["als", "wenn", "bevor"], correct: "wenn"},
+    {q: "Die Brücke … 1893 gebaut.", opts: ["hat", "wurde", "ist"], correct: "wurde"},
+    {q: "Nachdem wir gegessen …, gingen wir los.", opts: ["haben", "hatten", "waren"], correct: "hatten"},
+    {q: "Ein Gebäude, das kaputt und verlassen ist:", opts: ["eine Ruine", "eine Kuppel", "ein Ufer"], correct: "eine Ruine"},
+    {q: "Wenn man eine Sehenswürdigkeit anschaut, … man sie.", opts: ["besichtigt", "zerstört", "übernachtet"], correct: "besichtigt"}
+  ]);
+  wireBlanks('test');
+  buildFixError('test-fix', [
+    {s: "Wenn Opa ein Kind war, stand hier eine Ruine.", wrong: 0, fix: "Als"},
+    {s: "Die Kirche hat 1945 zerstört.", wrong: 2, fix: "wurde"},
+    {s: "Bevor wir in den Zug stiegen, kaufte Opa einen Stollen.", ok: true},
+    {s: "Nachdem wir eingestiegen sind, erzählte Opa Geschichten.", wrong: 3, fix: "waren"}
+  ]);
+
+  // Зразки: показати / сховати
+  document.querySelectorAll('[data-reveal]').forEach(b => b.addEventListener('click', () => {
+    document.getElementById(b.dataset.reveal).classList.toggle('show');
+  }));
+
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['⛪', '🚂', '🛳️', '🏰']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+
+  initBookUnit(KN_BOOK, KN_UNIT);
+</script>
+</body>
+</html>

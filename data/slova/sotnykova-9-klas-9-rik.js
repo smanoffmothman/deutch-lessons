@@ -540,5 +540,23 @@
   {de: "die Fläche, -n", uk: "площа", r: "l7-b"},
   {de: "offiziell", uk: "офіційний", r: "l7-b"},
   {de: "die Minderheit, -en", uk: "меншина", r: "l7-b"},
-  {de: "der Bär, -en", uk: "ведмідь", r: "l7-b"}
+  {de: "der Bär, -en", uk: "ведмідь", r: "l7-b"},
+  // ---- Lektion 7 · Modul C: Wir besuchen Deutschland ----
+  {de: "der Reisebericht, -e", uk: "звіт про подорож", r: "l7-c"},
+  {de: "die Sehenswürdigkeit, -en", uk: "визначне місце, пам'ятка", r: "l7-c"},
+  {de: "besichtigen", uk: "оглядати", r: "l7-c"},
+  {de: "die Kuppel, -n", uk: "купол", r: "l7-c"},
+  {de: "die Ruine, -n", uk: "руїна", r: "l7-c"},
+  {de: "zerstören", uk: "руйнувати", r: "l7-c"},
+  {de: "wieder aufbauen", uk: "відбудовувати", r: "l7-c"},
+  {de: "das Kreuz, -e", uk: "хрест", r: "l7-c"},
+  {de: "die Versöhnung", uk: "примирення", r: "l7-c"},
+  {de: "das Denkmal, -ä-er", uk: "пам'ятник", r: "l7-c"},
+  {de: "der Raddampfer, -", uk: "колісний пароплав", r: "l7-c"},
+  {de: "das Ufer, -", uk: "берег", r: "l7-c"},
+  {de: "die Altstadt, -ä-e", uk: "старе місто", r: "l7-c"},
+  {de: "die Aussicht, -en", uk: "краєвид, вид", r: "l7-c"},
+  {de: "der Stein, -e", uk: "камінь", r: "l7-c"},
+  {de: "während + Gen.", uk: "під час; поки", r: "l7-c"},
+  {de: "das Mahnmal, -e", uk: "пам'ятник-пересторога", r: "l7-c"}
 ];

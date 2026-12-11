@@ -491,7 +491,7 @@ const PIDRUCHNYKY = [
       { id: "l7", label: "7", nazva: "Länderporträts: Vielfalt im Fokus", storinky: "155–182", dity: [
         { id: "l7-a", label: "A", nazva: "Das ist meine Heimat", storinky: "158–164", typ: "vpravy", gram: ["relativsaetze"], opublikovano: 29 },
         { id: "l7-b", label: "B", nazva: "Hier wird Deutsch gesprochen", storinky: "165–171", typ: "vpravy", gram: ["relativsaetze", "zahlwoerter"], opublikovano: 30 },
-        { id: "l7-c", label: "C", nazva: "Wir besuchen Deutschland", storinky: "172–177", typ: "vpravy", gram: ["temporalsaetze", "perfekt-plusquamperfekt", "passiv"] },
+        { id: "l7-c", label: "C", nazva: "Wir besuchen Deutschland", storinky: "172–177", typ: "vpravy", gram: ["temporalsaetze", "perfekt-plusquamperfekt", "passiv"], opublikovano: 31 },
         { id: "l7-d", label: "D", nazva: "Wiederholung", storinky: "178–179", typ: "povtorennya", gram: ["relativsaetze", "temporalsaetze", "passiv"] },
         { id: "l7-e", label: "E", nazva: "Geschichtenzeit", storinky: "180", typ: "chytannya" },
         { id: "l7-f", label: "F", nazva: "Projektarbeit", storinky: "181", typ: "bez-storinky" },
