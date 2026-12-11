@@ -125,7 +125,7 @@
   // ---- Lektion 2 · Modul A: Jugend und Mode ----
   {de: "die Mode, -n", uk: "мода", r: "l2-a"},
   {de: "in sein", uk: "бути в моді (розм.)", r: "l2-a", note: "Karierte Hemden sind wieder in."},
-  {de: "out sein", uk: "вийти з моди (розм.)", r: "l2-a"},
+  {de: "out sein", uk: "бути не в моді (розм.)", r: "l2-a"},
   {de: "aus der Mode kommen", uk: "виходити з моди", r: "l2-a"},
   {de: "der Mode folgen", uk: "стежити за модою", r: "l2-a"},
   {de: "die Markenkleidung", uk: "брендовий одяг", r: "l2-a", note: "лише однина"},
