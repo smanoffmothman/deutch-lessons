@@ -495,5 +495,13 @@
   {de: "die Druckerei, -en", uk: "друкарня", r: "l6-c"},
   {de: "beenden", uk: "закінчувати", r: "l6-c"},
   {de: "sich umschulen lassen", uk: "перекваліфіковуватися", r: "l6-c"},
-  {de: "der Mediengestalter, - / die Mediengestalterin, -nen", uk: "медіадизайнер(ка)", r: "l6-c"}
+  {de: "der Mediengestalter, - / die Mediengestalterin, -nen", uk: "медіадизайнер(ка)", r: "l6-c"},
+  // ---- Lektion 6 · Modul E: Geschichtenzeit ----
+  {de: "das Lampenfieber", uk: "страх перед виступом", r: "l6-e"},
+  {de: "der Scheinwerfer, -", uk: "прожектор", r: "l6-e"},
+  {de: "der Stecker, -", uk: "штекер, вилка", r: "l6-e"},
+  {de: "sich verbeugen", uk: "вклонятися", r: "l6-e"},
+  {de: "der Applaus", uk: "оплески", r: "l6-e"},
+  {de: "die Vorstellung, -en", uk: "вистава", r: "l6-e"},
+  {de: "der Techniker, - / die Technikerin, -nen", uk: "технік", r: "l6-e"}
 ];

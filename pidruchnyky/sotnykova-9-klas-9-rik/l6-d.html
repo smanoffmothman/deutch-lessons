@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 6, Modul D: Wiederholung — Німецька мова 9 клас Сотникова · DeutschHeft</title>
+<link rel="stylesheet" href="../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/material-style.css">
+<link rel="stylesheet" href="../../assets/pidruchnyk.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../assets/site-nav.js"></script>
+<script>renderSiteNav('siteNav', { root: '../../', active: 'pidruchnyky' });</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">СОТНИКОВА · 9 КЛАС</span>
+        <h1>Lektion 6 · Modul D: Wiederholung</h1>
+        <p class="sub">Повторення всього Lektion 6: професії, професія мрії, успіх у роботі. Пасив і von wem, жіночі назви професій, Konjunktiv II, Plusquamperfekt і nachdem. Бліц, кросворд, сортування, чат з Іваном, говоріння і тест на 18 завдань.</p>
+        <div class="kn-meta" id="knMeta"></div>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="woerter" aria-selected="true">Wörter</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Blitz</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Kreuzworträtsel</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Sortieren</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Fehler</button>
+    <button class="tab-btn" data-tab="ub5">Üb. 5 · Chat</button>
+    <button class="tab-btn" data-tab="sprechen">Sprechen</button>
+    <button class="tab-btn" data-tab="test">Test</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== WÖRTER — усі слова Lektion 6 (збираються самі) ===== -->
+    <section class="panel active" id="panel-woerter">
+      <p class="section-label">Wörter</p>
+      <h2 class="panel-title">Усі слова Lektion 6</h2>
+      <p class="lead">Тут зібрано слова всіх модулів Lektion 6. Перевір себе в «Картки ▶» і познач ☆ ті, які ще не пам'ятаєш, — їх варто повторити перед тестом.</p>
+      <div class="card"><div id="matWords"></div></div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('ub1')">Zu den Übungen</button>
+      </div>
+    </section>
+    <!-- ===== Üb. 1: бліц ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Blitz: 60 Sekunden</h2>
+      <p class="lead">Розминка на швидкість: скільки слів Lektion 6 ти перекладеш за 60 секунд? У бал не йде — це гра. Спробуй побити власний рекорд!</p>
+      <div class="card" id="ub1-blitz"></div>
+    </section>
+
+    <!-- ===== Üb. 2: кросворд ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">Kreuzworträtsel: Berufe</h2>
+      <p class="lead">Торкнися клітинки чи підказки й пиши слово (ще раз по клітинці — інший напрямок). Артиклі писати не треба. ä ö ü — з панелі внизу.</p>
+      <div class="card" id="ub2-kw"></div>
+    </section>
+
+    <!-- ===== Üb. 3: сортування ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Passiv, Konjunktiv II oder Plusquamperfekt?</h2>
+      <p class="lead">Яка це граматична форма? Натисни картку, потім кошик.</p>
+      <div class="card" id="ub3-sort"></div>
+    </section>
+
+    <!-- ===== Üb. 4: знайди помилку ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Finde den Fehler</h2>
+      <p class="lead">Граматика всього Lektion: пасив і von wem, жіночі назви професій, Konjunktiv II, Plusquamperfekt і nachdem. Знайди помилку й виправ її — або натисни «Fehlerfrei».</p>
+      <div class="card" id="ub4-fix"></div>
+    </section>
+
+    <!-- ===== Üb. 5: чат ===== -->
+    <section class="panel" id="panel-ub5">
+      <p class="section-label">Üb. 5</p>
+      <h2 class="panel-title">Iwan fragt</h2>
+      <p class="lead">Іван із Києва пише тобі: його клас готує проєкт «Професії в Німеччині». Вибирай правильну відповідь.</p>
+      <div class="card" id="ub5-chat"></div>
+    </section>
+
+    <!-- ===== SPRECHEN ===== -->
+    <section class="panel" id="panel-sprechen">
+      <p class="section-label">Sprechen</p>
+      <h2 class="panel-title">Sprich mal!</h2>
+      <p class="lead">Спершу вимов фрази в 🎤, потім відповідай уголос на запитання й порівнюй зі зразком.</p>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">🎤 Sprich nach</p>
+        <div id="sprechen-speak"></div>
+      </div>
+      <div class="card" data-no-report>
+        <div class="qa">
+          <label>1. Welche Berufe gibt es in deiner Schule? Was wird dort gemacht?</label>
+          <button class="btn secondary" type="button" data-reveal="spr1">Muster zeigen</button>
+          <div class="reveal" id="spr1">In unserer Schule arbeiten Lehrer, eine Köchin, ein Hausmeister und eine Sekretärin. In der Mensa wird gekocht, und im Sekretariat werden Briefe geschrieben.</div>
+        </div>
+        <div class="qa">
+          <label>2. Was wäre dein Traumberuf? Warum?</label>
+          <button class="btn secondary" type="button" data-reveal="spr2">Muster zeigen</button>
+          <div class="reveal" id="spr2">Ich wäre gern Programmiererin. Wenn ich mehr Zeit hätte, würde ich schon jetzt eigene Spiele programmieren. Außerdem könnte ich später von zu Hause arbeiten.</div>
+        </div>
+        <div class="qa">
+          <label>3. Was hast du gestern gemacht, nachdem du aus der Schule gekommen warst?</label>
+          <button class="btn secondary" type="button" data-reveal="spr3">Muster zeigen</button>
+          <div class="reveal" id="spr3">Nachdem ich aus der Schule gekommen war, aß ich zu Mittag. Nachdem ich die Hausaufgaben gemacht hatte, ging ich mit meinem Hund spazieren.</div>
+        </div>
+        <div class="qa">
+          <label>4. Was braucht man, um im Beruf erfolgreich zu sein?</label>
+          <button class="btn secondary" type="button" data-reveal="spr4">Muster zeigen</button>
+          <div class="reveal" id="spr4">Man sollte zuverlässig und pünktlich sein. Man muss Fragen stellen und Fehler zugeben. Und man sollte nie aufhören zu lernen — wie Herr Lindner.</div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== TEST — на весь Lektion ===== -->
+    <section class="panel" id="panel-test">
+      <p class="section-label">Test</p>
+      <h2 class="panel-title">Test zu Lektion 6</h2>
+      <p class="lead">Підсумковий тест на весь Lektion 6: 18 завдань. Кожна відповідь — з першої спроби, виправити не можна. Результат тесту — це бал у «Fertig!» і у звіті для вчителя.</p>
+      <div class="card" id="test-quiz"></div>
+      <div class="card" id="test-list">
+        <div class="fill-item"><span class="num">9)</span> In der Mensa
+          <select class="blank inline" data-ans="wird"><option value="">—</option><option>wird</option><option>werden</option><option>wurdet</option></select> jeden Tag frisch gekocht.</div>
+        <div class="fill-item"><span class="num">10)</span> Frau Demir ist
+          <select class="blank inline" data-ans="Köchin"><option value="">—</option><option>Koch</option><option>Köchin</option><option>Kochin</option></select>.</div>
+        <div class="fill-item"><span class="num">11)</span> Wenn ich mehr Zeit
+          <select class="blank inline" data-ans="hätte"><option value="">—</option><option>hatte</option><option>hätte</option><option>habe</option></select>, würde ich jeden Tag zeichnen.</div>
+        <div class="fill-item"><span class="num">12)</span> Wenn ich mutiger wäre,
+          <select class="blank inline" data-ans="würde ich"><option value="">—</option><option>ich würde</option><option>würde ich</option><option>würde</option></select> Feuerwehrmann werden.</div>
+        <div class="fill-item"><span class="num">13)</span> Nachdem Erik angekommen
+          <select class="blank inline" data-ans="war"><option value="">—</option><option>hatte</option><option>war</option><option>ist</option></select>, bekam er eine Schutzbrille.</div>
+        <div class="fill-item"><span class="num">14)</span> 
+          <select class="blank inline" data-ans="Nachdem"><option value="">—</option><option>Danach</option><option>Nachdem</option><option>Bevor</option></select> Herr Lindner die Lehre beendet hatte, blieb er in der Druckerei.</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="test-check">Prüfen</button>
+        <button class="btn secondary" id="test-reset">Zurücksetzen</button>
+        <span class="score-pill" id="test-score"></span>
+      </div>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">Finde den Fehler</p>
+        <div id="test-fix"></div>
+      </div>
+    </section>
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="knGram"></div>
+      </div>
+
+      <div class="card kn-audio-card" hidden><div class="kn-audio" id="knAudio"></div></div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">Weiter im Buch</p>
+        <div class="kn-nav" id="knNext"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+      <p class="kn-disclaimer" id="knDisclaimer"></p>
+    </section>
+  </main>
+</div>
+
+<script src="../../data/pidruchnyky-data.js"></script>
+<script src="../../data/slova/sotnykova-9-klas-9-rik.js"></script>
+<script src="../../data/grammar-data.js"></script>
+<script src="../../assets/lesson-interactions.js"></script>
+<script src="../../assets/material-reader.js"></script>
+<script src="../../assets/pidruchnyk.js"></script>
+<script>
+  const KN_BOOK = "sotnykova-9-klas-9-rik";
+  const KN_UNIT = "l6-d";
+
+  // Тест — режим контрольної; тренування й 🎤 не йдуть у бал
+  enableTestMode({exclude: ['ub1', 'ub2', 'ub3', 'ub4', 'ub5', 'sprechen']});
+
+  // Üb. 1: бліц — усі слова Lektion 6 з файлу слів (без однакових перекладів)
+  const blitzPairs = [], blitzSeen = new Set();
+  ((window.SLOVA && window.SLOVA[KN_BOOK]) || []).filter(w => /^l6-/.test(w.r)).forEach(w => {
+    const de = w.de.split(' / ')[0].split(',')[0].replace(/\s*\(.*?\)/g, '').trim();
+    const uk = w.uk.split(' / ')[0].trim();
+    const key = uk.split(/[,;]/)[0].trim().toLowerCase();
+    if (!de || /^(der|die|das)$/i.test(de) || blitzSeen.has(key)) return;
+    blitzSeen.add(key);
+    blitzPairs.push([de, uk]);
+  });
+  buildBlitz('ub1-blitz', {pairs: blitzPairs, seconds: 60, dir: "de-uk"});
+
+  // Üb. 2: кросворд
+  buildCrossword('ub2-kw', [
+    ["Hausmeister", "завгосп (der)"],
+    ["Werkzeug", "інструмент (das)"],
+    ["Traumberuf", "професія мрії (der)"],
+    ["Gehalt", "зарплата (das)"],
+    ["Ingenieur", "інженер (der)"],
+    ["Praktikant", "практикант (der)"],
+    ["Lehre", "навчання на робітничу професію (die)"],
+    ["Schutzbrille", "захисні окуляри (die)"],
+    ["Fundbüro", "бюро знахідок (das)"],
+    ["Druckerei", "друкарня (die)"]
+  ]);
+
+  // Üb. 3: сортування
+  buildSort('ub3-sort', {
+    buckets: ["Passiv", "Konjunktiv II", "Plusquamperfekt"],
+    items: [
+      {t: "wird gekocht", b: "Passiv"}, {t: "wurden repariert", b: "Passiv"}, {t: "wird getestet", b: "Passiv"}, {t: "wurde gelobt", b: "Passiv"},
+      {t: "wäre gern", b: "Konjunktiv II"}, {t: "hätte gern", b: "Konjunktiv II"}, {t: "würde bauen", b: "Konjunktiv II"}, {t: "könnten Sie", b: "Konjunktiv II"},
+      {t: "hatte vergessen", b: "Plusquamperfekt"}, {t: "war angekommen", b: "Plusquamperfekt"}, {t: "hatten gesucht", b: "Plusquamperfekt"}, {t: "war geblieben", b: "Plusquamperfekt"}
+    ]
+  });
+
+  // Üb. 4: знайди помилку
+  buildFixError('ub4-fix', [
+    {s: "Von wem werden die Stühle repariert?", ok: true},
+    {s: "Frau Hoffmann ist Sekretär an unserer Schule.", wrong: 3, fix: "Sekretärin"},
+    {s: "In der Werkstatt werden repariert.", wrong: 3, fix: "wird"},
+    {s: "Wenn ich Zeit hatte, würde ich zeichnen.", wrong: 3, fix: "hätte"},
+    {s: "Könnten Sie mir bitte helfen?", ok: true},
+    {s: "Nachdem er angekommen hatte, trank er Kakao.", wrong: 3, fix: "war"},
+    {s: "Danach ich die Prüfung bestanden hatte, wurde ich Meister.", wrong: 0, fix: "Nachdem"}
+  ]);
+
+  // Üb. 5: чат
+  buildChat('ub5-chat', {
+    partner: "Iwan",
+    steps: [
+      {them: "Hi! Unser Projekt heißt „Berufe in Deutschland“. Wer kocht bei euch in der Schule?"},
+      {you: ["Das Essen wird von Frau Demir gekocht. Sie ist Köchin.", "Das Essen wird von Frau Demir gekocht. Sie ist Koch.", "Das Essen wird mit Frau Demir gekocht. Sie ist Köchin."], correct: 0},
+      {them: "Und was wäre dein Traumberuf?"},
+      {you: ["Ich würde gern Ingenieur.", "Ich wäre gern Ingenieur.", "Ich hätte gern Ingenieur."], correct: 1},
+      {them: "Warum machst du nicht jetzt schon etwas in dieser Richtung?"},
+      {you: ["Wenn ich mehr Zeit hätte, würde ich mehr in der Robotik-AG machen.", "Wenn ich mehr Zeit hatte, würde ich mehr in der Robotik-AG machen.", "Wenn ich mehr Zeit hätte, ich würde mehr in der Robotik-AG machen."], correct: 0},
+      {them: "Hast du schon ein Praktikum gemacht?"},
+      {you: ["Ja. Nachdem ich angekommen hatte, bekam ich eine Schutzbrille.", "Ja. Nachdem ich angekommen war, bekam ich eine Schutzbrille.", "Ja. Danach ich angekommen war, bekam ich eine Schutzbrille."], correct: 1},
+      {them: "Cool! Und hast du etwas Wichtiges gelernt?"},
+      {you: ["Ja: Man soll Fehler zugeben.", "Ja: Man soll Fehler zugegeben.", "Ja: Man soll Fehler zugibt."], correct: 0},
+      {them: "Danke! Das passt super in unser Projekt 😊"}
+    ]
+  });
+
+  // Sprechen: 🎤
+  buildSpeak('sprechen-speak', [
+    {say: "Von wem wird das Essen gekocht?", uk: "Хто готує їжу?"},
+    {say: "Ich wäre gern Illustratorin.", uk: "Я хотіла б бути ілюстраторкою."},
+    {say: "Wenn ich mehr Zeit hätte, würde ich mehr lesen.", uk: "Якби я мав більше часу, я б більше читав."},
+    {say: "Nachdem ich angekommen war, bekam ich eine Schutzbrille.", uk: "Після того як я прийшов, мені дали захисні окуляри."},
+    {say: "Könnten Sie mir bitte helfen?", uk: "Чи не могли б ви мені допомогти?"}
+  ]);
+
+  // Test
+  buildQuiz('test-quiz', [
+    {q: "… wird der Speiseplan geplant? — Vom Schülerrat.", opts: ["Wer", "Von wem", "Wem"], correct: "Von wem"},
+    {q: "Weibliche Form von „der Arzt“:", opts: ["die Arztin", "die Ärztin", "die Arztfrau"], correct: "die Ärztin"},
+    {q: "Konjunktiv II von „ich bin“:", opts: ["ich war", "ich wäre", "ich würde"], correct: "ich wäre"},
+    {q: "Was ist am höflichsten?", opts: ["Gib mir das!", "Kannst du mir das geben?", "Könntest du mir das bitte geben?"], correct: "Könntest du mir das bitte geben?"},
+    {q: "Plusquamperfekt von „er geht“:", opts: ["er hatte gegangen", "er war gegangen", "er ist gegangen"], correct: "er war gegangen"},
+    {q: "Nachdem sie gegessen hatte, … sie los.", opts: ["geht", "ging", "ist gegangen"], correct: "ging"},
+    {q: "Geld, das man für seine Arbeit bekommt:", opts: ["das Gehalt", "die Lehre", "der Erfolg"], correct: "das Gehalt"},
+    {q: "Einen Fehler ehrlich sagen heißt: einen Fehler …", opts: ["zugeben", "loben", "verdienen"], correct: "zugeben"}
+  ]);
+  wireBlanks('test');
+  buildFixError('test-fix', [
+    {s: "Wer wird das Essen gekocht?", wrong: 0, fix: "Von wem"},
+    {s: "Wenn ich Geld hätte, würde ich eine Gitarre kaufe.", wrong: 8, fix: "kaufen"},
+    {s: "Nachdem alle gesucht hatten, fand Erik den Fehler.", ok: true},
+    {s: "Nachdem ich die Lehre beendet habe, blieb ich in der Druckerei.", wrong: 5, fix: "hatte"}
+  ]);
+
+  // Зразки: показати / сховати
+  document.querySelectorAll('[data-reveal]').forEach(b => b.addEventListener('click', () => {
+    document.getElementById(b.dataset.reveal).classList.toggle('show');
+  }));
+
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['👩‍🍳', '🌟', '🔌', '🏆']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+
+  initBookUnit(KN_BOOK, KN_UNIT);
+</script>
+</body>
+</html>
