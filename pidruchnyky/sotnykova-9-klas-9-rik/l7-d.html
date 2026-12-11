@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 7, Modul D: Wiederholung — Німецька мова 9 клас Сотникова · DeutschHeft</title>
+<link rel="stylesheet" href="../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/material-style.css">
+<link rel="stylesheet" href="../../assets/pidruchnyk.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../assets/site-nav.js"></script>
+<script>renderSiteNav('siteNav', { root: '../../', active: 'pidruchnyky' });</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">СОТНИКОВА · 9 КЛАС</span>
+        <h1>Lektion 7 · Modul D: Wiederholung</h1>
+        <p class="sub">Повторення всього Lektion 7: батьківщина, німецькомовні країни, подорожі Німеччиною. wo / wohin / woher, дроби, als і wenn, nachdem, пасив. Бліц, кросворд, сортування, чат з Остапом, говоріння і тест на 18 завдань.</p>
+        <div class="kn-meta" id="knMeta"></div>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="woerter" aria-selected="true">Wörter</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Blitz</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Kreuzworträtsel</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Sortieren</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Fehler</button>
+    <button class="tab-btn" data-tab="ub5">Üb. 5 · Chat</button>
+    <button class="tab-btn" data-tab="sprechen">Sprechen</button>
+    <button class="tab-btn" data-tab="test">Test</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== WÖRTER — усі слова Lektion 7 (збираються самі) ===== -->
+    <section class="panel active" id="panel-woerter">
+      <p class="section-label">Wörter</p>
+      <h2 class="panel-title">Усі слова Lektion 7</h2>
+      <p class="lead">Тут зібрано слова всіх модулів Lektion 7. Перевір себе в «Картки ▶» і познач ☆ ті, які ще не пам'ятаєш, — їх варто повторити перед тестом.</p>
+      <div class="card"><div id="matWords"></div></div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('ub1')">Zu den Übungen</button>
+      </div>
+    </section>
+    <!-- ===== Üb. 1: бліц ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Blitz: 60 Sekunden</h2>
+      <p class="lead">Розминка на швидкість: скільки слів Lektion 7 ти перекладеш за 60 секунд? У бал не йде — це гра. Спробуй побити власний рекорд!</p>
+      <div class="card" id="ub1-blitz"></div>
+    </section>
+
+    <!-- ===== Üb. 2: кросворд ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">Kreuzworträtsel: Länder und Reisen</h2>
+      <p class="lead">Торкнися клітинки чи підказки й пиши слово (ще раз по клітинці — інший напрямок). Артиклі писати не треба. ä ö ü — з панелі внизу.</p>
+      <div class="card" id="ub2-kw"></div>
+    </section>
+
+    <!-- ===== Üb. 3: сортування ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">wo, wohin oder woher?</h2>
+      <p class="lead">Яке слово має стояти перед цією частиною речення? Натисни картку, потім кошик.</p>
+      <div class="card" id="ub3-sort"></div>
+    </section>
+
+    <!-- ===== Üb. 4: знайди помилку ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Finde den Fehler</h2>
+      <p class="lead">Граматика всього Lektion: wo / wohin / woher, дроби, als і wenn, nachdem, пасив. Знайди помилку й виправ її — або натисни «Fehlerfrei».</p>
+      <div class="card" id="ub4-fix"></div>
+    </section>
+
+    <!-- ===== Üb. 5: чат ===== -->
+    <section class="panel" id="panel-ub5">
+      <p class="section-label">Üb. 5</p>
+      <h2 class="panel-title">Ostap fragt</h2>
+      <p class="lead">Остап зі Львова пише тобі: улітку він уперше їде до Німеччини. Вибирай правильну відповідь.</p>
+      <div class="card" id="ub5-chat"></div>
+    </section>
+
+    <!-- ===== SPRECHEN ===== -->
+    <section class="panel" id="panel-sprechen">
+      <p class="section-label">Sprechen</p>
+      <h2 class="panel-title">Sprich mal!</h2>
+      <p class="lead">Спершу вимов фрази в 🎤, потім відповідай уголос на запитання й порівнюй зі зразком.</p>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">🎤 Sprich nach</p>
+        <div id="sprechen-speak"></div>
+      </div>
+      <div class="card" data-no-report>
+        <div class="qa">
+          <label>1. Was ist für dich Heimat?</label>
+          <button class="btn secondary" type="button" data-reveal="spr1">Muster zeigen</button>
+          <div class="reveal" id="spr1">Heimat ist für mich die Stadt, wo ich aufgewachsen bin, und die Menschen, die ich liebe. Wenn ich lange weg bin, bekomme ich Heimweh.</div>
+        </div>
+        <div class="qa">
+          <label>2. In welchem deutschsprachigen Land möchtest du Ferien machen?</label>
+          <button class="btn secondary" type="button" data-reveal="spr2">Muster zeigen</button>
+          <div class="reveal" id="spr2">Ich möchte gern in die Schweiz fahren, wo es hohe Berge und klare Seen gibt. Mehr als die Hälfte der Menschen dort spricht Deutsch, aber ich würde auch gern Schweizerdeutsch hören.</div>
+        </div>
+        <div class="qa">
+          <label>3. Erzähl von einer Reise. Was hast du gemacht, nachdem du angekommen warst?</label>
+          <button class="btn secondary" type="button" data-reveal="spr3">Muster zeigen</button>
+          <div class="reveal" id="spr3">Als ich zwölf war, fuhren wir nach Odesa. Nachdem wir angekommen waren, gingen wir sofort ans Meer. Bevor wir nach Hause fuhren, kauften wir Muscheln als Souvenir.</div>
+        </div>
+        <div class="qa">
+          <label>4. Welche Sehenswürdigkeit in deiner Stadt wurde früher gebaut oder wieder aufgebaut?</label>
+          <button class="btn secondary" type="button" data-reveal="spr4">Muster zeigen</button>
+          <div class="reveal" id="spr4">In meiner Stadt gibt es eine alte Kirche. Sie wurde vor dreihundert Jahren gebaut. Nach einem Brand wurde sie wieder aufgebaut, und heute kommen viele Touristen.</div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== TEST — на весь Lektion ===== -->
+    <section class="panel" id="panel-test">
+      <p class="section-label">Test</p>
+      <h2 class="panel-title">Test zu Lektion 7</h2>
+      <p class="lead">Підсумковий тест на весь Lektion 7: 18 завдань. Кожна відповідь — з першої спроби, виправити не можна. Результат тесту — це бал у «Fertig!» і у звіті для вчителя.</p>
+      <div class="card" id="test-quiz"></div>
+      <div class="card" id="test-list">
+        <div class="fill-item"><span class="num">9)</span> Leipzig ist die Stadt,
+          <select class="blank inline" data-ans="wo"><option value="">—</option><option>wo</option><option>wohin</option><option>woher</option></select> Daryna jetzt zu Hause ist.</div>
+        <div class="fill-item"><span class="num">10)</span> Tirol ist die Region,
+          <select class="blank inline" data-ans="woher"><option value="">—</option><option>wo</option><option>wohin</option><option>woher</option></select> Valentinas Mama kommt.</div>
+        <div class="fill-item"><span class="num">11)</span> Fast
+          <select class="blank inline" data-ans="zwei Drittel"><option value="">—</option><option>zwei Dritteln</option><option>zwei Drittel</option><option>zwei Dritte</option></select> Österreichs liegen in den Alpen.</div>
+        <div class="fill-item"><span class="num">12)</span> 
+          <select class="blank inline" data-ans="Als"><option value="">—</option><option>Als</option><option>Wenn</option><option>Bevor</option></select> Opa ein Kind war, war die Frauenkirche eine Ruine.</div>
+        <div class="fill-item"><span class="num">13)</span> Die Brücke
+          <select class="blank inline" data-ans="wurde"><option value="">—</option><option>hat</option><option>wurde</option><option>ist</option></select> 1893 gebaut.</div>
+        <div class="fill-item"><span class="num">14)</span> Nachdem wir in Dresden angekommen
+          <select class="blank inline" data-ans="waren"><option value="">—</option><option>hatten</option><option>waren</option><option>sind</option></select>, gingen wir zur Kirche.</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="test-check">Prüfen</button>
+        <button class="btn secondary" id="test-reset">Zurücksetzen</button>
+        <span class="score-pill" id="test-score"></span>
+      </div>
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">Finde den Fehler</p>
+        <div id="test-fix"></div>
+      </div>
+    </section>
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="knGram"></div>
+      </div>
+
+      <div class="card kn-audio-card" hidden><div class="kn-audio" id="knAudio"></div></div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">Weiter im Buch</p>
+        <div class="kn-nav" id="knNext"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+      <p class="kn-disclaimer" id="knDisclaimer"></p>
+    </section>
+  </main>
+</div>
+
+<script src="../../data/pidruchnyky-data.js"></script>
+<script src="../../data/slova/sotnykova-9-klas-9-rik.js"></script>
+<script src="../../data/grammar-data.js"></script>
+<script src="../../assets/lesson-interactions.js"></script>
+<script src="../../assets/material-reader.js"></script>
+<script src="../../assets/pidruchnyk.js"></script>
+<script>
+  const KN_BOOK = "sotnykova-9-klas-9-rik";
+  const KN_UNIT = "l7-d";
+
+  // Тест — режим контрольної; тренування й 🎤 не йдуть у бал
+  enableTestMode({exclude: ['ub1', 'ub2', 'ub3', 'ub4', 'ub5', 'sprechen']});
+
+  // Üb. 1: бліц — усі слова Lektion 7 з файлу слів (без однакових перекладів)
+  const blitzPairs = [], blitzSeen = new Set();
+  ((window.SLOVA && window.SLOVA[KN_BOOK]) || []).filter(w => /^l7-/.test(w.r)).forEach(w => {
+    const de = w.de.split(' / ')[0].split(',')[0].replace(/\s*\(.*?\)/g, '').trim();
+    const uk = w.uk.split(' / ')[0].trim();
+    const key = uk.split(/[,;]/)[0].trim().toLowerCase();
+    if (!de || /^(der|die|das)$/i.test(de) || blitzSeen.has(key)) return;
+    blitzSeen.add(key);
+    blitzPairs.push([de, uk]);
+  });
+  buildBlitz('ub1-blitz', {pairs: blitzPairs, seconds: 60, dir: "de-uk"});
+
+  // Üb. 2: кросворд
+  buildCrossword('ub2-kw', [
+    ["Heimat", "батьківщина (die)"],
+    ["Heimweh", "туга за домом (das)"],
+    ["Dialekt", "діалект (der)"],
+    ["Fürstentum", "князівство (das)"],
+    ["Grenze", "кордон (die)"],
+    ["Drittel", "третина (das)"],
+    ["Ruine", "руїна (die)"],
+    ["Kuppel", "купол (die)"],
+    ["Denkmal", "пам'ятник (das)"],
+    ["Ufer", "берег (das)"]
+  ]);
+
+  // Üb. 3: сортування
+  buildSort('ub3-sort', {
+    buckets: ["wo", "wohin", "woher"],
+    items: [
+      {t: "… Daryna geboren ist", b: "wo"}, {t: "… Bach arbeitete", b: "wo"}, {t: "… echte Bären leben", b: "wo"}, {t: "… Opa aufgewachsen ist", b: "wo"},
+      {t: "… wir im Sommer fahren", b: "wohin"}, {t: "… halb Bern schwimmen geht", b: "wohin"}, {t: "… Daryna mittwochs geht", b: "wohin"}, {t: "… man sonntags früh geht", b: "wohin"},
+      {t: "… Valentinas Mama kommt", b: "woher"}, {t: "… die Schiffe kamen", b: "woher"}, {t: "… Noahs Familie stammt", b: "woher"}, {t: "… ich Kraft bekomme", b: "woher"}
+    ]
+  });
+
+  // Üb. 4: знайди помилку
+  buildFixError('ub4-fix', [
+    {s: "Wien ist die Stadt, wo Valentina wohnt.", ok: true},
+    {s: "Das ist meine Freundin, wo in Bern wohnt.", wrong: 4, fix: "die"},
+    {s: "Halb der Klasse war schon in Österreich.", wrong: 0, fix: "Die Hälfte"},
+    {s: "Wenn Opa ein Kind war, stand hier eine Ruine.", wrong: 0, fix: "Als"},
+    {s: "Die Frauenkirche hat 1945 zerstört.", wrong: 2, fix: "wurde"},
+    {s: "Das ist der See, wo wir im Sommer fahren.", wrong: 4, fix: "wohin"},
+    {s: "Nachdem wir angekommen hatten, gingen wir zum Denkmal.", wrong: 3, fix: "waren"}
+  ]);
+
+  // Üb. 5: чат
+  buildChat('ub5-chat', {
+    partner: "Ostap",
+    steps: [
+      {them: "Hi! Im August fahre ich zum ersten Mal nach Deutschland — zu meiner Tante nach Dresden. Was soll ich dort sehen?"},
+      {you: ["Unbedingt die Frauenkirche! Sie wurde 1945 zerstört und später wieder aufgebaut.", "Unbedingt die Frauenkirche! Sie hat 1945 zerstört und später wieder aufgebaut.", "Unbedingt die Frauenkirche! Sie wurde 1945 zerstören und später wieder aufgebaut."], correct: 0},
+      {them: "Klingt gut. Kann man da auch nach oben?"},
+      {you: ["Ja. Wenn du auf der Kuppel bist, siehst du die ganze Altstadt.", "Ja. Als du auf der Kuppel bist, siehst du die ganze Altstadt.", "Ja. Wenn du auf der Kuppel bist, du siehst die ganze Altstadt."], correct: 0},
+      {them: "Und wo kann man im Sommer schön sitzen?"},
+      {you: ["Am Ufer der Elbe, wohin viele Leute abends gehen.", "Am Ufer der Elbe, wo viele Leute abends gehen hin.", "Am Ufer der Elbe, woher viele Leute abends gehen."], correct: 0},
+      {them: "Mein Freund sagt, in Dresden spricht man einen Dialekt. Stimmt das?"},
+      {you: ["Ja, viele Leute sprechen Sächsisch — einen Dialekt, wo man erst üben muss.", "Ja, viele Leute sprechen Sächsisch — einen Dialekt, den man erst verstehen lernen muss.", "Ja, viele Leute sprechen Sächsisch — einen Dialekt, woher man erst üben muss."], correct: 1},
+      {them: "Ha! Und was machst du in den Ferien?"},
+      {you: ["Nachdem das Schuljahr zu Ende ist, fahre ich ans Meer.", "Nachdem das Schuljahr zu Ende gegangen ist, fahre ich ans Meer.", "Nachdem das Schuljahr zu Ende gegangen hatte, fahre ich ans Meer."], correct: 1},
+      {them: "Super! Schick mir Fotos 😊"}
+    ]
+  });
+
+  // Sprechen: 🎤
+  buildSpeak('sprechen-speak', [
+    {say: "Charkiw ist die Stadt, wo ich geboren bin.", uk: "Харків — місто, де я народилася."},
+    {say: "Fast zwei Drittel Österreichs liegen in den Alpen.", uk: "Майже дві третини Австрії лежать в Альпах."},
+    {say: "Als Opa ein Kind war, stand hier eine Ruine.", uk: "Коли дідусь був дитиною, тут стояла руїна."},
+    {say: "Die Kirche wurde wieder aufgebaut.", uk: "Церкву відбудували."},
+    {say: "Heimat ist überall, wo Menschen auf dich warten.", uk: "Батьківщина — усюди, де на тебе чекають люди."}
+  ]);
+
+  // Test
+  buildQuiz('test-quiz', [
+    {q: "Das ist der Park, … wir jeden Sonntag gehen.", opts: ["wo", "wohin", "woher"], correct: "wohin"},
+    {q: "Das ist mein Brieffreund, … in Bern wohnt.", opts: ["wo", "der", "den"], correct: "der"},
+    {q: "1/4 auf Deutsch:", opts: ["ein Viertel", "ein Vierte", "ein Vierer"], correct: "ein Viertel"},
+    {q: "Immer … ich in Wien bin, gehe ich ins Kaffeehaus.", opts: ["als", "wenn", "nachdem"], correct: "wenn"},
+    {q: "Das Denkmal … 1913 eröffnet.", opts: ["hat", "wurde", "war"], correct: "wurde"},
+    {q: "Wie viele Landessprachen hat die Schweiz?", opts: ["Zwei", "Drei", "Vier"], correct: "Vier"},
+    {q: "Das Gefühl, wenn man sein Zuhause vermisst:", opts: ["das Heimweh", "die Heimat", "die Versöhnung"], correct: "das Heimweh"},
+    {q: "Ein kaputtes, altes Gebäude ohne Dach:", opts: ["eine Ruine", "ein Denkmal", "eine Kuppel"], correct: "eine Ruine"}
+  ]);
+  wireBlanks('test');
+  buildFixError('test-fix', [
+    {s: "Hamburg ist die Stadt, wo Noah stammt.", wrong: 4, fix: "woher"},
+    {s: "Zwei Dritteln des Landes sind Berge.", wrong: 1, fix: "Drittel"},
+    {s: "Bevor wir nach Hause fuhren, kaufte Opa einen Stollen.", ok: true},
+    {s: "Wenn ich zehn war, fuhr ich nach Dresden.", wrong: 0, fix: "Als"}
+  ]);
+
+  // Зразки: показати / сховати
+  document.querySelectorAll('[data-reveal]').forEach(b => b.addEventListener('click', () => {
+    document.getElementById(b.dataset.reveal).classList.toggle('show');
+  }));
+
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['🏡', '🇦🇹', '⛪', '🏆']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+
+  initBookUnit(KN_BOOK, KN_UNIT);
+</script>
+</body>
+</html>
