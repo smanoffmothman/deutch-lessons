@@ -1702,5 +1702,14 @@ const GLOSSARY = [
   {de: "die Superkraft (die Superkräfte)", uk: "суперсила", klas: "8", modul: "C", lektion: 18},
   {de: "die Gefahr (die Gefahren)", uk: "небезпека", klas: "8", modul: "C", lektion: 18},
   {de: "das Jahrhundert (die Jahrhunderte) (im 19. Jahrhundert)", uk: "століття (у 19 столітті)", klas: "8", modul: "C", lektion: 18},
-  {de: "die Ausleihe", uk: "видача книжок (у бібліотеці)", klas: "8", modul: "C", lektion: 18}
+  {de: "die Ausleihe", uk: "видача книжок (у бібліотеці)", klas: "8", modul: "C", lektion: 18},
+  {de: "der Wecker (die Wecker)", uk: "будильник", klas: "8", modul: "C", lektion: 19},
+  {de: "leihen (lieh, hat geliehen) (sich etwas leihen)", uk: "позичати", klas: "8", modul: "C", lektion: 19},
+  {de: "ausschalten (trennbar) (das Handy ausschalten)", uk: "вимикати", klas: "8", modul: "C", lektion: 19},
+  {de: "das Experiment (die Experimente)", uk: "експеримент", klas: "8", modul: "C", lektion: 19},
+  {de: "das Sekretariat (die Sekretariate)", uk: "канцелярія (школи)", klas: "8", modul: "C", lektion: 19},
+  {de: "die Mühle (die Mühlen)", uk: "млин", klas: "8", modul: "C", lektion: 19},
+  {de: "verschwinden (verschwand, ist verschwunden)", uk: "зникати", klas: "8", modul: "C", lektion: 19},
+  {de: "der Dieb (die Diebe)", uk: "злодій", klas: "8", modul: "C", lektion: 19},
+  {de: "das Rätsel lösen", uk: "розгадати загадку", klas: "8", modul: "C", lektion: 19}
 ];
