@@ -1688,5 +1688,14 @@ const GLOSSARY = [
   {de: "der Hausmeister / die Hausmeisterin (die Hausmeister / die Hausmeisterinnen)", uk: "завгосп (доглядач шкільної будівлі)", klas: "8", modul: "C", lektion: 16},
   {de: "der Schlüssel (die Schlüssel)", uk: "ключ", klas: "8", modul: "C", lektion: 16},
   {de: "der Hinweis (die Hinweise)", uk: "підказка", klas: "8", modul: "C", lektion: 16},
-  {de: "eingeschlossen sein", uk: "бути замкненим усередині", klas: "8", modul: "C", lektion: 16}
+  {de: "eingeschlossen sein", uk: "бути замкненим усередині", klas: "8", modul: "C", lektion: 16},
+  {de: "die Mitternacht", uk: "північ (опівночі — um Mitternacht)", klas: "8", modul: "C", lektion: 17},
+  {de: "die Unterschrift (die Unterschriften)", uk: "підпис", klas: "8", modul: "C", lektion: 17},
+  {de: "behalten (behält, behielt, hat behalten)", uk: "залишати собі, тримати в себе", klas: "8", modul: "C", lektion: 17},
+  {de: "auf einmal (zehn Bücher auf einmal)", uk: "за один раз, водночас", klas: "8", modul: "C", lektion: 17},
+  {de: "das Jugendzentrum (die Jugendzentren)", uk: "молодіжний центр", klas: "8", modul: "C", lektion: 17},
+  {de: "Das ist nicht mein Ding.", uk: "Це не моє, мене це не цікавить.", klas: "8", modul: "C", lektion: 17},
+  {de: "konzentriert", uk: "зосереджений", klas: "8", modul: "C", lektion: 17},
+  {de: "der Leseclub (die Leseclubs)", uk: "читацький клуб", klas: "8", modul: "C", lektion: 17},
+  {de: "im ersten Stock", uk: "на другому поверсі (над першим)", klas: "8", modul: "C", lektion: 17}
 ];
