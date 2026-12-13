@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 13 · Modul C · Перевірна робота. Читання</title>
+<link rel="stylesheet" href="../../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<!-- seo: цей блок оновлює робот (.github/scripts/build_seo.py) з data/*.js — вручну не редагувати -->
+<meta name="twitter:card" content="summary_large_image">
+<!-- /seo -->
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../../assets/site-nav.js"></script>
+<script>
+  renderSiteNav('siteNav', { root: '../../../', active: 'klasy' });
+  renderCrumbs('crumbs', [
+    {label: 'Головна', href: '../../../index.html'},
+    {label: 'Уроки', href: '../../../klasy/index.html'},
+    {label: 'Клас 9'},
+    {label: 'Урок 13: Перевірна робота. Читання'}
+  ]);
+</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">LEKTION 13 · MODUL C</span>
+        <h1>Kontrollarbeit: Lesen</h1>
+        <p class="sub">Підсумкова перевірна робота за І семестр з читання: чотири тексти з усіх модулів півріччя — лист у рубрику порад, портрети підлітків з різних молодіжних спільнот, телепрограма й стаття про фейкові новини. Читаємо, знаходимо головне й деталі.</p>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="start" aria-selected="true">Start</button>
+    <button class="tab-btn" data-tab="dz">Hausaufgabe</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Familie</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Jugendszenen</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Fernsehen</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Fake News</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== ПАНЕЛЬ: вступ ===== -->
+    <section class="panel active" id="panel-start">
+      <p class="section-label">Willkommen an Bord</p>
+      <h2 class="panel-title">Worum geht es heute?</h2>
+      <div class="card">
+        <p>Heute schreiben wir die Kontrollarbeit „Lesen“. Du liest vier Texte zu den Themen des Halbjahres: einen Brief an eine Ratgeber-Kolumne und die Antwort, Porträts von Jugendlichen aus verschiedenen Jugendszenen, ein Fernsehprogramm und einen Artikel über Fake News.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Сьогодні пишемо перевірну роботу з читання. Ти прочитаєш чотири тексти на теми півріччя: лист у рубрику порад і відповідь на нього, портрети підлітків з різних молодіжних спільнот, телепрограму та статтю про фейкові новини.
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Was wird geprüft?</p>
+        <table class="gtable">
+          <tr><th>Übung</th><th>Text</th><th>Aufgabe</th><th>Modul</th></tr>
+          <tr><td>Üb. 1</td><td>Ratgeber: Meine Eltern sind zu streng!</td><td>Richtig oder falsch?</td><td>A</td></tr>
+          <tr><td>Üb. 2</td><td>Porträts: Drei Jugendliche, drei Szenen</td><td>Wer ist das?</td><td>B</td></tr>
+          <tr><td>Üb. 3</td><td>Das Fernsehprogramm</td><td>Welche Sendung passt?</td><td>C</td></tr>
+          <tr><td>Üb. 4</td><td>Artikel: Fake News erkennen</td><td>Wähle die richtige Antwort.</td><td>C</td></tr>
+        </table>
+      </div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 6px;">So funktioniert die Kontrollarbeit</p>
+        <p>Lies zuerst die Aufgaben, dann den Text. Du darfst den Text so oft lesen, wie du willst. Aber nur dein erster Versuch zählt.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Як працює перевірна</span>
+          <b>Порада:</b> спершу прочитай завдання вправи, потім текст — так ти знатимеш, що шукати. Не мусиш розуміти кожне слово: шукай імена, числа, ключові слова й думки авторів. Текст можна перечитувати скільки завгодно.<br><br>
+          <b>Кожну відповідь можна дати лише один раз.</b> Щойно ти натиснув(-ла) варіант або «Prüfen», відповідь блокується: зелений — правильно, червоний — неправильно, змінити її вже не можна (правильна відповідь не показується).<br><br>
+          Усі вправи перевіряє комп'ютер, оцінка за 12-бальною шкалою — у вкладці «Fertig!». Wörter-Check у вкладці «Hausaufgabe» — це розминка, вона <b>не входить</b> в оцінку. <b>Не натискай «Von vorn beginnen» і не оновлюй сторінку</b> до кінця роботи — усі відповіді зітруться.<br><br>
+          Орієнтовний час: кожна вправа — 8–10 хвилин.
+        </div>
+      </div>
+
+      <div id="lz-start"></div>
+
+      <div class="dog-tip">
+        <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#DE9E3B"/></svg>
+        <p class="bubble">Lies genau – wie ein Detektiv! 🔍 Die Antwort steht immer im Text, manchmal mit anderen Worten. Viel Erfolg! 🍀</p>
+      </div>
+    </section>
+
+    <!-- ===== ПАНЕЛЬ: перевірка ДЗ (поле dz уроку 9-C-12: ДЗ не було) ===== -->
+    <section class="panel" id="panel-dz">
+      <p class="section-label">Hausaufgabenkontrolle</p>
+      <h2 class="panel-title">Перевірка домашнього завдання</h2>
+      <div class="ua-note">
+        Минулого уроку ми писали перевірну з говоріння, і домашнього завдання не було (<i>„Keine Hausaufgabe – nächstes Mal schreiben wir die Kontrollarbeit „Lesen“.“</i>).<br>
+        Тож замість перевірки ДЗ — коротке повторення слів перед читанням. ℹ️ Воно не входить в оцінку.
+      </div>
+
+      <div class="card" id="dz-vocab-wrap" style="margin-top:18px;">
+        <p class="section-label" style="margin:0 0 6px;">Wörter-Check</p>
+        <p class="lead">Перевір слова з минулих уроків.</p>
+        <div id="dz-vocab"></div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 1: Lesen — Ratgeber (Modul A) ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1 · Leseverstehen · Modul A</p>
+      <h2 class="panel-title">Meine Eltern sind zu streng!</h2>
+      <p class="lead">Kateryna schreibt an die Ratgeber-Kolumne einer Jugendzeitschrift. Die Psychologin Frau Berger antwortet. Lies beide Texte. Sind die Aussagen richtig oder falsch?</p>
+      <div class="ua-note">
+        Катерина пише в рубрику порад молодіжного журналу, психологиня пані Бергер їй відповідає. Визнач, чи твердження правильні (Richtig) чи неправильні (Falsch). Відповідь на кожне твердження — лише одна, вона одразу блокується.<br>
+        <b>Підказки:</b> <i>solange</i> — доки; <i>der Vorschlag</i> — пропозиція; <i>sobald</i> — щойно.
+      </div>
+
+      <div class="mail-window" style="margin-top:16px;">
+        <div class="mail-titlebar">Jugendzeitschrift · Frag Frau Berger! 💬</div>
+        <div class="mail-fields">Brief von <b>Kateryna, 15</b></div>
+        <div class="mail-body">
+          <p>Liebe Frau Berger,</p>
+          <p>ich heiße Kateryna, bin 15 und wohne seit zwei Jahren mit meiner Familie in Dresden. Mein Problem: Meine Eltern sind sehr streng. Ich darf abends nur bis 20 Uhr ausgehen, während meine Freundinnen bis 22 Uhr bleiben dürfen. Wenn ich mit meinen Eltern darüber reden will, endet es immer mit Krach. Mein Vater sagt nur: „Solange du in unserem Haus wohnst, gelten unsere Regeln.“ Ich finde das ungerecht. Was soll ich tun?</p>
+          <p style="margin:0;">Kateryna</p>
+        </div>
+      </div>
+      <div class="mail-window" style="margin-top:12px;">
+        <div class="mail-fields">Antwort von <b>Frau Berger</b></div>
+        <div class="mail-body">
+          <p>Liebe Kateryna,</p>
+          <p>deine Eltern machen sich Sorgen um dich – das ist ganz normal, besonders in einer neuen Stadt. Wähle für das Gespräch einen ruhigen Moment, nicht direkt nach einem Streit. Erkläre deinen Eltern, warum dir die Abende mit deinen Freundinnen so wichtig sind, und mach einen Vorschlag: Vielleicht darfst du am Wochenende bis 21 Uhr bleiben, wenn du deine Eltern anrufst, sobald du losgehst.</p>
+          <p>Lade deine Freundinnen auch einmal zu euch nach Hause ein, damit deine Eltern sie kennenlernen. So zeigst du, dass man dir vertrauen kann.</p>
+          <p style="margin:0;">Viel Glück!<br>Deine Frau Berger</p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:16px;">
+        <div id="ub1-quiz"></div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 2: Lesen — Porträts (Modul B) ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2 · Leseverstehen · Modul B</p>
+      <h2 class="panel-title">Drei Jugendliche, drei Szenen</h2>
+      <p class="lead">Ein Jugendmagazin stellt drei Jugendliche vor. Lies die Porträts. Wer ist das: Nico, Hanna oder Ivan?</p>
+      <div class="ua-note">
+        Молодіжний журнал розповідає про трьох підлітків з різних спільнот. Прочитай і визнач, про кого кожне речення: Ніко, Ганна чи Іван. Відповідь — лише одна, вона одразу блокується.<br>
+        <b>Підказки:</b> <i>die Clique</i> — компанія друзів; <i>kindisch</i> — дитячий, по-дитячому; <i>die Spendenaktion</i> — збір коштів.
+      </div>
+
+      <div class="mail-window" style="margin-top:16px;">
+        <div class="mail-titlebar">Jugendmagazin · Wir sind alle verschieden 🛹🎭⛺</div>
+        <div class="mail-body">
+          <p><b>Nico, 16, Skater:</b> Seit drei Jahren fahre ich Skateboard. Meine Kleidung muss vor allem bequem sein: weite Hosen, Kapuzenpullis und Turnschuhe. Im Skatepark treffe ich jeden Tag meine Clique. Wir filmen unsere Tricks und laden die Videos ins Netz hoch. Meine Mutter macht sich oft Sorgen, weil ich manchmal stürze, aber für mich gehört das einfach dazu.</p>
+          <p><b>Hanna, 15, Cosplayerin:</b> Ich verkleide mich als Figuren aus Animes und Computerspielen. Meine Kostüme mache ich selbst – für das letzte habe ich drei Monate gebraucht! Auf Messen treffe ich Cosplayer aus ganz Europa. Manche Leute finden mein Hobby kindisch, aber das ist mir egal. Beim Cosplay kann ich kreativ sein und mich ausdrücken.</p>
+          <p style="margin:0;"><b>Ivan, 17, Pfadfinder:</b> Ich bin seit sechs Jahren bei Plast, der ukrainischen Pfadfinderorganisation. Mode ist mir nicht so wichtig – bei unseren Treffen tragen wir sowieso eine Uniform. Wir wandern, lernen Erste Hilfe und organisieren Spendenaktionen für Familien, die Hilfe brauchen. Bei Plast habe ich gelernt, Verantwortung zu übernehmen.</p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:16px;">
+        <div id="ub2-quiz"></div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 3: Lesen — Fernsehprogramm (Modul C) ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3 · Leseverstehen · Modul C</p>
+      <h2 class="panel-title">Was läuft heute im Fernsehen?</h2>
+      <p class="lead">Lies das Fernsehprogramm (A–F). Fünf Personen suchen eine Sendung für heute. Welche Sendung passt zu wem? Eine Sendung passt zu niemandem.</p>
+      <div class="ua-note">
+        Прочитай телепрограму (A–F). П'ятеро людей шукають передачу на сьогодні. Обери для кожного відповідну передачу. Одна передача зайва — вона нікому не підходить.<br>
+        Після «Prüfen» заповнені рядки блокуються; порожні можна заповнити й перевірити пізніше.
+      </div>
+
+      <div class="card" style="margin-top:16px;">
+        <p class="section-label" style="margin:0 0 8px;">📺 Das Fernsehprogramm für heute</p>
+        <table class="gtable">
+          <tr><td><b>A</b></td><td><b>17:00 · „Wissen kompakt“</b> (Wissenssendung). Wie funktionieren die Dinge um uns herum? Heute: Wie wird aus Kakaobohnen Schokolade?</td></tr>
+          <tr><td><b>B</b></td><td><b>18:00 · „Sport am Abend“</b> (Sportsendung). Live: das Handballspiel Kiel gegen Berlin und alle Ergebnisse des Tages.</td></tr>
+          <tr><td><b>C</b></td><td><b>19:00 · „Wer weiß es?“</b> (Quizsendung). Jugendliche aus drei Ländern beantworten Fragen aus Geschichte, Musik und Naturwissenschaften – und spielen um 1000 Euro.</td></tr>
+          <tr><td><b>D</b></td><td><b>20:15 · „Die Tierärztin“</b> (Serie). Folge 12: Dr. Mertens muss in der Nacht einem kranken Pferd helfen.</td></tr>
+          <tr><td><b>E</b></td><td><b>21:00 · „Mit dem Rad um die Welt“</b> (Reportage). Die Studentin Lisa fährt mit dem Fahrrad durch Südamerika.</td></tr>
+          <tr><td><b>F</b></td><td><b>22:30 · „Nebel über dem Hafen“</b> (Kriminalfilm, ab 16 Jahren). Kommissarin Brandt sucht einen gefährlichen Täter.</td></tr>
+        </table>
+      </div>
+
+      <div class="mail-window" style="margin-top:16px;">
+        <div class="mail-titlebar">Wer sieht was? 🔎</div>
+        <div class="mail-body" id="ub3-list">
+          <div class="fill-item"><span class="num">1)</span> Oleh (12) fragt sich oft, wie Lebensmittel hergestellt werden. →
+            <select class="blank inline" data-ans="A" aria-label="Sendung"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></div>
+          <div class="fill-item"><span class="num">2)</span> Marta liebt Tiere und möchte später Tierärztin werden. →
+            <select class="blank inline" data-ans="D" aria-label="Sendung"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></div>
+          <div class="fill-item"><span class="num">3)</span> Denys reist gern und träumt von einer langen Radtour. →
+            <select class="blank inline" data-ans="E" aria-label="Sendung"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></div>
+          <div class="fill-item"><span class="num">4)</span> Sofia rät gern mit und weiß viel über Geschichte und Musik. →
+            <select class="blank inline" data-ans="C" aria-label="Sendung"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></div>
+          <div class="fill-item"><span class="num">5)</span> Opa Petro sieht am späten Abend gern spannende Krimis. →
+            <select class="blank inline" data-ans="F" aria-label="Sendung"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></div>
+        </div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub3-check">Prüfen</button>
+        <span class="score-pill" id="ub3-score"></span>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 4: Lesen — Fake News (Modul C) ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4 · Leseverstehen · Modul C</p>
+      <h2 class="panel-title">Fake News erkennen – so geht's!</h2>
+      <p class="lead">Lies den Artikel aus der Schülerzeitung. Wähle die richtige Antwort.</p>
+      <div class="ua-note">
+        Прочитай статтю зі шкільної газети про те, як розпізнати фейкові новини, й обери правильну відповідь. Після першого натискання питання блокується.<br>
+        <b>Підказки:</b> <i>sich verbreiten</i> — поширюватися; <i>die Überschrift</i> — заголовок; <i>das Impressum</i> — вихідні дані (хто видає сайт).
+      </div>
+
+      <div class="mail-window" style="margin-top:16px;">
+        <div class="mail-titlebar">Schülerzeitung · Medien-Ecke 📰</div>
+        <div class="mail-body">
+          <p>Jeden Tag lesen wir im Internet Hunderte von Nachrichten. Doch nicht alles, was dort steht, ist wahr. Falsche Nachrichten, sogenannte Fake News, verbreiten sich in sozialen Netzwerken oft schneller als echte, weil sie überraschend oder schockierend klingen. Wie erkennt man sie?</p>
+          <p><b>Erstens: Prüfe die Quelle.</b> Wer hat die Nachricht geschrieben? Gibt es ein Impressum? Seriöse Nachrichtenportale nennen immer ihren Namen und ihre Adresse.</p>
+          <p><b>Zweitens: Vergleiche.</b> Berichten auch andere Medien – Zeitungen, Fernsehen, bekannte Nachrichtenportale – darüber? Wenn nicht, sei vorsichtig.</p>
+          <p><b>Drittens: Schau dir die Fotos genau an.</b> Manche Bilder sind alt oder stammen aus einem anderen Land. Heute kann man mit künstlicher Intelligenz sogar Fotos und Videos generieren, die ganz echt aussehen.</p>
+          <p><b>Viertens: Lies nicht nur die Überschrift.</b> Im Text steht oft etwas ganz anderes.</p>
+          <p>Und das Wichtigste: Teile keine Nachricht, wenn du nicht sicher bist, dass sie stimmt. Denn wer eine falsche Nachricht teilt, hilft, sie zu verbreiten.</p>
+          <p style="margin:0;">Eine Umfrage an unserer Schule hat gezeigt: Nur jeder dritte Schüler prüft eine Nachricht, bevor er sie weiterschickt. Das wollen wir ändern – mit einem Projekttag „Medienkompetenz“ im Februar.</p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:16px;">
+        <div id="ub4-quiz"></div>
+      </div>
+    </section>
+
+    <!-- ===== ПРИКІНЦЕВА ПАНЕЛЬ ===== -->
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+
+      <div id="lz-check"></div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 6px;">Deine Note</p>
+        <p>Hier siehst du dein Ergebnis für die Übungen 1–4 – in Prozent und in Punkten (maximal 12).</p>
+        <div id="testResult"></div>
+        <div class="ua-note">
+          <span class="ua-label">Твоя оцінка</span>
+          Відсоток і бали за вправи 1–4 рахуються автоматично — твій рядок у таблиці підсвічено. Невиконані завдання рахуються як неправильні. Wörter-Check сюди не входить.
+        </div>
+      </div>
+
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">Hausaufgabe für nächstes Mal</p>
+        <p>Heute gibt es keine Hausaufgabe. Nächstes Mal schreiben wir die Kontrollarbeit „Schreiben“.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Сьогодні домашнього завдання немає. Наступного уроку — перевірна робота з письма.
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Wörter zum Lernen</p>
+        <div class="chip-row" id="vocabChips"></div>
+      </div>
+
+      <div class="card" id="lessonGramWrap">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="lessonGram"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script src="../../../data/glossary-data.js"></script>
+<script src="../../../data/lessons-data.js"></script>
+<script src="../../../data/grammar-data.js"></script>
+<script src="../../../assets/lesson-interactions.js"></script>
+<script>
+  // ===== Слова цього уроку у вкладці Fertig =====
+  const LEKTION_KLAS = "9", LEKTION_MODUL = "C", LEKTION_LEKTION = 13;
+  const LEKTION_PREV_LEKTION = 12;
+
+  // Перевірна робота: одна відповідь без виправлень, вкладка Hausaufgabe
+  // (Wörter-Check) не входить у результат.
+  enableTestMode();
+
+  // ===== Цілі уроку «Ich kann …» (Start) + самооцінка-світлофор (Fertig!) =====
+  // Перевірна — хук входу не ставиться (STYLE-BRIEF), «Ich kann» лишається.
+  const LERNZIELE = [
+    {de: "Ich kann in einem Brief und in einer Antwort Probleme, Ratschläge und Meinungen verstehen.", uk: "Я можу зрозуміти в листі й відповіді на нього проблеми, поради та думки."},
+    {de: "Ich kann Personen in Porträts vergleichen und ein Programm nach Interessen auswählen.", uk: "Я можу порівняти людей у портретах і вибрати передачу за інтересами."},
+    {de: "Ich kann in einem Artikel Tipps und Argumente finden, zum Beispiel zum Thema Fake News.", uk: "Я можу знайти в статті поради й аргументи, наприклад про фейкові новини."}
+  ];
+  buildLernziele('lz-start', 'lz-check', LERNZIELE);
+
+  (function renderLessonVocab(){
+    const box = document.getElementById('vocabChips');
+    if (!box || typeof GLOSSARY === 'undefined') return;
+    const words = GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_LEKTION
+    );
+    if (words.length === 0){
+      box.innerHTML = '<p class="empty-note">Слова для цього уроку ще не додані в глосарій.</p>';
+      return;
+    }
+    box.innerHTML = words.map(w =>
+      '<span class="chip static">' + w.de + ' — ' + w.uk + '</span>'
+    ).join('');
+  })();
+
+  // ===== Граматика до цього уроку у вкладці Fertig (поле gram у lessons-data.js) =====
+  (function renderLessonGrammar(){
+    const wrap = document.getElementById('lessonGramWrap');
+    const box = document.getElementById('lessonGram');
+    if (!wrap || !box) return;
+    const hide = () => { wrap.style.display = 'none'; };
+    if (typeof LESSONS === 'undefined' || typeof GRAMMAR === 'undefined') return hide();
+    const me = LESSONS.find(l => l.klas === LEKTION_KLAS && l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+    const topics = ((me && me.gram) || []).map(id => GRAMMAR.find(t => t.id === id)).filter(t => t && t.opublikovano > 0);
+    if (topics.length === 0) return hide();
+    const src = document.querySelector('script[src$="data/grammar-data.js"]').getAttribute('src');
+    const root = src.slice(0, src.length - 'data/grammar-data.js'.length);
+    box.innerHTML = topics.map(t =>
+      '<a class="gram-link" href="' + root + 'gramatyka/temy/' + t.id + '.html">'
+      + '<span class="k">' + t.uk + '</span>' + t.tema + '</a>'
+    ).join('');
+  })();
+
+  // ===== Wörter-Check у вкладці Hausaufgabe =====
+  function guessPos(de){
+    var base = (de || '').replace(/\([^)]*\)/g, '').trim();
+    if(/^(der|die|das)(\/(der|die|das))?\s/.test(base)) return 'noun';
+    if(/^sich\s/.test(base)) return 'verb';
+    if(/^am\s/.test(base)) return 'other'; // "am liebsten", "am besten" — прислівникова найвища форма, не дієслово
+    if(/\(\+(Gen|Dat|Akk)\.?\)/.test(de)) return 'prep';
+    var words = base.split(/\s+/);
+    var last = words[words.length - 1];
+    if(/(en|ern|eln)$/.test(last) && last === last.toLowerCase()) return 'verb';
+    return 'other'; // прикметники / прислівники / сталі вирази
+  }
+
+  (function renderDzVocabCheck(){
+    const wrap = document.getElementById('dz-vocab-wrap');
+    const box = document.getElementById('dz-vocab');
+    if (!wrap || !box || typeof GLOSSARY === 'undefined') return;
+    const same = (w, l) => w.klas === l.klas && w.modul === l.modul && w.lektion === l.lektion;
+    const prevWords = LEKTION_PREV_LEKTION ? GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_PREV_LEKTION
+    ) : [];
+
+    // Інтервальне повторення: ще 2+ слова з уроків 2–5 тому
+    let olderWords = [];
+    if (typeof LESSONS !== 'undefined'){
+      const mine = LESSONS.filter(l => l.klas === LEKTION_KLAS);
+      const idx = mine.findIndex(l => l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+      if (idx > 0){
+        const older = mine.slice(Math.max(0, idx - 5), idx)
+          .filter(l => !(l.modul === LEKTION_MODUL && l.lektion === LEKTION_PREV_LEKTION));
+        olderWords = GLOSSARY.filter(w => older.some(l => same(w, l)));
+      }
+    }
+    const fromPrev = shuffleArray(prevWords).slice(0, olderWords.length ? 4 : 6);
+    const pool = shuffleArray(fromPrev.concat(shuffleArray(olderWords).slice(0, 6 - fromPrev.length)));
+    if (pool.length < 3){ wrap.style.display = 'none'; return; }
+
+    const quizData = pool.map(w => {
+      const pos = guessPos(w.de);
+      let sameKind = GLOSSARY.filter(g => g.uk !== w.uk && guessPos(g.de) === pos);
+      if(sameKind.length < 2) sameKind = GLOSSARY.filter(g => g.uk !== w.uk);
+      const distractors = shuffleArray(sameKind).slice(0, 2).map(g => g.uk);
+      return { q: w.de, opts: [w.uk, ...distractors], correct: w.uk };
+    });
+    buildQuiz('dz-vocab', quizData);
+  })();
+
+  // Üb. 1: Richtig / Falsch (правильно: R,R,F,F,R,F; позиції correct: 1,2,2,1,1,2)
+  buildQuiz('ub1-quiz', [
+    {q: "Kateryna wohnt seit zwei Jahren in Dresden.", opts: ["Richtig", "Falsch"], correct: "Richtig"},
+    {q: "Katerynas Freundinnen dürfen abends länger ausgehen als sie.", opts: ["Falsch", "Richtig"], correct: "Richtig"},
+    {q: "Katerynas Vater ist bereit, die Regeln sofort zu ändern.", opts: ["Richtig", "Falsch"], correct: "Falsch"},
+    {q: "Frau Berger rät, direkt nach einem Streit mit den Eltern zu sprechen.", opts: ["Falsch", "Richtig"], correct: "Falsch"},
+    {q: "Frau Berger schlägt vor: am Wochenende bis 21 Uhr – mit einem Anruf beim Losgehen.", opts: ["Richtig", "Falsch"], correct: "Richtig"},
+    {q: "Kateryna soll ihre Freundinnen lieber nicht nach Hause einladen.", opts: ["Richtig", "Falsch"], correct: "Falsch"}
+  ]);
+
+  // Üb. 2: Wer ist das? (Nico 3,6; Hanna 1,5; Ivan 2,4)
+  buildQuiz('ub2-quiz', [
+    {q: "Wer macht seine Kleidung für sein Hobby selbst?", opts: ["Nico", "Hanna", "Ivan"], correct: "Hanna"},
+    {q: "Wer trägt bei Treffen eine Uniform?", opts: ["Nico", "Hanna", "Ivan"], correct: "Ivan"},
+    {q: "Wer stellt Videos ins Internet?", opts: ["Nico", "Hanna", "Ivan"], correct: "Nico"},
+    {q: "Wer hilft Menschen, die in Not sind?", opts: ["Nico", "Hanna", "Ivan"], correct: "Ivan"},
+    {q: "Wessen Hobby finden manche Leute kindisch?", opts: ["Nico", "Hanna", "Ivan"], correct: "Hanna"},
+    {q: "Um wen macht sich die Mutter Sorgen?", opts: ["Nico", "Hanna", "Ivan"], correct: "Nico"}
+  ]);
+
+  // Üb. 3: Fernsehprogramm — Zuordnung (B — зайва передача)
+  wireBlanks('ub3');
+
+  // Üb. 4: Fake News (позиції correct: 2,1,3,1,2,3)
+  buildQuiz('ub4-quiz', [
+    {q: "Warum verbreiten sich Fake News oft schneller als echte Nachrichten?", opts: ["Weil sie immer sehr kurz sind.", "Weil sie überraschend oder schockierend klingen.", "Weil bekannte Zeitungen sie schreiben."], correct: "Weil sie überraschend oder schockierend klingen."},
+    {q: "Was findet man bei seriösen Nachrichtenportalen?", opts: ["Namen und Adresse im Impressum", "besonders viele Fotos", "keine Werbung"], correct: "Namen und Adresse im Impressum"},
+    {q: "Was soll man tun, wenn keine anderen Medien über eine Nachricht berichten?", opts: ["Die Nachricht schnell teilen.", "Nur die Überschrift lesen.", "Vorsichtig sein."], correct: "Vorsichtig sein."},
+    {q: "Was kann man heute mit künstlicher Intelligenz machen?", opts: ["Fotos und Videos generieren, die echt aussehen", "alle Fake News automatisch löschen", "das Impressum einer Webseite prüfen"], correct: "Fotos und Videos generieren, die echt aussehen"},
+    {q: "Was hat die Umfrage an der Schule gezeigt?", opts: ["Die meisten Schüler prüfen jede Nachricht.", "Nur ein Drittel der Schüler prüft Nachrichten vor dem Weiterschicken.", "Kein Schüler liest Nachrichten im Internet."], correct: "Nur ein Drittel der Schüler prüft Nachrichten vor dem Weiterschicken."},
+    {q: "Was plant die Schule im Februar?", opts: ["eine neue Schülerzeitung", "eine Woche ohne Handy", "einen Projekttag zum Thema Medienkompetenz"], correct: "einen Projekttag zum Thema Medienkompetenz"}
+  ]);
+
+  // 12-бальна шкала лише за автоматичні вправи (без балів учителя):
+  // крок ≈ 8 %, 12 балів — від 95 %.
+  const LESEN_SCALE = [[95, 12], [88, 11], [80, 10], [72, 9], [64, 8], [56, 7], [48, 6], [40, 5], [32, 4], [24, 3], [16, 2], [0, 1]];
+
+  // Фінальна панель зі штампами (іконки — чотири модулі семестру)
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['📖','💬','🛹','📺','📰']);
+    renderTestResult('testResult', { label: 'Üb. 1–4', scale: LESEN_SCALE });
+  });
+  document.getElementById('restart-all').addEventListener('click', () => {
+    if (confirm('Усі відповіді зітруться. Почати спочатку?')) location.reload();
+  });
+</script>
+</body>
+</html>

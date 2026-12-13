@@ -1742,5 +1742,16 @@ const GLOSSARY = [
   {de: "ehrenamtlich helfen", uk: "допомагати волонтерськи", klas: "9", modul: "C", lektion: 12},
   {de: "der Konflikt (die Konflikte)", uk: "конфлікт", klas: "9", modul: "C", lektion: 12},
   {de: "der Podcast (die Podcasts)", uk: "подкаст", klas: "9", modul: "C", lektion: 12},
-  {de: "falsche Nachrichten (Pl.)", uk: "фейкові новини", klas: "9", modul: "C", lektion: 12}
+  {de: "falsche Nachrichten (Pl.)", uk: "фейкові новини", klas: "9", modul: "C", lektion: 12},
+  {de: "die Ratgeber-Kolumne (die Ratgeber-Kolumnen)", uk: "рубрика порад", klas: "9", modul: "C", lektion: 13},
+  {de: "solange", uk: "доки, поки", klas: "9", modul: "C", lektion: 13},
+  {de: "sobald", uk: "щойно, як тільки", klas: "9", modul: "C", lektion: 13},
+  {de: "die Clique (die Cliquen)", uk: "компанія друзів", klas: "9", modul: "C", lektion: 13},
+  {de: "kindisch", uk: "дитячий, по-дитячому", klas: "9", modul: "C", lektion: 13},
+  {de: "die Spendenaktion (die Spendenaktionen)", uk: "збір коштів, благодійна акція", klas: "9", modul: "C", lektion: 13},
+  {de: "sich verbreiten", uk: "поширюватися", klas: "9", modul: "C", lektion: 13},
+  {de: "die Überschrift (die Überschriften)", uk: "заголовок", klas: "9", modul: "C", lektion: 13},
+  {de: "das Impressum", uk: "вихідні дані (сайту, видання)", klas: "9", modul: "C", lektion: 13},
+  {de: "seriös", uk: "серйозний, надійний", klas: "9", modul: "C", lektion: 13},
+  {de: "vorsichtig", uk: "обережний", klas: "9", modul: "C", lektion: 13}
 ];
