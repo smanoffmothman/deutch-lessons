@@ -1609,5 +1609,14 @@ const LESSONS = [
     opys: "Підсумкова перевірна робота за І семестр з аудіювання (режим контрольної, бали за 12-бальною шкалою рахуються автоматично): чотири тексти з модулів A–C. Опитування на молодіжному радіо про здоровий спосіб життя (хто що каже), телефонна розмова Яни й Лукаса про плани на суботу, пояснення бібліотекарки про правила міської бібліотеки та інтерв'ю з Дарією про книжку «Momo» й читання.",
     file: "klas-8/modul-c/lektion-17.html",
     dz: "Keine Hausaufgabe – nächstes Mal schreiben wir die Kontrollarbeit „Sprechen“."
+  },
+  {
+    klas: "8",
+    modul: "C",
+    lektion: 18,
+    nazva: "Перевірна робота. Говоріння",
+    opys: "Підсумкова перевірна робота за І семестр з говоріння: розминка вимови з розпізнаванням мови, учень витягує одну з восьми карток (Mein Lebensstil, Extremsport – ja oder nein?, Mein bester Freund, Meine Hobbys und Interessen, Meine Bibliothek, Mein Lieblingsbuch, Mein Lieblingsheld, Ein ukrainischer Schriftsteller), 3 хвилини готується з ключовими словами й розповідає монолог (2–3 хв, 10–12 речень) + відповідає на два запитання. Оцінює вчитель за 4 критеріями × 3 бали; для відповіді вдома — запис голосу й аудіофайл для Classroom.",
+    file: "klas-8/modul-c/lektion-18.html",
+    dz: "Keine Hausaufgabe – nächstes Mal schreiben wir die Kontrollarbeit „Lesen“."
   }
 ];
