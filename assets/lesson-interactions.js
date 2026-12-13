@@ -2590,6 +2590,291 @@ function buildDictation(containerId, items){
    хук — ні: це розминка). Правила вибору — STYLE-BRIEF, «Ich kann» і «Хук входу».
    ===================================================================== */
 
+/* ---------- Витягнути картку (buildCardDraw) — з 2026-12-13 ----------
+   Для монологу чи іншого усного завдання: учень натискає «Karte ziehen» і
+   отримує випадкову картку (тема, завдання, план, корисні звороти, запитання
+   вчителя). Після цього — таймер підготовки. У бал не йде (говоріння
+   оцінює вчитель), але витягнута картка потрапляє у звіт-PDF.
+     buildCardDraw('ub2-draw', {
+       prep: 180,      // (необов'язково) секунд на підготовку; 0 — без таймера
+       redraw: 1,      // (необов'язково) скільки разів можна взяти іншу картку
+       cards: [
+         {nr: 1, modul: "A", thema: "Ich helfe zu Hause",
+          task: "Erzähl, wie du zu Hause hilfst.",        // завдання німецькою
+          uk: "Розкажи, як ти допомагаєш удома.",          // (необов'язково)
+          plan: ["Welche Hausarbeiten machst du?", "…"],  // пункти плану
+          hilfe: ["Ich räume … auf.", "…"],               // (необов'язково) звороти
+          fragen: ["Was machst du nicht gern?"]},          // (необов'язково) запитання вчителя
+         …
+       ]
+     });
+   - Картка запам'ятовується в браузері на 12 годин (localStorage
+     'dmu:card:<шлях сторінки>:<id>'): оновлення сторінки НЕ дає витягнути
+     нову — інакше можна «перетягувати», доки не трапиться легка тема.
+     Скільки разів брали іншу картку — теж пам'ятається й іде у звіт.
+   - Інша картка (redraw) — лише до старту таймера підготовки й ніколи не
+     та сама.
+   - Поточна картка доступна іншим вправам: cardDrawState.current
+     (напр. buildRecorder додає її номер у назву аудіофайлу). */
+const cardDrawState = {current: null, listeners: []};
+function cdFmt(s){ s = Math.max(0, Math.round(s)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
+function buildCardDraw(containerId, data){
+  const wrap = document.getElementById(containerId);
+  if(!wrap) return;
+  data = data || {};
+  const cards = (data.cards || []).filter(c => c && c.thema);
+  if(!cards.length) return;
+  const prep = data.prep === 0 ? 0 : (data.prep || 180);
+  const redrawMax = data.redraw == null ? 1 : data.redraw;
+  const key = 'dmu:card:' + location.pathname + ':' + containerId;
+  wrap.classList.add('cd-ex');
+  const st = {nr: null, redraws: 0, prepStarted: false, seen: []};
+  try {
+    const saved = JSON.parse(localStorage.getItem(key) || 'null');
+    if(saved && Date.now() - saved.t < 12 * 3600 * 1000 && cards.some(c => c.nr === saved.nr)) Object.assign(st, saved);
+  } catch(_) {}
+  function save(){ try { st.t = Date.now(); localStorage.setItem(key, JSON.stringify(st)); } catch(_) {} }
+  wrap._cd = st;
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+
+  const intro = document.createElement('div');
+  intro.className = 'cd-intro';
+  intro.innerHTML = '<p class="cd-deck" aria-hidden="true">🎴 🎴 🎴</p>'
+    + '<button class="btn cd-draw" type="button">🎴 Karte ziehen</button>'
+    + '<p class="cd-note">Натисни — і отримаєш випадкову картку. Тягнемо один раз'
+    + (redrawMax > 0 ? ' (замінити можна ' + (redrawMax === 1 ? 'один раз' : redrawMax + ' рази') + ', але лише до старту підготовки)' : '') + '.</p>';
+  const shown = document.createElement('div');
+  shown.className = 'cd-shown';
+  wrap.appendChild(intro); wrap.appendChild(shown);
+
+  let timer = null;
+  function pick(){
+    const pool = cards.filter(c => !st.seen.includes(c.nr));
+    const from = pool.length ? pool : cards.filter(c => c.nr !== st.nr);
+    return from[Math.floor(Math.random() * from.length)];
+  }
+  function render(){
+    const c = cards.find(x => x.nr === st.nr);
+    cardDrawState.current = c || null;
+    cardDrawState.listeners.forEach(fn => { try { fn(c); } catch(_) {} });
+    intro.hidden = !!c;
+    if(!c){ shown.innerHTML = ''; return; }
+    const left = redrawMax - st.redraws;
+    shown.innerHTML =
+        '<div class="cd-card">'
+      + '<div class="cd-top"><span class="cd-nr">Karte ' + esc(c.nr) + '</span>' + (c.modul ? '<span class="cd-mod">Modul ' + esc(c.modul) + '</span>' : '') + '</div>'
+      + '<h3 class="cd-thema">' + esc(c.thema) + '</h3>'
+      + (c.task ? '<p class="cd-task">' + esc(c.task) + '</p>' : '')
+      + (c.uk ? '<p class="cd-uk">' + esc(c.uk) + '</p>' : '')
+      + (c.plan && c.plan.length ? '<p class="cd-h">Plan</p><ol class="cd-plan">' + c.plan.map(p => '<li>' + esc(p) + '</li>').join('') + '</ol>' : '')
+      + (c.hilfe && c.hilfe.length ? '<p class="cd-h">Das hilft dir</p><div class="chip-row">' + c.hilfe.map(h => '<span class="chip static">' + esc(h) + '</span>').join('') + '</div>' : '')
+      + (c.fragen && c.fragen.length ? '<p class="cd-h">Danach fragt dich dein Lehrer / deine Lehrerin</p><ul class="cd-fragen">' + c.fragen.map(f => '<li>' + esc(f) + '</li>').join('') + '</ul>' : '')
+      + '</div>'
+      + '<div class="check-bar cd-tools">'
+      + (prep ? '<button class="btn cd-prep" type="button">⏱ Vorbereitung: ' + cdFmt(prep) + '</button>' : '')
+      + (left > 0 && !st.prepStarted ? '<button class="btn secondary cd-again" type="button">🔄 Andere Karte (noch ' + left + '×)</button>' : '')
+      + '</div>'
+      + '<p class="cd-status" role="status"></p>';
+    const prepBtn = shown.querySelector('.cd-prep');
+    const again = shown.querySelector('.cd-again');
+    const status = shown.querySelector('.cd-status');
+    if(again) again.addEventListener('click', () => {
+      if(st.prepStarted || st.redraws >= redrawMax) return;
+      const n = pick();
+      st.redraws++; st.nr = n.nr; st.seen.push(n.nr); save(); render();
+    });
+    if(prepBtn){
+      if(st.prepStarted && !timer){ prepBtn.textContent = '⏱ Vorbereitung vorbei'; prepBtn.disabled = true; status.textContent = 'Jetzt sprichst du! 🎤'; }
+      prepBtn.addEventListener('click', () => {
+        if(timer || st.prepStarted) return;
+        st.prepStarted = true; save();
+        if(again) again.remove();
+        prepBtn.disabled = true; prepBtn.classList.add('is-running');
+        const end = Date.now() + prep * 1000;
+        const tick = () => {
+          const rest = (end - Date.now()) / 1000;
+          if(rest <= 0){
+            clearInterval(timer); timer = null;
+            prepBtn.textContent = '⏱ 0:00';
+            prepBtn.classList.remove('is-running'); prepBtn.classList.add('cd-done');
+            status.textContent = 'Zeit! Jetzt sprichst du. 🎤';
+            return;
+          }
+          prepBtn.textContent = '⏱ ' + cdFmt(Math.ceil(rest));
+        };
+        tick(); timer = setInterval(tick, 250);
+      });
+    }
+  }
+  intro.querySelector('.cd-draw').addEventListener('click', () => {
+    if(st.nr != null) return;
+    const n = pick();
+    st.nr = n.nr; st.seen.push(n.nr); save(); render();
+  });
+  render();
+}
+
+/* ---------- Запис голосу (buildRecorder) — з 2026-12-13 ----------
+   Учень записує усну відповідь просто на сторінці, слухає її й зберігає
+   аудіофайл (або надсилає через меню «Поділитися» телефона) — щоб
+   прикріпити до завдання в Google Classroom. Для тих, хто відповідає
+   вдома або пропустив урок. У бал не йде (оцінює вчитель).
+     buildRecorder('ub3-rec', {
+       max: 180,          // (необов'язково) найдовший запис, секунд (типово 180)
+       label: 'Monolog'   // (необов'язково) слово в назві файлу
+     });
+   - Назва файлу: «<Ім'я> - 7D Lektion 15 - Monolog - Karte 3.webm»
+     (ім'я — те саме, що в «Bericht für die Lehrkraft», localStorage
+     'dmu:student-name'; номер картки — з buildCardDraw на сторінці, якщо є).
+   - Формат — що вміє браузер: webm/opus (Chrome, Edge, Firefox, Android),
+     mp4/aac (Safari, iPhone). Google Classroom / Drive програють обидва.
+   - Записати заново можна (з підтвердженням); у звіт-PDF іде довжина
+     останнього запису й номер спроби. Сам звук у PDF не вміщається —
+     його здають окремим файлом.
+   - Запис нікуди не надсилається сам: лишається в браузері, доки учень не
+     збереже чи не надішле файл. Після оновлення сторінки запис зникає.
+   - Без підтримки (старий браузер, сторінка не через https, мікрофон
+     заборонено) — пояснення, як записати голосове на телефоні. */
+const REC_TYPES = [['audio/webm;codecs=opus', 'webm'], ['audio/webm', 'webm'], ['audio/mp4', 'm4a'], ['audio/ogg;codecs=opus', 'ogg']];
+function buildRecorder(containerId, opts){
+  const wrap = document.getElementById(containerId);
+  if(!wrap) return;
+  opts = opts || {};
+  const max = opts.max || 180;
+  const label = opts.label || 'Aufnahme';
+  wrap.classList.add('rec-ex');
+  const st = {tries: 0, secs: 0, blob: null, url: null, ext: 'webm', saved: false};
+  wrap._rec = st;
+  const supported = !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
+  const offHtml = 'Якщо запис не працює — запиши голосове повідомлення <b>диктофоном на телефоні</b> (або в Google Classroom: «Додати» → «Файл» → запис) і прикріпи файл до завдання.';
+  if(!supported){
+    wrap.innerHTML = '<p class="rec-off">🎙 У цьому браузері запис на сторінці недоступний. ' + offHtml + '</p>';
+    st.off = true;
+    return;
+  }
+  let nameVal = '';
+  try { nameVal = localStorage.getItem(REPORT_NAME_KEY) || ''; } catch(_) {}
+  wrap.innerHTML =
+      '<label class="report-label" for="' + containerId + '-name">Ім\'я та прізвище (для назви файлу)</label>'
+    + '<input type="text" class="report-name rec-name" id="' + containerId + '-name" data-no-umlaut data-no-report autocomplete="name" maxlength="60" placeholder="напр. Марія Іваненко">'
+    + '<div class="rec-main">'
+    + '<button class="rec-btn" type="button" aria-label="Aufnahme starten">🎙</button>'
+    + '<div class="rec-info"><span class="rec-time">0:00</span><span class="rec-max"> / ' + cdFmt(max) + '</span>'
+    + '<div class="rec-bar"><div class="rec-fill"></div></div>'
+    + '<span class="rec-hint">Натисни 🎙, щоб почати запис.</span></div>'
+    + '</div>'
+    + '<div class="rec-result" hidden>'
+    + '<audio class="rec-audio" controls preload="metadata"></audio>'
+    + '<div class="check-bar">'
+    + '<button class="btn rec-share" type="button" hidden>📤 Надіслати (Classroom)</button>'
+    + '<button class="btn rec-save" type="button">💾 Зберегти файл</button>'
+    + '<button class="btn secondary rec-again" type="button">🔁 Noch einmal</button>'
+    + '</div>'
+    + '<p class="rec-file"></p>'
+    + '</div>'
+    + '<p class="rec-err" hidden></p>';
+  const $ = s => wrap.querySelector(s);
+  const btn = $('.rec-btn'), timeEl = $('.rec-time'), fill = $('.rec-fill'), hint = $('.rec-hint');
+  const result = $('.rec-result'), audio = $('.rec-audio'), err = $('.rec-err'), fileEl = $('.rec-file');
+  const nameIn = $('.rec-name');
+  nameIn.value = nameVal;
+  nameIn.addEventListener('input', () => {
+    try { localStorage.setItem(REPORT_NAME_KEY, nameIn.value.trim()); } catch(_) {}
+    const other = document.getElementById('dmuReportName');
+    if(other && !other.value) other.value = nameIn.value;
+    if(st.blob) fileEl.textContent = 'Файл: ' + fname();
+  });
+  let rec = null, stream = null, chunks = [], t0 = 0, iv = null;
+
+  function fname(){
+    const who = nameIn.value.trim() || 'Aufnahme';
+    let lesson = '';
+    try { lesson = rpLessonShort(); } catch(_) {}
+    const c = cardDrawState.current;
+    return (who + (lesson ? ' - ' + lesson : '') + ' - ' + label + (c ? ' - Karte ' + c.nr : ''))
+      .replace(/[\\/:*?"<>|\u0000-\u001f]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 120) + '.' + st.ext;
+  }
+  function stopAll(){
+    if(iv){ clearInterval(iv); iv = null; }
+    if(stream){ stream.getTracks().forEach(t => t.stop()); stream = null; }
+  }
+  function showErr(msg){ err.innerHTML = msg; err.hidden = false; }
+  async function start(){
+    err.hidden = true;
+    try {
+      stream = await navigator.mediaDevices.getUserMedia({audio: true});
+    } catch(e){
+      showErr('🎙 Немає доступу до мікрофона. Дозволь мікрофон для цієї сторінки (значок 🔒 або 🎙 в адресному рядку) і спробуй ще раз. ' + offHtml);
+      return;
+    }
+    const type = REC_TYPES.find(t => MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(t[0]));
+    try { rec = type ? new MediaRecorder(stream, {mimeType: type[0]}) : new MediaRecorder(stream); }
+    catch(e){ stopAll(); showErr('🎙 Запис не вдалося запустити. ' + offHtml); return; }
+    st.ext = type ? type[1] : (/mp4/.test(rec.mimeType || '') ? 'm4a' : 'webm');
+    chunks = [];
+    rec.ondataavailable = e => { if(e.data && e.data.size) chunks.push(e.data); };
+    rec.onstop = () => {
+      stopAll();
+      const blob = new Blob(chunks, {type: (rec && rec.mimeType) || (type && type[0]) || 'audio/webm'});
+      st.secs = Math.round((Date.now() - t0) / 1000);
+      if(st.url) URL.revokeObjectURL(st.url);
+      st.blob = blob; st.url = URL.createObjectURL(blob); st.saved = false;
+      audio.src = st.url;
+      wrap.classList.remove('is-rec');
+      btn.textContent = '🎙'; btn.setAttribute('aria-label', 'Aufnahme starten'); btn.disabled = true;
+      hint.textContent = 'Готово! Послухай запис і збережи файл.';
+      fileEl.textContent = 'Файл: ' + fname();
+      result.hidden = false;
+      const shareBtn = $('.rec-share');
+      try {
+        const f = new File([blob], fname(), {type: blob.type});
+        shareBtn.hidden = !(navigator.canShare && navigator.canShare({files: [f]}));
+      } catch(_) { shareBtn.hidden = true; }
+    };
+    rec.start(1000);
+    st.tries++;
+    t0 = Date.now();
+    wrap.classList.add('is-rec');
+    btn.textContent = '■'; btn.setAttribute('aria-label', 'Aufnahme stoppen');
+    hint.textContent = 'Іде запис… Натисни ■, коли закінчиш.';
+    result.hidden = true;
+    iv = setInterval(() => {
+      const s = (Date.now() - t0) / 1000;
+      timeEl.textContent = cdFmt(s);
+      fill.style.width = Math.min(100, s / max * 100) + '%';
+      if(s >= max && rec && rec.state === 'recording') rec.stop();
+    }, 250);
+  }
+  btn.addEventListener('click', () => {
+    if(rec && rec.state === 'recording'){ rec.stop(); return; }
+    if(st.blob) return;
+    start();
+  });
+  $('.rec-again').addEventListener('click', () => {
+    if(st.blob && !confirm('Попередній запис зітреться. Записати заново?')) return;
+    if(st.url) URL.revokeObjectURL(st.url);
+    st.blob = null; st.url = null;
+    audio.removeAttribute('src'); audio.load();
+    result.hidden = true; btn.disabled = false;
+    timeEl.textContent = '0:00'; fill.style.width = '0';
+    hint.textContent = 'Натисни 🎙, щоб почати запис.';
+  });
+  $('.rec-save').addEventListener('click', () => {
+    if(!st.blob) return;
+    const a = document.createElement('a');
+    a.href = st.url; a.download = fname();
+    document.body.appendChild(a); a.click(); a.remove();
+    st.saved = true;
+  });
+  $('.rec-share').addEventListener('click', async () => {
+    if(!st.blob) return;
+    try {
+      await navigator.share({files: [new File([st.blob], fname(), {type: st.blob.type})], title: fname()});
+      st.saved = true;
+    } catch(_) {}
+  });
+}
+
 /* ---------- Цілі уроку + самооцінка (buildLernziele) ----------
    Ті самі 2–3 твердження показуються двічі: на Start — що учень навчиться,
    у Fertig! — «Як у тебе вийшло?» зі світлофором 🟢 🟡 🔴.
@@ -3213,6 +3498,24 @@ function rpSpeak(d){
   const note = r.ok ? (r.heard.length > 1 ? r.heard.length + '-а спроба' : '') : (r.done ? 'не розпізнано' : 'не завершено');
   return {html: pre + parts.join(' → ') + (note ? ' <span class="rp-note">(' + rpEsc(note) + ')</span>' : ''), ok: r.ok ? 1 : 0, n: 1, empty: 0};
 }
+// buildCardDraw: яку картку витягнув учень (у бал не йде)
+function rpCardDraw(wrap){
+  const st = wrap._cd;
+  if(!st || st.nr == null) return {html: '<span class="rp-q">Картка:</span> ' + RP_GAP + ' <span class="rp-note">(не витягнуто)</span>', ok: 0, n: 0, empty: 0};
+  const c = cardDrawState.current;
+  const title = c && c.nr === st.nr ? c.thema : '';
+  const note = [st.redraws ? 'замінено ' + st.redraws + '×' : '', st.prepStarted ? 'підготовку розпочато' : ''].filter(Boolean).join(', ');
+  return {html: '<span class="rp-q">Картка:</span> <span class="rp-ans rp-plain">Karte ' + rpEsc(st.nr) + (title ? ' · ' + rpEsc(title) : '') + '</span>'
+    + (note ? ' <span class="rp-note">(' + rpEsc(note) + ')</span>' : ''), ok: 0, n: 0, empty: 0};
+}
+// buildRecorder: чи є запис (сам звук здається окремим файлом)
+function rpRecorder(wrap){
+  const st = wrap._rec;
+  if(!st || st.off) return null;
+  if(!st.blob) return {html: '<span class="rp-q">Аудіозапис:</span> ' + RP_GAP + ' <span class="rp-note">(не записано)</span>', ok: 0, n: 0, empty: 0};
+  return {html: '<span class="rp-q">Аудіозапис:</span> <span class="rp-ans rp-plain">' + rpEsc(cdFmt(st.secs)) + ' хв</span> <span class="rp-note">('
+    + rpEsc((st.tries > 1 ? st.tries + '-а спроба, ' : '') + (st.saved ? 'файл збережено / надіслано — прикріплюється окремо' : 'файл ще не збережено')) + ')</span>', ok: 0, n: 0, empty: 0};
+}
 // buildClock: годинник / завдання → відповідь першої спроби (часу на годиннику не пишемо — це й є відповідь)
 function rpClock(div){
   const num = rpText(div.querySelector('.clk-head .num'));
@@ -3328,7 +3631,7 @@ function rpCollectPanel(panel){
   const rows = [];
   const seen = new Set();
   let lastCard = null;
-  const sel = '.quiz-q, .order-item, .sort-ex, .wbank-ex, .fix-item, .chat-ex, .mem-ex, .spk-item, .clk-item, .hs-ex, .cw-ex, .wg-ex, .bz-ex, textarea, input.blank-input, select.blank, .tok, input[type="text"]';
+  const sel = '.quiz-q, .order-item, .sort-ex, .wbank-ex, .fix-item, .chat-ex, .mem-ex, .spk-item, .clk-item, .hs-ex, .cw-ex, .wg-ex, .bz-ex, .cd-ex, .rec-ex, textarea, input.blank-input, select.blank, .tok, input[type="text"]';
   panel.querySelectorAll(sel).forEach(el => {
     if(el.closest('.report-card') || rpHidden(el, panel)) return;
     let key = el, row = null;
@@ -3346,6 +3649,9 @@ function rpCollectPanel(panel){
     else if(el.closest('.cw-ex')) return; // клітинки кросворда — уже в рядках слів
     else if(el.matches('.wg-ex')){ row = rpWordGrid(el); if(!row) return; }
     else if(el.matches('.bz-ex')){ row = rpBlitz(el); if(!row) return; }
+    else if(el.matches('.cd-ex')) row = rpCardDraw(el);
+    else if(el.matches('.rec-ex')){ row = rpRecorder(el); if(!row) return; }
+    else if(el.closest('.rec-ex, .cd-ex')) return; // поле імені рекордера — не відповідь
     else if(el.closest('.fix-ex')) return; // поле виправлення — уже в рядку речення
     else if(el.matches('.quiz-q')) row = rpQuiz(el);
     else if(el.matches('.order-item')) row = rpOrder(el);
@@ -3549,7 +3855,7 @@ function initReport(){
   if(!ende) return;
   // є хоч одна вправа (з 2026-10-24 — і нових форматів: раніше сторінка лише з банком слів, чатом чи Memory лишалась без звіту)
   if(!document.querySelector('.panel .quiz-q, .panel .blank-input, .panel select.blank, .panel textarea, .panel .tok, .panel .order-item, .panel .sort-ex, '
-    + '.panel .wbank-ex, .panel .fix-ex, .panel .chat-ex, .panel .mem-ex, .panel .spk-item:not(.spk-off), .panel .clk-item, .panel .hs-ex, .panel .cw-ex, .panel .wg-ex, .panel .bz-ex')) return;
+    + '.panel .wbank-ex, .panel .fix-ex, .panel .chat-ex, .panel .mem-ex, .panel .spk-item:not(.spk-off), .panel .clk-item, .panel .hs-ex, .panel .cw-ex, .panel .wg-ex, .panel .bz-ex, .panel .cd-ex, .panel .rec-ex')) return;
 
   let card = document.getElementById('dmuReport');
   if(!card){

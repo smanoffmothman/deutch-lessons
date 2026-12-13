@@ -949,12 +949,12 @@ input.blank-input.dk-in{ font-family:var(--serif); font-size:16px; padding:9px 1
    Картку .report-card у Fertig! і сам звіт малює lesson-interactions.js
    (initReport) — у розмітці уроку нічого дописувати не треба.
    .rp-* — вигляд аркуша звіту: і для PDF, і для друку браузера. */
-.report-card .report-label{display:block; font-weight:600; font-size:14px; margin:12px 0 6px;}
-.report-card input.report-name{
+.report-card .report-label, .rec-ex .report-label{display:block; font-weight:600; font-size:14px; margin:12px 0 6px;}
+.report-card input.report-name, .rec-ex input.report-name{
   width:100%; max-width:420px; font-family:var(--sans); font-size:15px; padding:9px 11px;
   border-radius:8px; border:1.5px solid var(--line); background:#fff; color:var(--ink);
 }
-.report-card input.report-name:focus{outline:2px solid var(--mustard); border-color:var(--mustard);}
+.report-card input.report-name:focus, .rec-ex input.report-name:focus{outline:2px solid var(--mustard); border-color:var(--mustard);}
 .report-status{font-size:13.5px; font-weight:600; color:var(--ink-soft);}
 .report-status.bad{color:var(--brick);}
 .report-ready{margin-top:14px; padding:12px 14px; border-radius:10px; background:var(--forest-soft); font-size:14px;}
@@ -1092,3 +1092,43 @@ html.umlaut-open body{padding-bottom:110px;}
   .hook-q .pic-task .pic-emoji{font-size:38px;}
   .sc-btn{font-size:13px; padding:6px 10px 6px 7px;}
 }
+
+/* ---------- Говоріння: картка й запис голосу (з 2026-12-13) ---------- */
+/* Витягнути картку (buildCardDraw) */
+.cd-intro{ text-align:center; padding:10px 0 4px; }
+.cd-intro[hidden]{ display:none; }
+.cd-deck{ font-size:34px; letter-spacing:6px; margin:0 0 10px; }
+.cd-note{ font-size:13px; color:var(--ink-soft); margin:10px 0 0; }
+.cd-card{ background:#fff; border:2px solid var(--teal); border-radius:var(--radius); padding:16px 18px; box-shadow:var(--shadow); }
+.cd-top{ display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:6px; }
+.cd-nr{ background:var(--teal); color:#fff; font-weight:700; font-size:13px; border-radius:100px; padding:3px 12px; }
+.cd-mod{ font-size:12.5px; color:var(--ink-soft); font-weight:600; }
+.cd-thema{ font-family:var(--serif); font-size:23px; color:var(--teal-deep); margin:4px 0 6px; }
+.cd-task{ margin:0 0 4px; font-weight:600; }
+.cd-uk{ margin:0 0 8px; font-size:13.5px; color:var(--ink-soft); }
+.cd-h{ margin:12px 0 4px; font-size:12.5px; font-weight:700; text-transform:uppercase; letter-spacing:.04em; color:var(--brick); }
+.cd-plan, .cd-fragen{ margin:0; padding-left:22px; }
+.cd-plan li, .cd-fragen li{ margin:3px 0; }
+.cd-fragen{ list-style:'❓ '; }
+.cd-tools{ margin-top:12px; }
+.cd-prep{ font-variant-numeric:tabular-nums; min-width:9.5em; }
+.cd-prep.is-running{ background:var(--mustard); color:var(--ink); opacity:1; cursor:default; }
+.cd-prep.cd-done{ background:var(--brick); color:#fff; opacity:1; }
+.cd-status{ margin:6px 0 0; font-weight:700; color:var(--brick); min-height:1em; }
+
+/* Запис голосу (buildRecorder) */
+.rec-main{ display:flex; align-items:center; gap:14px; margin:14px 0 6px; }
+.rec-btn{ flex:0 0 auto; width:64px; height:64px; border-radius:50%; border:none; background:var(--teal); color:#fff; font-size:28px; cursor:pointer; box-shadow:var(--shadow); }
+.rec-btn:disabled{ background:var(--ink-soft); opacity:.55; cursor:default; }
+.rec-ex.is-rec .rec-btn{ background:var(--brick); font-size:24px; animation:spkPulse 1.1s ease-in-out infinite; }
+.rec-info{ flex:1 1 auto; min-width:0; }
+.rec-time{ font-family:var(--serif); font-size:24px; font-weight:700; color:var(--teal-deep); font-variant-numeric:tabular-nums; }
+.rec-max{ font-size:14px; color:var(--ink-soft); }
+.rec-bar{ height:8px; background:var(--paper-2); border-radius:100px; overflow:hidden; margin:6px 0; }
+.rec-fill{ height:100%; width:0; background:var(--brick); transition:width .25s linear; }
+.rec-hint{ display:block; font-size:13px; color:var(--ink-soft); }
+.rec-result[hidden], .rec-err[hidden], .rec-share[hidden]{ display:none; }
+.rec-audio{ width:100%; margin:6px 0 2px; }
+.rec-file{ font-size:12.5px; color:var(--ink-soft); margin:6px 0 0; overflow-wrap:anywhere; }
+.rec-err, .rec-off{ font-size:14px; background:var(--brick-soft); border-radius:10px; padding:10px 12px; margin:10px 0 0; }
+@media (prefers-reduced-motion: reduce){ .rec-ex.is-rec .rec-btn{ animation:none; } }

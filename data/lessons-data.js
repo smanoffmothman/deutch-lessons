@@ -1561,5 +1561,14 @@ const LESSONS = [
     opys: "Підсумкова перевірна робота за І семестр з аудіювання (режим контрольної, бали за 12-бальною шкалою рахуються автоматично): чотири тексти — по одному з кожного модуля. Слухаємо, хто що робить удома перед бабусиним днем народження, що Макс купує для дерунів у продуктовому магазині, шкільні оголошення про шаховий турнір, Theater-AG, Klassenfahrt і костюмоване свято, а також інтерв'ю молодіжного радіо з юним фехтувальником.",
     file: "klas-7/modul-d/lektion-14.html",
     dz: "Keine Hausaufgabe – nächstes Mal schreiben wir die Kontrollarbeit „Sprechen“."
+  },
+  {
+    klas: "7",
+    modul: "D",
+    lektion: 15,
+    nazva: "Перевірна робота. Говоріння",
+    opys: "Підсумкова перевірна робота за І семестр з говоріння: розминка вимови з розпізнаванням мови, учень витягує одну з восьми карток (Ich helfe zu Hause, Ein Familienfest, Mein Lieblingsgericht, Wir machen ein Picknick, Meine AG, Ein Schulfest oder eine Klassenfahrt, Sport in meinem Leben, Mein Sportidol), 3 хвилини готується з ключовими словами й розповідає монолог (1,5–2 хв) + відповідає на два запитання. Оцінює вчитель за 4 критеріями × 3 бали; для відповіді вдома — запис голосу на сторінці й аудіофайл для Classroom.",
+    file: "klas-7/modul-d/lektion-15.html",
+    dz: "Keine Hausaufgabe – nächstes Mal schreiben wir die Kontrollarbeit „Lesen“."
   }
 ];

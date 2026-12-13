@@ -1649,5 +1649,13 @@ const GLOSSARY = [
   {de: "das Apfelmus", uk: "яблучне пюре", klas: "7", modul: "D", lektion: 14},
   {de: "fechten (er ficht)", uk: "фехтувати", klas: "7", modul: "D", lektion: 14},
   {de: "die Jugendmeisterschaft (die Jugendmeisterschaften)", uk: "юнацький чемпіонат", klas: "7", modul: "D", lektion: 14},
-  {de: "fit bleiben (Ich möchte fit bleiben.)", uk: "залишатися у формі", klas: "7", modul: "D", lektion: 14}
+  {de: "fit bleiben (Ich möchte fit bleiben.)", uk: "залишатися у формі", klas: "7", modul: "D", lektion: 14},
+  {de: "das Thema (die Themen)", uk: "тема", klas: "7", modul: "D", lektion: 15},
+  {de: "der Monolog (die Monologe)", uk: "монолог", klas: "7", modul: "D", lektion: 15},
+  {de: "das Stichwort (die Stichwörter)", uk: "ключове слово (нотатки: Schreib Stichwörter!)", klas: "7", modul: "D", lektion: 15},
+  {de: "frei sprechen (er spricht frei)", uk: "говорити вільно, без тексту", klas: "7", modul: "D", lektion: 15},
+  {de: "zusammenhängend erzählen", uk: "розповідати зв'язно", klas: "7", modul: "D", lektion: 15},
+  {de: "die Aussprache", uk: "вимова", klas: "7", modul: "D", lektion: 15},
+  {de: "deutlich (Sprich langsam und deutlich!)", uk: "чітко, виразно (Говори повільно й чітко!)", klas: "7", modul: "D", lektion: 15},
+  {de: "das Picknick (die Picknicks) (ein Picknick machen)", uk: "пікнік (влаштувати пікнік)", klas: "7", modul: "D", lektion: 15}
 ];
