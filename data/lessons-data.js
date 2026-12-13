@@ -1665,5 +1665,14 @@ const LESSONS = [
     opys: "Підсумкова перевірна робота за І семестр з говоріння: розминка вимови з розпізнаванням мови, учень витягує одну з восьми карток (Beziehungen in meiner Familie, Wahre Freundschaft, Mode und ich, Jugendkulturen und Subkulturen, Jugendorganisationen und Freizeit, Meine Lieblingssendung, Das Internet in meinem Leben, Traditionelle und neue Medien), 3 хвилини готується з ключовими словами й розповідає монолог (2–3 хв, 12–15 речень, з аргументами) + відповідає на два запитання. Оцінює вчитель за 4 критеріями × 3 бали; для відповіді вдома — запис голосу й аудіофайл для Classroom.",
     file: "klas-9/modul-c/lektion-12.html",
     dz: "Keine Hausaufgabe – nächstes Mal schreiben wir die Kontrollarbeit „Lesen“."
+  },
+  {
+    klas: "9",
+    modul: "C",
+    lektion: 13,
+    nazva: "Перевірна робота. Читання",
+    opys: "Підсумкова перевірна робота за І семестр з читання (режим контрольної, бали за 12-бальною шкалою рахуються автоматично): чотири тексти з модулів A–C. Лист Катерини в рубрику порад про суворих батьків і відповідь психологині (Richtig/Falsch), портрети скейтера, косплеєрки й пластуна (хто це?), телепрограма (кому яка передача, одна зайва) і стаття зі шкільної газети про те, як розпізнати фейкові новини.",
+    file: "klas-9/modul-c/lektion-13.html",
+    dz: "Keine Hausaufgabe – nächstes Mal schreiben wir die Kontrollarbeit „Schreiben“."
   }
 ];
