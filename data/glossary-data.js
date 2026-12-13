@@ -1697,5 +1697,10 @@ const GLOSSARY = [
   {de: "Das ist nicht mein Ding.", uk: "Це не моє, мене це не цікавить.", klas: "8", modul: "C", lektion: 17},
   {de: "konzentriert", uk: "зосереджений", klas: "8", modul: "C", lektion: 17},
   {de: "der Leseclub (die Leseclubs)", uk: "читацький клуб", klas: "8", modul: "C", lektion: 17},
-  {de: "im ersten Stock", uk: "на другому поверсі (над першим)", klas: "8", modul: "C", lektion: 17}
+  {de: "im ersten Stock", uk: "на другому поверсі (над першим)", klas: "8", modul: "C", lektion: 17},
+  {de: "ausführlich erzählen", uk: "розповідати розгорнуто", klas: "8", modul: "C", lektion: 18},
+  {de: "die Superkraft (die Superkräfte)", uk: "суперсила", klas: "8", modul: "C", lektion: 18},
+  {de: "die Gefahr (die Gefahren)", uk: "небезпека", klas: "8", modul: "C", lektion: 18},
+  {de: "das Jahrhundert (die Jahrhunderte) (im 19. Jahrhundert)", uk: "століття (у 19 столітті)", klas: "8", modul: "C", lektion: 18},
+  {de: "die Ausleihe", uk: "видача книжок (у бібліотеці)", klas: "8", modul: "C", lektion: 18}
 ];
