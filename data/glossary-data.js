@@ -1711,5 +1711,8 @@ const GLOSSARY = [
   {de: "die Mühle (die Mühlen)", uk: "млин", klas: "8", modul: "C", lektion: 19},
   {de: "verschwinden (verschwand, ist verschwunden)", uk: "зникати", klas: "8", modul: "C", lektion: 19},
   {de: "der Dieb (die Diebe)", uk: "злодій", klas: "8", modul: "C", lektion: 19},
-  {de: "das Rätsel lösen", uk: "розгадати загадку", klas: "8", modul: "C", lektion: 19}
+  {de: "das Rätsel lösen", uk: "розгадати загадку", klas: "8", modul: "C", lektion: 19},
+  {de: "Hallo zusammen!", uk: "Привіт усім!", klas: "8", modul: "C", lektion: 20},
+  {de: "der Aufsatz (die Aufsätze)", uk: "твір (шкільний)", klas: "8", modul: "C", lektion: 20},
+  {de: "vorstellen (trennbar) (ein Buch vorstellen)", uk: "представляти", klas: "8", modul: "C", lektion: 20}
 ];

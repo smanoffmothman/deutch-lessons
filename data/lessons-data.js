@@ -1627,5 +1627,14 @@ const LESSONS = [
     opys: "Підсумкова перевірна робота за І семестр з читання (режим контрольної, бали за 12-бальною шкалою рахуються автоматично): чотири тексти з модулів A–C. Блог Фелікса про тиждень без телефона (Richtig/Falsch), оголошення «Brieffreunde gesucht» (хто кому підходить, одне зайве), правила шкільної бібліотеки (ситуативні запитання) і відгук на детектив «Das Rätsel der alten Mühle» у шкільній газеті.",
     file: "klas-8/modul-c/lektion-19.html",
     dz: "Keine Hausaufgabe – nächstes Mal schreiben wir die Kontrollarbeit „Schreiben“."
+  },
+  {
+    klas: "8",
+    modul: "C",
+    lektion: 20,
+    nazva: "Перевірна робота. Письмо",
+    opys: "Підсумкова перевірна робота за І семестр з письма: учень витягує одну з восьми карток (поради про здоровий спосіб життя, допис на форумі про екстремальний спорт, відповідь на оголошення «Brieffreundin gesucht», як знайти друзів, моя бібліотека, книжка місяця для шкільної газети, улюблений герой, українська книжка для німецької подруги) і пише текст на 90–110 слів з лічильником слів і чеклістом. Оцінює вчитель за 4 критеріями × 3 бали; текст і картка — у звіті-PDF для Classroom.",
+    file: "klas-8/modul-c/lektion-20.html",
+    dz: "Keine Hausaufgabe – nächstes Mal besprechen wir die Kontrollarbeiten und wiederholen, was wir im Halbjahr gelernt haben."
   }
 ];
