@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 12 · Modul C · Перевірна робота. Говоріння</title>
+<link rel="stylesheet" href="../../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<!-- seo: цей блок оновлює робот (.github/scripts/build_seo.py) з data/*.js — вручну не редагувати -->
+<meta name="twitter:card" content="summary_large_image">
+<!-- /seo -->
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../../assets/site-nav.js"></script>
+<script>
+  renderSiteNav('siteNav', { root: '../../../', active: 'klasy' });
+  renderCrumbs('crumbs', [
+    {label: 'Головна', href: '../../../index.html'},
+    {label: 'Уроки', href: '../../../klasy/index.html'},
+    {label: 'Клас 9'},
+    {label: 'Урок 12: Перевірна робота. Говоріння'}
+  ]);
+</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">LEKTION 12 · MODUL C</span>
+        <h1>Kontrollarbeit: Sprechen</h1>
+        <p class="sub">Підсумкова перевірна робота за І семестр з говоріння: витягуєш картку з темою одного з модулів (родина й друзі, мода й молодіжна культура, засоби масової інформації), готуєшся 3 хвилини й розповідаєш монолог. Оцінює вчитель(-ка) за чотирма критеріями.</p>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="start" aria-selected="true">Start</button>
+    <button class="tab-btn" data-tab="dz">Hausaufgabe</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Aufwärmen</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Meine Karte</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Aufnahme</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== ПАНЕЛЬ: вступ ===== -->
+    <section class="panel active" id="panel-start">
+      <p class="section-label">Willkommen an Bord</p>
+      <h2 class="panel-title">Worum geht es heute?</h2>
+      <div class="card">
+        <p>Heute schreiben wir nicht – heute sprechen wir! In der Kontrollarbeit „Sprechen“ ziehst du eine Karte mit einem Thema aus dem ersten Halbjahr: Familie und Freunde, Mode und Jugendkultur oder Massenmedien. Du bereitest dich drei Minuten vor und erzählst dann zwei bis drei Minuten zu deinem Thema. Danach stellt dir dein Lehrer oder deine Lehrerin noch zwei Fragen.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Сьогодні не пишемо — сьогодні говоримо! На перевірній з говоріння ти витягуєш картку з темою з першого півріччя: родина й друзі, мода й молодіжна культура або засоби масової інформації. Три хвилини готуєшся, а потім дві-три хвилини розповідаєш на свою тему. Після цього вчитель(-ка) поставить тобі ще два запитання.
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">So geht's</p>
+        <table class="gtable">
+          <tr><th>Schritt</th><th>Was machst du?</th><th>Zeit</th></tr>
+          <tr><td>1</td><td>Üb. 1: Sprich die Sätze zum Aufwärmen.</td><td>3–5 Min.</td></tr>
+          <tr><td>2</td><td>Üb. 2: Zieh eine Karte. Lies den Plan.</td><td>1 Min.</td></tr>
+          <tr><td>3</td><td>Starte die Vorbereitung. Schreib Stichwörter – keine ganzen Sätze.</td><td>3 Min.</td></tr>
+          <tr><td>4</td><td>Erzähl deinem Lehrer / deiner Lehrerin zu allen Punkten des Plans.</td><td>2–3 Min.</td></tr>
+          <tr><td>5</td><td>Antworte auf zwei Fragen.</td><td>1 Min.</td></tr>
+        </table>
+      </div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 6px;">Wichtig</p>
+        <p>Sprich frei: Du darfst auf deine Stichwörter schauen, aber keinen fertigen Text vorlesen. Die Note gibt dein Lehrer / deine Lehrerin – nach vier Kriterien (siehe „Fertig!“).</p>
+        <div class="ua-note">
+          <span class="ua-label">Як це працює</span>
+          <b>Говори вільно:</b> можна підглядати у свої ключові слова, але не читати готовий текст. Картку тягнемо <b>один раз</b>; замінити її можна лише один раз і тільки до початку підготовки. Оновлення сторінки нову картку не дасть — сайт її запам'ятовує.<br><br>
+          <b>Оцінку ставить учитель(-ка)</b> за чотирма критеріями по 3 бали (разом 12) — їх можна прочитати вже зараз у вкладці «Fertig!». Комп'ютер говоріння не оцінює.<br><br>
+          <b>Відповідаєш удома або пропустив(-ла) урок?</b> Пройди ті самі кроки, а свою розповідь запиши у вкладці «Üb. 3 · Aufnahme» і надішли аудіофайл учителеві в Google Classroom разом зі звітом-PDF із вкладки «Fertig!».
+        </div>
+      </div>
+
+      <div id="lz-start"></div>
+
+      <div class="dog-tip">
+        <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#DE9E3B"/></svg>
+        <p class="bubble">Keine Angst vor Fehlern! Wer spricht, gewinnt. Sprich langsam und deutlich – du schaffst das! 💪</p>
+      </div>
+    </section>
+
+    <!-- ===== ПАНЕЛЬ: перевірка ДЗ (поле dz уроку 9-C-11: ДЗ не було) ===== -->
+    <section class="panel" id="panel-dz">
+      <p class="section-label">Hausaufgabenkontrolle</p>
+      <h2 class="panel-title">Перевірка домашнього завдання</h2>
+      <div class="ua-note">
+        Минулого уроку ми писали перевірну з аудіювання, і домашнього завдання не було (<i>„Keine Hausaufgabe – nächstes Mal schreiben wir die Kontrollarbeit „Sprechen“.“</i>).<br>
+        Тож замість перевірки ДЗ — коротке повторення слів перед говорінням. ℹ️ Воно не входить в оцінку.
+      </div>
+
+      <div class="card" id="dz-vocab-wrap" style="margin-top:18px;">
+        <p class="section-label" style="margin:0 0 6px;">Wörter-Check</p>
+        <p class="lead">Перевір слова з минулих уроків.</p>
+        <div id="dz-vocab"></div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 1: розминка (розпізнавання мови, не в бал і не у звіт) ===== -->
+    <section class="panel" id="panel-ub1" data-warmup data-no-report>
+      <p class="section-label">Üb. 1 · Aufwärmen</p>
+      <h2 class="panel-title">Sprich mir nach!</h2>
+      <p class="lead">Lies jeden Satz laut. Der Computer hört zu.</p>
+      <div class="ua-note">
+        Розминка для язика: натисни 🎤 і прочитай речення вголос. Комп'ютер покаже, що він почув. Це лише тренування — <b>в оцінку не йде</b>. Розпізнавання працює в Chrome, Edge і на Android; в інших браузерах просто прочитай речення вголос.
+      </div>
+      <div class="card" style="margin-top:16px;">
+        <div id="ub1-speak"></div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 2: картка для монологу ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2 · Monolog</p>
+      <h2 class="panel-title">Meine Karte</h2>
+      <p class="lead">Zieh eine Karte. Starte die Vorbereitung (3 Minuten) und schreib Stichwörter. Dann erzähl zu allen Punkten des Plans.</p>
+      <div class="ua-note">
+        Витягни картку й прочитай план. Натисни «Vorbereitung» — почнеться відлік 3 хвилин. За цей час запиши ключові слова до кожного пункту плану (не цілі речення!). Коли час вийде — розповідай учителеві(-льці): приблизно 12–15 речень, 2–3 хвилини. Використай звороти з картки, підрядні речення (<i>weil, wenn, dass, obwohl</i>), конструкції <i>um … zu / damit</i>, хоча б одне відносне речення і речення в минулому часі.
+      </div>
+      <div class="card" style="margin-top:16px;">
+        <div id="ub2-draw"></div>
+      </div>
+      <div class="card">
+        <div class="qa" style="margin:0;">
+          <label for="ub2-notes">Meine Stichwörter</label>
+          <textarea id="ub2-notes" rows="6" placeholder="1) … 2) … 3) …"></textarea>
+        </div>
+        <div class="ua-note">
+          <span class="ua-label">Підказка</span>
+          Лише ключові слова, напр.: <i>1) Instagram, YouTube – 3 Std./Tag; 2) um … zu lernen; 3) Datenschutz – Passwort …</i>. Вставляти текст у поле не можна — набирай сам(а). Нотатки потраплять у звіт для вчителя.
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 3: запис голосу (для відповіді вдома) ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3 · Aufnahme</p>
+      <h2 class="panel-title">Nimm deinen Monolog auf</h2>
+      <p class="lead">Du sprichst zu Hause? Nimm deinen Monolog auf und schick die Datei an deinen Lehrer / deine Lehrerin.</p>
+      <div class="ua-note">
+        Цей крок — для тих, хто відповідає <b>вдома</b> або пропустив(-ла) урок (у класі — лише якщо вчитель(-ка) попросить).<br>
+        1) Витягни картку й підготуйся у вкладці «Üb. 2».<br>
+        2) Тут натисни 🎙, дозволь доступ до мікрофона й розкажи свій монолог (до 3 хвилин). Потім дай відповіді на два запитання з картки — у тому ж записі.<br>
+        3) Натисни ■, послухай запис і збережи файл («💾 Зберегти файл» або «📤 Надіслати»).<br>
+        4) Прикріпи аудіофайл до завдання в Google Classroom разом зі звітом-PDF із вкладки «Fertig!».<br><br>
+        Записати заново можна, але чесно: це має бути вільна розповідь, а не читання з аркуша. Запис нікуди не надсилається сам — лише коли ти збережеш чи надішлеш файл. Після оновлення сторінки запис зникає.
+      </div>
+      <div class="card" style="margin-top:16px;">
+        <div id="ub3-rec"></div>
+      </div>
+    </section>
+
+    <!-- ===== ПРИКІНЦЕВА ПАНЕЛЬ ===== -->
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 6px;">So bewertet dein Lehrer / deine Lehrerin</p>
+        <p>Vier Kriterien, je 0–3 Punkte. Zusammen: maximal 12 Punkte.</p>
+        <table class="gtable">
+          <tr><th>Kriterium</th><th>Punkte</th></tr>
+          <tr><td><b>Aufgabe und Inhalt</b><br><small>Виконання завдання</small></td><td>3 — усі пункти плану, 12–15 речень, 2–3 хв; власна думка з аргументами; розгорнуті відповіді на обидва запитання<br>2 — більшість пунктів, 8–11 речень<br>1 — 2–3 пункти, окремі короткі фрази<br>0 — завдання не виконано</td></tr>
+          <tr><td><b>Wortschatz</b><br><small>Лексика</small></td><td>3 — точні й різноманітні слова теми, звороти з картки<br>2 — слів достатньо, але є повтори<br>1 — бідна лексика, слова українською<br>0 — слів теми майже немає</td></tr>
+          <tr><td><b>Grammatik</b><br><small>Граматика</small></td><td>3 — правильний порядок слів, різні підрядні речення (weil, obwohl, dass, wenn), um … zu / damit, відносні речення, минулий час; помилки поодинокі<br>2 — помилки є, але не заважають зрозуміти<br>1 — багато помилок, вони заважають зрозуміти<br>0 — речень майже немає</td></tr>
+          <tr><td><b>Aussprache und Flüssigkeit</b><br><small>Вимова й плавність</small></td><td>3 — говорить вільно, вимова зрозуміла<br>2 — паузи, окремі помилки вимови<br>1 — часті довгі паузи, читає з аркуша<br>0 — майже не говорить</td></tr>
+        </table>
+        <div class="ua-note">
+          <span class="ua-label">Твоя оцінка</span>
+          Оцінку за говоріння ставить учитель(-ка) — комп'ютер її не рахує. Сума балів = оцінка за 12-бальною шкалою (якщо сума 0 — ставиться 1 бал).
+        </div>
+      </div>
+
+      <div id="lz-check"></div>
+
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">Hausaufgabe für nächstes Mal</p>
+        <p>Heute gibt es keine Hausaufgabe. Nächstes Mal schreiben wir die Kontrollarbeit „Lesen“.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Сьогодні домашнього завдання немає. Наступного уроку — перевірна робота з читання.
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Wörter zum Lernen</p>
+        <div class="chip-row" id="vocabChips"></div>
+      </div>
+
+      <div class="card" id="lessonGramWrap">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="lessonGram"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script src="../../../data/glossary-data.js"></script>
+<script src="../../../data/lessons-data.js"></script>
+<script src="../../../data/grammar-data.js"></script>
+<script src="../../../assets/lesson-interactions.js"></script>
+<script>
+  // ===== Слова цього уроку у вкладці Fertig =====
+  const LEKTION_KLAS = "9", LEKTION_MODUL = "C", LEKTION_LEKTION = 12;
+  const LEKTION_PREV_LEKTION = 11;
+
+  // Перевірна з говоріння: оцінює вчитель, автоматичного балу немає.
+  // Режим контрольної вмикаємо, щоб Wörter-Check (розминка) не рахувався як результат.
+  enableTestMode();
+
+  // ===== Цілі уроку «Ich kann …» (Start) + самооцінка-світлофор (Fertig!) =====
+  // Перевірна — хук входу не ставиться (STYLE-BRIEF), «Ich kann» лишається.
+  const LERNZIELE = [
+    {de: "Ich kann zu einem Thema aus dem Halbjahr zusammenhängend erzählen und meine Meinung mit Argumenten begründen.", uk: "Я можу зв'язно розповісти на тему з півріччя й обґрунтувати свою думку аргументами."},
+    {de: "Ich kann Nebensätze, „um … zu“ und Relativsätze beim Sprechen benutzen.", uk: "Я можу вживати в мовленні підрядні речення, «um … zu» і відносні речення."},
+    {de: "Ich kann auf Fragen zu meinem Thema ohne Vorbereitung antworten.", uk: "Я можу без підготовки відповісти на запитання до своєї теми."}
+  ];
+  buildLernziele('lz-start', 'lz-check', LERNZIELE);
+
+  (function renderLessonVocab(){
+    const box = document.getElementById('vocabChips');
+    if (!box || typeof GLOSSARY === 'undefined') return;
+    const words = GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_LEKTION
+    );
+    if (words.length === 0){
+      box.innerHTML = '<p class="empty-note">Слова для цього уроку ще не додані в глосарій.</p>';
+      return;
+    }
+    box.innerHTML = words.map(w =>
+      '<span class="chip static">' + w.de + ' — ' + w.uk + '</span>'
+    ).join('');
+  })();
+
+  // ===== Граматика до цього уроку у вкладці Fertig (поле gram у lessons-data.js) =====
+  (function renderLessonGrammar(){
+    const wrap = document.getElementById('lessonGramWrap');
+    const box = document.getElementById('lessonGram');
+    if (!wrap || !box) return;
+    const hide = () => { wrap.style.display = 'none'; };
+    if (typeof LESSONS === 'undefined' || typeof GRAMMAR === 'undefined') return hide();
+    const me = LESSONS.find(l => l.klas === LEKTION_KLAS && l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+    const topics = ((me && me.gram) || []).map(id => GRAMMAR.find(t => t.id === id)).filter(t => t && t.opublikovano > 0);
+    if (topics.length === 0) return hide();
+    const src = document.querySelector('script[src$="data/grammar-data.js"]').getAttribute('src');
+    const root = src.slice(0, src.length - 'data/grammar-data.js'.length);
+    box.innerHTML = topics.map(t =>
+      '<a class="gram-link" href="' + root + 'gramatyka/temy/' + t.id + '.html">'
+      + '<span class="k">' + t.uk + '</span>' + t.tema + '</a>'
+    ).join('');
+  })();
+
+  // ===== Wörter-Check у вкладці Hausaufgabe =====
+  function guessPos(de){
+    var base = (de || '').replace(/\([^)]*\)/g, '').trim();
+    if(/^(der|die|das)(\/(der|die|das))?\s/.test(base)) return 'noun';
+    if(/^sich\s/.test(base)) return 'verb';
+    if(/^am\s/.test(base)) return 'other'; // "am liebsten", "am besten" — прислівникова найвища форма, не дієслово
+    if(/\(\+(Gen|Dat|Akk)\.?\)/.test(de)) return 'prep';
+    var words = base.split(/\s+/);
+    var last = words[words.length - 1];
+    if(/(en|ern|eln)$/.test(last) && last === last.toLowerCase()) return 'verb';
+    return 'other'; // прикметники / прислівники / сталі вирази
+  }
+
+  (function renderDzVocabCheck(){
+    const wrap = document.getElementById('dz-vocab-wrap');
+    const box = document.getElementById('dz-vocab');
+    if (!wrap || !box || typeof GLOSSARY === 'undefined') return;
+    const same = (w, l) => w.klas === l.klas && w.modul === l.modul && w.lektion === l.lektion;
+    const prevWords = LEKTION_PREV_LEKTION ? GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_PREV_LEKTION
+    ) : [];
+
+    // Інтервальне повторення: ще 2+ слова з уроків 2–5 тому
+    let olderWords = [];
+    if (typeof LESSONS !== 'undefined'){
+      const mine = LESSONS.filter(l => l.klas === LEKTION_KLAS);
+      const idx = mine.findIndex(l => l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+      if (idx > 0){
+        const older = mine.slice(Math.max(0, idx - 5), idx)
+          .filter(l => !(l.modul === LEKTION_MODUL && l.lektion === LEKTION_PREV_LEKTION));
+        olderWords = GLOSSARY.filter(w => older.some(l => same(w, l)));
+      }
+    }
+    const fromPrev = shuffleArray(prevWords).slice(0, olderWords.length ? 4 : 6);
+    const pool = shuffleArray(fromPrev.concat(shuffleArray(olderWords).slice(0, 6 - fromPrev.length)));
+    if (pool.length < 3){ wrap.style.display = 'none'; return; }
+
+    const quizData = pool.map(w => {
+      const pos = guessPos(w.de);
+      let sameKind = GLOSSARY.filter(g => g.uk !== w.uk && guessPos(g.de) === pos);
+      if(sameKind.length < 2) sameKind = GLOSSARY.filter(g => g.uk !== w.uk);
+      const distractors = shuffleArray(sameKind).slice(0, 2).map(g => g.uk);
+      return { q: w.de, opts: [w.uk, ...distractors], correct: w.uk };
+    });
+    buildQuiz('dz-vocab', quizData);
+  })();
+
+  // Üb. 1: розминка вимови — речення з усіх модулів (data-warmup: не в бал)
+  buildSpeak('ub1-speak', [
+    {say: "Meine Großeltern unterstützen mich immer", uk: "Мої бабуся й дідусь завжди мене підтримують."},
+    {say: "Ein wahrer Freund ist ehrlich und zuverlässig", uk: "Справжній друг — чесний і надійний."},
+    {say: "Ich trage, was mir steht", uk: "Я ношу те, що мені пасує."},
+    {say: "Diese Jacke liegt gerade im Trend", uk: "Ця куртка зараз у тренді."},
+    {say: "Ich benutze das Internet, um Neues zu lernen", uk: "Я користуюся інтернетом, щоб дізнаватися нове."},
+    {say: "Obwohl ich gern fernsehe, lese ich lieber Bücher", uk: "Хоча я люблю дивитися телевізор, читати книжки мені подобається більше."}
+  ]);
+
+  // Üb. 2: картки для монологу — 2 на модуль A, по 3 на модулі B і C
+  buildCardDraw('ub2-draw', {
+    prep: 180,
+    redraw: 1,
+    cards: [
+      {nr: 1, modul: "A", thema: "Beziehungen in meiner Familie",
+       task: "Erzähl über die Beziehungen in deiner Familie.", uk: "Розкажи про стосунки у твоїй родині.",
+       plan: ["Wer gehört zu deiner Familie? Wer wohnt mit dir zusammen?", "Mit wem verstehst du dich am besten? Warum?", "Worüber gibt es bei euch manchmal Streit?", "Wie löst ihr Konflikte?", "Was ist für ein gutes Familienklima wichtig?"],
+       hilfe: ["Zu meiner Familie gehören …", "Ich habe engen Kontakt zu …", "Manchmal gibt es Krach wegen …", "Wir reden offen darüber, damit …", "Ich meine, dass Respekt …"],
+       fragen: ["Sollten Jugendliche bei der Hausarbeit helfen? Warum?", "Wie war das Familienleben früher bei deinen Großeltern?"]},
+      {nr: 2, modul: "A", thema: "Wahre Freundschaft",
+       task: "Erzähl, was für dich wahre Freundschaft ist.", uk: "Розкажи, що для тебе справжня дружба.",
+       plan: ["Wer ist dein bester Freund oder deine beste Freundin? Wie habt ihr euch kennengelernt?", "Welche Charaktereigenschaften hat ein wahrer Freund?", "Was habt ihr zusammen erlebt?", "Was macht ihr gemeinsam in der Freizeit?", "Kann eine Freundschaft auch einen Streit überleben? Deine Meinung."],
+       hilfe: ["Wir kennen uns seit …", "Ein wahrer Freund ist ehrlich, treu und zuverlässig.", "Einmal haben wir …", "Auf ihn ist immer Verlass.", "Ich finde, dass man einander verzeihen sollte, wenn …"],
+       fragen: ["Kann man im Internet echte Freunde finden?", "Was würdest du einem Freund nie verzeihen?"]},
+      {nr: 3, modul: "B", thema: "Mode und ich",
+       task: "Erzähl über deinen Kleidungsstil und deine Meinung zu Mode.", uk: "Розкажи про свій стиль одягу й свою думку про моду.",
+       plan: ["Was trägst du gern? Was ist dein Stil?", "Was trägst du in der Schule, was in der Freizeit?", "Wie wichtig sind dir Marken und Trends? Warum?", "Was hältst du von Kleidung aus zweiter Hand?", "Folgst du der Mode oder hast du einen eigenen Stil?"],
+       hilfe: ["Ich trage am liebsten …", "Das ist bequem und steht mir.", "Marken sind mir (nicht) wichtig, weil …", "Secondhand ist günstiger und …", "Obwohl … im Trend liegt, …"],
+       fragen: ["Sollte es in der Schule eine Schuluniform geben?", "Was ist für dich ein modisches No-Go?"]},
+      {nr: 4, modul: "B", thema: "Jugendkulturen und Subkulturen",
+       task: "Erzähl über Jugendkulturen und Subkulturen.", uk: "Розкажи про молодіжні культури й субкультури.",
+       plan: ["Welche Jugendszenen oder Subkulturen kennst du?", "Woran erkennt man sie? (Kleidung, Frisur, Musik)", "Wofür interessieren sich ihre Anhänger? Welche Werte haben sie?", "Gibt es an deiner Schule Vertreter einer Subkultur?", "Gehörst du selbst zu einer Jugendszene? Warum (nicht)?"],
+       hilfe: ["Ich kenne die Punks, die Goths und …", "Typisch für sie ist / sind …", "Sie interessieren sich für …", "Sie wollen sich ausdrücken und …", "Ich finde es gut, dass …"],
+       fragen: ["Warum provozieren manche Jugendliche mit ihrem Aussehen?", "Welche Subkultur findest du am interessantesten?"]},
+      {nr: 5, modul: "B", thema: "Jugendorganisationen und Freizeit",
+       task: "Erzähl über Jugendorganisationen und deine Freizeit.", uk: "Розкажи про молодіжні організації та своє дозвілля.",
+       plan: ["Welche Jugendorganisationen kennst du? (Pfadfinder, Plast …)", "Was machen ihre Mitglieder?", "Bist du Mitglied in einem Verein, Club oder einer Organisation?", "Was machst du in deiner Freizeit am liebsten?", "Warum ist es gut, in einer Jugendorganisation aktiv zu sein?"],
+       hilfe: ["Die Pfadfinder sind eine Organisation, die …", "Sie wandern, zelten und helfen …", "Ich bin Mitglied in …", "In meiner Freizeit …", "Man lernt dort, im Team zu arbeiten, und …"],
+       fragen: ["Welche Jugendinitiative möchtest du gründen?", "Hast du schon einmal ehrenamtlich geholfen?"]},
+      {nr: 6, modul: "C", thema: "Fernsehen: Meine Lieblingssendung",
+       task: "Erzähl über das Fernsehen und deine Lieblingssendung.", uk: "Розкажи про телебачення й свою улюблену передачу.",
+       plan: ["Wie oft siehst du fern? Oder siehst du lieber auf Streaming-Plattformen?", "Was ist deine Lieblingssendung oder Lieblingsserie?", "Worum geht es dort? Was gefällt dir daran?", "Welche Sendungen findest du langweilig oder schlecht? Warum?", "Wird das Fernsehen in Zukunft verschwinden? Deine Meinung."],
+       hilfe: ["Ich sehe … pro Woche fern.", "Meine Lieblingssendung ist eine Quizsendung, die …", "Dort geht es um …", "Werbung finde ich …, weil …", "Ich glaube, dass das Fernsehen an Bedeutung verliert."],
+       fragen: ["Welche Sendung würdest du selbst gern machen?", "Sollten Kinder jeden Tag fernsehen dürfen?"]},
+      {nr: 7, modul: "C", thema: "Das Internet in meinem Leben",
+       task: "Erzähl, welche Rolle das Internet in deinem Leben spielt.", uk: "Розкажи, яку роль інтернет відіграє у твоєму житті.",
+       plan: ["Wie viele Stunden am Tag bist du online?", "Wozu benutzt du das Internet? (um … zu)", "Welche Vorteile hat das Internet?", "Welche Nachteile und Gefahren gibt es?", "Könntest du eine Woche ohne Internet auskommen? Warum (nicht)?"],
+       hilfe: ["Ich bin jeden Tag etwa … online.", "Ich benutze das Internet, um … zu …", "Ein großer Vorteil ist, dass …", "Gefährlich ist, wenn man persönliche Daten preisgibt.", "Ohne Internet könnte ich (nicht) auskommen, weil …"],
+       fragen: ["Wie schützt du deine Daten im Netz?", "Ist künstliche Intelligenz eine Hilfe oder eine Gefahr?"]},
+      {nr: 8, modul: "C", thema: "Traditionelle und neue Medien",
+       task: "Vergleiche traditionelle und neue Medien.", uk: "Порівняй традиційні й нові засоби масової інформації.",
+       plan: ["Welche traditionellen Medien kennst du? (Zeitung, Radio, Fernsehen)", "Welche neuen Medien benutzt du? (Blogs, Podcasts, Nachrichtenportale)", "Wo informierst du dich über Nachrichten? Warum dort?", "Welche Vorteile haben Printmedien heute noch?", "Welche Medien werden in 20 Jahren am wichtigsten sein?"],
+       hilfe: ["Zu den traditionellen Medien gehören …", "Ich informiere mich meistens …, weil …", "Neue Medien sind schneller als …", "Zeitungen sind oft vertrauenswürdiger, denn …", "Ich glaube, dass in Zukunft …"],
+       fragen: ["Liest deine Familie noch Zeitungen?", "Wie erkennt man falsche Nachrichten im Internet?"]}
+    ]
+  });
+
+  // Üb. 3: запис монологу (для відповіді вдома)
+  buildRecorder('ub3-rec', {max: 180, label: 'Monolog'});
+
+  // Фінальна панель зі штампами (іконки — чотири модулі семестру)
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['🎤','👪','👕','📺','🔐']);
+    // автоматичного балу немає — замість «0 von 0» власний підсумок
+    document.getElementById('finalScoreText').textContent = 'Super, du hast gesprochen! Deine Note gibt dir dein Lehrer / deine Lehrerin.';
+  });
+  document.getElementById('restart-all').addEventListener('click', () => {
+    if (confirm('Усі відповіді зітруться. Почати спочатку?')) location.reload();
+  });
+</script>
+</body>
+</html>
