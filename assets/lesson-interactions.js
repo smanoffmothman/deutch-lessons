@@ -2598,6 +2598,9 @@ function buildDictation(containerId, items){
      buildCardDraw('ub2-draw', {
        prep: 180,      // (необов'язково) секунд на підготовку; 0 — без таймера
        redraw: 1,      // (необов'язково) скільки разів можна взяти іншу картку
+       lockWith: 'ub1-w-text', // (необов'язково) id поля, після першого введення в яке
+                       //   картку вже не можна замінити (для письма, де таймера немає)
+       planTitle: 'Schreib zu diesen Punkten', // (необов'язково) заголовок плану (типово «Plan»)
        cards: [
          {nr: 1, modul: "A", thema: "Ich helfe zu Hause",
           task: "Erzähl, wie du zu Hause hilfst.",        // завдання німецькою
@@ -2626,6 +2629,7 @@ function buildCardDraw(containerId, data){
   if(!cards.length) return;
   const prep = data.prep === 0 ? 0 : (data.prep || 180);
   const redrawMax = data.redraw == null ? 1 : data.redraw;
+  const planTitle = data.planTitle || 'Plan';
   const key = 'dmu:card:' + location.pathname + ':' + containerId;
   wrap.classList.add('cd-ex');
   const st = {nr: null, redraws: 0, prepStarted: false, seen: []};
@@ -2642,7 +2646,8 @@ function buildCardDraw(containerId, data){
   intro.innerHTML = '<p class="cd-deck" aria-hidden="true">🎴 🎴 🎴</p>'
     + '<button class="btn cd-draw" type="button">🎴 Karte ziehen</button>'
     + '<p class="cd-note">Натисни — і отримаєш випадкову картку. Тягнемо один раз'
-    + (redrawMax > 0 ? ' (замінити можна ' + (redrawMax === 1 ? 'один раз' : redrawMax + ' рази') + ', але лише до старту підготовки)' : '') + '.</p>';
+    + (redrawMax > 0 ? ' (замінити можна ' + (redrawMax === 1 ? 'один раз' : redrawMax + ' рази')
+      + (prep ? ', але лише до старту підготовки' : data.lockWith ? ', але лише поки ти не почав(-ла) писати' : '') + ')' : '') + '.</p>';
   const shown = document.createElement('div');
   shown.className = 'cd-shown';
   wrap.appendChild(intro); wrap.appendChild(shown);
@@ -2666,7 +2671,7 @@ function buildCardDraw(containerId, data){
       + '<h3 class="cd-thema">' + esc(c.thema) + '</h3>'
       + (c.task ? '<p class="cd-task">' + esc(c.task) + '</p>' : '')
       + (c.uk ? '<p class="cd-uk">' + esc(c.uk) + '</p>' : '')
-      + (c.plan && c.plan.length ? '<p class="cd-h">Plan</p><ol class="cd-plan">' + c.plan.map(p => '<li>' + esc(p) + '</li>').join('') + '</ol>' : '')
+      + (c.plan && c.plan.length ? '<p class="cd-h">' + esc(planTitle) + '</p><ol class="cd-plan">' + c.plan.map(p => '<li>' + esc(p) + '</li>').join('') + '</ol>' : '')
       + (c.hilfe && c.hilfe.length ? '<p class="cd-h">Das hilft dir</p><div class="chip-row">' + c.hilfe.map(h => '<span class="chip static">' + esc(h) + '</span>').join('') + '</div>' : '')
       + (c.fragen && c.fragen.length ? '<p class="cd-h">Danach fragt dich dein Lehrer / deine Lehrerin</p><ul class="cd-fragen">' + c.fragen.map(f => '<li>' + esc(f) + '</li>').join('') + '</ul>' : '')
       + '</div>'
@@ -2705,6 +2710,16 @@ function buildCardDraw(containerId, data){
         tick(); timer = setInterval(tick, 250);
       });
     }
+  }
+  // lockWith: перше введення в поле письма фіксує картку (як старт підготовки)
+  if(data.lockWith){
+    const lockEl = document.getElementById(data.lockWith);
+    if(lockEl) lockEl.addEventListener('input', () => {
+      if(st.nr == null || st.prepStarted || !lockEl.value.trim()) return;
+      st.prepStarted = true; save();
+      const again = shown.querySelector('.cd-again');
+      if(again) again.remove();
+    });
   }
   intro.querySelector('.cd-draw').addEventListener('click', () => {
     if(st.nr != null) return;
@@ -3504,7 +3519,7 @@ function rpCardDraw(wrap){
   if(!st || st.nr == null) return {html: '<span class="rp-q">Картка:</span> ' + RP_GAP + ' <span class="rp-note">(не витягнуто)</span>', ok: 0, n: 0, empty: 0};
   const c = cardDrawState.current;
   const title = c && c.nr === st.nr ? c.thema : '';
-  const note = [st.redraws ? 'замінено ' + st.redraws + '×' : '', st.prepStarted ? 'підготовку розпочато' : ''].filter(Boolean).join(', ');
+  const note = [st.redraws ? 'замінено ' + st.redraws + '×' : '', st.prepStarted ? 'картку зафіксовано' : ''].filter(Boolean).join(', ');
   return {html: '<span class="rp-q">Картка:</span> <span class="rp-ans rp-plain">Karte ' + rpEsc(st.nr) + (title ? ' · ' + rpEsc(title) : '') + '</span>'
     + (note ? ' <span class="rp-note">(' + rpEsc(note) + ')</span>' : ''), ok: 0, n: 0, empty: 0};
 }
