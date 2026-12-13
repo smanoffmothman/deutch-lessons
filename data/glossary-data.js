@@ -1668,5 +1668,13 @@ const GLOSSARY = [
   {de: "der Zimt", uk: "кориця", klas: "7", modul: "D", lektion: 16},
   {de: "der Flohmarkt (die Flohmärkte)", uk: "блошиний ринок, барахолка", klas: "7", modul: "D", lektion: 16},
   {de: "die Kälte", uk: "холод", klas: "7", modul: "D", lektion: 16},
-  {de: "drinnen (Ich bleibe lieber drinnen.)", uk: "всередині, у приміщенні", klas: "7", modul: "D", lektion: 16}
+  {de: "drinnen (Ich bleibe lieber drinnen.)", uk: "всередині, у приміщенні", klas: "7", modul: "D", lektion: 16},
+  {de: "die Anrede (die Anreden)", uk: "звертання (на початку листа)", klas: "7", modul: "D", lektion: 17},
+  {de: "die Einleitung (die Einleitungen)", uk: "вступ", klas: "7", modul: "D", lektion: 17},
+  {de: "der Schluss", uk: "кінцівка, завершення", klas: "7", modul: "D", lektion: 17},
+  {de: "die Rechtschreibung", uk: "правопис", klas: "7", modul: "D", lektion: 17},
+  {de: "Silvester", uk: "Новий рік (ніч на 31 грудня)", klas: "7", modul: "D", lektion: 17},
+  {de: "das Halbjahr (die Halbjahre)", uk: "півріччя", klas: "7", modul: "D", lektion: 17},
+  {de: "Schreib mir bald!", uk: "Напиши мені швидше!", klas: "7", modul: "D", lektion: 17},
+  {de: "der Feiertag (die Feiertage) (Frohe Feiertage!)", uk: "свято, святковий день (Веселих свят!)", klas: "7", modul: "D", lektion: 17}
 ];
