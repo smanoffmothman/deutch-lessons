@@ -1753,5 +1753,11 @@ const GLOSSARY = [
   {de: "die Überschrift (die Überschriften)", uk: "заголовок", klas: "9", modul: "C", lektion: 13},
   {de: "das Impressum", uk: "вихідні дані (сайту, видання)", klas: "9", modul: "C", lektion: 13},
   {de: "seriös", uk: "серйозний, надійний", klas: "9", modul: "C", lektion: 13},
-  {de: "vorsichtig", uk: "обережний", klas: "9", modul: "C", lektion: 13}
+  {de: "vorsichtig", uk: "обережний", klas: "9", modul: "C", lektion: 13},
+  {de: "andererseits", uk: "з іншого боку", klas: "9", modul: "C", lektion: 14},
+  {de: "die Sonderausgabe (die Sonderausgaben)", uk: "спецвипуск", klas: "9", modul: "C", lektion: 14},
+  {de: "der Kleiderschrank (die Kleiderschränke)", uk: "шафа для одягу", klas: "9", modul: "C", lektion: 14},
+  {de: "das Lieblingsstück (die Lieblingsstücke)", uk: "улюблена річ", klas: "9", modul: "C", lektion: 14},
+  {de: "der Ratschlag (die Ratschläge)", uk: "порада", klas: "9", modul: "C", lektion: 14},
+  {de: "die Partnerschule (die Partnerschulen)", uk: "школа-партнер", klas: "9", modul: "C", lektion: 14}
 ];
