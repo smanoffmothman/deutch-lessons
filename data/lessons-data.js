@@ -1600,5 +1600,14 @@ const LESSONS = [
     gram: ["relativsaetze", "infinitiv-um-zu", "modalverben"],
     hook: "undu",
     dz: "Ein Flyer für unsere Schulbibliothek: Gestalte (auf Papier oder digital) einen Flyer „Komm in unsere Schulbibliothek!“ für die Schülerinnen und Schüler der 5. Klassen. 1) Schreib die Öffnungszeiten und sag, was man dort ausleihen kann. 2) Erkläre die Ausleihe wie auf dem Zettel in Üb. 1: Leseausweis, Leihfrist, verlängern, zurückgeben (mindestens drei dieser Wörter). 3) Schreib drei Regeln mit „man darf“ / „man darf nicht“. 4) „Buch des Monats“: Stell ein Buch vor – Titel, Autor/in, Gattung und ein kurzer Klappentext (2–3 Sätze) mit mindestens einem Relativsatz (z. B. „Das ist ein Krimi über ein Mädchen, das …“). 5) Erfinde einen Slogan für die Bibliothek. 6) Lern die neuen Wörter."
+  },
+  {
+    klas: "8",
+    modul: "C",
+    lektion: 17,
+    nazva: "Перевірна робота. Аудіювання",
+    opys: "Підсумкова перевірна робота за І семестр з аудіювання (режим контрольної, бали за 12-бальною шкалою рахуються автоматично): чотири тексти з модулів A–C. Опитування на молодіжному радіо про здоровий спосіб життя (хто що каже), телефонна розмова Яни й Лукаса про плани на суботу, пояснення бібліотекарки про правила міської бібліотеки та інтерв'ю з Дарією про книжку «Momo» й читання.",
+    file: "klas-8/modul-c/lektion-17.html",
+    dz: "Keine Hausaufgabe – nächstes Mal schreiben wir die Kontrollarbeit „Sprechen“."
   }
 ];
