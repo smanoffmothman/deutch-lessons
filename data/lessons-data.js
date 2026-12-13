@@ -1656,5 +1656,14 @@ const LESSONS = [
     opys: "Підсумкова перевірна робота за І семестр з аудіювання (режим контрольної, бали за 12-бальною шкалою рахуються автоматично): чотири тексти з модулів A–C. Репортаж про родину, де під одним дахом живуть три покоління (хто що каже), розмова Мії та Йонаса про одяг із секонд-хенду для вечірки, анонс вечірньої телепрограми та радіоінтерв'ю про безпеку в інтернеті. Перевірка ДЗ — розбір помилок і розминка з Medien-Quiz (повна гра — на підсумковому уроці).",
     file: "klas-9/modul-c/lektion-11.html",
     dz: "Keine Hausaufgabe – nächstes Mal schreiben wir die Kontrollarbeit „Sprechen“."
+  },
+  {
+    klas: "9",
+    modul: "C",
+    lektion: 12,
+    nazva: "Перевірна робота. Говоріння",
+    opys: "Підсумкова перевірна робота за І семестр з говоріння: розминка вимови з розпізнаванням мови, учень витягує одну з восьми карток (Beziehungen in meiner Familie, Wahre Freundschaft, Mode und ich, Jugendkulturen und Subkulturen, Jugendorganisationen und Freizeit, Meine Lieblingssendung, Das Internet in meinem Leben, Traditionelle und neue Medien), 3 хвилини готується з ключовими словами й розповідає монолог (2–3 хв, 12–15 речень, з аргументами) + відповідає на два запитання. Оцінює вчитель за 4 критеріями × 3 бали; для відповіді вдома — запис голосу й аудіофайл для Classroom.",
+    file: "klas-9/modul-c/lektion-12.html",
+    dz: "Keine Hausaufgabe – nächstes Mal schreiben wir die Kontrollarbeit „Lesen“."
   }
 ];

@@ -1735,5 +1735,12 @@ const GLOSSARY = [
   {de: "die Folge (die Folgen) (die erste Folge)", uk: "серія (перша серія)", klas: "9", modul: "C", lektion: 11},
   {de: "beleidigen (beleidigte, hat beleidigt)", uk: "ображати", klas: "9", modul: "C", lektion: 11},
   {de: "kontrollieren", uk: "контролювати, перевіряти", klas: "9", modul: "C", lektion: 11},
-  {de: "schneien (es schneit)", uk: "падати (про сніг)", klas: "9", modul: "C", lektion: 11}
+  {de: "schneien (es schneit)", uk: "падати (про сніг)", klas: "9", modul: "C", lektion: 11},
+  {de: "das Argument (die Argumente)", uk: "аргумент", klas: "9", modul: "C", lektion: 12},
+  {de: "überleben", uk: "пережити, витримати", klas: "9", modul: "C", lektion: 12},
+  {de: "die Schuluniform (die Schuluniformen)", uk: "шкільна форма", klas: "9", modul: "C", lektion: 12},
+  {de: "ehrenamtlich helfen", uk: "допомагати волонтерськи", klas: "9", modul: "C", lektion: 12},
+  {de: "der Konflikt (die Konflikte)", uk: "конфлікт", klas: "9", modul: "C", lektion: 12},
+  {de: "der Podcast (die Podcasts)", uk: "подкаст", klas: "9", modul: "C", lektion: 12},
+  {de: "falsche Nachrichten (Pl.)", uk: "фейкові новини", klas: "9", modul: "C", lektion: 12}
 ];
