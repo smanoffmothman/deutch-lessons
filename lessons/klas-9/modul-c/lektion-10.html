@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 10 · Modul C · Kontrollarbeit: Massenmedien</title>
+<link rel="stylesheet" href="../../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../../assets/site-nav.js"></script>
+<script>
+  renderSiteNav('siteNav', { root: '../../../', active: 'klasy' });
+  renderCrumbs('crumbs', [
+    {label: 'Головна', href: '../../../index.html'},
+    {label: 'Уроки', href: '../../../klasy/index.html'},
+    {label: 'Клас 9'},
+    {label: 'Урок 10: Тематична контрольна робота'}
+  ]);
+</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">LEKTION 10 · MODUL C</span>
+        <h1>Kontrollarbeit: Massenmedien</h1>
+        <p class="sub">Тематична контрольна робота за модуль C «Засоби масової інформації»: лексика, граматика, читання і лист. Одна відповідь — без виправлень.</p>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="start" aria-selected="true">Start</button>
+    <button class="tab-btn" data-tab="dz">Hausaufgabe</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Wortschatz</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Nomen</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Präteritum</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · um … zu &amp; damit</button>
+    <button class="tab-btn" data-tab="ub5">Üb. 5 · Satzbau</button>
+    <button class="tab-btn" data-tab="ub6">Üb. 6 · Lesen</button>
+    <button class="tab-btn" data-tab="ub7">Üb. 7 · E-Mail</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== ПАНЕЛЬ: вступ ===== -->
+    <section class="panel active" id="panel-start">
+      <p class="section-label">Willkommen an Bord</p>
+      <h2 class="panel-title">Kontrollarbeit zum Modul C</h2>
+      <div class="card">
+        <p>Heute schreiben wir die Kontrollarbeit zum Modul „Massenmedien“. Du zeigst, was du in den letzten Wochen gelernt hast: Radio und Fernsehen, die Geschichte der Massenmedien, das Fernsehprogramm, das Internet und die Sicherheit im Netz. In der Grammatik geht es um Nomen (Artikel und Plural), das Präteritum, Infinitivgruppen mit um … zu, statt … zu und ohne … zu, Sätze mit damit und den Imperativ. Am Ende liest du eine Umfrage aus einer Schülerzeitung und schreibst Mia eine E-Mail.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Сьогодні пишемо контрольну роботу за модуль «Засоби масової інформації». Ти показуєш, чого навчився(-лася) за останні тижні: радіо й телебачення, історія мас-медіа, телепрограма, інтернет і безпека в мережі. У граматиці — іменники (артикль і множина), Präteritum, інфінітивні звороти um … zu, statt … zu і ohne … zu, речення з damit і наказовий спосіб. Наприкінці читаєш опитування зі шкільної газети й пишеш Мії лист.
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Was wird geprüft?</p>
+        <div style="overflow-x:auto;">
+        <table class="gtable">
+          <tr><th>Übung</th><th>Що перевіряємо</th><th>Aufgaben</th></tr>
+          <tr><td>Üb. 1</td><td>Лексика модуля: радіо й телебачення, інтернет, безпека в мережі</td><td>6</td></tr>
+          <tr><td>Üb. 2</td><td>Іменники: рід складних слів, іменники від дієслів, множина</td><td>6</td></tr>
+          <tr><td>Üb. 3</td><td>Präteritum: хронологія радіо й телебачення</td><td>6</td></tr>
+          <tr><td>Üb. 4</td><td>um … zu, statt … zu, ohne … zu, damit</td><td>6</td></tr>
+          <tr><td>Üb. 5</td><td>Порядок слів: наказовий спосіб, damit, dessen, дроби, час передачі</td><td>5</td></tr>
+          <tr><td>Üb. 6</td><td>Читання: опитування про медіа в класі 9b</td><td>6</td></tr>
+          <tr><td>Üb. 7</td><td>Лист-відповідь Мії (оцінює вчитель)</td><td>до 3 балів</td></tr>
+        </table>
+        </div>
+        <p class="lead" style="margin:0;">Üb. 1–6 → до 9 балів автоматично, Üb. 7 → до 3 балів від учителя. Разом — <b>12 балів</b>.</p>
+      </div>
+
+      <div class="card tinted-brick">
+        <p class="section-label" style="margin:0 0 6px;">So funktioniert die Kontrollarbeit</p>
+        <p>Arbeite allein und ohne Hefte. Nur dein erster Versuch zählt: Du kannst eine Antwort nicht mehr ändern. Leere Felder kannst du später ausfüllen. Lade die Seite nicht neu – sonst ist alles weg!</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Як працює контрольна</span>
+          Працюй самостійно, без зошитів і підручника. <b>Кожну відповідь можна дати лише один раз.</b> У квізі питання закривається після першого натискання; у пропусках заповнені поля закриваються після «Prüfen» (порожні можна дозаповнити й перевірити пізніше); у «склади речення» речення закривається, щойно ти поставиш усі картки. Правильна відповідь не показується. Тож спершу подумай, а потім натискай.<br><br>
+          Перевірка домашнього завдання і Wörter-Check — це розминка, вони <b>не входять</b> в оцінку. <b>Не натискай «Von vorn beginnen» і не оновлюй сторінку</b> до кінця роботи — усі відповіді зітруться.<br><br>
+          Орієнтовний час: Üb. 1–4 — приблизно по 4 хв, Üb. 5 — 3 хв, Üb. 6 — 6 хв, Üb. 7 — 8–10 хв.
+        </div>
+      </div>
+
+      <div id="lz-start"></div>
+
+      <div class="dog-tip">
+        <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#DE9E3B"/></svg>
+        <p class="bubble">Radio, Fernsehen, Internet – du kennst das alles! Lies jede Aufgabe genau. Viel Erfolg! 🍀</p>
+      </div>
+      <div class="check-bar"><button class="btn" data-go="dz">Los geht's →</button></div>
+    </section>
+
+    <!-- ===== ПАНЕЛЬ: перевірка ДЗ (поле dz уроку 9-C-9), НЕ входить в оцінку ===== -->
+    <section class="panel" id="panel-dz">
+      <p class="section-label">Hausaufgabenkontrolle</p>
+      <h2 class="panel-title">Перевірка домашнього завдання</h2>
+      <div class="ua-note">
+        <span class="ua-label">Минулого уроку було задано</span>
+        Medien-Interview in der Familie: 1) Frag eine ältere Person aus deiner Familie (Oma, Opa, Mutter, Vater …): Wie viel sieht sie fern? Was sieht sie am meisten? Welche Medien benutzt sie noch – Zeitung, Radio, Internet? Wozu benutzt sie das Smartphone? 2) Schreib ihre Antworten als kurzen Text wie in Üb. 2 – in der Ich-Form (6–8 Sätze), z. B.: „Hallo, ich bin …, ich bin … Jahre alt. Am liebsten sehe ich …“. Benutze mindestens einen Satz mit „um … zu“ und einen mit „ohne … zu“ oder „statt … zu“. 3) Schreib darunter 2–3 Sätze über dich: Was ist bei euch gleich, was ist anders? 4) Lern die neuen Wörter. Nächstes Mal lesen wir die Interviews vor, und die Klasse rät: Wer spricht da – Oma, Opa, Mutter oder Vater?
+      </div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 6px;">Aufwärmen (3–5 Minuten)</p>
+        <p class="lead">Сьогодні контрольна, тож замість читання інтерв'ю вголос — коротка розминка. 1) Прочитай сусідові по парті <b>одне</b> речення зі свого інтерв'ю — нехай він угадає: це бабуся, дідусь, мама чи тато? 2) Доповни інтерв'ю дідуся Миколи: обери правильну форму.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Важливо</span>
+          Ця розминка й Wörter-Check нижче <b>не входять в оцінку</b> — тут можна виправляти відповіді й натискати «Zurücksetzen», як на звичайному уроці. Згадай: після <i>um, statt, ohne</i> — інфінітив із <i>zu</i> в кінці.
+        </div>
+      </div>
+
+      <div class="mail-window">
+        <div class="mail-titlebar">Interview · Opa Mykola, 68 📺</div>
+        <div class="mail-body" id="dz-list">
+          <div class="fill-item"><span class="num">1)</span> Hallo, ich bin Mykola. Ich bin seit drei Jahren
+            <select class="blank inline" data-ans="pensioniert"><option value="">—</option><option>pensioniert</option><option>überwiegend</option><option>ausländisch</option></select>.</div>
+          <div class="fill-item"><span class="num">2)</span> Am
+            <select class="blank inline" data-ans="liebsten"><option value="">—</option><option>lieber</option><option>liebsten</option><option>gern</option></select>
+            sehe ich Dokumentarfilme und Nachrichten.</div>
+          <div class="fill-item"><span class="num">3)</span> Das Fernsehen dient mir
+            <select class="blank inline" data-ans="zur"><option value="">—</option><option>zum</option><option>für</option><option>zur</option></select>
+            Entspannung.</div>
+          <div class="fill-item"><span class="num">4)</span> Ich benutze das Smartphone, um mit meinen Enkeln
+            <select class="blank inline" data-ans="zu telefonieren"><option value="">—</option><option>telefonieren</option><option>zu telefonieren</option><option>telefoniere</option></select>.</div>
+          <div class="fill-item"><span class="num">5)</span> Ohne Radio kann ich mir meinen Morgen nicht
+            <select class="blank inline" data-ans="vorstellen"><option value="">—</option><option>vorstellen</option><option>vorzustellen</option><option>vorgestellt</option></select>.</div>
+        </div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="dz-check">Prüfen</button>
+        <button class="btn secondary" id="dz-reset">Zurücksetzen</button>
+        <span class="score-pill" id="dz-score"></span>
+      </div>
+
+      <div class="card" id="dz-vocab-wrap" style="margin-top:18px;">
+        <p class="section-label" style="margin:0 0 6px;">Wörter-Check</p>
+        <p class="lead">Перевір слова з минулих уроків (не входить в оцінку).</p>
+        <div id="dz-vocab"></div>
+      </div>
+      <div class="check-bar"><button class="btn" data-go="ub1">Zur Kontrollarbeit →</button></div>
+    </section>
+
+    <!-- ===== Üb. 1: Wortschatz (квіз) ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1 · Wortschatz</p>
+      <h2 class="panel-title">Welches Wort passt?</h2>
+      <p class="lead">Обери слово, яке підходить у речення. Одне натискання — одна відповідь.</p>
+      <div class="ua-note">
+        <span class="ua-label">🇺🇦 Підказка</span>
+        Читай усе речення до кінця: підказка часто стоїть в іншій його частині. Змінити вибір після натискання не можна.
+      </div>
+      <div class="card" style="margin-top:16px;"><div id="ub1-quiz"></div></div>
+      <div class="check-bar"><button class="btn" data-go="ub2">Weiter →</button></div>
+    </section>
+
+    <!-- ===== Üb. 2: Nomen (випадні списки) ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2 · Nomen</p>
+      <h2 class="panel-title">Artikel, Nomen, Plural</h2>
+      <p class="lead">Обери артикль (1–3) або правильне слово (4–6). Коли заповниш усе — натисни «Prüfen».</p>
+      <div class="ua-note">
+        <span class="ua-label">🇺🇦 Підказка</span>
+        Рід складного іменника визначає <b>остання</b> його частина (<i>die Nachrichten + das Portal → das Nachrichtenportal</i>). У 4 і 5 подумай, що потрібно: дія, предмет чи людина (у дужках — дієслово, від якого утворено слово). Після «Prüfen» заповнені поля закриваються.
+      </div>
+      <div class="card" id="ub2-list">
+        <div class="fill-item"><span class="num">1)</span>
+          <select class="blank inline" data-ans="das"><option value="">—</option><option>der</option><option>die</option><option>das</option></select>
+          Nachrichtenportal</div>
+        <div class="fill-item"><span class="num">2)</span>
+          <select class="blank inline" data-ans="die"><option value="">—</option><option>der</option><option>die</option><option>das</option></select>
+          Wissenssendung</div>
+        <div class="fill-item"><span class="num">3)</span>
+          <select class="blank inline" data-ans="der"><option value="">—</option><option>der</option><option>die</option><option>das</option></select>
+          Kabelanschluss</div>
+        <div class="fill-item"><span class="num">4)</span> Der Sender zeigt heute Abend eine spannende
+          <select class="blank inline" data-ans="Sendung"><option value="">—</option><option>Sender</option><option>Sendung</option><option>Senden</option></select>
+          über Tiere. <i>(senden)</i></div>
+        <div class="fill-item"><span class="num">5)</span> Beim Endspiel saßen Millionen
+          <select class="blank inline" data-ans="Zuschauer"><option value="">—</option><option>Zuschauung</option><option>Zuschauen</option><option>Zuschauer</option></select>
+          vor dem Fernseher. <i>(zuschauen)</i></div>
+        <div class="fill-item"><span class="num">6)</span> Im Internet gibt es viele
+          <select class="blank inline" data-ans="Foren"><option value="">—</option><option>Forums</option><option>Foren</option><option>Forume</option></select>
+          für Schülerinnen und Schüler.</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub2-check">Prüfen</button>
+        <button class="btn secondary" id="ub2-reset">Zurücksetzen</button>
+        <span class="score-pill" id="ub2-score"></span>
+      </div>
+      <div class="check-bar"><button class="btn" data-go="ub3">Weiter →</button></div>
+    </section>
+
+    <!-- ===== Üb. 3: Präteritum (поля вводу) ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3 · Präteritum</p>
+      <h2 class="panel-title">Aus der Geschichte von Radio und Fernsehen</h2>
+      <p class="lead">Впиши дієслово в Präteritum (у дужках — інфінітив). У реченні 4 — два поля: відокремлюване дієслово.</p>
+      <div class="ua-note">
+        <span class="ua-label">🇺🇦 Підказка</span>
+        Слабкі дієслова отримують <i>-te</i> (<i>eröffnen → eröffnete</i>), сильні змінюють корінь (<i>beginnen → begann</i>). Відокремлювана частка в Präteritum стоїть у кінці речення. Панель ä ö ü ß з'являється сама, коли ставиш курсор у поле.
+      </div>
+      <div class="mail-window">
+        <div class="mail-titlebar">Zeittafel · Radio und Fernsehen in Deutschland 📻</div>
+        <div class="mail-body" id="ub3-list">
+          <div class="fill-item"><span class="num">1)</span> <b>1888</b> – Heinrich Hertz <input type="text" class="blank-input inline" data-ans="erzeugte" autocomplete="off"> zum ersten Mal elektromagnetische Wellen. <i>(erzeugen)</i></div>
+          <div class="fill-item"><span class="num">2)</span> <b>1923</b> – Aus Berlin <input type="text" class="blank-input inline" data-ans="übertrug" autocomplete="off"> man die erste offizielle Radiosendung in Deutschland. <i>(übertragen)</i></div>
+          <div class="fill-item"><span class="num">3)</span> <b>1935</b> – In Berlin <input type="text" class="blank-input inline" data-ans="begann" autocomplete="off"> das erste regelmäßige Fernsehprogramm. <i>(beginnen)</i></div>
+          <div class="fill-item"><span class="num">4)</span> <b>1952</b> – Das Fernsehen in der Bundesrepublik <input type="text" class="blank-input inline" data-ans="fing" autocomplete="off"> mit einem täglichen Programm <input type="text" class="blank-input inline" data-ans="an" autocomplete="off">. <i>(anfangen)</i></div>
+          <div class="fill-item"><span class="num">5)</span> <b>1967</b> – Man <input type="text" class="blank-input inline" data-ans="eröffnete" autocomplete="off"> in Deutschland das Farbfernsehen. <i>(eröffnen)</i></div>
+        </div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub3-check">Prüfen</button>
+        <button class="btn secondary" id="ub3-reset">Zurücksetzen</button>
+        <span class="score-pill" id="ub3-score"></span>
+      </div>
+      <div class="check-bar"><button class="btn" data-go="ub4">Weiter →</button></div>
+    </section>
+
+    <!-- ===== Üb. 4: um … zu, statt … zu, ohne … zu, damit ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4 · um … zu &amp; damit</p>
+      <h2 class="panel-title">Wozu? Wie?</h2>
+      <p class="lead">Обери сполучник (1–4) або форму дієслова (5–6). Коли заповниш усе — натисни «Prüfen».</p>
+      <div class="ua-note">
+        <span class="ua-label">🇺🇦 Підказка</span>
+        <i>um … zu</i> — навіщо? (мета, той самий виконавець); <i>damit</i> — навіщо?, коли в другій частині інший підмет; <i>statt … zu</i> — замість того щоб; <i>ohne … zu</i> — не роблячи чогось. У відокремлюваних дієсловах <i>zu</i> стоїть усередині (<i>abzurufen</i>).
+      </div>
+      <div class="card" id="ub4-list">
+        <div class="fill-item"><span class="num">1)</span> Ich benutze das Internet,
+          <select class="blank inline" data-ans="um"><option value="">—</option><option>statt</option><option>damit</option><option>um</option></select>
+          Fahrpläne abzurufen.</div>
+        <div class="fill-item"><span class="num">2)</span> Lena sieht den ganzen Abend Serien,
+          <select class="blank inline" data-ans="statt"><option value="">—</option><option>statt</option><option>um</option><option>damit</option></select>
+          ihre Hausaufgaben zu machen. Ihre Mutter ist sauer.</div>
+        <div class="fill-item"><span class="num">3)</span> In diesem Onlineshop kann man einkaufen,
+          <select class="blank inline" data-ans="ohne"><option value="">—</option><option>um</option><option>ohne</option><option>damit</option></select>
+          sich anzumelden.</div>
+        <div class="fill-item"><span class="num">4)</span> Benutze ein sicheres Passwort,
+          <select class="blank inline" data-ans="damit"><option value="">—</option><option>damit</option><option>um</option><option>statt</option></select>
+          niemand dein Konto öffnen kann.</div>
+        <div class="fill-item"><span class="num">5)</span> Mein Bruder benutzt KI, um Bilder
+          <select class="blank inline" data-ans="zu generieren"><option value="">—</option><option>generiert</option><option>generieren</option><option>zu generieren</option></select>.</div>
+        <div class="fill-item"><span class="num">6)</span> Ich brauche WLAN, um die Fotos
+          <select class="blank inline" data-ans="hochzuladen"><option value="">—</option><option>zu hochladen</option><option>hochzuladen</option><option>hochladen</option></select>.</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub4-check">Prüfen</button>
+        <button class="btn secondary" id="ub4-reset">Zurücksetzen</button>
+        <span class="score-pill" id="ub4-score"></span>
+      </div>
+      <div class="check-bar"><button class="btn" data-go="ub5">Weiter →</button></div>
+    </section>
+
+    <!-- ===== Üb. 5: Satzbau (buildOrder) ===== -->
+    <section class="panel" id="panel-ub5">
+      <p class="section-label">Üb. 5 · Satzbau</p>
+      <h2 class="panel-title">Bilde Sätze</h2>
+      <p class="lead">Натискай картки в правильному порядку. Клік по картці в реченні повертає її назад — доки речення не складене повністю.</p>
+      <div class="ua-note">
+        <span class="ua-label">🇺🇦 Підказка</span>
+        У наказовому способі дієслово стоїть на початку, відокремлювана частка — в кінці (<i>Lade … hoch!</i>). Після <i>damit</i> і в підрядному реченні з <i>dessen</i> змінюване дієслово — в кінці. Щойно ти поставиш останню картку, речення перевіряється й закривається.
+      </div>
+      <div class="card"><div id="ub5-order"></div></div>
+      <div class="check-bar"><button class="btn" data-go="ub6">Weiter →</button></div>
+    </section>
+
+    <!-- ===== Üb. 6: Lesen ===== -->
+    <section class="panel" id="panel-ub6">
+      <p class="section-label">Üb. 6 · Lesen</p>
+      <h2 class="panel-title">Medien in der 9b – unsere Umfrage</h2>
+      <p class="lead">Прочитай статтю зі шкільної газети й виконай завдання під нею: richtig чи falsch (1–5) і одне запитання з вибором (6).</p>
+      <div class="mail-window">
+        <div class="mail-titlebar">Schülerzeitung „Pausenhof“ · Medien in der 9b</div>
+        <div class="mail-fields">Von: Mia Becker, Klasse 9b, Leipzig</div>
+        <div class="mail-body">
+          Für unsere Schülerzeitung haben wir alle 24 Schülerinnen und Schüler der 9b gefragt: Welche Medien benutzt ihr – und wozu? Das wichtigste Medium für uns ist ganz klar das Smartphone: Alle in der Klasse haben eins. Fernsehen ist weniger wichtig. Nur ein Viertel der Klasse sieht noch jeden Tag fern.<br><br>
+          Am liebsten sehen wir Serien und Sportsendungen – aber meistens auf Streaming-Plattformen, statt auf das Fernsehprogramm zu warten. Nachrichten sind bei uns kaum beliebt: Nur drei Schüler sehen sie regelmäßig. Radio hört fast niemand, nur morgens beim Frühstück, weil die Eltern es anmachen.<br><br>
+          Das Internet benutzen wir vor allem, um mit Freunden in Kontakt zu bleiben. Aber zwei Drittel der Klasse lernen auch online, zum Beispiel mit Onlinekursen oder Videos, um ihre Fremdsprachenkenntnisse zu erweitern. Gedruckte Zeitungen liest nur Paul – er bekommt sie von seinem Opa.<br><br>
+          Und wie sicher sind wir im Netz? Fast alle haben ein Passwort mit Zahlen und Sonderzeichen – super! Aber die Hälfte der Klasse lädt manchmal private Fotos hoch, ohne an den Datenschutz zu denken. Unser Tipp: Denk nach, bevor du etwas postest!<br>
+          Mia
+        </div>
+      </div>
+      <div class="ua-note">
+        <span class="ua-label">🇺🇦 Підказка</span>
+        Спершу прочитай увесь текст, потім — твердження. Знайди в тексті місце, про яке йдеться, і порівнюй уважно: часто відрізняється лише одне слово чи число (напр. <i>ein Viertel</i> і <i>die Hälfte</i>). Одне натискання — одна відповідь.
+      </div>
+      <div class="card" style="margin-top:18px;"><div id="ub6-quiz"></div></div>
+      <div class="check-bar"><button class="btn" data-go="ub7">Weiter →</button></div>
+    </section>
+
+    <!-- ===== Üb. 7: Schreiben (оцінює вчитель) ===== -->
+    <section class="panel" id="panel-ub7">
+      <p class="section-label">Üb. 7 · Schreiben</p>
+      <h2 class="panel-title">Antworte Mia!</h2>
+      <div class="mail-window">
+        <div class="mail-titlebar">Posteingang</div>
+        <div class="mail-fields">Von: Mia Becker (Leipzig) · Betreff: Und wie ist es bei euch?</div>
+        <div class="mail-body">
+          Hallo! Unsere Lehrerin hat gesagt, dass eure Klasse unsere Umfrage gelesen hat. Jetzt bin ich neugierig: Welche Medien benutzt du am meisten – und wozu? Was siehst du am liebsten: im Fernsehen oder im Internet? Und was machst du, um im Netz sicher zu sein? Schreib mir bitte!<br>
+          Viele Grüße<br>Mia
+        </div>
+      </div>
+      <div class="card tinted-mustard" style="margin-top:18px;">
+        <p style="margin:0 0 8px;"><b>Schreib Mia eine E-Mail (8–10 Sätze). In deiner E-Mail:</b></p>
+        <p style="margin:0;">
+          ✔ beantwortest du alle drei Fragen von Mia;<br>
+          ✔ schreibst du einen Satz mit „um … zu“ (z. B. „Ich benutze das Internet, um … zu …“) und einen Satz mit „statt … zu“ oder „ohne … zu“;<br>
+          ✔ nennst du mindestens zwei Arten von Sendungen oder Websites (z. B. die Wissenssendung, der Reiseblog);<br>
+          ✔ gibst du Mia einen Tipp für die Sicherheit im Netz im Imperativ (z. B. „Gib …!“, „Lade …!“);<br>
+          ✔ schreibst du einen Satz mit „damit“ oder „weil“;<br>
+          ✔ stellst du Mia am Ende eine Frage. Vergiss Anrede und Gruß nicht!
+        </p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Напиши Мії лист на 8–10 речень і дай відповідь на всі три запитання: якими медіа ти користуєшся найбільше і навіщо, що ти найбільше любиш дивитися — по телевізору чи в інтернеті, і що ти робиш, щоб бути в безпеці в мережі. Використай: речення з «um … zu» і речення зі «statt … zu» або «ohne … zu»; щонайменше дві назви передач чи сайтів; одну пораду щодо безпеки в наказовому способі; речення з «damit» або «weil»; наприкінці постав Мії запитання. Не забудь звертання і прощання!
+        </div>
+        <div class="ua-note">
+          <span class="ua-label">Важливо</span>
+          ⚠️ <b>Вставка тексту в поле вимкнена — набирай сам(а).</b> Під полем видно кількість слів і чи вжив(-ла) ти обов'язкові звороти. Лист оцінює вчитель (до 3 балів): він потрапить у звіт для вчителя у вкладці «Fertig!».
+        </div>
+      </div>
+      <div class="mail-window">
+        <div class="mail-titlebar">Antworten</div>
+        <div class="mail-fields">An: <b>Mia</b> · Betreff: AW: Und wie ist es bei euch?</div>
+        <div class="mail-body">
+          <div class="qa" style="margin:0;">
+            <label for="ub7-text">Deine E-Mail an Mia:</label>
+            <textarea id="ub7-text" rows="12" data-words="70-120" data-must="Liebe Mia/Hallo Mia|um|statt/ohne|damit/weil|Viele Grüße/Liebe Grüße" placeholder="Liebe Mia, danke für deine E-Mail! …"></textarea>
+          </div>
+        </div>
+      </div>
+      <div class="check-bar"><button class="btn" data-go="ende">Fertig →</button></div>
+    </section>
+
+    <!-- ===== ПРИКІНЦЕВА ПАНЕЛЬ ===== -->
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 6px;">Dein Ergebnis</p>
+        <p>Hier siehst du dein Ergebnis für die Übungen 1–6 – in Prozent und in Punkten. Für die E-Mail (Üb. 7) gibt dein Lehrer / deine Lehrerin noch bis zu 3 Punkte.</p>
+        <div id="testResult"></div>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Як оцінюється лист (Üb. 7) — до 3 балів</span>
+          <dl>
+            <dt>Зміст (1 бал)</dt><dd>відповіді на всі три запитання Мії, 8–10 речень, є звертання, запитання наприкінці і прощання.</dd>
+            <dt>Граматика (1 бал)</dt><dd>є речення з um … zu і statt / ohne … zu, порада в наказовому способі, речення з damit або weil; порядок слів у підрядних реченнях правильний.</dd>
+            <dt>Лексика й орфографія (1 бал)</dt><dd>слова з модуля C вжито доречно, помилки не заважають зрозуміти текст.</dd>
+          </dl>
+          Невиконані завдання Üb. 1–6 рахуються як неправильні. Перевірка ДЗ і Wörter-Check сюди не входять. Результат покажи вчителю або збережи звіт нижче, поки сторінка відкрита.
+        </div>
+      </div>
+
+      <div id="lz-check"></div>
+
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">Hausaufgabe für nächstes Mal</p>
+        <p>1) Fehleranalyse: Schau dir deinen Bericht zur Kontrollarbeit an. Wähle drei Aufgaben aus verschiedenen Übungen, bei denen du einen Fehler gemacht hast oder unsicher warst, und schreib sie richtig ins Heft – jeweils mit einer kurzen Regel auf Ukrainisch (z. B. „damit: anderes Subjekt, Verb am Ende – …, damit niemand dein Konto öffnen kann.“). Hattest du keine Fehler? Dann wähle die drei Aufgaben, die für dich am schwierigsten waren. 2) Unser Medien-Quiz: Schreib vier Quizfragen zum Modul „Massenmedien“ auf Karten, jede mit drei Antworten (eine ist richtig): eine Frage zur Geschichte von Radio oder Fernsehen im Präteritum (z. B. „Wann eröffnete man in Deutschland das Farbfernsehen?“), eine zu Fernsehsendungen, eine zum Internet mit „um … zu“ (z. B. „Wozu besucht man ein Nachrichtenportal?“) und eine zur Sicherheit im Netz mit einem Tipp im Imperativ. Schreib die richtige Antwort klein auf die Rückseite. Nächstes Mal spielen wir das Medien-Quiz in zwei Teams.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          1) Аналіз помилок: переглянь свій звіт до контрольної роботи. Обери три завдання з різних вправ, у яких ти помилився(-лася) або вагався(-лася), і запиши їх правильно в зошит — до кожного коротке правило українською (напр. «damit: інший підмет, дієслово в кінці — …, damit niemand dein Konto öffnen kann.»). Не було помилок? Тоді обери три завдання, які були для тебе найважчими. 2) Наш медіа-квіз: напиши на картках чотири запитання до модуля «Засоби масової інформації», до кожного — три відповіді (одна правильна): одне запитання про історію радіо чи телебачення в Präteritum (напр. «Wann eröffnete man in Deutschland das Farbfernsehen?»), одне — про телепередачі, одне — про інтернет з «um … zu» (напр. «Wozu besucht man ein Nachrichtenportal?») і одне — про безпеку в мережі з порадою в наказовому способі. Правильну відповідь напиши дрібно на звороті. Наступного разу зіграємо в медіа-квіз двома командами.
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Wörter zum Lernen</p>
+        <div class="chip-row" id="vocabChips"></div>
+      </div>
+
+      <div class="card" id="lessonGramWrap">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="lessonGram"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script src="../../../data/glossary-data.js"></script>
+<script src="../../../data/lessons-data.js"></script>
+<script src="../../../data/grammar-data.js"></script>
+<script src="../../../assets/lesson-interactions.js"></script>
+<script>
+  // ===== Слова цього уроку у вкладці Fertig =====
+  const LEKTION_KLAS = "9", LEKTION_MODUL = "C", LEKTION_LEKTION = 10;
+  const LEKTION_PREV_LEKTION = 9;
+
+  // Контрольна робота: одна відповідь без виправлень, вкладка Hausaufgabe
+  // (розминка + Wörter-Check) не входить у результат.
+  enableTestMode();
+
+  // ===== Цілі уроку «Ich kann …» (Start) + самооцінка-світлофор (Fertig!) =====
+  // Контрольна — хук входу не ставиться (STYLE-BRIEF), «Ich kann» лишається.
+  const LERNZIELE = [
+    {de: "Ich kann über Radio, Fernsehen und Internet sprechen und sagen, wozu ich Medien benutze.", uk: "Я можу розповідати про радіо, телебачення й інтернет і пояснювати, навіщо я користуюся медіа."},
+    {de: "Ich kann Tipps für die Sicherheit im Internet geben und sie mit „damit“ erklären.", uk: "Я можу давати поради щодо безпеки в інтернеті й пояснювати їх із «damit»."},
+    {de: "Ich kann eine Umfrage über Medien verstehen und darauf eine E-Mail schreiben.", uk: "Я можу зрозуміти опитування про медіа й написати на нього лист-відповідь."}
+  ];
+  buildLernziele('lz-start', 'lz-check', LERNZIELE);
+
+  (function renderLessonVocab(){
+    const box = document.getElementById('vocabChips');
+    if (!box || typeof GLOSSARY === 'undefined') return;
+    const words = GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_LEKTION
+    );
+    if (words.length === 0){
+      box.innerHTML = '<p class="empty-note">Слова для цього уроку ще не додані в глосарій.</p>';
+      return;
+    }
+    box.innerHTML = words.map(w =>
+      '<span class="chip static">' + w.de + ' — ' + w.uk + '</span>'
+    ).join('');
+  })();
+
+  // ===== Граматика до цього уроку у вкладці Fertig (поле gram у lessons-data.js) =====
+  (function renderLessonGrammar(){
+    const wrap = document.getElementById('lessonGramWrap');
+    const box = document.getElementById('lessonGram');
+    if (!wrap || !box) return;
+    const hide = () => { wrap.style.display = 'none'; };
+    if (typeof LESSONS === 'undefined' || typeof GRAMMAR === 'undefined') return hide();
+    const me = LESSONS.find(l => l.klas === LEKTION_KLAS && l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+    const topics = ((me && me.gram) || []).map(id => GRAMMAR.find(t => t.id === id)).filter(t => t && t.opublikovano > 0);
+    if (topics.length === 0) return hide();
+    const src = document.querySelector('script[src$="data/grammar-data.js"]').getAttribute('src');
+    const root = src.slice(0, src.length - 'data/grammar-data.js'.length);
+    box.innerHTML = topics.map(t =>
+      '<a class="gram-link" href="' + root + 'gramatyka/temy/' + t.id + '.html">'
+      + '<span class="k">' + t.uk + '</span>' + t.tema + '</a>'
+    ).join('');
+  })();
+
+  // ===== Wörter-Check у вкладці Hausaufgabe =====
+  function guessPos(de){
+    var base = (de || '').replace(/\([^)]*\)/g, '').trim();
+    if(/^(der|die|das)(\/(der|die|das))?\s/.test(base)) return 'noun';
+    if(/^sich\s/.test(base)) return 'verb';
+    if(/^am\s/.test(base)) return 'other'; // "am liebsten", "am besten" — прислівникова найвища форма, не дієслово
+    if(/\(\+(Gen|Dat|Akk)\.?\)/.test(de)) return 'prep';
+    var words = base.split(/\s+/);
+    var last = words[words.length - 1];
+    if(/(en|ern|eln)$/.test(last) && last === last.toLowerCase()) return 'verb';
+    return 'other'; // прикметники / прислівники / сталі вирази
+  }
+
+  (function renderDzVocabCheck(){
+    const wrap = document.getElementById('dz-vocab-wrap');
+    const box = document.getElementById('dz-vocab');
+    if (!wrap || !box || typeof GLOSSARY === 'undefined') return;
+    const same = (w, l) => w.klas === l.klas && w.modul === l.modul && w.lektion === l.lektion;
+    const prevWords = LEKTION_PREV_LEKTION ? GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_PREV_LEKTION
+    ) : [];
+    // Інтервальне повторення: ще 2+ слова з уроків 2–5 тому
+    let olderWords = [];
+    if (typeof LESSONS !== 'undefined'){
+      const mine = LESSONS.filter(l => l.klas === LEKTION_KLAS);
+      const idx = mine.findIndex(l => l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+      if (idx > 0){
+        const older = mine.slice(Math.max(0, idx - 5), idx)
+          .filter(l => !(l.modul === LEKTION_MODUL && l.lektion === LEKTION_PREV_LEKTION));
+        olderWords = GLOSSARY.filter(w => older.some(l => same(w, l)));
+      }
+    }
+    const fromPrev = shuffleArray(prevWords).slice(0, olderWords.length ? 4 : 6);
+    const pool = shuffleArray(fromPrev.concat(shuffleArray(olderWords).slice(0, 6 - fromPrev.length)));
+    if (pool.length < 3){ wrap.style.display = 'none'; return; }
+
+    const quizData = pool.map(w => {
+      const pos = guessPos(w.de);
+      let sameKind = GLOSSARY.filter(g => g.uk !== w.uk && guessPos(g.de) === pos);
+      if(sameKind.length < 2) sameKind = GLOSSARY.filter(g => g.uk !== w.uk);
+      const distractors = shuffleArray(sameKind).slice(0, 2).map(g => g.uk);
+      return { q: w.de, opts: [w.uk, ...distractors], correct: w.uk };
+    });
+    buildQuiz('dz-vocab', quizData);
+  })();
+
+  // Hausaufgabe: розминка (виключена з оцінки — рахує себе сама через wireBlanks)
+  wireBlanks('dz');
+
+  // Üb. 1: Wortschatz (позиції correct: 1, 2, 3, 1, 2, 3)
+  buildQuiz('ub1-quiz', [
+    {q: "Um 20 Uhr kommen im Ersten die …: Was ist heute in der Welt passiert?",
+     opts: ["Nachrichten", "Werbung", "Hörspiele"], correct: "Nachrichten"},
+    {q: "Im Radio kann man keine Bilder sehen, aber man kann ein spannendes … hören.",
+     opts: ["Säulendiagramm", "Hörspiel", "Fernsehprogramm"], correct: "Hörspiel"},
+    {q: "Was … heute Abend im Fernsehen? – Ein Abenteuerfilm.",
+     opts: ["steht", "geht", "läuft"], correct: "läuft"},
+    {q: "Mein Opa liest keine Nachrichten online. Er hat lieber die …",
+     opts: ["Printmedien", "Fachforen", "Streaming-Plattformen"], correct: "Printmedien"},
+    {q: "Gib dein … niemandem – auch nicht deinem besten Freund!",
+     opts: ["Gerät", "Passwort", "Sonderzeichen"], correct: "Passwort"},
+    {q: "Mit einem … kann man kostenlos chatten und Fotos und Dateien austauschen.",
+     opts: ["Onlineshop", "Nachrichtenportal", "Messenger-Dienst"], correct: "Messenger-Dienst"}
+  ]);
+
+  // Üb. 2–4: пропуски / списки (у режимі контрольної Zurücksetzen ховається сам)
+  wireBlanks('ub2');
+  wireBlanks('ub3');
+  wireBlanks('ub4');
+
+  // Üb. 5: Satzbau
+  buildOrder('ub5-order', [
+    { words: ["Gib", "dein Passwort", "niemandem"], end: "!",
+      hint: "Порада: почни з дієслова" },
+    { words: ["Lade", "keine privaten Fotos", "hoch,", "damit", "Fremde", "dich", "nicht", "finden", "können"], end: "!",
+      alt: ["Lade keine privaten Fotos hoch, damit dich Fremde nicht finden können"],
+      hint: "Порада: почни з «Lade …»" },
+    { words: ["Das ist", "ein Messenger,", "mit dessen Hilfe", "man", "kostenlos", "telefonieren", "kann"], end: ".",
+      hint: "Почни з «Das ist …»" },
+    { words: ["Mehr als", "die Hälfte", "der Schüler", "sieht", "am liebsten", "Serien"], end: ".",
+      alt: ["Mehr als die Hälfte der Schüler sieht Serien am liebsten"],
+      hint: "Почни з «Mehr als …»" },
+    { words: ["Die Sendung", "läuft", "um Viertel nach acht", "im Ersten"], end: ".",
+      alt: ["Die Sendung läuft im Ersten um Viertel nach acht"],
+      hint: "Почни з «Die Sendung …»" }
+  ]);
+
+  // Üb. 6: Lesen (richtig / falsch чергуються: R, F, R, F, R; 6 — другий варіант)
+  buildQuiz('ub6-quiz', [
+    {q: "Alle Schülerinnen und Schüler der 9b haben ein Smartphone.",
+     opts: ["richtig", "falsch"], correct: "richtig"},
+    {q: "Die Hälfte der Klasse sieht jeden Tag fern.",
+     opts: ["richtig", "falsch"], correct: "falsch"},
+    {q: "Serien sehen die meisten auf Streaming-Plattformen.",
+     opts: ["richtig", "falsch"], correct: "richtig"},
+    {q: "Nachrichten sind in der 9b sehr beliebt.",
+     opts: ["richtig", "falsch"], correct: "falsch"},
+    {q: "Zwei Drittel der Klasse benutzen das Internet auch zum Lernen.",
+     opts: ["richtig", "falsch"], correct: "richtig"},
+    {q: "Was ist in der 9b ein Problem mit der Sicherheit im Netz?",
+     opts: ["Viele haben ein zu einfaches Passwort.", "Viele laden private Fotos hoch, ohne an den Datenschutz zu denken.", "Niemand weiß, was Datenschutz ist."],
+     correct: "Viele laden private Fotos hoch, ohne an den Datenschutz zu denken."}
+  ]);
+
+  // Кнопки «Weiter →»: натискають відповідну вкладку (щоб спрацював і обробник Fertig!)
+  document.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => {
+    const tab = document.querySelector('.tab-btn[data-tab="' + b.dataset.go + '"]');
+    if (tab) tab.click();
+  }));
+
+  // Фінальна панель: штампи + автоматичний підсумок контрольної
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['📻', '📺', '💻', '🔒', '✍️']);
+    renderTestResult('testResult', { label: 'Üb. 1–6', extra: { label: 'E-Mail (Üb. 7)', max: 3 } });
+  });
+  document.getElementById('restart-all').addEventListener('click', () => {
+    if (confirm('Wirklich von vorn beginnen? Alle Antworten werden gelöscht. / Почати заново? Усі відповіді зітруться.')) location.reload();
+  });
+</script>
+</body>
+</html>

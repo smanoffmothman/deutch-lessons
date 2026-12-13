@@ -1714,5 +1714,15 @@ const GLOSSARY = [
   {de: "das Rätsel lösen", uk: "розгадати загадку", klas: "8", modul: "C", lektion: 19},
   {de: "Hallo zusammen!", uk: "Привіт усім!", klas: "8", modul: "C", lektion: 20},
   {de: "der Aufsatz (die Aufsätze)", uk: "твір (шкільний)", klas: "8", modul: "C", lektion: 20},
-  {de: "vorstellen (trennbar) (ein Buch vorstellen)", uk: "представляти", klas: "8", modul: "C", lektion: 20}
+  {de: "vorstellen (trennbar) (ein Buch vorstellen)", uk: "представляти", klas: "8", modul: "C", lektion: 20},
+  {de: "das Medium (die Medien)", uk: "засіб інформації, медіа (Das wichtigste Medium ist das Smartphone.)", klas: "9", modul: "C", lektion: 10},
+  {de: "das Smartphone (die Smartphones)", uk: "смартфон", klas: "9", modul: "C", lektion: 10},
+  {de: "gedruckt (gedruckte Zeitungen)", uk: "друкований", klas: "9", modul: "C", lektion: 10},
+  {de: "anmachen (trennbar) (das Radio anmachen)", uk: "вмикати", klas: "9", modul: "C", lektion: 10},
+  {de: "vor allem", uk: "насамперед, передусім", klas: "9", modul: "C", lektion: 10},
+  {de: "die Sicherheit", uk: "безпека (Sicherheit im Netz)", klas: "9", modul: "C", lektion: 10},
+  {de: "privat (private Fotos)", uk: "приватний, особистий", klas: "9", modul: "C", lektion: 10},
+  {de: "posten (ein Foto posten)", uk: "публікувати допис (у мережі), постити", klas: "9", modul: "C", lektion: 10},
+  {de: "nachdenken (trennbar) (über + Akk.)", uk: "думати, обмірковувати (Denk nach, bevor du etwas postest!)", klas: "9", modul: "C", lektion: 10},
+  {de: "das Konto (die Konten)", uk: "обліковий запис, акаунт; рахунок", klas: "9", modul: "C", lektion: 10}
 ];
