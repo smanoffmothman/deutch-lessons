@@ -1724,5 +1724,16 @@ const GLOSSARY = [
   {de: "privat (private Fotos)", uk: "приватний, особистий", klas: "9", modul: "C", lektion: 10},
   {de: "posten (ein Foto posten)", uk: "публікувати допис (у мережі), постити", klas: "9", modul: "C", lektion: 10},
   {de: "nachdenken (trennbar) (über + Akk.)", uk: "думати, обмірковувати (Denk nach, bevor du etwas postest!)", klas: "9", modul: "C", lektion: 10},
-  {de: "das Konto (die Konten)", uk: "обліковий запис, акаунт; рахунок", klas: "9", modul: "C", lektion: 10}
+  {de: "das Konto (die Konten)", uk: "обліковий запис, акаунт; рахунок", klas: "9", modul: "C", lektion: 10},
+  {de: "die Generation (die Generationen)", uk: "покоління", klas: "9", modul: "C", lektion: 11},
+  {de: "unter einem Dach wohnen", uk: "жити під одним дахом", klas: "9", modul: "C", lektion: 11},
+  {de: "der Nachtdienst (die Nachtdienste)", uk: "нічне чергування", klas: "9", modul: "C", lektion: 11},
+  {de: "die Kleidung aus zweiter Hand", uk: "одяг із секонд-хенду", klas: "9", modul: "C", lektion: 11},
+  {de: "die Umwelt", uk: "довкілля, навколишнє середовище", klas: "9", modul: "C", lektion: 11},
+  {de: "Das ist mir egal.", uk: "Мені байдуже.", klas: "9", modul: "C", lektion: 11},
+  {de: "die Kasse (die Kassen)", uk: "каса", klas: "9", modul: "C", lektion: 11},
+  {de: "die Folge (die Folgen) (die erste Folge)", uk: "серія (перша серія)", klas: "9", modul: "C", lektion: 11},
+  {de: "beleidigen (beleidigte, hat beleidigt)", uk: "ображати", klas: "9", modul: "C", lektion: 11},
+  {de: "kontrollieren", uk: "контролювати, перевіряти", klas: "9", modul: "C", lektion: 11},
+  {de: "schneien (es schneit)", uk: "падати (про сніг)", klas: "9", modul: "C", lektion: 11}
 ];

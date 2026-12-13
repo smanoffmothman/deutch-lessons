@@ -1647,5 +1647,14 @@ const LESSONS = [
     nove: true,
     gram: ["deklination-nomen", "tempusformen", "starke-verben", "trennbare-verben", "infinitiv-um-zu", "finalsaetze", "imperativ", "relativsaetze", "zahlwoerter"],
     dz: "1) Fehleranalyse: Schau dir deinen Bericht zur Kontrollarbeit an. Wähle drei Aufgaben aus verschiedenen Übungen, bei denen du einen Fehler gemacht hast oder unsicher warst, und schreib sie richtig ins Heft – jeweils mit einer kurzen Regel auf Ukrainisch (z. B. „damit: anderes Subjekt, Verb am Ende – …, damit niemand dein Konto öffnen kann.“). Hattest du keine Fehler? Dann wähle die drei Aufgaben, die für dich am schwierigsten waren. 2) Unser Medien-Quiz: Schreib vier Quizfragen zum Modul „Massenmedien“ auf Karten, jede mit drei Antworten (eine ist richtig): eine Frage zur Geschichte von Radio oder Fernsehen im Präteritum (z. B. „Wann eröffnete man in Deutschland das Farbfernsehen?“), eine zu Fernsehsendungen, eine zum Internet mit „um … zu“ (z. B. „Wozu besucht man ein Nachrichtenportal?“) und eine zur Sicherheit im Netz mit einem Tipp im Imperativ. Schreib die richtige Antwort klein auf die Rückseite. Nächstes Mal spielen wir das Medien-Quiz in zwei Teams."
+  },
+  {
+    klas: "9",
+    modul: "C",
+    lektion: 11,
+    nazva: "Перевірна робота. Аудіювання",
+    opys: "Підсумкова перевірна робота за І семестр з аудіювання (режим контрольної, бали за 12-бальною шкалою рахуються автоматично): чотири тексти з модулів A–C. Репортаж про родину, де під одним дахом живуть три покоління (хто що каже), розмова Мії та Йонаса про одяг із секонд-хенду для вечірки, анонс вечірньої телепрограми та радіоінтерв'ю про безпеку в інтернеті. Перевірка ДЗ — розбір помилок і розминка з Medien-Quiz (повна гра — на підсумковому уроці).",
+    file: "klas-9/modul-c/lektion-11.html",
+    dz: "Keine Hausaufgabe – nächstes Mal schreiben wir die Kontrollarbeit „Sprechen“."
   }
 ];
