@@ -1636,5 +1636,16 @@ const LESSONS = [
     opys: "Підсумкова перевірна робота за І семестр з письма: учень витягує одну з восьми карток (поради про здоровий спосіб життя, допис на форумі про екстремальний спорт, відповідь на оголошення «Brieffreundin gesucht», як знайти друзів, моя бібліотека, книжка місяця для шкільної газети, улюблений герой, українська книжка для німецької подруги) і пише текст на 90–110 слів з лічильником слів і чеклістом. Оцінює вчитель за 4 критеріями × 3 бали; текст і картка — у звіті-PDF для Classroom.",
     file: "klas-8/modul-c/lektion-20.html",
     dz: "Keine Hausaufgabe – nächstes Mal besprechen wir die Kontrollarbeiten und wiederholen, was wir im Halbjahr gelernt haben."
+  },
+  {
+    klas: "9",
+    modul: "C",
+    lektion: 10,
+    nazva: "Тематична контрольна робота за Модуль C",
+    opys: "Тематична контрольна робота за модуль C «Засоби масової інформації» (режим контрольної, бали рахуються автоматично): лексика (радіо й телебачення, інтернет, безпека в мережі), рід складних іменників, іменники від дієслів і множина (das Nachrichtenportal, die Sendung, die Foren), Präteritum (хронологія радіо й телебачення), um … zu, statt … zu, ohne … zu і damit, наказовий спосіб і порядок слів, читання опитування про медіа в класі 9b зі шкільної газети й лист-відповідь Мії.",
+    file: "klas-9/modul-c/lektion-10.html",
+    nove: true,
+    gram: ["deklination-nomen", "tempusformen", "starke-verben", "trennbare-verben", "infinitiv-um-zu", "finalsaetze", "imperativ", "relativsaetze", "zahlwoerter"],
+    dz: "1) Fehleranalyse: Schau dir deinen Bericht zur Kontrollarbeit an. Wähle drei Aufgaben aus verschiedenen Übungen, bei denen du einen Fehler gemacht hast oder unsicher warst, und schreib sie richtig ins Heft – jeweils mit einer kurzen Regel auf Ukrainisch (z. B. „damit: anderes Subjekt, Verb am Ende – …, damit niemand dein Konto öffnen kann.“). Hattest du keine Fehler? Dann wähle die drei Aufgaben, die für dich am schwierigsten waren. 2) Unser Medien-Quiz: Schreib vier Quizfragen zum Modul „Massenmedien“ auf Karten, jede mit drei Antworten (eine ist richtig): eine Frage zur Geschichte von Radio oder Fernsehen im Präteritum (z. B. „Wann eröffnete man in Deutschland das Farbfernsehen?“), eine zu Fernsehsendungen, eine zum Internet mit „um … zu“ (z. B. „Wozu besucht man ein Nachrichtenportal?“) und eine zur Sicherheit im Netz mit einem Tipp im Imperativ. Schreib die richtige Antwort klein auf die Rückseite. Nächstes Mal spielen wir das Medien-Quiz in zwei Teams."
   }
 ];
