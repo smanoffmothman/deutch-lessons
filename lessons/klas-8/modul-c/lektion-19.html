@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 19 · Modul C · Перевірна робота. Читання</title>
+<link rel="stylesheet" href="../../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<!-- seo: цей блок оновлює робот (.github/scripts/build_seo.py) з data/*.js — вручну не редагувати -->
+<meta name="twitter:card" content="summary_large_image">
+<!-- /seo -->
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../../assets/site-nav.js"></script>
+<script>
+  renderSiteNav('siteNav', { root: '../../../', active: 'klasy' });
+  renderCrumbs('crumbs', [
+    {label: 'Головна', href: '../../../index.html'},
+    {label: 'Уроки', href: '../../../klasy/index.html'},
+    {label: 'Клас 8'},
+    {label: 'Урок 19: Перевірна робота. Читання'}
+  ]);
+</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">LEKTION 19 · MODUL C</span>
+        <h1>Kontrollarbeit: Lesen</h1>
+        <p class="sub">Підсумкова перевірна робота за І семестр з читання: чотири тексти з усіх модулів півріччя — блог про тиждень без телефона, оголошення «шукаю друга по листуванню», правила шкільної бібліотеки й відгук на книжку. Читаємо, знаходимо головне й деталі.</p>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="start" aria-selected="true">Start</button>
+    <button class="tab-btn" data-tab="dz">Hausaufgabe</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Lebensstil</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Brieffreunde</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Bibliothek</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Buchtipp</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== ПАНЕЛЬ: вступ ===== -->
+    <section class="panel active" id="panel-start">
+      <p class="section-label">Willkommen an Bord</p>
+      <h2 class="panel-title">Worum geht es heute?</h2>
+      <div class="card">
+        <p>Heute schreiben wir die Kontrollarbeit „Lesen“. Du liest vier Texte zu den Themen des Halbjahres: einen Blog über eine Woche ohne Handy, Anzeigen von Jugendlichen, die Brieffreunde suchen, die Regeln einer Schulbibliothek und einen Buchtipp aus der Schülerzeitung.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Сьогодні пишемо перевірну роботу з читання. Ти прочитаєш чотири тексти на теми півріччя: блог про тиждень без телефона, оголошення підлітків, які шукають друзів по листуванню, правила шкільної бібліотеки та відгук на книжку зі шкільної газети.
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Was wird geprüft?</p>
+        <table class="gtable">
+          <tr><th>Übung</th><th>Text</th><th>Aufgabe</th><th>Modul</th></tr>
+          <tr><td>Üb. 1</td><td>Blog: Eine Woche ohne Handy</td><td>Richtig oder falsch?</td><td>A</td></tr>
+          <tr><td>Üb. 2</td><td>Anzeigen: Brieffreunde gesucht</td><td>Welche Anzeige passt?</td><td>B</td></tr>
+          <tr><td>Üb. 3</td><td>Unsere Bibliotheksordnung</td><td>Wähle die richtige Antwort.</td><td>C</td></tr>
+          <tr><td>Üb. 4</td><td>Buchtipp in der Schülerzeitung</td><td>Wähle die richtige Antwort.</td><td>C</td></tr>
+        </table>
+      </div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 6px;">So funktioniert die Kontrollarbeit</p>
+        <p>Lies zuerst die Aufgaben, dann den Text. Du darfst den Text so oft lesen, wie du willst. Aber nur dein erster Versuch zählt.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Як працює перевірна</span>
+          <b>Порада:</b> спершу прочитай завдання вправи, потім текст — так ти знатимеш, що шукати. Не мусиш розуміти кожне слово: шукай імена, числа, дні й ключові слова. Текст можна перечитувати скільки завгодно.<br><br>
+          <b>Кожну відповідь можна дати лише один раз.</b> Щойно ти натиснув(-ла) варіант або «Prüfen», відповідь блокується: зелений — правильно, червоний — неправильно, змінити її вже не можна (правильна відповідь не показується).<br><br>
+          Усі вправи перевіряє комп'ютер, оцінка за 12-бальною шкалою — у вкладці «Fertig!». Wörter-Check у вкладці «Hausaufgabe» — це розминка, вона <b>не входить</b> в оцінку. <b>Не натискай «Von vorn beginnen» і не оновлюй сторінку</b> до кінця роботи — усі відповіді зітруться.<br><br>
+          Орієнтовний час: кожна вправа — 7–9 хвилин.
+        </div>
+      </div>
+
+      <div id="lz-start"></div>
+
+      <div class="dog-tip">
+        <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#DE9E3B"/></svg>
+        <p class="bubble">Wer liest, lebt doppelt – und wer genau liest, findet jede Antwort! 🔍 Viel Erfolg! 🍀</p>
+      </div>
+    </section>
+
+    <!-- ===== ПАНЕЛЬ: перевірка ДЗ (поле dz уроку 8-C-18: ДЗ не було) ===== -->
+    <section class="panel" id="panel-dz">
+      <p class="section-label">Hausaufgabenkontrolle</p>
+      <h2 class="panel-title">Перевірка домашнього завдання</h2>
+      <div class="ua-note">
+        Минулого уроку ми писали перевірну з говоріння, і домашнього завдання не було (<i>„Keine Hausaufgabe – nächstes Mal schreiben wir die Kontrollarbeit „Lesen“.“</i>).<br>
+        Тож замість перевірки ДЗ — коротке повторення слів перед читанням. ℹ️ Воно не входить в оцінку.
+      </div>
+
+      <div class="card" id="dz-vocab-wrap" style="margin-top:18px;">
+        <p class="section-label" style="margin:0 0 6px;">Wörter-Check</p>
+        <p class="lead">Перевір слова з минулих уроків.</p>
+        <div id="dz-vocab"></div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 1: Lesen — Blog (Modul A) ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1 · Leseverstehen · Modul A</p>
+      <h2 class="panel-title">Eine Woche ohne Handy</h2>
+      <p class="lead">Felix (14) hat ein Experiment gemacht und darüber in seinem Blog geschrieben. Lies den Blog. Sind die Aussagen richtig oder falsch?</p>
+      <div class="ua-note">
+        Фелікс провів експеримент — тиждень без телефона — і написав про це в блозі. Визнач, чи твердження правильні (Richtig) чи неправильні (Falsch). Відповідь на кожне твердження — лише одна, вона одразу блокується.<br>
+        <b>Підказки:</b> <i>der Wecker</i> — будильник; <i>leihen</i> — позичати.
+      </div>
+
+      <div class="mail-window" style="margin-top:16px;">
+        <div class="mail-titlebar">Felix' Blog 📵</div>
+        <div class="mail-fields">Neuer Beitrag: <b>Mein Experiment: eine Woche ohne Handy</b></div>
+        <div class="mail-body">
+          <p>Letzten Monat hat unsere Klassenlehrerin gefragt: „Wer kann eine Woche ohne Handy leben?“ Ich habe sofort „Ich!“ gerufen – und eine Minute später gedacht: Oh nein! Mein Handy ist nämlich mein Wecker, mein Kalender und mein Fenster zu meinen Freunden.</p>
+          <p>Die ersten zwei Tage waren schrecklich. Immer wieder habe ich in meine Tasche gegriffen, aber da war nichts. Am Dienstag bin ich zu spät zur Schule gekommen, weil ich keinen Wecker hatte. Danach habe ich mir den alten Wecker von meinem Opa geliehen.</p>
+          <p>Aber ab Mittwoch wurde es besser. Am Abend hatte ich auf einmal viel Zeit. Ich habe ein Buch gelesen, das schon seit einem Jahr in meinem Regal lag, und bin mit meinem Hund lange spazieren gegangen. Ich habe auch besser geschlafen, denn ich habe nicht mehr bis Mitternacht Videos gesehen.</p>
+          <p>Am schwierigsten war es mit meinen Freunden. Sie haben sich im Chat verabredet, und ich wusste nichts davon. Einmal haben sie am Samstag ohne mich Fußball gespielt. Das war ziemlich traurig.</p>
+          <p style="margin:0;">Was ich gelernt habe: Ganz ohne Handy möchte ich nicht leben. Aber jetzt schalte ich es jeden Abend um neun Uhr aus. Probiert es auch mal!</p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:16px;">
+        <div id="ub1-quiz"></div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 2: Lesen — Anzeigen (Modul B) ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2 · Leseverstehen · Modul B</p>
+      <h2 class="panel-title">Brieffreunde gesucht!</h2>
+      <p class="lead">Auf einer Webseite suchen sechs Jugendliche (A–F) Brieffreunde. Fünf ukrainische Schüler suchen auch jemanden. Wer passt zu wem? Eine Anzeige passt zu niemandem.</p>
+      <div class="ua-note">
+        На сайті шестеро підлітків (A–F) шукають друзів по листуванню. П'ятеро українських школярів теж когось шукають. Обери для кожного відповідне оголошення. Одне оголошення зайве — воно нікому не підходить.<br>
+        Після «Prüfen» заповнені рядки блокуються; порожні можна заповнити й перевірити пізніше.
+      </div>
+
+      <div class="card" style="margin-top:16px;">
+        <p class="section-label" style="margin:0 0 8px;">✉️ Brieffreunde gesucht</p>
+        <table class="gtable">
+          <tr><td><b>A</b></td><td><b>Lena, 14, Hamburg:</b> Ich lese sehr gern – am liebsten Fantasy und Krimis. Wer tauscht mit mir Buchtipps? Ich schreibe lieber richtige Briefe auf Papier als E-Mails!</td></tr>
+          <tr><td><b>B</b></td><td><b>Jonas, 15, München:</b> Ich bin ein großer Fußballfan und spiele selbst in einem Verein. Ich suche einen Brieffreund, der auch Sport liebt. Schreib mir eine E-Mail!</td></tr>
+          <tr><td><b>C</b></td><td><b>Mia, 13, Wien:</b> Ich lerne seit einem Jahr Ukrainisch und suche jemanden aus der Ukraine, mit dem ich üben kann. Ich helfe dir dafür gern mit Deutsch!</td></tr>
+          <tr><td><b>D</b></td><td><b>Paul, 14, Berlin:</b> Ich zeichne Comics und träume davon, einmal Trickfilme zu machen. Wer zeichnet auch gern? Lass uns zusammen eine Geschichte erfinden!</td></tr>
+          <tr><td><b>E</b></td><td><b>Sara, 15, Zürich:</b> Ich liebe die Berge: Klettern, Wandern, Skifahren. Im Sommer fahre ich ins Zeltlager. Wer hat auch Lust auf Abenteuer in der Natur?</td></tr>
+          <tr><td><b>F</b></td><td><b>Tim, 14, Köln:</b> Musik ist mein Leben! Ich spiele Gitarre in einer Schulband und sammle alte CDs. Welche Musik hörst du?</td></tr>
+        </table>
+      </div>
+
+      <div class="mail-window" style="margin-top:16px;">
+        <div class="mail-titlebar">Wer passt zu wem? 🔎</div>
+        <div class="mail-body" id="ub2-list">
+          <div class="fill-item"><span class="num">1)</span> Oksana möchte ihr Deutsch verbessern und kann gut Ukrainisch erklären. →
+            <select class="blank inline" data-ans="C" aria-label="Anzeige"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></div>
+          <div class="fill-item"><span class="num">2)</span> Denys liebt Krimis und schreibt seine Briefe gern mit dem Kuli. →
+            <select class="blank inline" data-ans="A" aria-label="Anzeige"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></div>
+          <div class="fill-item"><span class="num">3)</span> Marta zeichnet in ihrer Freizeit lustige Figuren mit Sprechblasen. →
+            <select class="blank inline" data-ans="D" aria-label="Anzeige"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></div>
+          <div class="fill-item"><span class="num">4)</span> Andrij macht gern Extremsport und übernachtet gern im Zelt. →
+            <select class="blank inline" data-ans="E" aria-label="Anzeige"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></div>
+          <div class="fill-item"><span class="num">5)</span> Iwan spielt Klavier und hört gern Rockmusik. →
+            <select class="blank inline" data-ans="F" aria-label="Anzeige"><option value="">—</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></div>
+        </div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub2-check">Prüfen</button>
+        <span class="score-pill" id="ub2-score"></span>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 3: Lesen — Bibliotheksordnung (Modul C) ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3 · Leseverstehen · Modul C</p>
+      <h2 class="panel-title">Unsere Bibliotheksordnung</h2>
+      <p class="lead">Lies die Regeln der Schulbibliothek. Wähle die richtige Antwort.</p>
+      <div class="ua-note">
+        Прочитай правила шкільної бібліотеки й обери правильну відповідь. Деякі запитання — маленькі задачки: подумай, яке правило тут діє. Після першого натискання питання блокується.<br>
+        <b>Підказка:</b> <i>das Sekretariat</i> — канцелярія школи.
+      </div>
+
+      <div class="mail-window" style="margin-top:16px;">
+        <div class="mail-titlebar">Schulbibliothek · Unsere Regeln 📋</div>
+        <div class="mail-body">
+          <p style="margin:0 0 6px;"><b>1.</b> Die Bibliothek ist montags bis freitags von 8:00 bis 15:30 Uhr geöffnet. In den Ferien bleibt sie geschlossen.</p>
+          <p style="margin:0 0 6px;"><b>2.</b> Bücher darf man nur mit dem Leseausweis ausleihen. Wer seinen Ausweis verloren hat, bekommt im Sekretariat für 2 Euro einen neuen.</p>
+          <p style="margin:0 0 6px;"><b>3.</b> Die Leihfrist beträgt zwei Wochen. Wörterbücher und Enzyklopädien darf man nur im Lesesaal benutzen – sie dürfen die Bibliothek nicht verlassen.</p>
+          <p style="margin:0 0 6px;"><b>4.</b> Wer ein Buch zu spät zurückgibt, zahlt 10 Cent pro Tag.</p>
+          <p style="margin:0 0 6px;"><b>5.</b> Wer ein Buch kaputt macht oder verliert, muss ein neues kaufen.</p>
+          <p style="margin:0 0 6px;"><b>6.</b> Im Lesesaal ist es ruhig: Handys bleiben aus, man spricht nur leise. Essen und Trinken sind nicht erlaubt.</p>
+          <p style="margin:0;"><b>7.</b> Die Computer darf man für Hausaufgaben und Referate benutzen – höchstens 45 Minuten pro Person. Computerspiele sind verboten.</p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:16px;">
+        <div id="ub3-quiz"></div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 4: Lesen — Buchtipp (Modul C) ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4 · Leseverstehen · Modul C</p>
+      <h2 class="panel-title">Buchtipp: „Das Rätsel der alten Mühle“</h2>
+      <p class="lead">Sofia aus der Klasse 8b stellt in der Schülerzeitung ein Buch vor. Lies ihren Buchtipp. Wähle die richtige Antwort.</p>
+      <div class="ua-note">
+        Софія з 8-Б представляє книжку в шкільній газеті. Прочитай її відгук і обери правильну відповідь. Після першого натискання питання блокується.<br>
+        <b>Підказки:</b> <i>die Mühle</i> — млин; <i>verschwinden</i> — зникати; <i>der Dieb</i> — злодій.
+      </div>
+
+      <div class="mail-window" style="margin-top:16px;">
+        <div class="mail-titlebar">Schülerzeitung · Buchtipp des Monats 📖</div>
+        <div class="mail-fields">von <b>Sofia, Klasse 8b</b></div>
+        <div class="mail-body">
+          <p>Habt ihr Lust auf einen spannenden Krimi? Dann lest „Das Rätsel der alten Mühle“ von Katrin Weber! Ich habe das Buch in den Herbstferien in nur drei Tagen gelesen, weil ich einfach nicht aufhören konnte.</p>
+          <p>Die Hauptfigur ist die dreizehnjährige Lilly, die mit ihren Eltern in ein kleines Dorf an der Ostsee zieht. Lilly ist schüchtern und findet zuerst keine Freunde. Doch dann verschwinden im Dorf mehrere Fahrräder, und in der alten Mühle, die seit Jahren leer steht, brennt nachts Licht. Zusammen mit Ben, einem Jungen aus ihrer neuen Klasse, will Lilly das Rätsel lösen.</p>
+          <p>Am besten hat mir gefallen, dass Lilly in der Geschichte immer mutiger wird. Am Ende ist sie nicht mehr das schüchterne Mädchen vom Anfang. Wer der Dieb ist, verrate ich natürlich nicht!</p>
+          <p>Nicht so gut fand ich, dass das Buch am Anfang etwas langsam ist. Aber nach dreißig Seiten wird es richtig spannend.</p>
+          <p style="margin:0;">Das Buch hat 220 Seiten und ist für Leserinnen und Leser ab zwölf Jahren. Ihr könnt es in unserer Schulbibliothek ausleihen – aber wartet nicht zu lange: Viele aus unserer Schule wollen es schon lesen!</p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:16px;">
+        <div id="ub4-quiz"></div>
+      </div>
+    </section>
+
+    <!-- ===== ПРИКІНЦЕВА ПАНЕЛЬ ===== -->
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+
+      <div id="lz-check"></div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 6px;">Deine Note</p>
+        <p>Hier siehst du dein Ergebnis für die Übungen 1–4 – in Prozent und in Punkten (maximal 12).</p>
+        <div id="testResult"></div>
+        <div class="ua-note">
+          <span class="ua-label">Твоя оцінка</span>
+          Відсоток і бали за вправи 1–4 рахуються автоматично — твій рядок у таблиці підсвічено. Невиконані завдання рахуються як неправильні. Wörter-Check сюди не входить.
+        </div>
+      </div>
+
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">Hausaufgabe für nächstes Mal</p>
+        <p>Heute gibt es keine Hausaufgabe. Nächstes Mal schreiben wir die Kontrollarbeit „Schreiben“.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Сьогодні домашнього завдання немає. Наступного уроку — перевірна робота з письма.
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Wörter zum Lernen</p>
+        <div class="chip-row" id="vocabChips"></div>
+      </div>
+
+      <div class="card" id="lessonGramWrap">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="lessonGram"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script src="../../../data/glossary-data.js"></script>
+<script src="../../../data/lessons-data.js"></script>
+<script src="../../../data/grammar-data.js"></script>
+<script src="../../../assets/lesson-interactions.js"></script>
+<script>
+  // ===== Слова цього уроку у вкладці Fertig =====
+  const LEKTION_KLAS = "8", LEKTION_MODUL = "C", LEKTION_LEKTION = 19;
+  const LEKTION_PREV_LEKTION = 18;
+
+  // Перевірна робота: одна відповідь без виправлень, вкладка Hausaufgabe
+  // (Wörter-Check) не входить у результат.
+  enableTestMode();
+
+  // ===== Цілі уроку «Ich kann …» (Start) + самооцінка-світлофор (Fertig!) =====
+  // Перевірна — хук входу не ставиться (STYLE-BRIEF), «Ich kann» лишається.
+  const LERNZIELE = [
+    {de: "Ich kann in einem Blog und in einem Buchtipp die wichtigsten Informationen und Meinungen finden.", uk: "Я можу знайти найважливішу інформацію й думки в блозі та у відгуку на книжку."},
+    {de: "Ich kann kurze Anzeigen verstehen und die passende Anzeige finden.", uk: "Я можу зрозуміти короткі оголошення й знайти потрібне."},
+    {de: "Ich kann Regeln lesen und sie auf eine Situation anwenden.", uk: "Я можу прочитати правила й застосувати їх до конкретної ситуації."}
+  ];
+  buildLernziele('lz-start', 'lz-check', LERNZIELE);
+
+  (function renderLessonVocab(){
+    const box = document.getElementById('vocabChips');
+    if (!box || typeof GLOSSARY === 'undefined') return;
+    const words = GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_LEKTION
+    );
+    if (words.length === 0){
+      box.innerHTML = '<p class="empty-note">Слова для цього уроку ще не додані в глосарій.</p>';
+      return;
+    }
+    box.innerHTML = words.map(w =>
+      '<span class="chip static">' + w.de + ' — ' + w.uk + '</span>'
+    ).join('');
+  })();
+
+  // ===== Граматика до цього уроку у вкладці Fertig (поле gram у lessons-data.js) =====
+  (function renderLessonGrammar(){
+    const wrap = document.getElementById('lessonGramWrap');
+    const box = document.getElementById('lessonGram');
+    if (!wrap || !box) return;
+    const hide = () => { wrap.style.display = 'none'; };
+    if (typeof LESSONS === 'undefined' || typeof GRAMMAR === 'undefined') return hide();
+    const me = LESSONS.find(l => l.klas === LEKTION_KLAS && l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+    const topics = ((me && me.gram) || []).map(id => GRAMMAR.find(t => t.id === id)).filter(t => t && t.opublikovano > 0);
+    if (topics.length === 0) return hide();
+    const src = document.querySelector('script[src$="data/grammar-data.js"]').getAttribute('src');
+    const root = src.slice(0, src.length - 'data/grammar-data.js'.length);
+    box.innerHTML = topics.map(t =>
+      '<a class="gram-link" href="' + root + 'gramatyka/temy/' + t.id + '.html">'
+      + '<span class="k">' + t.uk + '</span>' + t.tema + '</a>'
+    ).join('');
+  })();
+
+  // ===== Wörter-Check у вкладці Hausaufgabe =====
+  function guessPos(de){
+    var base = (de || '').replace(/\([^)]*\)/g, '').trim();
+    if(/^(der|die|das)(\/(der|die|das))?\s/.test(base)) return 'noun';
+    if(/^sich\s/.test(base)) return 'verb';
+    if(/^am\s/.test(base)) return 'other'; // "am liebsten", "am besten" — прислівникова найвища форма, не дієслово
+    if(/\(\+(Gen|Dat|Akk)\.?\)/.test(de)) return 'prep';
+    var words = base.split(/\s+/);
+    var last = words[words.length - 1];
+    if(/(en|ern|eln)$/.test(last) && last === last.toLowerCase()) return 'verb';
+    return 'other'; // прикметники / прислівники / сталі вирази
+  }
+
+  (function renderDzVocabCheck(){
+    const wrap = document.getElementById('dz-vocab-wrap');
+    const box = document.getElementById('dz-vocab');
+    if (!wrap || !box || typeof GLOSSARY === 'undefined') return;
+    const same = (w, l) => w.klas === l.klas && w.modul === l.modul && w.lektion === l.lektion;
+    const prevWords = LEKTION_PREV_LEKTION ? GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_PREV_LEKTION
+    ) : [];
+
+    // Інтервальне повторення: ще 2+ слова з уроків 2–5 тому
+    let olderWords = [];
+    if (typeof LESSONS !== 'undefined'){
+      const mine = LESSONS.filter(l => l.klas === LEKTION_KLAS);
+      const idx = mine.findIndex(l => l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+      if (idx > 0){
+        const older = mine.slice(Math.max(0, idx - 5), idx)
+          .filter(l => !(l.modul === LEKTION_MODUL && l.lektion === LEKTION_PREV_LEKTION));
+        olderWords = GLOSSARY.filter(w => older.some(l => same(w, l)));
+      }
+    }
+    const fromPrev = shuffleArray(prevWords).slice(0, olderWords.length ? 4 : 6);
+    const pool = shuffleArray(fromPrev.concat(shuffleArray(olderWords).slice(0, 6 - fromPrev.length)));
+    if (pool.length < 3){ wrap.style.display = 'none'; return; }
+
+    const quizData = pool.map(w => {
+      const pos = guessPos(w.de);
+      let sameKind = GLOSSARY.filter(g => g.uk !== w.uk && guessPos(g.de) === pos);
+      if(sameKind.length < 2) sameKind = GLOSSARY.filter(g => g.uk !== w.uk);
+      const distractors = shuffleArray(sameKind).slice(0, 2).map(g => g.uk);
+      return { q: w.de, opts: [w.uk, ...distractors], correct: w.uk };
+    });
+    buildQuiz('dz-vocab', quizData);
+  })();
+
+  // Üb. 1: Richtig / Falsch (правильно: R,F,R,R,F,F; позиції correct: 1,2,2,1,1,2)
+  buildQuiz('ub1-quiz', [
+    {q: "Felix hat sich sofort für das Experiment gemeldet.", opts: ["Richtig", "Falsch"], correct: "Richtig"},
+    {q: "Felix hat sich einen neuen Wecker gekauft.", opts: ["Richtig", "Falsch"], correct: "Falsch"},
+    {q: "Am Dienstag ist Felix zu spät zur Schule gekommen.", opts: ["Falsch", "Richtig"], correct: "Richtig"},
+    {q: "Ab Mittwoch hatte Felix abends mehr Zeit für andere Dinge.", opts: ["Richtig", "Falsch"], correct: "Richtig"},
+    {q: "Seine Freunde haben ihn jeden Tag zum Fußball abgeholt.", opts: ["Falsch", "Richtig"], correct: "Falsch"},
+    {q: "Nach dem Experiment benutzt Felix sein Handy gar nicht mehr.", opts: ["Richtig", "Falsch"], correct: "Falsch"}
+  ]);
+
+  // Üb. 2: Brieffreunde — Zuordnung (B — зайве оголошення)
+  wireBlanks('ub2');
+
+  // Üb. 3: Bibliotheksordnung (позиції correct: 1,2,3,1,2,3)
+  buildQuiz('ub3-quiz', [
+    {q: "Kann man in den Ferien Bücher ausleihen?", opts: ["Nein, die Bibliothek ist in den Ferien geschlossen.", "Ja, aber nur vormittags.", "Ja, montags bis freitags."], correct: "Nein, die Bibliothek ist in den Ferien geschlossen."},
+    {q: "Anna hat ihren Leseausweis verloren. Was soll sie tun?", opts: ["Sie kann keine Bücher mehr ausleihen.", "Sie bekommt im Sekretariat für 2 Euro einen neuen.", "Sie bekommt kostenlos einen neuen."], correct: "Sie bekommt im Sekretariat für 2 Euro einen neuen."},
+    {q: "Was darf man NICHT mit nach Hause nehmen?", opts: ["einen Roman", "ein Sachbuch", "ein Wörterbuch"], correct: "ein Wörterbuch"},
+    {q: "Max gibt ein Buch fünf Tage zu spät zurück. Wie viel muss er bezahlen?", opts: ["50 Cent", "10 Cent", "2 Euro"], correct: "50 Cent"},
+    {q: "Wofür darf man die Computer in der Bibliothek benutzen?", opts: ["für Computerspiele", "für Hausaufgaben und Referate", "so lange man will"], correct: "für Hausaufgaben und Referate"},
+    {q: "Was ist im Lesesaal erlaubt?", opts: ["Wasser trinken", "telefonieren", "leise sprechen"], correct: "leise sprechen"}
+  ]);
+
+  // Üb. 4: Buchtipp (позиції correct: 1,2,1,3,2,1)
+  buildQuiz('ub4-quiz', [
+    {q: "Zu welcher Gattung gehört das Buch?", opts: ["Krimi", "Fantasy", "Liebesgeschichte"], correct: "Krimi"},
+    {q: "Warum hat Sofia das Buch so schnell gelesen?", opts: ["Das Buch ist sehr kurz.", "Das Buch war so spannend.", "Sie musste es schnell zurückgeben."], correct: "Das Buch war so spannend."},
+    {q: "Wie ist Lilly am Anfang der Geschichte?", opts: ["schüchtern", "mutig", "listig"], correct: "schüchtern"},
+    {q: "Was passiert im Dorf?", opts: ["Die alte Mühle brennt ab.", "Lillys Eltern verschwinden.", "Fahrräder verschwinden."], correct: "Fahrräder verschwinden."},
+    {q: "Was hat Sofia nicht so gut gefallen?", opts: ["Das Ende ist traurig.", "Der Anfang ist etwas langsam.", "Das Buch ist zu lang."], correct: "Der Anfang ist etwas langsam."},
+    {q: "Warum soll man nicht zu lange warten?", opts: ["Viele Schüler wollen das Buch ausleihen.", "Die Bibliothek schließt bald.", "Das Buch gibt es bald nicht mehr im Laden."], correct: "Viele Schüler wollen das Buch ausleihen."}
+  ]);
+
+  // 12-бальна шкала лише за автоматичні вправи (без балів учителя):
+  // крок ≈ 8 %, 12 балів — від 95 %.
+  const LESEN_SCALE = [[95, 12], [88, 11], [80, 10], [72, 9], [64, 8], [56, 7], [48, 6], [40, 5], [32, 4], [24, 3], [16, 2], [0, 1]];
+
+  // Фінальна панель зі штампами (іконки — чотири модулі семестру)
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['📖','📵','✉️','📋','🔍']);
+    renderTestResult('testResult', { label: 'Üb. 1–4', scale: LESEN_SCALE });
+  });
+  document.getElementById('restart-all').addEventListener('click', () => {
+    if (confirm('Усі відповіді зітруться. Почати спочатку?')) location.reload();
+  });
+</script>
+</body>
+</html>
