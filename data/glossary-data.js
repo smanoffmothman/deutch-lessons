@@ -1676,5 +1676,17 @@ const GLOSSARY = [
   {de: "Silvester", uk: "Новий рік (ніч на 31 грудня)", klas: "7", modul: "D", lektion: 17},
   {de: "das Halbjahr (die Halbjahre)", uk: "півріччя", klas: "7", modul: "D", lektion: 17},
   {de: "Schreib mir bald!", uk: "Напиши мені швидше!", klas: "7", modul: "D", lektion: 17},
-  {de: "der Feiertag (die Feiertage) (Frohe Feiertage!)", uk: "свято, святковий день (Веселих свят!)", klas: "7", modul: "D", lektion: 17}
+  {de: "der Feiertag (die Feiertage) (Frohe Feiertage!)", uk: "свято, святковий день (Веселих свят!)", klas: "7", modul: "D", lektion: 17},
+  {de: "die Ausleihtheke (die Ausleihtheken)", uk: "стійка видачі книжок", klas: "8", modul: "C", lektion: 16},
+  {de: "der Leseausweis (die Leseausweise)", uk: "читацький квиток", klas: "8", modul: "C", lektion: 16},
+  {de: "die Leihfrist (die Leihfristen)", uk: "термін, на який видають книжку", klas: "8", modul: "C", lektion: 16},
+  {de: "verlängern (die Leihfrist verlängern)", uk: "продовжувати (термін видачі)", klas: "8", modul: "C", lektion: 16},
+  {de: "zurückgeben (trennbar) (gab zurück, hat zurückgegeben)", uk: "повертати", klas: "8", modul: "C", lektion: 16},
+  {de: "die Gebühr (die Gebühren)", uk: "плата, збір", klas: "8", modul: "C", lektion: 16},
+  {de: "das Sachbuch (die Sachbücher)", uk: "науково-популярна книжка", klas: "8", modul: "C", lektion: 16},
+  {de: "der Klappentext (die Klappentexte)", uk: "анотація на обкладинці книжки", klas: "8", modul: "C", lektion: 16},
+  {de: "der Hausmeister / die Hausmeisterin (die Hausmeister / die Hausmeisterinnen)", uk: "завгосп (доглядач шкільної будівлі)", klas: "8", modul: "C", lektion: 16},
+  {de: "der Schlüssel (die Schlüssel)", uk: "ключ", klas: "8", modul: "C", lektion: 16},
+  {de: "der Hinweis (die Hinweise)", uk: "підказка", klas: "8", modul: "C", lektion: 16},
+  {de: "eingeschlossen sein", uk: "бути замкненим усередині", klas: "8", modul: "C", lektion: 16}
 ];

@@ -1588,5 +1588,17 @@ const LESSONS = [
     opys: "Підсумкова перевірна робота за І семестр з письма: учень витягує одну з восьми карток (по дві на модуль: свята в родині, допомога вдома, улюблена страва, покупки, моя школа, шкільна поїздка, спорт у моєму житті, спортивний кумир) і пише відповідь-e-mail німецькому другові (70–90 слів) з лічильником слів і чеклістом. Оцінює вчитель за 4 критеріями × 3 бали; текст і картка — у звіті-PDF для Classroom.",
     file: "klas-7/modul-d/lektion-17.html",
     dz: "Keine Hausaufgabe – nächstes Mal besprechen wir die Kontrollarbeiten und wiederholen, was wir im Halbjahr gelernt haben."
+  },
+  {
+    klas: "8",
+    modul: "C",
+    lektion: 16,
+    nazva: "Escape-Room: Eingeschlossen in der Schulbibliothek",
+    opys: "Квест замість проєкту «Шкільна бібліотека»: клас зачинило в бібліотеці — читаємо записку з правилами видачі книжок (der Leseausweis, die Leihfrist, verlängern, zurückgeben, die Gebühr), розставляємо книжки на полиці за анотаціями (Krimi, Fantasy, Sachbuch), вставляємо відносні займенники в лист бібліотечного привида (der, den, dessen, mit dem) і телефонуємо завгоспу з um … zu та відносним реченням; у Zusatz — кросворд модуля.",
+    file: "klas-8/modul-c/lektion-16.html",
+    nove: true,
+    gram: ["relativsaetze", "infinitiv-um-zu", "modalverben"],
+    hook: "undu",
+    dz: "Ein Flyer für unsere Schulbibliothek: Gestalte (auf Papier oder digital) einen Flyer „Komm in unsere Schulbibliothek!“ für die Schülerinnen und Schüler der 5. Klassen. 1) Schreib die Öffnungszeiten und sag, was man dort ausleihen kann. 2) Erkläre die Ausleihe wie auf dem Zettel in Üb. 1: Leseausweis, Leihfrist, verlängern, zurückgeben (mindestens drei dieser Wörter). 3) Schreib drei Regeln mit „man darf“ / „man darf nicht“. 4) „Buch des Monats“: Stell ein Buch vor – Titel, Autor/in, Gattung und ein kurzer Klappentext (2–3 Sätze) mit mindestens einem Relativsatz (z. B. „Das ist ein Krimi über ein Mädchen, das …“). 5) Erfinde einen Slogan für die Bibliothek. 6) Lern die neuen Wörter."
   }
 ];

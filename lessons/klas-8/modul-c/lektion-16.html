@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 16 · Modul C · Escape-Room: Eingeschlossen in der Schulbibliothek</title>
+<link rel="stylesheet" href="../../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../../assets/site-nav.js"></script>
+<script>
+  renderSiteNav('siteNav', { root: '../../../', active: 'klasy' });
+  renderCrumbs('crumbs', [
+    {label: 'Головна', href: '../../../index.html'},
+    {label: 'Уроки', href: '../../../klasy/index.html'},
+    {label: 'Клас 8'},
+    {label: 'Урок 16: Escape-Room in der Schulbibliothek'}
+  ]);
+</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">LEKTION 16 · MODUL C</span>
+        <h1>Escape-Room: Eingeschlossen in der Schulbibliothek</h1>
+        <p class="sub">Квест замість проєкту: клас випадково зачинили в шкільній бібліотеці. Щоб вибратися, проходимо чотири кімнати — читаємо правила видачі книжок, розставляємо книжки за анотаціями, розгадуємо лист бібліотечного привида з відносними реченнями й телефонуємо завгоспу.</p>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="start" aria-selected="true">Start</button>
+    <button class="tab-btn" data-tab="dz">Hausaufgabe</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Die Ausleihtheke</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Das Bücherregal</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Der Brief vom Geist</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Der Ausgang</button>
+    <button class="tab-btn" data-tab="ub5">Üb. 5 · Der geheime Raum</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== ПАНЕЛЬ: вступ ===== -->
+    <section class="panel active" id="panel-start">
+      <p class="section-label">Willkommen an Bord</p>
+      <h2 class="panel-title">Hilfe, die Tür ist zu!</h2>
+      <div class="card">
+        <p>Es ist Freitag, 17 Uhr. Eure Klasse sitzt noch in der Schulbibliothek und sucht Bücher für ein Projekt. Plötzlich geht das Licht aus – und die Tür ist abgeschlossen! Die Bibliothekarin ist schon nach Hause gegangen. Ihr seid eingeschlossen … Aber keine Panik: Überall in der Bibliothek liegen Hinweise. Löst die Rätsel in vier Räumen, findet den Schlüssel und ruft den Hausmeister an. Dann seid ihr frei!</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          П'ятниця, 17:00. Ваш клас ще сидить у шкільній бібліотеці й шукає книжки для проєкту. Раптом гасне світло — і двері замкнено! Бібліотекарка вже пішла додому. Вас зачинили… Але без паніки: по всій бібліотеці розкидано підказки. Розгадайте загадки в чотирьох кімнатах, знайдіть ключ і зателефонуйте завгоспу. Тоді ви вільні!
+        </div>
+      </div>
+
+      <div id="hook"></div>
+
+      <div id="lz-start"></div>
+
+      <div class="dog-tip">
+        <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#DE9E3B"/></svg>
+        <p class="bubble">Wuff! Ich habe eine Taschenlampe. Kommt mit – wir finden den Ausgang! 🔦🔑</p>
+      </div>
+    </section>
+
+    <!-- ===== ПАНЕЛЬ: перевірка домашнього завдання (dz уроку 8-C-15) ===== -->
+    <section class="panel" id="panel-dz">
+      <p class="section-label">Hausaufgabenkontrolle</p>
+      <h2 class="panel-title">Перевірка домашнього завдання</h2>
+      <div class="ua-note">
+        Минулого уроку було задано: плакат про Лорелею — вивчити напам'ять першу строфу вірша Гейне; знайти інформацію про скелю Лорелеї (де вона, яка заввишки, чому це місце на Рейні було небезпечним); знайти інший твір про Лорелею (назва, автор, рік, 2–3 речення про зміст); зробити плакат або 4–5 слайдів для презентації на 1–2 хвилини (з двома дієсловами в Präteritum і одним відносним реченням).
+      </div>
+
+      <div id="dz-check">
+        <div class="card" style="margin-top:18px;">
+          <p class="section-label" style="margin:0 0 6px;">Teil A · Der Loreley-Felsen</p>
+          <p class="lead">Перевір, що ти знайшов (знайшла) про скелю.</p>
+          <div id="hw-quiz"></div>
+        </div>
+
+        <div class="card">
+          <p class="section-label" style="margin:0 0 6px;">Teil B · Die erste Strophe</p>
+          <p class="lead">Допиши слова першої строфи — напам'ять, не підглядаючи у вірш!</p>
+          <div id="hw-ct"></div>
+        </div>
+
+        <div class="card tinted-mustard">
+          <p class="section-label" style="margin:0 0 6px;">Teil C · Präsentationen</p>
+          <p style="margin:0;">Präsentiert eure Plakate (1–2 Minuten) und sagt die erste Strophe auswendig auf. Die Klasse hört zu und sagt danach: „Mir gefällt das Plakat von …, weil …“ Wessen Plakat gefällt der Klasse am besten?</p>
+          <div class="ua-note">
+            <span class="ua-label">🇺🇦 У класі</span>
+            Презентуйте свої плакати (1–2 хвилини) і розкажіть першу строфу напам'ять. Клас слухає, а потім каже: «Mir gefällt das Plakat von …, weil …». Чий плакат найбільше сподобається класу?
+          </div>
+          <div class="ua-note">
+            <span class="ua-label">Удома</span>
+            Не був (не була) на уроці або відповідаєш дистанційно? Запиши, як ти розповідаєш першу строфу напам'ять, і прикріпи файл у Google Classroom разом з фото плаката.
+          </div>
+          <div id="hw-rec" style="margin-top:12px;"></div>
+        </div>
+      </div>
+
+      <div class="card" id="dz-vocab-wrap" style="margin-top:18px;">
+        <p class="section-label" style="margin:0 0 6px;">Wörter-Check</p>
+        <p class="lead">Перевір слова з минулих уроків.</p>
+        <div id="dz-vocab"></div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 1: Raum 1 — Die Ausleihtheke ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1 · Raum 1</p>
+      <h2 class="panel-title">Ein Zettel an der Ausleihtheke</h2>
+      <p class="lead">На столі видачі книжок лежить записка бібліотекарки. Прочитай її при світлі ліхтарика — у ній захована підказка, де шукати далі. Потім дай відповіді на запитання.</p>
+
+      <div class="mail-window">
+        <div class="mail-titlebar">📌 Liebe Leserinnen und Leser!</div>
+        <div class="mail-body">
+          <p>Hier sind die wichtigsten Infos zur Ausleihe in unserer Schulbibliothek:</p>
+          <p>📇 Ohne <b>Leseausweis</b> kann man keine Bücher ausleihen. Den Leseausweis bekommt ihr kostenlos an der Theke.</p>
+          <p>📅 Die <b>Leihfrist</b> ist zwei Wochen. Ihr habt das Buch noch nicht zu Ende gelesen? Dann könnt ihr die Leihfrist einmal um zwei Wochen <b>verlängern</b> – an der Theke oder online.</p>
+          <p>📦 Bitte <b>gebt</b> die Bücher pünktlich <b>zurück</b>. Ist die Bibliothek geschlossen, legt sie in die Rückgabebox neben der Tür.</p>
+          <p>🪙 Wer ein Buch zu spät zurückgibt, zahlt eine kleine <b>Gebühr</b>: 10 Cent pro Tag.</p>
+          <p>📖 Lexika und <b>Sachbücher</b> mit einem roten Punkt darf man nicht ausleihen – man liest sie nur im Lesesaal.</p>
+          <p>Viel Spaß beim Lesen!<br>Eure Bibliothekarin, Frau Lindner</p>
+          <p><em>P.S. Ich habe meinen Ersatzschlüssel versteckt – im Regal, wo die Bücher über Vulkane stehen. 😉</em></p>
+        </div>
+      </div>
+
+      <div class="ua-note">
+        <span class="ua-label">Корисні слова</span>
+        <b>die Ausleihtheke</b> — стійка видачі книжок · <b>der Leseausweis</b> — читацький квиток · <b>die Leihfrist</b> — термін, на який видають книжку · <b>verlängern</b> — продовжувати · <b>zurückgeben</b> — повертати · <b>die Gebühr</b> — плата, збір · <b>das Sachbuch</b> — науково-популярна книжка · <b>der Ersatzschlüssel</b> — запасний ключ.
+      </div>
+
+      <div id="ub1-quiz" style="margin-top:16px;"></div>
+
+      <div class="card tinted-teal" style="margin-top:16px;">
+        <p style="margin:0;">🔓 <b>Raum 1 geschafft!</b> Der Hinweis im P.S. führt euch zum Bücherregal. Weiter zu Raum 2!</p>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 2: Raum 2 — Das Bücherregal ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2 · Raum 2</p>
+      <h2 class="panel-title">Chaos im Regal</h2>
+      <p class="lead">Ой! Хтось вивалив книжки з полиць. Ключ лежить там, де стоять книжки про вулкани, — але спершу треба навести лад. Прочитай анотації (Klappentexte) і розстав книжки на правильні полиці.</p>
+      <div class="card" id="ub2-sort"></div>
+      <div class="ua-note">
+        <span class="ua-label">Запам'ятай</span>
+        <b>der Klappentext</b> — коротка анотація на звороті обкладинки: з неї одразу видно, про що книжка і якого вона жанру. <b>das Sachbuch</b> — книжка не з вигаданою історією, а з фактами: про природу, техніку, історію.
+      </div>
+
+      <div class="card tinted-teal" style="margin-top:16px;">
+        <p style="margin:0;">🔑 <b>Raum 2 geschafft!</b> Hinter dem Sachbuch über Vulkane liegt … kein Schlüssel, sondern ein alter Brief! Weiter zu Raum 3!</p>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 3: Raum 3 — Der Brief vom Geist ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3 · Raum 3</p>
+      <h2 class="panel-title">Ein Brief vom Bibliotheksgeist</h2>
+      <p class="lead">A) Лист від привида бібліотеки дуже старий — деякі слова стерлися. Встав відносні займенники. Три картки зайві.</p>
+      <div class="card" id="ub3-bank"></div>
+      <div class="ua-note">
+        <span class="ua-label">Правило</span>
+        Відносний займенник має рід і число того слова, до якого належить, а відмінок — з власного речення: <em>der Geist, <b>der</b> hier arbeitet</em> (Nom.) · <em>der Dichter, <b>den</b> ich liebe</em> (Akk.) · <em>das Buch, <b>dessen</b> Titel …</em> (чий?) · <em>der Schlüssel, <b>mit dem</b> …</em> (Dat. після прийменника). Дієслово — у кінці речення.
+      </div>
+
+      <p class="lead" style="margin-top:20px;">B) Яку книжку шукає привид? Знайди її — і отримаєш ключ.</p>
+      <div id="ub3-quiz"></div>
+
+      <div class="card tinted-teal" style="margin-top:16px;">
+        <p style="margin:0;">🗝️ <b>Raum 3 geschafft!</b> Ihr legt das Buch auf den Tisch – und plötzlich liegt dort ein Schlüssel und ein Zettel mit einer Telefonnummer: „Hausmeister Herr Schulz“. Weiter zu Raum 4!</p>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 4: Raum 4 — Der Ausgang ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4 · Raum 4</p>
+      <h2 class="panel-title">Anruf beim Hausmeister</h2>
+      <p class="lead">Ключ підходить лише до внутрішніх дверей, а вхідні може відчинити тільки завгосп. Зателефонуй панові Шульцу й обери доречні та граматично правильні відповіді.</p>
+      <div class="card" id="ub4-chat"></div>
+      <div class="ua-note">
+        <span class="ua-label">Корисні слова</span>
+        <b>der Hausmeister</b> — завгосп (доглядач шкільної будівлі) · <b>eingeschlossen sein</b> — бути замкненим усередині · <b>der Schlüssel</b> — ключ · <b>der Hinweis</b> — підказка.
+      </div>
+
+      <div class="card tinted-teal" style="margin-top:16px;">
+        <p style="margin:0;">🚪 <b>Geschafft – ihr seid frei!</b> Herr Schulz schließt die Tür auf. Und wer noch Lust hat: In der Bibliothek gibt es noch einen geheimen Raum … (Üb. 5 – Zusatz)</p>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 5: Zusatz — Der geheime Raum ===== -->
+    <section class="panel" id="panel-ub5" data-zusatz>
+      <p class="section-label">Üb. 5 · Zusatz</p>
+      <h2 class="panel-title">Der geheime Raum: das Kreuzworträtsel</h2>
+      <p class="lead">Для найсміливіших: у таємній кімнаті на стіні — кросворд зі слів нашого модуля «Література». Розгадай його!</p>
+      <div class="card" id="ub5-kw"></div>
+    </section>
+
+    <!-- ===== ПРИКІНЦЕВА ПАНЕЛЬ ===== -->
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+
+      <div id="lz-check"></div>
+
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">Hausaufgabe für nächstes Mal</p>
+        <p>Ein Flyer für unsere Schulbibliothek: Gestalte (auf Papier oder digital) einen Flyer „Komm in unsere Schulbibliothek!“ für die Schülerinnen und Schüler der 5. Klassen. 1) Schreib die Öffnungszeiten und sag, was man dort ausleihen kann. 2) Erkläre die Ausleihe wie auf dem Zettel in Üb. 1: Leseausweis, Leihfrist, verlängern, zurückgeben (mindestens drei dieser Wörter). 3) Schreib drei Regeln mit „man darf“ / „man darf nicht“. 4) „Buch des Monats“: Stell ein Buch vor – Titel, Autor/in, Gattung und ein kurzer Klappentext (2–3 Sätze) mit mindestens einem Relativsatz (z. B. „Das ist ein Krimi über ein Mädchen, das …“). 5) Erfinde einen Slogan für die Bibliothek. 6) Lern die neuen Wörter.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Флаєр для нашої шкільної бібліотеки: оформи (на папері або в цифровому вигляді) флаєр «Приходь до нашої шкільної бібліотеки!» для п'ятикласників. 1) Напиши години роботи й про те, що там можна взяти почитати. 2) Поясни правила видачі книжок, як у записці з Üb. 1: читацький квиток, термін видачі, продовжити, повернути (щонайменше три з цих слів). 3) Напиши три правила з «man darf» / «man darf nicht». 4) «Книжка місяця»: представ книжку — назва, автор/ка, жанр і коротка анотація (2–3 речення) щонайменше з одним відносним реченням (напр. «Das ist ein Krimi über ein Mädchen, das …»). 5) Придумай слоган для бібліотеки. 6) Вивчи нові слова.
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Wörter zum Lernen</p>
+        <div class="chip-row" id="vocabChips"></div>
+      </div>
+
+      <div class="card" id="lessonGramWrap">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="lessonGram"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script src="../../../data/glossary-data.js"></script>
+<script src="../../../data/lessons-data.js"></script>
+<script src="../../../data/grammar-data.js"></script>
+<script src="../../../assets/lesson-interactions.js"></script>
+<script>
+  const LEKTION_KLAS = "8", LEKTION_MODUL = "C", LEKTION_LEKTION = 16;
+  const LEKTION_PREV_LEKTION = 15;
+
+  // ===== Цілі уроку «Ich kann …» (Start) + самооцінка-світлофор (Fertig!) =====
+  const LERNZIELE = [
+    {de: "Ich kann die Regeln für die Ausleihe in einer Bibliothek verstehen.", uk: "Я можу зрозуміти правила видачі книжок у бібліотеці."},
+    {de: "Ich kann an einem Klappentext erkennen, was für ein Buch das ist.", uk: "Я можу за анотацією зрозуміти, що це за книжка."},
+    {de: "Ich kann Personen und Bücher mit Relativsätzen beschreiben.", uk: "Я можу описати людей і книжки за допомогою відносних речень."}
+  ];
+  buildLernziele('lz-start', 'lz-check', LERNZIELE);
+
+  // ===== Хук входу (тип undu — поле hook у lessons-data.js) =====
+  buildHook('hook', {type: 'undu',
+    q: "Stell dir vor: Du bist abends allein in der Schulbibliothek eingeschlossen. Was machst du zuerst?",
+    uk: "Уяви: тебе ввечері самого (саму) зачинили в шкільній бібліотеці. Що ти зробиш насамперед?",
+    words: "10"});
+
+  (function renderLessonVocab(){
+    const box = document.getElementById('vocabChips');
+    if (!box || typeof GLOSSARY === 'undefined') return;
+    const words = GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_LEKTION
+    );
+    if (words.length === 0){
+      box.innerHTML = '<p class="empty-note">Слова для цього уроку ще не додані в глосарій.</p>';
+      return;
+    }
+    box.innerHTML = words.map(w =>
+      '<span class="chip static">' + w.de + ' — ' + w.uk + '</span>'
+    ).join('');
+  })();
+
+  // ===== Граматика до цього уроку у вкладці Fertig (поле gram у lessons-data.js) =====
+  (function renderLessonGrammar(){
+    const wrap = document.getElementById('lessonGramWrap');
+    const box = document.getElementById('lessonGram');
+    if (!wrap || !box) return;
+    const hide = () => { wrap.style.display = 'none'; };
+    if (typeof LESSONS === 'undefined' || typeof GRAMMAR === 'undefined') return hide();
+    const me = LESSONS.find(l => l.klas === LEKTION_KLAS && l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+    const topics = ((me && me.gram) || []).map(id => GRAMMAR.find(t => t.id === id)).filter(t => t && t.opublikovano > 0);
+    if (topics.length === 0) return hide();
+    const src = document.querySelector('script[src$="data/grammar-data.js"]').getAttribute('src');
+    const root = src.slice(0, src.length - 'data/grammar-data.js'.length);
+    box.innerHTML = topics.map(t =>
+      '<a class="gram-link" href="' + root + 'gramatyka/temy/' + t.id + '.html">'
+      + '<span class="k">' + t.uk + '</span>' + t.tema + '</a>'
+    ).join('');
+  })();
+
+  // ---------- Груба евристика частини мови за виглядом "de" (для пасток у Wörter-Check) ----------
+  function guessPos(de){
+    var base = (de || '').replace(/\([^)]*\)/g, '').trim();
+    if(/^(der|die|das)(\/(der|die|das))?\s/.test(base)) return 'noun';
+    if(/^sich\s/.test(base)) return 'verb';
+    if(/^am\s/.test(base)) return 'other';
+    if(/\(\+(Gen|Dat|Akk)\.?\)/.test(de)) return 'prep';
+    var words = base.split(/\s+/);
+    var last = words[words.length - 1];
+    if(/(en|ern|eln)$/.test(last) && last === last.toLowerCase()) return 'verb';
+    return 'other';
+  }
+
+  // ===== Wörter-Check: до 4 слів попереднього уроку + слова з 2–5 уроків тому =====
+  (function renderDzVocabCheck(){
+    const wrap = document.getElementById('dz-vocab-wrap');
+    const box = document.getElementById('dz-vocab');
+    if (!wrap || !box || typeof GLOSSARY === 'undefined') return;
+    const same = (w, l) => w.klas === l.klas && w.modul === l.modul && w.lektion === l.lektion;
+    const prevWords = LEKTION_PREV_LEKTION ? GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_PREV_LEKTION
+    ) : [];
+    let olderWords = [];
+    if (typeof LESSONS !== 'undefined'){
+      const mine = LESSONS.filter(l => l.klas === LEKTION_KLAS);
+      const idx = mine.findIndex(l => l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+      if (idx > 0){
+        const older = mine.slice(Math.max(0, idx - 5), idx)
+          .filter(l => !(l.modul === LEKTION_MODUL && l.lektion === LEKTION_PREV_LEKTION));
+        olderWords = GLOSSARY.filter(w => older.some(l => same(w, l)));
+      }
+    }
+    const fromPrev = shuffleArray(prevWords).slice(0, olderWords.length ? 4 : 6);
+    const pool = shuffleArray(fromPrev.concat(shuffleArray(olderWords).slice(0, 6 - fromPrev.length)));
+    if (pool.length < 3){ wrap.style.display = 'none'; return; }
+
+    const quizData = pool.map(w => {
+      const pos = guessPos(w.de);
+      let sameKind = GLOSSARY.filter(g => g.uk !== w.uk && guessPos(g.de) === pos);
+      if(sameKind.length < 2) sameKind = GLOSSARY.filter(g => g.uk !== w.uk);
+      const distractors = shuffleArray(sameKind).slice(0, 2).map(g => g.uk);
+      return { q: w.de, opts: [w.uk, ...distractors], correct: w.uk };
+    });
+    buildQuiz('dz-vocab', quizData);
+  })();
+
+  // ===== Hausaufgabe, Teil A: Fakten zum Loreley-Felsen =====
+  buildQuiz('hw-quiz', [
+    {q: "Wo liegt der Loreley-Felsen?", opts: ["am Rhein bei St. Goarshausen in Rheinland-Pfalz", "an der Donau bei Passau in Bayern", "an der Elbe bei Dresden in Sachsen"], correct: "am Rhein bei St. Goarshausen in Rheinland-Pfalz"},
+    {q: "Wie hoch ist der Felsen über dem Rhein?", opts: ["etwa 32 Meter", "etwa 1320 Meter", "etwa 132 Meter"], correct: "etwa 132 Meter"},
+    {q: "Warum war diese Stelle am Rhein für Schiffer gefährlich?", opts: ["Dort war das Wasser im Winter immer gefroren.", "Der Rhein ist dort eng und macht eine scharfe Kurve, im Wasser gibt es Felsen.", "Dort wohnten viele Piraten."], correct: "Der Rhein ist dort eng und macht eine scharfe Kurve, im Wasser gibt es Felsen."}
+  ]);
+
+  // ===== Hausaufgabe, Teil B: erste Strophe auswendig =====
+  buildCTest('hw-ct', {
+    mode: "first",
+    text: "Ich weiß nicht, was soll es {bedeuten}, / dass ich so {traurig} bin; / ein {Märchen} aus alten Zeiten, / das kommt mir nicht aus dem {Sinn}."
+  });
+
+  // ===== Hausaufgabe, Teil C: Aufnahme (nicht im Punktestand) =====
+  buildRecorder('hw-rec', {max: 90, label: 'Loreley Strophe 1'});
+
+  // ===== Üb. 1: Zettel an der Ausleihtheke =====
+  buildQuiz('ub1-quiz', [
+    {q: "Was braucht man, um Bücher auszuleihen?", opts: ["einen Leseausweis", "10 Cent", "einen Schlüssel"], correct: "einen Leseausweis"},
+    {q: "Du hast ein Buch nach zwei Wochen noch nicht zu Ende gelesen. Was kannst du machen?", opts: ["Ich lege es in die Rückgabebox.", "Ich bezahle 10 Cent.", "Ich verlängere die Leihfrist an der Theke oder online."], correct: "Ich verlängere die Leihfrist an der Theke oder online."},
+    {q: "Max gibt sein Buch fünf Tage zu spät zurück. Wie hoch ist die Gebühr?", opts: ["10 Cent", "50 Cent", "5 Euro"], correct: "50 Cent"},
+    {q: "Ein Sachbuch hat einen roten Punkt. Was bedeutet das?", opts: ["Man darf es nur im Lesesaal lesen.", "Man darf es vier Wochen ausleihen.", "Das Buch ist kaputt."], correct: "Man darf es nur im Lesesaal lesen."}
+  ]);
+
+  // ===== Üb. 2: Bücher nach Klappentext sortieren =====
+  buildSort('ub2-sort', {
+    buckets: ["🔍 Krimis", "🐉 Fantasy", "🌋 Sachbücher"],
+    items: [
+      {t: "Wer hat das Bild aus dem Stadtmuseum gestohlen? Kommissarin Berg hat nur eine Spur: einen roten Handschuh.", b: "🔍 Krimis"},
+      {t: "Jeden Tag fehlt Geld in der Klassenkasse. Drei Freunde gründen ein Detektivbüro und suchen den Dieb.", b: "🔍 Krimis"},
+      {t: "Ein kleiner Drache hat Angst vor dem Fliegen – bis er ein Mädchen trifft, das zaubern kann.", b: "🐉 Fantasy"},
+      {t: "Hinter dem alten Schrank liegt eine geheime Welt, in der die Tiere sprechen und die Bäume wandern.", b: "🐉 Fantasy"},
+      {t: "Wie entstehen Vulkane? Warum sind sie gefährlich? Ein Buch mit vielen Fotos, Karten und Experimenten.", b: "🌋 Sachbücher"},
+      {t: "Wie funktioniert das Internet? Antworten auf 100 Fragen, die Kinder oft stellen.", b: "🌋 Sachbücher"}
+    ]
+  });
+
+  // ===== Üb. 3 A: Brief vom Bibliotheksgeist (Relativpronomen) =====
+  buildWordBank('ub3-bank', {
+    text: "Liebe Leserinnen und Leser,\n\n" +
+          "ich bin Herr Blatt, der Geist eines Bibliothekars, [der] hier vor hundert Jahren gearbeitet hat. Ich suche seit vielen Jahren ein Buch, [dessen] Titel ich leider vergessen habe. " +
+          "Darin steht ein Gedicht über eine schöne junge Frau, [die] auf einem Felsen am Rhein sitzt und singt. " +
+          "Der Dichter, [den] ich so liebe, wurde 1797 in Düsseldorf geboren.\n\n" +
+          "Findet das Buch und legt es auf den Tisch! Dann bekommt ihr den Schlüssel, [mit dem] ihr die nächste Tür öffnen könnt.\n\n" +
+          "Euer Herr Blatt 👻",
+    extra: ["deren", "denen", "das"]
+  });
+
+  // ===== Üb. 3 B: Welches Buch sucht der Geist? =====
+  buildQuiz('ub3-quiz', [
+    {q: "Welches Buch sucht Herr Blatt?", opts: ["„Kobsar“ von Taras Schewtschenko", "„Buch der Lieder“ von Heinrich Heine", "„Kinder- und Hausmärchen“ der Brüder Grimm"], correct: "„Buch der Lieder“ von Heinrich Heine"}
+  ]);
+
+  // ===== Üb. 4: Telefonat mit dem Hausmeister =====
+  buildChat('ub4-chat', {
+    partner: "Herr Schulz",
+    steps: [
+      {them: "Hallo? Hier Schulz, Hausmeister. Wer ist da?"},
+      {you: ["Guten Appetit, Herr Schulz! Wir lesen gern Krimis.", "Hallo, Herr Schulz! Hier ist die Klasse 8. Wir sind in der Schulbibliothek eingeschlossen!", "Hallo! Ich möchte die Leihfrist verlängern."], correct: 1},
+      {them: "Eingeschlossen? Was macht ihr denn so spät noch in der Bibliothek?"},
+      {you: ["Wir sind hier, um Bücher für unser Projekt zu suchen.", "Wir sind hier, um Bücher für unser Projekt suchen.", "Wir sind hier, um zu Bücher für unser Projekt suchen."], correct: 0, hint: "um … zu + Infinitiv у кінці"},
+      {them: "Ach so! Ich komme sofort mit dem Schlüssel. Und sagt mal: Welches Buch habt ihr dem Geist gegeben? 😄"},
+      {you: ["Das „Buch der Lieder“, der Heinrich Heine geschrieben hat.", "Das „Buch der Lieder“, das Heinrich Heine hat geschrieben.", "Das „Buch der Lieder“, das Heinrich Heine geschrieben hat."], correct: 2, hint: "відносне речення: займенник і порядок слів"},
+      {them: "Super! In fünf Minuten bin ich da. Und morgen erzählt ihr mir die ganze Geschichte!"}
+    ]
+  });
+
+  // ===== Üb. 5 (Zusatz): Kreuzworträtsel =====
+  buildCrossword('ub5-kw', [
+    ["Schlüssel", "ключ (der)"],
+    ["Regal", "полиця, стелаж (das)"],
+    ["Krimi", "детектив (der)"],
+    ["Gedicht", "вірш (das)"],
+    ["Leihfrist", "термін, на який видають книжку (die)"],
+    ["Sachbuch", "науково-популярна книжка (das)"],
+    ["Hausmeister", "завгосп (der)"],
+    ["Märchen", "казка (das)"]
+  ]);
+
+  // Фінальна панель зі штампами
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['📇','📚','👻','📞','🔑']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+</script>
+</body>
+</html>
