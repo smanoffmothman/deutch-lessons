@@ -1587,6 +1587,6 @@ const LESSONS = [
     nazva: "Перевірна робота. Письмо",
     opys: "Підсумкова перевірна робота за І семестр з письма: учень витягує одну з восьми карток (по дві на модуль: свята в родині, допомога вдома, улюблена страва, покупки, моя школа, шкільна поїздка, спорт у моєму житті, спортивний кумир) і пише відповідь-e-mail німецькому другові (70–90 слів) з лічильником слів і чеклістом. Оцінює вчитель за 4 критеріями × 3 бали; текст і картка — у звіті-PDF для Classroom.",
     file: "klas-7/modul-d/lektion-17.html",
-    dz: "Keine Hausaufgabe – nächstes Mal besprechen wir die Kontrollarbeiten und wiederholen den Stoff aus dem Halbjahr."
+    dz: "Keine Hausaufgabe – nächstes Mal besprechen wir die Kontrollarbeiten und wiederholen, was wir im Halbjahr gelernt haben."
   }
 ];
