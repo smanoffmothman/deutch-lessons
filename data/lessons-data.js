@@ -1570,5 +1570,14 @@ const LESSONS = [
     opys: "Підсумкова перевірна робота за І семестр з говоріння: розминка вимови з розпізнаванням мови, учень витягує одну з восьми карток (Ich helfe zu Hause, Ein Familienfest, Mein Lieblingsgericht, Wir machen ein Picknick, Meine AG, Ein Schulfest oder eine Klassenfahrt, Sport in meinem Leben, Mein Sportidol), 3 хвилини готується з ключовими словами й розповідає монолог (1,5–2 хв) + відповідає на два запитання. Оцінює вчитель за 4 критеріями × 3 бали; для відповіді вдома — запис голосу на сторінці й аудіофайл для Classroom.",
     file: "klas-7/modul-d/lektion-15.html",
     dz: "Keine Hausaufgabe – nächstes Mal schreiben wir die Kontrollarbeit „Lesen“."
+  },
+  {
+    klas: "7",
+    modul: "D",
+    lektion: 16,
+    nazva: "Перевірна робота. Читання",
+    opys: "Підсумкова перевірна робота за І семестр з читання (режим контрольної, бали за 12-бальною шкалою рахуються автоматично): чотири тексти — по одному з кожного модуля. Лист Лени про підготовку до Різдва в родині (Richtig/Falsch), блог Бена про перші млинці з яблуками (порядок кроків), оголошення на шкільній дошці Schwarzes Brett (хто що шукає) і дописи на форумі про зимовий спорт (хто це?).",
+    file: "klas-7/modul-d/lektion-16.html",
+    dz: "Keine Hausaufgabe – als Nächstes schreiben wir die Kontrollarbeit „Schreiben“."
   }
 ];

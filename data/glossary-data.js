@@ -1657,5 +1657,16 @@ const GLOSSARY = [
   {de: "zusammenhängend erzählen", uk: "розповідати зв'язно", klas: "7", modul: "D", lektion: 15},
   {de: "die Aussprache", uk: "вимова", klas: "7", modul: "D", lektion: 15},
   {de: "deutlich (Sprich langsam und deutlich!)", uk: "чітко, виразно (Говори повільно й чітко!)", klas: "7", modul: "D", lektion: 15},
-  {de: "das Picknick (die Picknicks) (ein Picknick machen)", uk: "пікнік (влаштувати пікнік)", klas: "7", modul: "D", lektion: 15}
+  {de: "das Picknick (die Picknicks) (ein Picknick machen)", uk: "пікнік (влаштувати пікнік)", klas: "7", modul: "D", lektion: 15},
+  {de: "das Schwarze Brett", uk: "дошка оголошень (у школі)", klas: "7", modul: "D", lektion: 16},
+  {de: "der Weihnachtsbaum (die Weihnachtsbäume)", uk: "ялинка (різдвяна)", klas: "7", modul: "D", lektion: 16},
+  {de: "gemütlich", uk: "затишний, затишно", klas: "7", modul: "D", lektion: 16},
+  {de: "stricken (einen Schal stricken)", uk: "в'язати (шарф)", klas: "7", modul: "D", lektion: 16},
+  {de: "der Pfannkuchen (die Pfannkuchen)", uk: "млинець", klas: "7", modul: "D", lektion: 16},
+  {de: "der Teig", uk: "тісто", klas: "7", modul: "D", lektion: 16},
+  {de: "umdrehen (trennbar) (den Pfannkuchen umdrehen)", uk: "перевертати", klas: "7", modul: "D", lektion: 16},
+  {de: "der Zimt", uk: "кориця", klas: "7", modul: "D", lektion: 16},
+  {de: "der Flohmarkt (die Flohmärkte)", uk: "блошиний ринок, барахолка", klas: "7", modul: "D", lektion: 16},
+  {de: "die Kälte", uk: "холод", klas: "7", modul: "D", lektion: 16},
+  {de: "drinnen (Ich bleibe lieber drinnen.)", uk: "всередині, у приміщенні", klas: "7", modul: "D", lektion: 16}
 ];
