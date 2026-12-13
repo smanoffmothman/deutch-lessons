@@ -1638,5 +1638,16 @@ const GLOSSARY = [
   {de: "der Messenger-Dienst (die Messenger-Dienste)", uk: "месенджер (сервіс обміну повідомленнями)", klas: "9", modul: "C", lektion: 9},
   {de: "austauschen (trennbar) (Fotos und Dateien austauschen)", uk: "обмінюватися", klas: "9", modul: "C", lektion: 9},
   {de: "der Nutzer / die Nutzerin (Pl. die Nutzer / die Nutzerinnen)", uk: "користувач / користувачка", klas: "9", modul: "C", lektion: 9},
-  {de: "das Gerät (die Geräte)", uk: "пристрій, прилад", klas: "9", modul: "C", lektion: 9}
+  {de: "das Gerät (die Geräte)", uk: "пристрій, прилад", klas: "9", modul: "C", lektion: 9},
+  {de: "die Durchsage (die Durchsagen)", uk: "оголошення (по гучномовцю)", klas: "7", modul: "D", lektion: 14},
+  {de: "ausfallen (trennbar) (Die AG fällt heute aus.)", uk: "не відбуватися, скасовуватися (Гурток сьогодні не відбудеться.)", klas: "7", modul: "D", lektion: 14},
+  {de: "das Lehrerzimmer (die Lehrerzimmer)", uk: "учительська", klas: "7", modul: "D", lektion: 14},
+  {de: "pünktlich (Der Bus fährt pünktlich um acht Uhr.)", uk: "вчасно, пунктуально", klas: "7", modul: "D", lektion: 14},
+  {de: "das Wohnzimmer (die Wohnzimmer)", uk: "вітальня", klas: "7", modul: "D", lektion: 14},
+  {de: "dran sein (Heute ist Paul dran.)", uk: "бути на черзі (Сьогодні черга Пауля.)", klas: "7", modul: "D", lektion: 14},
+  {de: "der Apfelkuchen (die Apfelkuchen)", uk: "яблучний пиріг", klas: "7", modul: "D", lektion: 14},
+  {de: "das Apfelmus", uk: "яблучне пюре", klas: "7", modul: "D", lektion: 14},
+  {de: "fechten (er ficht)", uk: "фехтувати", klas: "7", modul: "D", lektion: 14},
+  {de: "die Jugendmeisterschaft (die Jugendmeisterschaften)", uk: "юнацький чемпіонат", klas: "7", modul: "D", lektion: 14},
+  {de: "fit bleiben (Ich möchte fit bleiben.)", uk: "залишатися у формі", klas: "7", modul: "D", lektion: 14}
 ];

@@ -1552,5 +1552,14 @@ const LESSONS = [
     gram: ["infinitiv-um-zu", "relativsaetze"],
     hook: "prognose",
     dz: "Medien-Interview in der Familie: 1) Frag eine ältere Person aus deiner Familie (Oma, Opa, Mutter, Vater …): Wie viel sieht sie fern? Was sieht sie am meisten? Welche Medien benutzt sie noch – Zeitung, Radio, Internet? Wozu benutzt sie das Smartphone? 2) Schreib ihre Antworten als kurzen Text wie in Üb. 2 – in der Ich-Form (6–8 Sätze), z. B.: „Hallo, ich bin …, ich bin … Jahre alt. Am liebsten sehe ich …“. Benutze mindestens einen Satz mit „um … zu“ und einen mit „ohne … zu“ oder „statt … zu“. 3) Schreib darunter 2–3 Sätze über dich: Was ist bei euch gleich, was ist anders? 4) Lern die neuen Wörter. Nächstes Mal lesen wir die Interviews vor, und die Klasse rät: Wer spricht da – Oma, Opa, Mutter oder Vater?"
+  },
+  {
+    klas: "7",
+    modul: "D",
+    lektion: 14,
+    nazva: "Перевірна робота. Аудіювання",
+    opys: "Підсумкова перевірна робота за І семестр з аудіювання (режим контрольної, бали за 12-бальною шкалою рахуються автоматично): чотири тексти — по одному з кожного модуля. Слухаємо, хто що робить удома перед бабусиним днем народження, що Макс купує для дерунів у продуктовому магазині, шкільні оголошення про шаховий турнір, Theater-AG, Klassenfahrt і костюмоване свято, а також інтерв'ю молодіжного радіо з юним фехтувальником.",
+    file: "klas-7/modul-d/lektion-14.html",
+    dz: "Keine Hausaufgabe – nächstes Mal schreiben wir die Kontrollarbeit „Sprechen“."
   }
 ];
