@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reparieren statt wegwerfen · Lesen · DeutschHeft</title>
+<link rel="stylesheet" href="../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/material-style.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../assets/site-nav.js"></script>
+<script>renderSiteNav('siteNav', { root: '../../', active: 'materialy' });</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">LESEN · Alltag</span>
+        <h1>Reparieren statt wegwerfen</h1>
+        <p class="sub">Кавоварка протікає, а нова коштує дешевше за ремонт? У Німеччині є майже 1900 місць, де зламану річ допоможуть полагодити безплатно — ще й пригостять пирогом.</p>
+        <div class="mat-meta" id="matMeta"></div>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="start" aria-selected="true">Vor dem Lesen</button>
+    <button class="tab-btn" data-tab="text">Text</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Worum geht's?</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Richtig/falsch</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Fragen</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Wortschatz</button>
+    <button class="tab-btn" data-tab="ub5">Üb. 5 · Und bei uns?</button>
+    <button class="tab-btn" data-tab="woerter">Wörter</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== VOR DEM LESEN ===== -->
+    <section class="panel active" id="panel-start">
+      <p class="section-label">Vor dem Lesen</p>
+      <h2 class="panel-title">Kaputt – und jetzt?</h2>
+      <div class="card">
+        <p>Dein Handy oder dein Fahrrad ist kaputt. Was machst du? Reparierst du es selbst, bringst du es in eine Werkstatt oder kaufst du etwas Neues? Wer repariert bei dir zu Hause Dinge?</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Подумай: що ти робиш, коли річ ламається? Хто у твоїй родині вміє лагодити? Як гадаєш, що таке «Repair Café» — кав'ярня чи майстерня?
+        </div>
+      </div>
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Diese Wörter helfen dir</p>
+        <div class="mat-kw" id="matKeyWords"></div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('text')">Zum Text</button>
+      </div>
+    </section>
+
+    <!-- ===== TEXT ===== -->
+    <section class="panel" id="panel-text">
+      <p class="section-label">Text</p>
+      <div class="card">
+        <article class="mat-text numbered" id="matText">
+          <p class="lead-in">Die Kaffeemaschine ist <span class="gl" data-key data-uk="зламаний" data-lemma="kaputt">kaputt</span>, die Lieblingshose hat ein Loch. Viele Menschen kaufen dann einfach etwas Neues. Es geht aber auch anders – und oft sogar <span class="gl" data-key data-uk="безплатно" data-lemma="kostenlos">kostenlos</span>.</p>
+
+          <h3>Ein Sonntag in Wildau</h3>
+          <p>Wildau ist eine kleine Stadt in der Nähe von Berlin. Am Sonntagnachmittag sind die Geschäfte hier geschlossen. Nur eine Tür steht offen: die Tür zum Repair Café. Drinnen gibt es Kuchen. Im Zimmer daneben liegen viele <span class="gl" data-key data-uk="інструмент" data-lemma="das Werkzeug, -e">Werkzeuge</span> auf dem Tisch.</p>
+
+          <p>Dort arbeitet Jörg Borch. Er ist Mitte 60 und hat früher Maschinen gebaut. Jetzt ist er <span class="gl" data-uk="пенсіонер" data-lemma="der Rentner, -">Rentner</span>. Heute versucht er, eine Kaffeemaschine zu öffnen, denn aus ihr läuft Wasser. Seit eineinhalb Jahren kommt er einmal im Monat hierher. Er mag Technik und hilft gern. Und er lernt selbst etwas Neues: Ein Kollege kennt sich gut mit <span class="gl" data-uk="швейна машинка" data-lemma="die Nähmaschine, -n">Nähmaschinen</span> aus, eine Kollegin mit <span class="gl" data-uk="лялька" data-lemma="die Puppe, -n">Puppen</span>.</p>
+
+          <figure class="mat-fig">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Repair_Caf%C3%A9_Trier_Reparatur.jpg/960px-Repair_Caf%C3%A9_Trier_Reparatur.jpg" alt="Im Repair Café Trier reparieren Menschen zusammen ein Gerät." width="960" height="640" loading="lazy">
+            <figcaption>Im Repair Café Trier reparieren Menschen zusammen ein Gerät. Foto: RaMa2016, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Repair_Caf%C3%A9_Trier_Reparatur.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption>
+          </figure>
+
+          <h3>Eine Idee aus Amsterdam</h3>
+          <p>Das Repair Café in Wildau gibt es seit elf Jahren. Ein paar Leute aus der Stadt haben es zusammen gestartet. Alle können etwas Kaputtes <span class="gl" data-uk="приносити з собою" data-lemma="mitbringen (brachte mit, hat mitgebracht)">mitbringen</span>, zum Beispiel einen CD-Player oder ein Fahrrad. Die Hilfe kostet nichts. Die Helfer sind <span class="gl" data-key data-uk="волонтер, доброволець" data-lemma="der/die Freiwillige, -n">Freiwillige</span>. Sie bringen ihre Werkzeuge selbst mit. Neue Teile kaufen sie von <span class="gl" data-uk="пожертва" data-lemma="die Spende, -n">Spenden</span>.</p>
+
+          <p>Die Idee kommt aus den Niederlanden. Dort hat Martine Postma 2009 in Amsterdam das erste Repair Café <span class="gl" data-uk="відкривати" data-lemma="eröffnen">eröffnet</span>. Heute gibt es in Deutschland etwa 1900 Repair Cafés und <span class="gl" data-uk="схожий" data-lemma="ähnlich">ähnliche</span> Gruppen.</p>
+
+          <h3>Gut für die Umwelt</h3>
+          <p>Warum ist das wichtig? Ein neues Gerät ist oft billiger als eine <span class="gl" data-key data-uk="ремонт" data-lemma="die Reparatur, -en">Reparatur</span> in der Werkstatt. Also <span class="gl" data-uk="викидати" data-lemma="wegwerfen (warf weg, hat weggeworfen)">werfen</span> viele Leute kaputte Dinge weg, und es gibt immer mehr <span class="gl" data-key data-uk="сміття" data-lemma="der Müll">Müll</span>. Reparieren hilft der <span class="gl" data-uk="довкілля" data-lemma="die Umwelt">Umwelt</span>. Ein Beispiel: 169 Gruppen haben zusammen 36 000 Dinge repariert. Das <span class="gl" data-uk="заощаджувати, економити" data-lemma="sparen">spart</span> 530 Tonnen CO₂.</p>
+
+          <p>Hilfe findet man auch an anderen Orten. Im Internet zeigen Videos, wie eine Reparatur geht. In manchen Städten kann man Werkzeuge <span class="gl" data-uk="брати напрокат, позичати" data-lemma="leihen (lieh, hat geliehen)">leihen</span> – fast wie Bücher in einer Bibliothek.</p>
+
+          <aside class="lk-box">
+            <p class="lk-title">Gut zu wissen</p>
+            <p>Seit Sommer 2026 gibt es in Deutschland das „<span class="gl" data-uk="право" data-lemma="das Recht, -e">Recht</span> auf Reparatur“. Firmen müssen jetzt für manche Geräte <span class="gl" data-uk="запчастина" data-lemma="das Ersatzteil, -e">Ersatzteile</span> und Reparaturen anbieten, und die Preise müssen fair sein. Das gilt zuerst zum Beispiel für Geschirrspüler, Fernseher und Smartphones.</p>
+          </aside>
+        </article>
+        <p class="mat-source" id="matSource"></p>
+      </div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('ub1')">Zu den Aufgaben</button>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 1 ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Worum geht es?</h2>
+      <p class="lead">а) Про що текст загалом? Обери одну відповідь.</p>
+      <div class="card" id="ub1-quiz"></div>
+      <p class="lead">б) Який заголовок пасує до якого абзацу? Номери абзаців — у тексті (кнопка «📄 Text»).</p>
+      <div class="card" id="ub1h-list"></div>
+    </section>
+
+    <!-- ===== Üb. 2 ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">Richtig, falsch oder nicht im Text?</h2>
+      <p class="lead">Прочитай твердження. Якщо в тексті про це нічого не сказано — обирай «steht nicht im Text».</p>
+      <div class="card" id="ub2-rf"></div>
+    </section>
+
+    <!-- ===== Üb. 3 ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Fragen zum Text</h2>
+      <p class="lead">З'єднай запитання з правильною відповіддю.</p>
+      <div class="card" id="ub3-list"></div>
+    </section>
+
+    <!-- ===== Üb. 4 ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Wortschatz</h2>
+      <p class="lead">а) Що означає слово? Обери переклад.</p>
+      <div class="card" id="ub4-list"></div>
+
+      <p class="lead">б) Встав слова з рамки у правильній формі.</p>
+      <div class="card">
+        <div class="wordbank"><span>Müll</span><span>kostenlos</span><span>Werkzeug</span><span>kaputt</span><span>leihen</span><span>Reparatur</span></div>
+        <div id="ub4b-list">
+          <div class="fill-item"><span class="num">1)</span> Mein Fahrrad fährt nicht mehr. Es ist <input type="text" class="blank-input inline" data-ans="kaputt">.</div>
+          <div class="fill-item"><span class="num">2)</span> Im Repair Café muss man nichts bezahlen. Die Hilfe ist <input type="text" class="blank-input inline" data-ans="kostenlos">.</div>
+          <div class="fill-item"><span class="num">3)</span> Ein Hammer ist ein <input type="text" class="blank-input inline" data-ans="Werkzeug">.</div>
+          <div class="fill-item"><span class="num">4)</span> Die <input type="text" class="blank-input inline" data-ans="Reparatur"> in der Werkstatt kostet 80 Euro.</div>
+          <div class="fill-item"><span class="num">5)</span> Kann ich mir dein Fahrrad <input type="text" class="blank-input inline" data-ans="leihen">? Ich bringe es morgen zurück.</div>
+          <div class="fill-item"><span class="num">6)</span> Wer Dinge repariert, macht weniger <input type="text" class="blank-input inline" data-ans="Müll">.</div>
+        </div>
+        <div class="check-bar">
+          <button class="btn" id="ub4b-check">Prüfen</button>
+          <button class="btn secondary" id="ub4b-reset">Zurücksetzen</button>
+          <span class="score-pill" id="ub4b-score"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 5 ===== -->
+    <section class="panel" id="panel-ub5">
+      <p class="section-label">Üb. 5</p>
+      <h2 class="panel-title">Und bei uns?</h2>
+      <p class="lead">Напиши відповіді німецькою (3–5 речень на кожне питання). Вставляти текст не можна — пиши сам(а).</p>
+      <div class="card">
+        <div class="qa">
+          <label for="ub5-a">1. Was war bei dir zuletzt kaputt? Was hast du gemacht: repariert, weggeworfen oder neu gekauft?</label>
+          <textarea id="ub5-a" rows="5"></textarea>
+        </div>
+        <div class="qa">
+          <label for="ub5-b">2. Und bei uns? Wo kann man in deiner Stadt Dinge reparieren? Wie findest du die Idee von einem Repair Café?</label>
+          <textarea id="ub5-b" rows="5"></textarea>
+        </div>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Підказка</span>
+          Корисні звороти: <i>Zuletzt war mein/meine … kaputt., Ich habe es selbst repariert / in die Werkstatt gebracht., In meiner Stadt gibt es …, Ich finde die Idee gut, weil …</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WÖRTER ===== -->
+    <section class="panel" id="panel-woerter">
+      <p class="section-label">Wörter</p>
+      <h2 class="panel-title">Wörter aus dem Text</h2>
+      <p class="lead">Усі слова з перекладом із цієї статті. ☆ — додати до «моїх слів» (зберігається в цьому браузері). «Картки» — швидка самоперевірка.</p>
+      <div class="card">
+        <div id="matWords"></div>
+      </div>
+    </section>
+
+    <!-- ===== FERTIG ===== -->
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 8px;">Das nehme ich mit</p>
+        <p>In einem Repair Café reparieren Freiwillige zusammen mit den Besuchern kaputte Dinge – kostenlos. Die Idee kommt aus Amsterdam. In Deutschland gibt es etwa 1900 solche Gruppen. Seit 2026 gibt es außerdem ein „Recht auf Reparatur“.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          У Repair Café волонтери разом з відвідувачами безплатно лагодять зламані речі. Ідея походить з Амстердама. У Німеччині таких груп близько 1900. А з 2026 року діє ще й «право на ремонт».
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Lies weiter</p>
+        <div class="gram-related" id="matRelated"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script src="../../data/materials-data.js"></script>
+<script src="../../assets/lesson-interactions.js"></script>
+<script src="../../assets/material-reader.js"></script>
+<script>
+  const MAT_ID = "repair-cafe";
+
+  buildQuiz('ub1-quiz', [
+    {q: "Worum geht es im Text?",
+     opts: ["Um Orte, an denen Menschen kaputte Dinge zusammen reparieren",
+            "Um ein Café in Berlin mit besonders gutem Kuchen",
+            "Um neue Geschäfte für Werkzeuge und Maschinen"],
+     correct: "Um Orte, an denen Menschen kaputte Dinge zusammen reparieren"}
+  ]);
+  buildMatch('ub1h', [
+    ["Eine offene Tür am Sonntag", "Absatz 1"],
+    ["Ein Helfer und seine Kollegen", "Absatz 2"],
+    ["So funktioniert das Repair Café", "Absatz 3"],
+    ["Woher die Idee kommt", "Absatz 4"],
+    ["Weniger Müll, weniger CO₂", "Absatz 5"],
+    ["Noch mehr Möglichkeiten", "Absatz 6"]
+  ], {options: ["Absatz 1", "Absatz 2", "Absatz 3", "Absatz 4", "Absatz 5", "Absatz 6"], lead: true});
+
+  buildRF('ub2-rf', [
+    {s: "Wildau liegt in der Nähe von Berlin.", a: "r"},
+    {s: "Das Repair Café ist am Sonntag geschlossen.", a: "f"},
+    {s: "Jörg Borch arbeitet noch in einer Fabrik.", a: "f"},
+    {s: "Jörg Borch kommt einmal im Monat ins Repair Café.", a: "r"},
+    {s: "Die Kaffeemaschine funktioniert am Ende wieder.", a: "n"},
+    {s: "Für die Hilfe im Repair Café muss man bezahlen.", a: "f"},
+    {s: "Das erste Repair Café war in Amsterdam.", a: "r"},
+    {s: "Martine Postma hat auch das Repair Café in Wildau besucht.", a: "n"},
+    {s: "Reparieren ist gut für die Umwelt.", a: "r"}
+  ]);
+
+  buildMatch('ub3', [
+    ["Was repariert Jörg Borch heute?", "Eine Kaffeemaschine."],
+    ["Wer hilft im Repair Café?", "Freiwillige."],
+    ["Womit kaufen die Helfer neue Teile?", "Mit Spenden."],
+    ["Seit wann gibt es das Repair Café in Wildau?", "Seit elf Jahren."],
+    ["Wie viele Repair Cafés und ähnliche Gruppen gibt es in Deutschland?", "Etwa 1900."],
+    ["Was kann man in manchen Städten leihen?", "Werkzeuge."]
+  ], {lead: true});
+
+  buildMatch('ub4', [
+    ["der Rentner", "пенсіонер"],
+    ["die Spende", "пожертва"],
+    ["wegwerfen", "викидати"],
+    ["die Umwelt", "довкілля"],
+    ["sparen", "заощаджувати, економити"],
+    ["das Ersatzteil", "запчастина"]
+  ]);
+  wireBlanks('ub4b');
+
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['🔧','♻️','☕','⭐']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+
+  initMaterialPage(MAT_ID);
+</script>
+</body>
+</html>
