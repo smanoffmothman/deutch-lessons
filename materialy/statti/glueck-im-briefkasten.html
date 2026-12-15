@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glück im Briefkasten · Lesen · DeutschHeft</title>
+<link rel="stylesheet" href="../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/material-style.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../assets/site-nav.js"></script>
+<script>renderSiteNav('siteNav', { root: '../../', active: 'materialy' });</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">LESEN · Gesellschaft</span>
+        <h1>Glück im Briefkasten</h1>
+        <p class="sub">У Базелі є поштова скринька, куди кидають не рахунки й рекламу, а написані від руки історії про щасливі миті. Хто їх збирає — і навіщо?</p>
+        <div class="mat-meta" id="matMeta"></div>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="start" aria-selected="true">Vor dem Lesen</button>
+    <button class="tab-btn" data-tab="text">Text</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Worum geht's?</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Richtig/falsch</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Fragen</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Wortschatz</button>
+    <button class="tab-btn" data-tab="ub5">Üb. 5 · Dein Glück</button>
+    <button class="tab-btn" data-tab="woerter">Wörter</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== VOR DEM LESEN ===== -->
+    <section class="panel active" id="panel-start">
+      <p class="section-label">Vor dem Lesen</p>
+      <h2 class="panel-title">Was macht dich glücklich?</h2>
+      <div class="card">
+        <p>Was war heute oder diese Woche ein schöner Moment für dich? Schreibst du manchmal noch mit der Hand – einen Brief, eine Karte, einen Zettel?</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Подумай: який приємний момент був у тебе цього тижня? Чи доводилося тобі писати листа від руки? Як гадаєш, що таке «Meldestelle für Glücksmomente»?
+        </div>
+      </div>
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Diese Wörter helfen dir</p>
+        <div class="mat-kw" id="matKeyWords"></div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('text')">Zum Text</button>
+      </div>
+    </section>
+
+    <!-- ===== TEXT ===== -->
+    <section class="panel" id="panel-text">
+      <p class="section-label">Text</p>
+      <div class="card">
+        <article class="mat-text numbered" id="matText">
+          <p class="lead-in">Schlechte Nachrichten gibt es jeden Tag genug. Eine Frau in Basel <span class="gl" data-key data-uk="збирати" data-lemma="sammeln">sammelt</span> deshalb etwas anderes: glückliche Momente.</p>
+
+          <h3>Post für Sabine Koitka</h3>
+          <p>Sabine Koitka lebt in Basel in der Schweiz und verkauft alte Bücher. Im historischen Zentrum der Stadt hat sie einen besonderen <span class="gl" data-key data-uk="поштова скринька" data-lemma="der Briefkasten, -ä-">Briefkasten</span>. Menschen <span class="gl" data-uk="кидати" data-lemma="werfen (warf, hat geworfen)">werfen</span> dort kleine Geschichten über ihr <span class="gl" data-key data-uk="щастя" data-lemma="das Glück">Glück</span> hinein. Wichtig ist: Sie müssen mit der Hand geschrieben sein.</p>
+
+          <p>Meistens weiß Koitka nicht, von wem die Post kommt. Sie bekommt Briefe, kleine <span class="gl" data-uk="записка, аркушик" data-lemma="der Zettel, -">Zettel</span> und Fotos. Die Leute erzählen oft von kleinen <span class="gl" data-key data-uk="радість" data-lemma="die Freude, -n">Freuden</span> im <span class="gl" data-uk="повсякдення, будні" data-lemma="der Alltag">Alltag</span>. Eine typische Glücksgeschichte gibt es nicht, findet Koitka: Jede ist anders.</p>
+
+          <figure class="mat-fig">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Basel-36-Spalenberg-2009-gje.jpg/960px-Basel-36-Spalenberg-2009-gje.jpg" alt="Eine Straße in der Altstadt von Basel." width="960" height="640" loading="lazy">
+            <figcaption>Eine Straße in der Altstadt von Basel. Foto: Gerd Eichmann, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Basel-36-Spalenberg-2009-gje.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption>
+          </figure>
+
+          <h3>Warum macht sie das?</h3>
+          <p>Ihr Projekt heißt „<span class="gl" data-key data-uk="пункт, куди щось повідомляють" data-lemma="die Meldestelle, -n">Meldestelle</span> für Glücksmomente“. Es soll das Positive zeigen, weil in den <span class="gl" data-uk="новини" data-lemma="die Nachrichten (Pl.)">Nachrichten</span> so viel Negatives ist. Koitka hat einen <span class="gl" data-uk="мрія" data-lemma="der Traum, -äu-e">Traum</span>: Sie möchte aus den Geschichten ein Buch machen.</p>
+
+          <p>Die Idee ist nicht neu. Der Soziologe Mark Riklin hat 2003 in der Schweizer Stadt St. Gallen die erste Meldestelle <span class="gl" data-uk="започаткувати" data-lemma="starten">gestartet</span>. Heute gibt es solche Projekte auch in Deutschland und Österreich. Wer will, kann sein Glück auch im Internet <span class="gl" data-uk="ділитися" data-lemma="teilen">teilen</span> und die Geschichten von anderen lesen.</p>
+
+          <aside class="lk-box">
+            <p class="lk-title">Gut zu wissen</p>
+            <p>Basel liegt im Norden der Schweiz, an der <span class="gl" data-uk="кордон" data-lemma="die Grenze, -n">Grenze</span> zu Deutschland und Frankreich. Dort spricht man Deutsch. Das Wort „Meldestelle“ klingt sehr offiziell: Bei einem <span class="gl" data-uk="установа, відомство" data-lemma="das Amt, -ä-er">Amt</span> <span class="gl" data-uk="повідомляти, реєструвати" data-lemma="melden">meldet</span> man zum Beispiel eine neue Adresse. Koitkas Projekt hat deshalb noch einen lustigen Namen: „Amt für Positivität“.</p>
+          </aside>
+        </article>
+        <p class="mat-source" id="matSource"></p>
+      </div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('ub1')">Zu den Aufgaben</button>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 1 ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Worum geht es?</h2>
+      <p class="lead">а) Про що текст загалом? Обери одну відповідь.</p>
+      <div class="card" id="ub1-quiz"></div>
+      <p class="lead">б) Який заголовок пасує до якого абзацу? Номери абзаців — у тексті (кнопка «📄 Text»).</p>
+      <div class="card" id="ub1h-list"></div>
+    </section>
+
+    <!-- ===== Üb. 2 ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">Richtig, falsch oder nicht im Text?</h2>
+      <p class="lead">Прочитай твердження. Якщо в тексті про це нічого не сказано — обирай «steht nicht im Text».</p>
+      <div class="card" id="ub2-rf"></div>
+    </section>
+
+    <!-- ===== Üb. 3 ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Fragen zum Text</h2>
+      <p class="lead">З'єднай запитання з правильною відповіддю.</p>
+      <div class="card" id="ub3-list"></div>
+    </section>
+
+    <!-- ===== Üb. 4 ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Wortschatz</h2>
+      <p class="lead">Встав слова з рамки у правильній формі.</p>
+      <div class="card">
+        <div class="wordbank"><span>Briefkasten</span><span>sammeln</span><span>Traum</span><span>Zettel</span><span>Glück</span><span>Nachrichten</span></div>
+        <div id="ub4-list">
+          <div class="fill-item"><span class="num">1)</span> Der Brief ist fertig. Ich werfe ihn in den <input type="text" class="blank-input inline" data-ans="Briefkasten">.</div>
+          <div class="fill-item"><span class="num">2)</span> Mein Bruder <input type="text" class="blank-input inline" data-ans="sammelt"> alte Münzen.</div>
+          <div class="fill-item"><span class="num">3)</span> Ich schreibe die Telefonnummer auf einen <input type="text" class="blank-input inline" data-ans="Zettel">.</div>
+          <div class="fill-item"><span class="num">4)</span> Um 20 Uhr sehen meine Eltern die <input type="text" class="blank-input inline" data-ans="Nachrichten"> im Fernsehen.</div>
+          <div class="fill-item"><span class="num">5)</span> Eine Reise nach Japan ist mein großer <input type="text" class="blank-input inline" data-ans="Traum">.</div>
+          <div class="fill-item"><span class="num">6)</span> Viel <input type="text" class="blank-input inline" data-ans="Glück"> bei der Prüfung!</div>
+        </div>
+        <div class="check-bar">
+          <button class="btn" id="ub4-check">Prüfen</button>
+          <button class="btn secondary" id="ub4-reset">Zurücksetzen</button>
+          <span class="score-pill" id="ub4-score"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 5 ===== -->
+    <section class="panel" id="panel-ub5">
+      <p class="section-label">Üb. 5</p>
+      <h2 class="panel-title">Dein Glücksmoment</h2>
+      <p class="lead">Напиши німецькою (4–6 речень). Вставляти текст не можна — пиши сам(а).</p>
+      <div class="card">
+        <div class="qa">
+          <label for="ub5-a">1. Schreib einen Zettel für den Briefkasten in Basel: Was war in letzter Zeit dein Glücksmoment? Wo warst du? Mit wem?</label>
+          <textarea id="ub5-a" rows="5"></textarea>
+        </div>
+        <div class="qa">
+          <label for="ub5-b">2. Wie findest du die Idee, Glücksmomente zu sammeln? Möchtest du so einen Briefkasten auch in deiner Stadt haben?</label>
+          <textarea id="ub5-b" rows="5"></textarea>
+        </div>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Підказка</span>
+          Корисні звороти: <i>Mein Glücksmoment war, als …, Ich war mit … in …, Ich habe mich sehr gefreut, weil …, Ich finde die Idee schön / komisch, weil …</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WÖRTER ===== -->
+    <section class="panel" id="panel-woerter">
+      <p class="section-label">Wörter</p>
+      <h2 class="panel-title">Wörter aus dem Text</h2>
+      <p class="lead">Усі слова з перекладом із цієї статті. ☆ — додати до «моїх слів» (зберігається в цьому браузері). «Картки» — швидка самоперевірка.</p>
+      <div class="card">
+        <div id="matWords"></div>
+      </div>
+    </section>
+
+    <!-- ===== FERTIG ===== -->
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 8px;">Das nehme ich mit</p>
+        <p>In Basel in der Schweiz sammelt Sabine Koitka Glücksgeschichten in einem Briefkasten. Die Idee kommt vom Soziologen Mark Riklin, der 2003 in St. Gallen die erste „Meldestelle für Glücksmomente“ gestartet hat. Solche Projekte gibt es heute auch in Deutschland und Österreich.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          У швейцарському Базелі Сабіне Койтка збирає в поштовій скриньці історії про щастя. Ідея належить соціологові Маркові Рікліну, який 2003 року започаткував у Санкт-Галлені першу «Meldestelle für Glücksmomente». Сьогодні такі проєкти є також у Німеччині й Австрії.
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Lies weiter</p>
+        <div class="gram-related" id="matRelated"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script src="../../data/materials-data.js"></script>
+<script src="../../assets/lesson-interactions.js"></script>
+<script src="../../assets/material-reader.js"></script>
+<script>
+  const MAT_ID = "glueck-im-briefkasten";
+
+  buildQuiz('ub1-quiz', [
+    {q: "Worum geht es im Text?",
+     opts: ["Um eine Frau, die Geschichten über glückliche Momente sammelt",
+            "Um eine Frau, die in Basel bei der Post arbeitet",
+            "Um ein neues Buch über die Geschichte von Basel"],
+     correct: "Um eine Frau, die Geschichten über glückliche Momente sammelt"}
+  ]);
+  buildMatch('ub1h', [
+    ["Ein besonderer Briefkasten", "Absatz 1"],
+    ["Post von Unbekannten", "Absatz 2"],
+    ["Gute Geschichten statt schlechter Nachrichten", "Absatz 3"],
+    ["Woher die Idee kommt", "Absatz 4"]
+  ], {options: ["Absatz 1", "Absatz 2", "Absatz 3", "Absatz 4"], lead: true});
+
+  buildRF('ub2-rf', [
+    {s: "Sabine Koitka verkauft alte Bücher.", a: "r"},
+    {s: "Man kann die Geschichten am Computer schreiben.", a: "f"},
+    {s: "Koitka kennt die meisten Absender persönlich.", a: "f"},
+    {s: "Jeden Tag kommen mehr als zehn Briefe.", a: "n"},
+    {s: "Die Menschen schreiben oft über kleine Freuden im Alltag.", a: "r"},
+    {s: "Koitka hat schon ein Buch mit den Geschichten gemacht.", a: "f"},
+    {s: "Die erste Meldestelle für Glücksmomente war in St. Gallen.", a: "r"},
+    {s: "Mark Riklin lebt heute in Basel.", a: "n"}
+  ]);
+
+  buildMatch('ub3', [
+    ["Wo steht der Briefkasten?", "Im Zentrum von Basel."],
+    ["Was werfen die Menschen hinein?", "Geschichten über ihr Glück."],
+    ["Wie müssen die Geschichten geschrieben sein?", "Mit der Hand."],
+    ["Was möchte Koitka später machen?", "Ein Buch."],
+    ["Wer hatte die Idee zuerst?", "Der Soziologe Mark Riklin."],
+    ["Seit wann gibt es die erste Meldestelle?", "Seit 2003."]
+  ], {lead: true});
+
+  wireBlanks('ub4');
+
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['💌','🍀','🇨🇭','⭐']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+
+  initMaterialPage(MAT_ID);
+</script>
+</body>
+</html>
