@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Besser lesen in der Fremdsprache · Lesen · DeutschHeft</title>
+<link rel="stylesheet" href="../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/material-style.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../assets/site-nav.js"></script>
+<script>renderSiteNav('siteNav', { root: '../../', active: 'materialy' });</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">LESEN · Sprache</span>
+        <h1>Besser lesen in der Fremdsprache</h1>
+        <p class="sub">Чому не варто братися за надто складну книжку, що таке «правило 98 відсотків» і як читати оголошення інакше, ніж інструкцію. Поради для тих, хто читає німецькою.</p>
+        <div class="mat-meta" id="matMeta"></div>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="start" aria-selected="true">Vor dem Lesen</button>
+    <button class="tab-btn" data-tab="text">Text</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Worum geht's?</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Richtig/falsch</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Strategien</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Wortschatz</button>
+    <button class="tab-btn" data-tab="ub5">Üb. 5 · Und du?</button>
+    <button class="tab-btn" data-tab="woerter">Wörter</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== VOR DEM LESEN ===== -->
+    <section class="panel active" id="panel-start">
+      <p class="section-label">Vor dem Lesen</p>
+      <h2 class="panel-title">Wie liest du?</h2>
+      <div class="card">
+        <p>Liest du manchmal Texte oder Bücher auf Deutsch? Was ist dabei schwierig? Liest du eine Speisekarte genauso wie eine Anleitung oder eine Nachricht von Freunden?</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Подумай: що для тебе найскладніше, коли читаєш німецькою? Чи шукаєш ти кожне незнайоме слово в словнику? Як гадаєш, скільки відсотків слів у книжці треба знати, щоб читати було і приємно, і корисно?
+        </div>
+      </div>
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Diese Wörter helfen dir</p>
+        <div class="mat-kw" id="matKeyWords"></div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('text')">Zum Text</button>
+      </div>
+    </section>
+
+    <!-- ===== TEXT ===== -->
+    <section class="panel" id="panel-text">
+      <p class="section-label">Text</p>
+      <div class="card">
+        <article class="mat-text numbered" id="matText">
+          <p class="lead-in">Ein Buch auf Deutsch lesen – das klingt gemütlich, bis der Text schwierig wird. Ein Online-Buchclub und ein paar einfache Strategien zeigen, wie Lesen in einer <span class="gl" data-key data-uk="іноземна мова" data-lemma="die Fremdsprache, -n">Fremdsprache</span> wieder Spaß macht.</p>
+
+          <h3>Ein Buchclub ohne Druck</h3>
+          <p>Kseniia Nazarova ist einmal durch eine Deutschprüfung <span class="gl" data-key data-uk="провалитися (на іспиті)" data-lemma="durchfallen (fiel durch, ist durchgefallen)">gefallen</span>, weil sie den Lesetext nicht verstanden hat. Beim zweiten Mal hat sie <span class="gl" data-uk="скласти (іспит)" data-lemma="bestehen (bestand, hat bestanden)">bestanden</span>, aber eine Frage blieb: Lese ich zu wenig auf Deutsch? Später zog sie in die USA und sprach kaum noch Deutsch. Vergessen wollte sie die Sprache aber nicht. Also suchte sie im Online-Forum des Goethe-Instituts Menschen, die mit ihr deutsche Bücher lesen.</p>
+
+          <p>Heute hat ihr Buchclub 19 <span class="gl" data-uk="учасник, член" data-lemma="das Mitglied, -er">Mitglieder</span>, zum Beispiel aus Norwegen, der Türkei und Ägypten. Einmal im Monat sprechen sie per Videocall über ein Buch – nur auf Deutsch. Sie lesen Klassiker, moderne Romane, Kinderbücher wie „Momo“ von Michael Ende und <span class="gl" data-uk="науково-популярна книжка, нон-фікшн" data-lemma="das Sachbuch, -ü-er">Sachbücher</span>. Das Wichtigste: Es gibt keinen <span class="gl" data-key data-uk="примус" data-lemma="der Zwang, -ä-e">Zwang</span>. Wer keine Zeit hat oder ein Buch nicht mag, macht eine Pause. Nazarova findet außerdem, dass man nicht jedes Wort verstehen muss, um Freude am Lesen zu haben.</p>
+
+          <figure class="mat-fig">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Buch_-_Lesen_-_Lekt%C3%BCre_-_Brille_-_Tasse_Tee.jpg/960px-Buch_-_Lesen_-_Lekt%C3%BCre_-_Brille_-_Tasse_Tee.jpg" alt="Ein Buch, eine Brille und eine Tasse Tee." width="960" height="641" loading="lazy">
+            <figcaption>Ein Buch, eine Brille und eine Tasse Tee. Foto: Horst J. Meuter, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Buch_-_Lesen_-_Lekt%C3%BCre_-_Brille_-_Tasse_Tee.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption>
+          </figure>
+
+          <h3>Die 98-Prozent-Regel</h3>
+          <p>Viele Lernende wählen aus <span class="gl" data-uk="амбіція, честолюбство" data-lemma="der Ehrgeiz">Ehrgeiz</span> zu schwierige Bücher, sagt Karen Schramm, Professorin für Deutsch als Fremdsprache an der Universität Wien. Wer ständig unbekannte Wörter <span class="gl" data-key data-uk="шукати в словнику" data-lemma="nachschlagen (schlug nach, hat nachgeschlagen)">nachschlagen</span> muss, liest sehr langsam – und versteht am Ende zwar einzelne Wörter, aber nicht die Geschichte. Am besten lernt man mit Büchern, in denen man etwa 98 Prozent der Wörter schon kennt. Das klingt zu leicht, <span class="gl" data-uk="діяти, мати ефект" data-lemma="wirken">wirkt</span> aber stark: Bekannte Wörter <span class="gl" data-uk="з'являтися" data-lemma="auftauchen">tauchen</span> in immer neuen Sätzen auf, und man <span class="gl" data-uk="запам'ятовувати" data-lemma="sich merken">merkt</span> sie sich ganz ohne Vokabel-App.</p>
+
+          <h3>Vier Strategien</h3>
+          <p>Nicht jeden Text liest man gleich. Erstens: <span class="gl" data-key data-uk="переглядати, читати побіжно" data-lemma="überfliegen (überflog, hat überflogen)">überfliegen</span>. Man liest schnell und will nur wissen, worum es geht – zum Beispiel bei der Beschreibung eines Films. Zweitens: <span class="gl" data-uk="цілеспрямовано" data-lemma="gezielt">gezielt</span> suchen. In einer <span class="gl" data-uk="оголошення про вакансію" data-lemma="die Stellenanzeige, -n">Stellenanzeige</span> sucht man nur bestimmte Informationen, etwa ein Datum, und achtet auf Zahlen und <span class="gl" data-uk="ключове слово" data-lemma="das Schlüsselwort, -ö-er">Schlüsselwörter</span>.</p>
+
+          <p>Drittens hilft die Geldschein-Methode: Die wichtigste Information ist wie ein 100-Euro-<span class="gl" data-uk="банкнота" data-lemma="der (Geld-)Schein, -e">Schein</span>, nette Details sind nur Fünf-Euro-Scheine. So verliert man den <span class="gl" data-key data-uk="червона нитка, головна думка" data-note="den roten Faden verlieren — загубити головну думку" data-lemma="der rote Faden">roten Faden</span> nicht. Viertens: genau lesen. Bei einer <span class="gl" data-uk="інструкція" data-lemma="die Anleitung, -en">Anleitung</span> für ein neues <span class="gl" data-uk="стелаж, полиця" data-lemma="das Regal, -e">Regal</span> zählt jedes Wort. Hier schlägt man Wörter nach und liest Sätze <span class="gl" data-uk="кілька разів" data-lemma="mehrmals">mehrmals</span>. Oft ist es klug, mehrere Strategien zu kombinieren.</p>
+
+          <aside class="lk-box">
+            <p class="lk-title">Gut zu wissen</p>
+            <p>Das Goethe-Institut ist das Kulturinstitut Deutschlands. Es bietet in vielen Ländern Deutschkurse und Prüfungen an, auch in der Ukraine. In seiner Online-Bibliothek „Onleihe“ kann man E-Books und <span class="gl" data-uk="аудіокнижка" data-lemma="das Hörbuch, -ü-er">Hörbücher</span> kostenlos <span class="gl" data-uk="брати на час, позичати" data-lemma="ausleihen (lieh aus, hat ausgeliehen)">ausleihen</span>. Auch viele Stadtbibliotheken haben leichte Bücher für Deutschlernende.</p>
+          </aside>
+        </article>
+        <p class="mat-source" id="matSource"></p>
+      </div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('ub1')">Zu den Aufgaben</button>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 1 ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Worum geht es?</h2>
+      <p class="lead">а) Про що текст загалом? Обери одну відповідь.</p>
+      <div class="card" id="ub1-quiz"></div>
+      <p class="lead">б) Який заголовок пасує до якого абзацу? Номери абзаців — у тексті (кнопка «📄 Text»).</p>
+      <div class="card" id="ub1h-list"></div>
+    </section>
+
+    <!-- ===== Üb. 2 ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">Richtig, falsch oder nicht im Text?</h2>
+      <p class="lead">Прочитай твердження. Якщо в тексті про це нічого не сказано — обирай «steht nicht im Text».</p>
+      <div class="card" id="ub2-rf"></div>
+    </section>
+
+    <!-- ===== Üb. 3 ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Welche Strategie passt?</h2>
+      <p class="lead">Обери стратегію читання, яка найкраще пасує до ситуації.</p>
+      <div class="card" id="ub3-list"></div>
+    </section>
+
+    <!-- ===== Üb. 4 ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Wortschatz</h2>
+      <p class="lead">а) Що означає слово? Обери переклад.</p>
+      <div class="card" id="ub4-list"></div>
+      <p class="lead">б) Встав слова з рамки у правильній формі.</p>
+      <div class="card">
+        <div class="wordbank"><span>Fremdsprache</span><span>nachschlagen</span><span>durchfallen</span><span>Mitglied</span><span>überfliegen</span><span>Zwang</span></div>
+        <div id="ub4b-list">
+          <div class="fill-item"><span class="num">1)</span> Englisch ist meine erste <input type="text" class="blank-input inline" data-ans="Fremdsprache">, Deutsch die zweite.</div>
+          <div class="fill-item"><span class="num">2)</span> Ich kenne das Wort nicht. Ich muss es im Wörterbuch <input type="text" class="blank-input inline" data-ans="nachschlagen">.</div>
+          <div class="fill-item"><span class="num">3)</span> Er hat nicht gelernt und ist durch die Prüfung <input type="text" class="blank-input inline" data-ans="durchgefallen|gefallen">.</div>
+          <div class="fill-item"><span class="num">4)</span> Unser Sportverein hat 200 <input type="text" class="blank-input inline" data-ans="Mitglieder">.</div>
+          <div class="fill-item"><span class="num">5)</span> Ich habe den Artikel nur <input type="text" class="blank-input inline" data-ans="überflogen">, für mehr hatte ich keine Zeit.</div>
+          <div class="fill-item"><span class="num">6)</span> Lernen ohne <input type="text" class="blank-input inline" data-ans="Zwang"> macht mehr Spaß.</div>
+        </div>
+        <div class="check-bar">
+          <button class="btn" id="ub4b-check">Prüfen</button>
+          <button class="btn secondary" id="ub4b-reset">Zurücksetzen</button>
+          <span class="score-pill" id="ub4b-score"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 5 ===== -->
+    <section class="panel" id="panel-ub5">
+      <p class="section-label">Üb. 5</p>
+      <h2 class="panel-title">Und du?</h2>
+      <p class="lead">Напиши відповіді німецькою (4–6 речень на кожне питання). Вставляти текст не можна — пиши сам(а).</p>
+      <div class="card">
+        <div class="qa">
+          <label for="ub5-a">1. Was liest du auf Deutsch (oder in einer anderen Fremdsprache)? Was machst du, wenn du ein Wort nicht verstehst?</label>
+          <textarea id="ub5-a" rows="5"></textarea>
+        </div>
+        <div class="qa">
+          <label for="ub5-b">2. Möchtest du in einem Buchclub mitmachen? Welches Buch würdest du den anderen empfehlen und warum?</label>
+          <textarea id="ub5-b" rows="5"></textarea>
+        </div>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Підказка</span>
+          Корисні звороти: <i>Ich lese gern …, Wenn ich ein Wort nicht verstehe, …, Ich würde (nicht) gern mitmachen, weil …, Ich empfehle das Buch „…“, denn …</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WÖRTER ===== -->
+    <section class="panel" id="panel-woerter">
+      <p class="section-label">Wörter</p>
+      <h2 class="panel-title">Wörter aus dem Text</h2>
+      <p class="lead">Усі слова з перекладом із цієї статті. ☆ — додати до «моїх слів» (зберігається в цьому браузері). «Картки» — швидка самоперевірка.</p>
+      <div class="card">
+        <div id="matWords"></div>
+      </div>
+    </section>
+
+    <!-- ===== FERTIG ===== -->
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 8px;">Das nehme ich mit</p>
+        <p>Beim Lesen in einer Fremdsprache hilft die 98-Prozent-Regel: Am besten lernt man mit Büchern, in denen man fast alle Wörter kennt. Je nach Text kann man überfliegen, gezielt suchen, Wichtiges von Unwichtigem trennen oder genau lesen. Das Goethe-Institut bietet weltweit Deutschkurse, Prüfungen und eine kostenlose Online-Bibliothek an.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Коли читаєш іноземною, допомагає «правило 98 відсотків»: найкраще вчитися на книжках, де майже всі слова знайомі. Залежно від тексту можна читати побіжно, шукати щось конкретне, відділяти важливе від неважливого або читати уважно. Goethe-Institut пропонує в усьому світі курси, іспити й безплатну онлайн-бібліотеку.
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Lies weiter</p>
+        <div class="gram-related" id="matRelated"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script src="../../data/materials-data.js"></script>
+<script src="../../assets/lesson-interactions.js"></script>
+<script src="../../assets/material-reader.js"></script>
+<script>
+  const MAT_ID = "besser-lesen";
+
+  buildQuiz('ub1-quiz', [
+    {q: "Worum geht es im Text vor allem?",
+     opts: ["Wie man in einer Fremdsprache mit mehr Freude und Erfolg liest",
+            "Welche deutschen Bücher man für eine Prüfung lesen muss",
+            "Warum Online-Kurse besser sind als Kurse an der Universität"],
+     correct: "Wie man in einer Fremdsprache mit mehr Freude und Erfolg liest"}
+  ]);
+  buildMatch('ub1h', [
+    ["Von der Prüfung zur Idee", "Absatz 1"],
+    ["Lesen mit Menschen aus aller Welt", "Absatz 2"],
+    ["Lieber ein leichteres Buch", "Absatz 3"],
+    ["Schnell lesen und gezielt suchen", "Absatz 4"],
+    ["Wichtiges erkennen und genau lesen", "Absatz 5"]
+  ], {options: ["Absatz 1", "Absatz 2", "Absatz 3", "Absatz 4", "Absatz 5"], lead: true});
+
+  buildRF('ub2-rf', [
+    {s: "Kseniia Nazarova hat ihre Deutschprüfung beim ersten Mal bestanden.", a: "f"},
+    {s: "Sie hat ihren Buchclub gegründet, als sie in den USA lebte.", a: "r"},
+    {s: "Die Mitglieder des Buchclubs treffen sich einmal im Monat online.", a: "r"},
+    {s: "Im Buchclub muss jeder jedes Buch bis zum Ende lesen.", a: "f"},
+    {s: "Die Teilnahme am Buchclub kostet zehn Euro im Monat.", a: "n"},
+    {s: "Karen Schramm arbeitet an einer Universität in Österreich.", a: "r"},
+    {s: "Mit sehr schwierigen Büchern lernt man laut der Expertin am meisten.", a: "f"},
+    {s: "Bei der Geldschein-Methode ordnet man Informationen nach ihrer Wichtigkeit.", a: "r"},
+    {s: "Karen Schramm liest selbst am liebsten Kriminalromane.", a: "n"},
+    {s: "Eine Anleitung sollte man genau lesen.", a: "r"}
+  ]);
+
+  buildMatch('ub3', [
+    ["Du willst wissen, ob ein Zeitungsartikel für dich interessant ist.", "überfliegen"],
+    ["Du suchst im Kinoprogramm, wann der Film beginnt.", "gezielt suchen"],
+    ["Du baust einen Schrank auf und liest die Anleitung.", "genau lesen"],
+    ["Eine Freundin schreibt dir eine lange Karte. Was ist die Hauptnachricht?", "Geldschein-Methode"],
+    ["Du suchst in einer Anzeige die Telefonnummer.", "gezielt suchen"],
+    ["Du liest die Regeln für eine wichtige Prüfung.", "genau lesen"],
+    ["Du schaust kurz, worum es in einem Buch geht.", "überfliegen"]
+  ], {options: ["überfliegen", "gezielt suchen", "Geldschein-Methode", "genau lesen"], lead: true});
+
+  buildMatch('ub4', [
+    ["bestehen", "скласти (іспит)"],
+    ["der Ehrgeiz", "амбіція, честолюбство"],
+    ["sich merken", "запам'ятовувати"],
+    ["die Anleitung", "інструкція"],
+    ["der rote Faden", "червона нитка, головна думка"],
+    ["das Sachbuch", "науково-популярна книжка, нон-фікшн"],
+    ["ausleihen", "брати на час, позичати"]
+  ]);
+  wireBlanks('ub4b');
+
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['📚','🔍','💶','⭐']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+
+  initMaterialPage(MAT_ID);
+</script>
+</body>
+</html>
