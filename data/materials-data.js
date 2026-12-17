@@ -1550,7 +1550,7 @@ const MATERIALS = [
     dzherelo: { nazva: "Deutsch perfekt", nomer: "14/2026", storinky: "9" },
     dodano: "2026-12", file: "statti/speed-puzzeln.html" },
   { id: "elternchat-kolumne", typ: "stattya", nazva: "47 Nachrichten über Bettwanzen",
-    opys: "Колонка про батьківські чати, чутку про блошиць перед поїздкою класу і про те, кому насправді бракує медіаграмотності.",
+    opys: "Колонка про батьківські чати, чутку про блощиць перед поїздкою класу і про те, кому насправді бракує медіаграмотності.",
     riven: "B2", krayina: ["DE"], temy: ["Gesellschaft", "Kultur & Medien"],
     dzherelo: { nazva: "Deutsch perfekt", nomer: "14/2026", storinky: "66" },
     dodano: "2026-12", file: "statti/elternchat-kolumne.html" },
