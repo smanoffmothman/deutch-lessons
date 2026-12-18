@@ -779,6 +779,56 @@ input.blank-input.ct-in.wrong{ border-color:var(--brick); }
 .pic-opt img{ max-width:100%; max-height:76px; object-fit:contain; }
 .pic-opt .pic-word{ font-family:var(--serif); font-size:15px; }
 
+/* Was fehlt? (buildMissing, з 2026-12-18) */
+.wf-board{ position:relative; width:max-content; max-width:100%; }
+.wf-grid{ display:grid; grid-template-columns:repeat(var(--wf-cols, 3), minmax(0, 120px)); gap:10px; }
+@media (max-width:420px){ .wf-grid{ grid-template-columns:repeat(var(--wf-cols-m, 3), minmax(0, 1fr)); gap:8px; } }
+.wf-card{
+  position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px;
+  min-height:104px; padding:10px 6px 8px; border-radius:12px; background:#fff; border:1.5px solid var(--line);
+  box-shadow:0 2px 0 rgba(43,38,32,.08); text-align:center; transition:background-color .2s ease, border-color .2s ease;
+}
+.wf-pic{ display:flex; align-items:center; justify-content:center; height:56px; }
+.wf-pic .pic-emoji{ font-size:46px; line-height:1; }
+.wf-pic img{ max-width:100%; max-height:56px; object-fit:contain; }
+.wf-pic .pic-word{ font-family:var(--serif); font-size:15px; }
+.wf-name{ font-family:var(--serif); font-size:14px; line-height:1.2; color:var(--teal-deep); overflow-wrap:anywhere; }
+.wf-nolabels .wf-name{ display:none; }
+.wf-nolabels .wf-card{ min-height:84px; }
+/* закрито (відлік) і зникла картка: вміст ховається, розмір лишається */
+.wf-card.wf-cover, .wf-card.wf-gone{ border-color:var(--teal); }
+.wf-card.wf-cover{ background:var(--teal) repeating-linear-gradient(45deg, rgba(255,255,255,.08) 0 6px, transparent 6px 12px); }
+.wf-card.wf-cover > *, .wf-card.wf-gone > *{ visibility:hidden; }
+.wf-card.wf-gone{ background:var(--teal-soft); border-style:dashed; }
+.wf-card.wf-gone::after{ content:"?"; position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-family:var(--serif); font-size:44px; font-weight:700; color:var(--teal); }
+.wf-card.wf-found{ background:var(--forest-soft); border-color:var(--forest); }
+.wf-count{
+  position:absolute; inset:0; display:flex; align-items:center; justify-content:center; pointer-events:none;
+  font-family:var(--serif); font-size:52px; font-weight:700; color:var(--teal-deep);
+}
+.wf-count::before{ content:""; position:absolute; width:92px; height:92px; border-radius:50%; background:var(--mustard); box-shadow:0 4px 14px rgba(43,38,32,.3); z-index:-1; }
+.wf-count{ z-index:1; isolation:isolate; }
+.wf-count[hidden]{ display:none; }
+.wf-bar{ margin:14px 0 4px; }
+.wf-bar .btn[hidden]{ display:none; }
+.wf-rounds{ margin-top:10px; }
+.wf-q{ margin:10px 0 0; }
+.wf-q .q-text{ margin-bottom:8px; }
+.wf-q.wf-later, .wf-q.wf-done{ padding-top:6px; padding-bottom:6px; margin-bottom:0; }
+.wf-q.wf-later .q-text{ color:var(--ink-soft); opacity:.55; font-weight:400; margin-bottom:0; }
+.wf-q.wf-later .feedback:empty, .wf-q .feedback:empty{ display:none; }
+.wf-q.wf-done .wf-ans, .wf-q.wf-later .wf-ans{ display:none; }
+.wf-q.wf-done{ margin-top:6px; }
+.wf-q.wf-done .q-text{ display:inline; margin:0 6px 0 0; font-weight:400; color:var(--ink-soft); }
+.wf-q.wf-done .feedback{ display:inline; margin:0; }
+.wf-ans{ display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+.wf-type{ display:inline-flex; align-items:center; gap:8px; font-family:var(--serif); font-size:17px; color:var(--teal-deep); flex-wrap:wrap; }
+.wf-type input{ font:inherit; font-family:var(--sans); font-size:16px; padding:7px 10px; width:13em; max-width:62vw; border:1.5px solid var(--line); border-radius:8px; background:#fff; }
+.wf-type input.correct{ border-color:var(--forest); background:var(--forest-soft); }
+.wf-type input.wrong{ border-color:var(--brick); background:var(--brick-soft); }
+.wf-next{ margin-top:6px; }
+.wf-next[hidden]{ display:none; }
+
 /* ---------- Нові формати вправ, етап 4 (з 2026-10-24) ---------- */
 /* C1. Кросворд (buildCrossword) */
 .cw-clue-bar{
