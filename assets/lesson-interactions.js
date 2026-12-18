@@ -2074,6 +2074,206 @@ function buildPicture(containerId, items){
   });
 }
 
+/* ---------- Was fehlt? (buildMissing) — з 2026-12-18 ----------
+   Гра Кіма: учень роздивляється 5–8 картинок з підписами, тисне «Start»,
+   картки закриваються (3-2-1), а коли відкриваються — однієї бракує.
+   Треба назвати, якої: вибрати слово з артиклем або написати його.
+     buildMissing('ub2-fehlt', {
+       items: [
+         {pic: "✏️", de: "der Bleistift"},
+         {pic: "🎒", de: "der Rucksack"},
+         {pic: "📏", de: "das Lineal"},
+         {pic: "📕", de: "das Buch"},
+         {pic: "✂️", de: "die Schere"},
+         {pic: "🖍️", de: "der Buntstift|der Farbstift"}
+       ],
+       extra: ["das Heft", "die Brille", "der Kuli", "die Tasche"],
+       rounds: 3
+     });
+   - items — 5–8 карток: pic — емодзі або картинка {src, alt} (як у
+     buildPicture); de — назва з артиклем, варіанти через "|" (на
+     картці — перший).
+   - extra — 3+ слова з артиклем, яких НЕМАЄ на картках: з них беруться
+     хибні варіанти. Інші картки як варіанти не годяться — їх видно на
+     дошці, учень відкинув би їх, нічого не згадуючи.
+   - answer: 'type' — (необов'язково) учень пише назву сам: «Es fehlt …».
+     Так само, якщо extra немає. Артикль обов'язковий; «es fehlt» на
+     початку можна писати чи ні; правильне слово з хибним артиклем →
+     підказка «артикль».
+   - rounds — скільки разів щось зникає (типово 3, не більше карток).
+   - labels: false — (необов'язково) картки без підписів: для
+     повторення, коли слова вже знайомі.
+   Що зникає — випадково при кожному завантаженні. Між «Start» і
+   відповіддю картки стоять на своїх місцях (зниклу заступає «?»), а
+   перед кожним новим раундом перемішуються.
+   Бал: +1 за раунд, перша спроба (як у квізі); у контрольній — одна
+   спроба. Правильна відповідь не називається; після 3 помилок з'являється
+   «Weiter ›». У звіт — кожен раунд як питання квізу (.quiz-q). */
+function buildMissing(containerId, data){
+  const wrap = document.getElementById(containerId);
+  if(!wrap) return;
+  const items = (data.items || []).map((it, i) => ({i: i, pic: it.pic, names: String(it.de).split('|').map(s => s.trim()).filter(Boolean)}));
+  const extra = (data.extra || []).map(s => String(s).split('|')[0].trim()).filter(Boolean);
+  const typeMode = data.answer === 'type' || !extra.length;
+  const nRounds = Math.max(1, Math.min(data.rounds || 3, items.length));
+  const scored = isScored(containerId), lockedMode = isLocked(containerId);
+  if(scored) setTotal(nRounds);
+  wrap.classList.add('wf-ex');
+  if(data.labels === false) wrap.classList.add('wf-nolabels');
+  wrap.innerHTML = '<p class="sort-tip wf-tip">Роздивись картки й запам\'ятай. Натисни <b>Start</b> — одна зникне. Was fehlt?</p>'
+    + '<div class="wf-board"><div class="wf-grid"></div><div class="wf-count" aria-live="polite" hidden></div></div>'
+    + '<div class="wf-bar"><button type="button" class="btn wf-start">Start</button></div>'
+    + '<div class="wf-rounds"></div>'
+    + '<div class="check-bar"><span class="score-pill"></span></div>';
+  const grid = wrap.querySelector('.wf-grid'), countEl = wrap.querySelector('.wf-count');
+  // рівні ряди: 4 → 4, 5–6 → 3 у ряд, 7–8 → 4
+  const cols = items.length <= 4 ? items.length : items.length <= 6 ? 3 : 4;
+  grid.style.setProperty('--wf-cols', cols);
+  grid.style.setProperty('--wf-cols-m', cols === 4 && items.length <= 4 ? 2 : Math.min(cols, 3)); // телефон
+  const startBtn = wrap.querySelector('.wf-start'), roundsEl = wrap.querySelector('.wf-rounds'), scoreEl = wrap.querySelector('.score-pill');
+  const tip = wrap.querySelector('.wf-tip');
+
+  // картки
+  items.forEach(it => {
+    const c = document.createElement('div');
+    c.className = 'wf-card';
+    const p = document.createElement('div'); p.className = 'wf-pic'; picFill(p, it.pic, false);
+    const n = document.createElement('div'); n.className = 'wf-name'; n.textContent = it.names[0];
+    c.appendChild(p); c.appendChild(n);
+    c.setAttribute('aria-label', it.names[0]);
+    it.el = c;
+  });
+  const layout = () => { shuffleArray(items).forEach(it => grid.appendChild(it.el)); };
+  layout();
+
+  // раунди: рядки-питання одразу (ще не зіграні — порожні в звіті)
+  const order = shuffleArray(items).slice(0, nRounds);
+  const rows = order.map((it, r) => {
+    const div = document.createElement('div');
+    div.className = 'quiz-q wf-q wf-later';
+    div.innerHTML = '<p class="q-text"></p><div class="wf-ans"></div><p class="feedback" aria-live="polite"></p>'
+      + '<button type="button" class="btn small secondary wf-next" hidden></button>';
+    div.querySelector('.q-text').textContent = 'Runde ' + (r + 1) + ': Was fehlt?';
+    roundsEl.appendChild(div);
+    return div;
+  });
+  let cur = -1, solvedFirst = 0, busy = false;
+  const updScore = () => { scoreEl.textContent = solvedFirst + ' / ' + nRounds + ' richtig (1. Versuch zählt)'; };
+  updScore();
+
+  // регістр не перевіряється (як у пропусках): тут учать артикль і слово
+  const norm = s => normAns(s).replace(/^es\s+fehlt\s*:?\s*/, '');
+  const noArt = s => s.replace(/^(der|die|das)\s+/, '');
+
+  function finishRound(div, it, ok){
+    div.dataset.solved = '1';
+    div.querySelectorAll('button.opt-btn, input, .wf-ok').forEach(x => x.disabled = true);
+    if(ok){ it.el.classList.remove('wf-gone'); it.el.classList.add('wf-found'); }
+    const next = div.querySelector('.wf-next');
+    next.textContent = cur + 1 < nRounds ? 'Nächste Runde ›' : 'Fertig ✓';
+    next.hidden = false;
+    next.focus({preventScroll: true});
+  }
+  function answer(div, it, given, ok, articleOnly){
+    const fb = div.querySelector('.feedback');
+    if(!div.dataset.firstDone){
+      div.dataset.firstDone = '1';
+      div.dataset.first = given; div.dataset.firstOk = ok ? '1' : '0'; // для звіту (як у квізі)
+      if(ok){ solvedFirst++; if(scored) markDone(1); updScore(); }
+    }
+    if(ok){
+      fb.textContent = (div.dataset.firstOk === '1' ? 'Richtig! ' : 'Jetzt richtig: ') + 'Es fehlt ' + it.names[0] + '. ✓'; fb.className = 'feedback ok';
+      finishRound(div, it, true);
+    } else if(lockedMode){
+      fb.textContent = 'Leider falsch ✗'; fb.className = 'feedback bad';
+      finishRound(div, it, false);
+    } else {
+      div._miss = (div._miss || 0) + 1;
+      fb.textContent = articleOnly ? 'Fast! Das Wort stimmt, aber der Artikel nicht.' : 'Nicht ganz — versuch es noch mal.';
+      fb.className = 'feedback bad';
+      if(div._miss >= 3){
+        const next = div.querySelector('.wf-next');
+        next.textContent = cur + 1 < nRounds ? 'Weiter ›' : 'Beenden ›';
+        next.hidden = false;
+      }
+    }
+  }
+  function ask(r){
+    const div = rows[r], it = order[r], box = div.querySelector('.wf-ans');
+    div.classList.remove('wf-later'); div.classList.add('wf-now');
+    if(typeMode){
+      box.innerHTML = '<label class="wf-type">Es fehlt <input type="text" data-no-report autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="der / die / das …"></label>'
+        + '<button type="button" class="btn small wf-ok">OK</button>';
+      const inp = box.querySelector('input'), okBtn = box.querySelector('.wf-ok');
+      const go = () => {
+        if(div.dataset.solved) return;
+        const v = inp.value.trim();
+        if(!v) return;
+        const n = norm(v);
+        const ok = it.names.some(x => norm(x) === n);
+        const art = !ok && it.names.some(x => noArt(norm(x)) === noArt(n));
+        inp.classList.toggle('wrong', !ok);
+        inp.classList.toggle('correct', ok);
+        answer(div, it, v, ok, art);
+      };
+      okBtn.addEventListener('click', go);
+      inp.addEventListener('keydown', e => { if(e.key === 'Enter'){ e.preventDefault(); go(); } });
+      inp.focus({preventScroll: true});
+    } else {
+      box.className = 'wf-ans quiz-opts';
+      const opts = [it.names[0]].concat(shuffleArray(extra.filter(x => !it.names.some(n => normAns(n) === normAns(x)))).slice(0, 3));
+      shuffleArray(opts).forEach(o => {
+        const b = document.createElement('button');
+        b.type = 'button'; b.className = 'opt-btn'; b.textContent = o;
+        b.addEventListener('click', () => {
+          if(div.dataset.solved) return;
+          const ok = o === it.names[0];
+          box.querySelectorAll('.opt-btn').forEach(x => x.classList.remove('wrong'));
+          b.classList.add(ok ? 'correct' : 'wrong');
+          answer(div, it, o, ok, false);
+        });
+        box.appendChild(b);
+      });
+    }
+    div.querySelector('.wf-next').addEventListener('click', () => {
+      div.classList.remove('wf-now'); div.classList.add('wf-done');
+      div.querySelector('.wf-next').hidden = true;
+      if(!div.dataset.solved){ div.dataset.solved = '1'; div.querySelectorAll('button.opt-btn, input, .wf-ok').forEach(x => x.disabled = true); }
+      nextLook();
+    }, {once: true});
+  }
+  function nextLook(){
+    items.forEach(it => it.el.classList.remove('wf-gone', 'wf-found', 'wf-cover'));
+    if(cur + 1 >= nRounds){
+      startBtn.hidden = true;
+      tip.textContent = 'Fertig! ' + solvedFirst + ' von ' + nRounds + ' richtig beim ersten Versuch.';
+      return;
+    }
+    layout();
+    startBtn.hidden = false; startBtn.disabled = false;
+    startBtn.textContent = cur < 0 ? 'Start' : 'Start: Runde ' + (cur + 2);
+  }
+  startBtn.addEventListener('click', () => {
+    if(busy) return;
+    busy = true; cur++;
+    startBtn.disabled = true;
+    const it = order[cur];
+    items.forEach(x => x.el.classList.add('wf-cover'));
+    countEl.hidden = false;
+    let n = 3;
+    const tick = () => {
+      if(n > 0){ countEl.textContent = n; n--; setTimeout(tick, 700); return; }
+      countEl.hidden = true; countEl.textContent = '';
+      it.el.classList.add('wf-gone');
+      items.forEach(x => x.el.classList.remove('wf-cover'));
+      startBtn.hidden = true;
+      busy = false;
+      ask(cur);
+    };
+    tick();
+  });
+}
+
 /* =====================================================================
    НОВІ ФОРМАТИ ВПРАВ — етап 4 (з 2026-10-24)
    buildCrossword · buildWordGrid · buildBlitz

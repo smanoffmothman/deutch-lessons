@@ -255,7 +255,7 @@ Schritte). Інтерактивні додатки, «онлайн-підтри�
 
 | Що тренуємо | Підходять |
 |---|---|
-| нова лексика | `buildQuiz`, `buildMatch`, `buildPicture` (емодзі/картинки), `buildMemory` (розминка), `buildScramble` (правопис) |
+| нова лексика | `buildQuiz`, `buildMatch`, `buildPicture` (емодзі/картинки), `buildMemory` (розминка), `buildMissing` (Was fehlt? — іменники з артиклем), `buildScramble` (правопис) |
 | лексика в контексті | `buildWordBank`, `buildCTest` (повторення), пропуски `wireBlanks` |
 | форми (відмінки, дієвідмінювання) | `wireBlanks`, `buildTable`, `buildSort` |
 | речення цілим (часи, сполучники, порядок слів) | `buildTransform`, `buildOrder` |
