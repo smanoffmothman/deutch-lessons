@@ -55,7 +55,7 @@
   {de: "ja", uk: "так", r: "l1-s2"},
   {de: "nein", uk: "ні", r: "l1-s2"},
   {de: "Freut mich!", uk: "Радий / рада познайомитися!", r: "l1-s2", note: "найуживаніше після знайомства"},
-  {de: "Sehr angenehm!", uk: "Дуже приємно!", r: "l1-s2", note: "дуже офіційно, між дорослими; частіше кажуть Freut mich!"},
+  {de: "Sehr angenehm!", uk: "Дуже приємно!", r: "l1-s2", note: "застаріле; сьогодні кажуть Freut mich!"},
   {de: "Gleichfalls!", uk: "Навзаєм!", r: "l1-s2"},
   {de: "Wie bitte?", uk: "Перепрошую? Як-як?", r: "l1-s2", note: "коли не розчув(ла)"},
   {de: "buchstabieren", uk: "називати по літерах", r: "l1-s2", note: "Buchstabieren Sie bitte! — Назвіть по літерах, будь ласка!"},
