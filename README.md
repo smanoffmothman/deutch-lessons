@@ -254,6 +254,8 @@ site/
     `buildMatch` (зіставлення), `buildSequence` (розстав по порядку) —
     плюс усі вправи з `lesson-interactions.js`;
   - звіт-PDF для вчителя, панель ä ö ü ß, анти-чіт — як в уроках;
+  - відео з YouTube у тексті — `figure.yt-video` (див. «Відео з YouTube»
+    нижче); у шухляді «📄 Text» відео не показуються;
   - прогрес учня: localStorage, ключ `dmu:progress:mat:<id>`.
 - `material-reader.js` і `material-style.css` — окремі файли, щоб не
   чіпати спільні з уроками `lesson-interactions.js` і `lesson-style.css`.
@@ -497,6 +499,27 @@ site/
 - Вимкнути на сторінці: `<body data-no-report>`. Прибрати блок зі звіту:
   `data-no-report` на ньому. Деталі — CHANGELOG, розділ «Звіт для
   вчителя».
+
+## Відео з YouTube
+
+На будь-якій сторінці (стаття, урок, тема, розділ підручника) —
+`initVideos()` у `lesson-interactions.js` + стилі `.yt-video` у
+`lesson-style.css`; у сторінку пишеться лише розмітка:
+
+```html
+<figure class="yt-video" data-yt="JOGz4QcTFqk">
+  <figcaption>Lara Hulo – „Brich mir nicht mein Herz“ ·
+    <a href="https://www.youtube.com/watch?v=JOGz4QcTFqk" target="_blank" rel="noopener">YouTube</a></figcaption>
+</figure>
+```
+
+`data-yt` — id відео, `data-start` — (необов'язково) секунда початку. Два
+відео поруч — обгорнути в `<div class="yt-row">` (на телефоні — одне під
+одним). До натискання ▶ вантажиться лише картинка-прев'ю (без програвача й
+cookies), після — програвач `youtube-nocookie.com`; перехід на іншу вкладку
+ставить відео на паузу. Посилання «YouTube» у підписі — запасний шлях (без
+JS або коли власник заборонив вбудовування). Які відео можна ставити —
+MATERIAL-BRIEF, «Відео з YouTube»; рішення — CHANGELOG.
 
 ## Панель німецьких літер ä ö ü ß
 

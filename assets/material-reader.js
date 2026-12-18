@@ -199,7 +199,7 @@ function buildDrawer(){
   const copy = text.cloneNode(true);
   copy.removeAttribute('id');
   copy.querySelectorAll('[id]').forEach(n => n.removeAttribute('id'));
-  copy.querySelectorAll('audio, .player, script').forEach(n => n.remove());
+  copy.querySelectorAll('audio, .player, script, .yt-video, .yt-row').forEach(n => n.remove()); // відео в шухляді не потрібні
   dr.querySelector('.td-body').appendChild(copy);
   const back = document.createElement('div');
   back.className = 'td-backdrop'; back.hidden = true;

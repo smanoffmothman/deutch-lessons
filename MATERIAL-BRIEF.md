@@ -343,6 +343,44 @@ python3 tools/commons-search.py check materialy/statti/<id>.html                
 - Перед тим як віддати сторінку — `tools/commons-search.py check <id>.html`:
   кожен `src` має відкриватися (HTTP 200).
 
+
+## Відео з YouTube (необов'язково)
+
+Коли стаття **називає конкретну пісню, кліп, фільм чи передачу**, яку учень
+захоче почути або побачити, — її можна вбудувати відео (до 3 на статтю).
+Без прямої згадки в тексті відео не ставити; «для атмосфери» — ні.
+
+- **Лише офіційні джерела:** канал самого виконавця / автора, його лейбла,
+  мовника (ARD, ZDF, SRF, ORF, Deutsche Welle…) або автоматичний канал
+  «<Виконавець> - Topic». Перезаливи, фанатські канали, «lyrics»-версії від
+  невідомих — ніколи. Не знаєш точно, чи канал офіційний, — не став.
+- Адресу відео не вигадувати: лише та, яку дала людина або яку справді
+  знайдено й перевірено (назва й канал через
+  `https://www.youtube.com/oembed?url=<адреса>&format=json`).
+- **Де стоїть:** як фото — прямим дочірнім елементом `<article id="matText">`,
+  одразу після абзацу, де названо пісню; два відео до одного абзацу —
+  в одному `<div class="yt-row">`. Відео й фото поспіль не ставити — тоді
+  фото до іншого абзацу або без нього. На нумерацію абзаців і кількість слів
+  не впливає.
+- **Розмітка** (стилі й програвач уже є — `initVideos()` у
+  `lesson-interactions.js`):
+
+```html
+<div class="yt-row">
+  <figure class="yt-video" data-yt="8fHTQsIPlyI">
+    <figcaption>Lara Hulo – „Berliner Luft“ · <a href="https://www.youtube.com/watch?v=8fHTQsIPlyI" target="_blank" rel="noopener">YouTube</a></figcaption>
+  </figure>
+  <figure class="yt-video" data-yt="JOGz4QcTFqk">
+    <figcaption>Lara Hulo – „Brich mir nicht mein Herz“ · <a href="https://www.youtube.com/watch?v=JOGz4QcTFqk" target="_blank" rel="noopener">YouTube</a></figcaption>
+  </figure>
+</div>
+```
+
+  - `data-yt` — 11 символів після `watch?v=` (або після `youtu.be/`);
+    `data-start="42"` — почати з 42-ї секунди (необов'язково).
+  - Підпис: `Виконавець – „Назва“ · <посилання YouTube>`. Без `span.gl`
+    усередині.
+
 ## Вправи
 
 **Прогресія:** загальне розуміння → детальне розуміння → лексика →
