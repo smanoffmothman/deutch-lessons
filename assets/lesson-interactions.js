@@ -2274,6 +2274,225 @@ function buildMissing(containerId, data){
   });
 }
 
+/* ---------- Сюжетна картинка (buildScene) — з 2026-12-18 ----------
+   Одна картинка-сцена (кімната, вулиця…) з розміченими предметами
+   (assets/scenes/<назва>.js + .webp); завдання — по одному, картинка
+   весь час перед очима.
+     buildScene('ub4-zimmer', {
+       scene: 'kinderzimmer',
+       tasks: [
+         {wo: 'katze'},               // «Wo liegt die Katze?» → вибрати «unter dem Bett»
+         {wo: 'ball', write: true},   // те саме, але написати
+         {tap: 'hund'},               // «Was sitzt hinter dem Sessel?» → клікнути собаку
+         {tap: 'schrank'}             // орієнтир без wo: «Wo ist der Schrank?» → клікнути
+       ]
+     });
+   - scene — назва файлу сцени; предмети, їхні назви й фрази «Wo?» — там
+     (список — README, «Сцени для buildScene»).
+   - wo — питання «Wo …?» про предмет (його обведено на картинці): варіанти
+     з файлу сцени (opts) або свої opts: [...] у завданні; write: true —
+     написати. У письмі: «Die Katze liegt unter dem Bett» теж годиться;
+     правильний прийменник і слово з хибним артиклем → підказка «Dativ».
+   - tap — клікнути предмет; питання будується з фрази сцени, у
+     орієнтира — «Wo ist …?». q: "…" — своє питання для будь-якого завдання.
+   Влучати точно не треба: зараховується предмет під пальцем (при
+   накладанні — менший), а повз усі — найближчий у межах ~24 px екрана;
+   у відгуку — назва того, що вибрано («Nein, das ist der Schrank.»).
+   Бал: +1 за завдання, перша спроба; у контрольній — одна спроба.
+   Правильну відповідь не показуємо; після 3 помилок — «Weiter ›».
+   У звіт — кожне завдання: питання → перша відповідь ✓/✗. */
+const scScenes = {};
+function scLoadScene(name){
+  if(scScenes[name]) return scScenes[name];
+  scScenes[name] = new Promise((res, rej) => {
+    if(window.DMU_SCENES && window.DMU_SCENES[name]) return res(window.DMU_SCENES[name]);
+    if(!LI_ASSETS) return rej(new Error('assets?'));
+    const s = document.createElement('script');
+    s.src = LI_ASSETS + 'scenes/' + encodeURIComponent(name) + '.js';
+    s.onload = () => (window.DMU_SCENES && window.DMU_SCENES[name]) ? res(window.DMU_SCENES[name]) : rej(new Error('empty'));
+    s.onerror = () => rej(new Error('load'));
+    document.head.appendChild(s);
+  });
+  scScenes[name].catch(() => { delete scScenes[name]; });
+  return scScenes[name];
+}
+const SC_PREPS = /^(in|im|an|am|auf|unter|unterm|über|überm|vor|hinter|neben|zwischen)\b/;
+function buildScene(containerId, data){
+  const wrap = document.getElementById(containerId);
+  if(!wrap) return;
+  const tasks = data.tasks || [];
+  const scored = isScored(containerId), lockedMode = isLocked(containerId);
+  if(scored) setTotal(tasks.length);
+  wrap.classList.add('sc-ex');
+  wrap.innerHTML = '<div class="sc-stage"><p class="hs-loading">Bild wird geladen …</p></div>'
+    + '<div class="sc-task"><p class="sc-q"><span class="hs-step"></span> <b class="sc-qt"></b></p><div class="sc-ans"></div>'
+    + '<p class="feedback" aria-live="polite"></p><button type="button" class="btn small secondary sc-next" hidden></button></div>'
+    + '<div class="check-bar"><span class="score-pill"></span></div>';
+  const stage = wrap.querySelector('.sc-stage'), stepEl = wrap.querySelector('.hs-step'), qEl = wrap.querySelector('.sc-qt');
+  const ansEl = wrap.querySelector('.sc-ans'), fb = wrap.querySelector('.feedback'), nextBtn = wrap.querySelector('.sc-next');
+  const scoreEl = wrap.querySelector('.score-pill');
+  // для звіту: по завданню — питання й перша відповідь
+  wrap._sc = tasks.map(t => ({q: t.q || '', first: null, firstOk: null, solved: false}));
+  let S = null, img = null, cur = -1, misses = 0, solvedFirst = 0, done = false;
+  const say = (t, ok) => { fb.textContent = t; fb.className = 'feedback' + (ok === true ? ' ok' : ok === false ? ' bad' : ''); };
+  const updScore = () => { scoreEl.textContent = solvedFirst + ' / ' + tasks.length + ' richtig (1. Versuch zählt)'; };
+  updScore();
+  const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+  const qOf = t => {
+    if(t.q) return t.q;
+    const o = S.objects[t.wo || t.tap] || {};
+    if(t.wo) return 'Wo ' + (o.verb || 'ist') + ' ' + o.de + '?';
+    return o.wo ? 'Was ' + o.verb + ' ' + o.wo + '?' : 'Wo ist ' + o.de + '?';
+  };
+  const sentence = o => cap(o.de) + ' ' + (o.verb || 'ist') + ' ' + o.wo + '.';
+  // рамка навколо предмета (у % — тягнеться разом з картинкою); перший прямокутник —
+  // головний (у собаки box[1] — хвіст за кріслом)
+  const ring = (key, cls) => {
+    const o = S.objects[key]; if(!o) return null;
+    const b = o.box[0];
+    const r = document.createElement('div');
+    r.className = 'sc-ring ' + cls;
+    Object.assign(r.style, {left: (b[0] / S.w * 100) + '%', top: (b[1] / S.h * 100) + '%', width: ((b[2] - b[0]) / S.w * 100) + '%', height: ((b[3] - b[1]) / S.h * 100) + '%'});
+    stage.appendChild(r);
+    return r;
+  };
+  const clearRings = sel => stage.querySelectorAll(sel || '.sc-ring').forEach(n => n.remove());
+  // який предмет під точкою (x, y — у пікселях оригіналу). Зона кожного
+  // предмета — його прямокутник + ~8 px екрана довкола, а в дрібного (м'яч,
+  // вазон) — не менше ~44 px; з кількох зон перемагає менший предмет (м'яч
+  // перед шафою — м'яч). Повз усі зони — найближчий у межах ~24 px екрана.
+  function pick(x, y){
+    const k = S.w / (img.clientWidth || S.w), minSide = 44 * k, tol = 24 * k;
+    let best = null, bestArea = Infinity, near = null, nearD = Infinity;
+    Object.entries(S.objects).forEach(([key, o]) => o.box.forEach(b => {
+      const area = (b[2] - b[0]) * (b[3] - b[1]);
+      const px = Math.max(8 * k, (minSide - (b[2] - b[0])) / 2), py = Math.max(8 * k, (minSide - (b[3] - b[1])) / 2);
+      if(x >= b[0] - px && x <= b[2] + px && y >= b[1] - py && y <= b[3] + py){ if(area < bestArea){ best = key; bestArea = area; } }
+      else {
+        const dx = Math.max(b[0] - px - x, 0, x - b[2] - px), dy = Math.max(b[1] - py - y, 0, y - b[3] - py), d = Math.hypot(dx, dy);
+        if(d < nearD){ near = key; nearD = d; }
+      }
+    }));
+    if(best) return best;
+    return nearD <= tol ? near : null;
+  }
+  function result(given, ok, hint){
+    const r = wrap._sc[cur], t = tasks[cur];
+    if(r.first === null){
+      r.first = given; r.firstOk = ok;
+      if(ok){ solvedFirst++; if(scored) markDone(1); updScore(); }
+    }
+    const o = S.objects[t.wo || t.tap] || {};
+    if(ok){
+      r.solved = true;
+      say((r.firstOk ? 'Richtig! ' : 'Jetzt richtig: ') + (o.wo ? sentence(o) : 'Das ist ' + o.de + '.') + ' ✓', true);
+      finish();
+    } else if(lockedMode){
+      say('Leider falsch ✗', false);
+      finish();
+    } else {
+      misses++;
+      say(hint || 'Nicht ganz — versuch es noch mal.', false);
+      if(misses >= 3){ nextBtn.textContent = cur + 1 < tasks.length ? 'Weiter ›' : 'Beenden ›'; nextBtn.hidden = false; }
+    }
+  }
+  function finish(){
+    done = true;
+    ansEl.querySelectorAll('button, input').forEach(x => x.disabled = true);
+    nextBtn.textContent = cur + 1 < tasks.length ? 'Weiter ›' : 'Fertig ✓';
+    nextBtn.hidden = false;
+  }
+  function show(){
+    cur++; misses = 0; done = false; nextBtn.hidden = true; say(''); clearRings(); ansEl.innerHTML = '';
+    if(cur >= tasks.length){
+      stepEl.textContent = ''; qEl.textContent = 'Fertig! ' + solvedFirst + ' von ' + tasks.length + ' richtig beim ersten Versuch.';
+      stage.classList.remove('sc-tapping');
+      return;
+    }
+    const t = tasks[cur], o = S.objects[t.wo || t.tap];
+    stepEl.textContent = (cur + 1) + '/' + tasks.length;
+    qEl.textContent = qOf(t);
+    stage.classList.toggle('sc-tapping', !!t.tap);
+    if(t.tap){
+      ansEl.innerHTML = '<p class="sort-tip">Klick auf das Bild.</p>';
+    } else if(t.wo){
+      ring(t.wo, 'sc-mark');
+      if(t.write){
+        ansEl.innerHTML = '<label class="wf-type"><input type="text" data-no-report autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="z. B. auf dem …"></label>'
+          + '<button type="button" class="btn small sc-ok">OK</button>';
+        const inp = ansEl.querySelector('input');
+        const verbs = '(liegt|liegen|sitzt|sitzen|steht|stehen|hängt|hängen|ist|sind)';
+        const strip = s => normAns(s).replace(new RegExp('^(' + normAns(o.de) + '|er|sie|es)\\s+' + verbs + '\\s+'), '');
+        const go = () => {
+          if(done) return;
+          const v = inp.value.trim(); if(!v) return;
+          const n = strip(v);
+          const good = [o.wo].concat(o.also || []).map(normAns);
+          const ok = good.includes(n);
+          // той самий прийменник і те саме слово, інший артикль → підказка про Dativ
+          const tail = s => s.split(' ').slice(-1)[0];
+          const art = !ok && good.some(g => (g.match(SC_PREPS) || [])[0] === (n.match(SC_PREPS) || [])[0] && tail(g) === tail(n) && g.split(' ').length === n.split(' ').length);
+          inp.classList.toggle('correct', ok); inp.classList.toggle('wrong', !ok);
+          result(v, ok, art ? 'Fast! Wo? → Dativ: der/das → dem, die → der.' : '');
+        };
+        ansEl.querySelector('.sc-ok').addEventListener('click', go);
+        inp.addEventListener('keydown', e => { if(e.key === 'Enter'){ e.preventDefault(); go(); } });
+      } else {
+        ansEl.classList.add('quiz-opts');
+        const opts = shuffleArray([o.wo].concat(t.opts || o.opts || []));
+        opts.forEach(x => {
+          const b = document.createElement('button');
+          b.type = 'button'; b.className = 'opt-btn'; b.textContent = x;
+          b.addEventListener('click', () => {
+            if(done) return;
+            ansEl.querySelectorAll('.opt-btn').forEach(y => y.classList.remove('wrong'));
+            const ok = x === o.wo;
+            b.classList.add(ok ? 'correct' : 'wrong');
+            result(x, ok);
+          });
+          ansEl.appendChild(b);
+        });
+      }
+    }
+  }
+  nextBtn.addEventListener('click', () => {
+    if(!done){ done = true; } // пропуск після 3 помилок
+    show();
+  });
+  function onTap(e){
+    const t = tasks[cur];
+    if(!t || !t.tap || done) return;
+    const rect = img.getBoundingClientRect();
+    const x = (e.clientX - rect.left) / rect.width * S.w, y = (e.clientY - rect.top) / rect.height * S.h;
+    const k = pick(x, y);
+    clearRings('.sc-hit');
+    if(!k){ say('Da ist nichts. Klick genauer auf einen Gegenstand.', null); return; }
+    const ok = k === t.tap;
+    const r = ring(k, 'sc-hit ' + (ok ? 'ok' : 'bad'));
+    if(!ok && r && !lockedMode) setTimeout(() => r.remove(), 1100);
+    result(S.objects[k].de, ok, ok ? '' : 'Nein, das ist ' + S.objects[k].de + '. Versuch es noch mal.');
+  }
+  scLoadScene(data.scene).then(scene => {
+    S = scene;
+    stage.innerHTML = '';
+    img = document.createElement('img');
+    img.className = 'sc-img'; img.alt = S.alt || ''; img.draggable = false;
+    img.width = S.w; img.height = S.h;
+    img.src = LI_ASSETS + 'scenes/' + S.img;
+    stage.appendChild(img);
+    stage.addEventListener('click', onTap);
+    tasks.forEach((t, i) => {
+      if(!S.objects[t.wo || t.tap]){ console.warn('buildScene: немає предмета «' + (t.wo || t.tap) + '» у сцені ' + data.scene); return; }
+      wrap._sc[i].q = qOf(t); // для звіту — і ще не показані завдання
+    });
+    show();
+  }).catch(() => {
+    stage.innerHTML = '<p class="feedback bad">Картинка не завантажилась. Онови сторінку.</p>';
+    if(scored){ progress.total -= tasks.length; renderProgress(); }
+    wrap._sc = [];
+  });
+}
+
 /* =====================================================================
    НОВІ ФОРМАТИ ВПРАВ — етап 4 (з 2026-10-24)
    buildCrossword · buildWordGrid · buildBlitz
@@ -3752,6 +3971,8 @@ function rpHotspot(wrap){
   if(!rows.length) return null;
   return {html: rows[0].h, more: rows.slice(1).map(r => r.h), ok: rows.reduce((a, r) => a + r.ok, 0), n: rows.length, empty: rows.reduce((a, r) => a + r.e, 0)};
 }
+// buildScene: як у карти — питання → перша відповідь
+function rpScene(wrap){ wrap._hs = wrap._sc; const r = rpHotspot(wrap); delete wrap._hs; return r; }
 // buildCrossword: номер і підказка → слово першої перевірки
 function rpCrossword(wrap){
   const rows = (wrap._cw || []).map(wd => {
@@ -3847,7 +4068,7 @@ function rpCollectPanel(panel){
   const rows = [];
   const seen = new Set();
   let lastCard = null;
-  const sel = '.quiz-q, .order-item, .sort-ex, .wbank-ex, .fix-item, .chat-ex, .mem-ex, .spk-item, .clk-item, .hs-ex, .cw-ex, .wg-ex, .bz-ex, .cd-ex, .rec-ex, textarea, input.blank-input, select.blank, .tok, input[type="text"]';
+  const sel = '.quiz-q, .order-item, .sort-ex, .wbank-ex, .fix-item, .chat-ex, .mem-ex, .spk-item, .clk-item, .hs-ex, .sc-ex, .cw-ex, .wg-ex, .bz-ex, .cd-ex, .rec-ex, textarea, input.blank-input, select.blank, .tok, input[type="text"]';
   panel.querySelectorAll(sel).forEach(el => {
     if(el.closest('.report-card') || rpHidden(el, panel)) return;
     let key = el, row = null;
@@ -3861,6 +4082,8 @@ function rpCollectPanel(panel){
     else if(el.matches('.clk-item')) row = rpClock(el);
     else if(el.closest('.clk-item')) return; // поле часу — уже в рядку годинника
     else if(el.matches('.hs-ex')){ row = rpHotspot(el); if(!row) return; }
+    else if(el.matches('.sc-ex')){ row = rpScene(el); if(!row) return; }
+    else if(el.closest('.sc-ex')) return; // поле письма — уже в рядку сцени
     else if(el.matches('.cw-ex')){ row = rpCrossword(el); if(!row) return; }
     else if(el.closest('.cw-ex')) return; // клітинки кросворда — уже в рядках слів
     else if(el.matches('.wg-ex')){ row = rpWordGrid(el); if(!row) return; }
@@ -4071,7 +4294,7 @@ function initReport(){
   if(!ende) return;
   // є хоч одна вправа (з 2026-10-24 — і нових форматів: раніше сторінка лише з банком слів, чатом чи Memory лишалась без звіту)
   if(!document.querySelector('.panel .quiz-q, .panel .blank-input, .panel select.blank, .panel textarea, .panel .tok, .panel .order-item, .panel .sort-ex, '
-    + '.panel .wbank-ex, .panel .fix-ex, .panel .chat-ex, .panel .mem-ex, .panel .spk-item:not(.spk-off), .panel .clk-item, .panel .hs-ex, .panel .cw-ex, .panel .wg-ex, .panel .bz-ex, .panel .cd-ex, .panel .rec-ex')) return;
+    + '.panel .wbank-ex, .panel .fix-ex, .panel .chat-ex, .panel .mem-ex, .panel .spk-item:not(.spk-off), .panel .clk-item, .panel .hs-ex, .panel .sc-ex, .panel .cw-ex, .panel .wg-ex, .panel .bz-ex, .panel .cd-ex, .panel .rec-ex')) return;
 
   let card = document.getElementById('dmuReport');
   if(!card){
