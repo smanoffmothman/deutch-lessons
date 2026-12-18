@@ -503,5 +503,107 @@ const PIDRUCHNYKY = [
         { id: "anhang-woerter", label: "", nazva: "Wörterverzeichnis Deutsch-Ukrainisch", storinky: "203–223", typ: "bez-storinky" }
       ] }
     ]
+  },
+  {
+    id: "sotnykova-5-klas-1-rik",
+    nazva: "Німецька мова (1-й рік навчання)",
+    nazvaDe: "Deutsch (1. Lernjahr)",
+    nazvaKorotko: "Сотникова, Гоголєва · 5 клас (1-й рік)",
+    pidnazva: "підручник для 5 класу (з аудіосупроводом), 1-й рік навчання",
+    klas: "5 клас",
+    riven: null,
+    avtory: ["Світлана Сотникова", "Ганна Гоголєва"],
+    vydavnytstvo: "Ранок",
+    rik: 2023,
+    isbn: "978-617-09-7922-3",
+    aliasy: ["Сотникова 5 клас 1-й рік навчання", "Сотникова Гоголєва 5 клас друга іноземна", "німецька мова 5 клас Сотникова 1 рік", "HalliHallo 5 клас", "Deutsch 1. Lernjahr Sotnykova"],
+    rivni: ["Lektion", "Stunde"],
+    audio: null, // у видавця окремих аудіофайлів немає: за QR — електронний додаток, на izzi.digital — лише PDF з текстами аудіозаписів
+    rozdily: [
+      { id: "l1", label: "1", nazva: "Neue Bekanntschaften", storinky: "6–25", dity: [
+        { id: "l1-s1", label: "1", nazva: "Begrüßung", storinky: "6–7", typ: "vpravy", opublikovano: 1 },
+        { id: "l1-s2", label: "2", nazva: "Lasst uns einander kennen lernen", storinky: "8–10", typ: "vpravy", gram: ["satzstellung-hauptsatz", "fragen"] },
+        { id: "l1-s3", label: "3", nazva: "Wie alt bist du?", storinky: "11–13", typ: "vpravy", gram: ["konjugation", "zahlwoerter"] },
+        { id: "l1-s4", label: "4", nazva: "Wie geht’s?", storinky: "14–15", typ: "vpravy" },
+        { id: "l1-s5", label: "5", nazva: "Darf ich fragen?", storinky: "16–19", typ: "vpravy", gram: ["fragen"] },
+        { id: "l1-s6", label: "6", nazva: "Was ist das?", storinky: "20–21", typ: "vpravy", gram: ["artikel-gebrauch"] },
+        { id: "l1-wdh", label: "7–8", nazva: "Wiederholung", storinky: "22–24", typ: "povtorennya", gram: ["konjugation", "fragen", "artikel-gebrauch"] },
+        { id: "l1-kann", label: "", nazva: "Wie ich das kann", storinky: "25", typ: "bez-storinky" }
+      ] },
+      { id: "l2", label: "2", nazva: "Familie und Freunde", storinky: "26–45", dity: [
+        { id: "l2-s9", label: "9", nazva: "Familienmitglieder", storinky: "26–27", typ: "vpravy", gram: ["possessivartikel"] },
+        { id: "l2-s10", label: "10", nazva: "Geschwister", storinky: "28–30", typ: "vpravy", gram: ["konjugation", "deklination-nomen", "zahlwoerter"] },
+        { id: "l2-s11", label: "11", nazva: "Verschiedene Familien", storinky: "31–33", typ: "vpravy", gram: ["deklination-nomen"] },
+        { id: "l2-s12", label: "12", nazva: "Das Alter", storinky: "34–35", typ: "vpravy", gram: ["zahlwoerter"] },
+        { id: "l2-s13", label: "13", nazva: "Wie ist deine Adresse?", storinky: "36–38", typ: "vpravy", gram: ["possessivartikel"] },
+        { id: "l2-s14", label: "14", nazva: "Mein Wohnort", storinky: "39–41", typ: "vpravy", gram: ["konjugation"] },
+        { id: "l2-wdh", label: "15–16", nazva: "Wiederholung", storinky: "42–44", typ: "povtorennya", gram: ["possessivartikel", "konjugation", "zahlwoerter"] },
+        { id: "l2-kann", label: "", nazva: "Wie ich das kann", storinky: "45", typ: "bez-storinky" }
+      ] },
+      { id: "l3", label: "3", nazva: "In der Schule", storinky: "46–73", dity: [
+        { id: "l3-s17", label: "17", nazva: "Was lernen wir?", storinky: "46–48", typ: "vpravy" },
+        { id: "l3-s18", label: "18", nazva: "Im Unterricht", storinky: "49–51", typ: "vpravy", gram: ["konjugation"] },
+        { id: "l3-s19", label: "19", nazva: "Wir lernen Deutsch", storinky: "52–54", typ: "vpravy", gram: ["konjugation"] },
+        { id: "l3-s20", label: "20", nazva: "Was machst du gern?", storinky: "55–57", typ: "vpravy", gram: ["konjugation"] },
+        { id: "l3-s21", label: "21", nazva: "Schulsachen", storinky: "58–60", typ: "vpravy", gram: ["deklination-nomen"] },
+        { id: "l3-s22", label: "22", nazva: "Gib mir bitte einen Kuli!", storinky: "61–63", typ: "vpravy", gram: ["imperativ", "deklination-nomen"] },
+        { id: "l3-s23", label: "23", nazva: "Unser Klassenzimmer", storinky: "64–65", typ: "vpravy" },
+        { id: "l3-s24", label: "24", nazva: "Im Klassenzimmer", storinky: "66–69", typ: "vpravy", gram: ["deklination-nomen"] },
+        { id: "l3-wdh", label: "25–26", nazva: "Wiederholung", storinky: "70–72", typ: "povtorennya", gram: ["konjugation", "imperativ", "deklination-nomen"] },
+        { id: "l3-kann", label: "", nazva: "Wie ich das kann", storinky: "73", typ: "bez-storinky" }
+      ] },
+      { id: "l4", label: "4", nazva: "Wir feiern gern", storinky: "74–93", dity: [
+        { id: "l4-s27", label: "27", nazva: "Feiertage", storinky: "74–76", typ: "vpravy", gram: ["konjugation"] },
+        { id: "l4-s28", label: "28", nazva: "Feiertagskalender", storinky: "77–79", typ: "vpravy" },
+        { id: "l4-s29", label: "29", nazva: "Lieblingsfeste", storinky: "80–82", typ: "vpravy" },
+        { id: "l4-s30", label: "30", nazva: "Geschenke vom Nikolaus", storinky: "83–85", typ: "vpravy", gram: ["praep-akkusativ"] },
+        { id: "l4-s31", label: "31", nazva: "Frohe Weihnachten!", storinky: "86–87", typ: "vpravy" },
+        { id: "l4-s32", label: "32", nazva: "Kommt zu unserem Fest!", storinky: "88–89", typ: "vpravy", gram: ["praep-akkusativ"] },
+        { id: "l4-wdh", label: "33–34", nazva: "Wiederholung", storinky: "90–92", typ: "povtorennya", gram: ["praep-akkusativ", "konjugation"] },
+        { id: "l4-kann", label: "", nazva: "Wie ich das kann", storinky: "93", typ: "bez-storinky" }
+      ] },
+      { id: "l5", label: "5", nazva: "Alles, was ich mag", storinky: "94–123", dity: [
+        { id: "l5-s35", label: "35", nazva: "Meine Lieblingskleidung", storinky: "94–96", typ: "vpravy", gram: ["konjugation"] },
+        { id: "l5-s36", label: "36", nazva: "Mein Lieblingsessen", storinky: "97–99", typ: "vpravy", gram: ["modalverben", "artikel-gebrauch"] },
+        { id: "l5-s37", label: "37", nazva: "Mein Haustier", storinky: "100–102", typ: "vpravy", gram: ["deklination-nomen"] },
+        { id: "l5-s38", label: "38", nazva: "Was magst du?", storinky: "103–105", typ: "vpravy", gram: ["possessivartikel"] },
+        { id: "l5-s39", label: "39", nazva: "Hobbys und Interessen", storinky: "106–108", typ: "vpravy", gram: ["konjugation"] },
+        { id: "l5-s40", label: "40", nazva: "Spielst du gern Fußball?", storinky: "109–111", typ: "vpravy", gram: ["satzstellung-hauptsatz", "fragen"] },
+        { id: "l5-s41", label: "41", nazva: "Der Winter macht Spaß", storinky: "112–113", typ: "vpravy", gram: ["konjugation"] },
+        { id: "l5-s42", label: "42", nazva: "Ich mag den Sommer", storinky: "114–116", typ: "vpravy", gram: ["konjugation", "adverbien"] },
+        { id: "l5-s43", label: "43", nazva: "Was hast du vor?", storinky: "117–119", typ: "vpravy", gram: ["modalverben"] },
+        { id: "l5-wdh", label: "44–45", nazva: "Wiederholung", storinky: "120–122", typ: "povtorennya", gram: ["konjugation", "modalverben", "satzstellung-hauptsatz"] },
+        { id: "l5-kann", label: "", nazva: "Wie ich das kann", storinky: "123", typ: "bez-storinky" }
+      ] },
+      { id: "l6", label: "6", nazva: "Die Natur um uns herum", storinky: "124–151", dity: [
+        { id: "l6-s46", label: "46", nazva: "Jahreszeiten", storinky: "124–125", typ: "vpravy" },
+        { id: "l6-s47", label: "47", nazva: "Das Wetter", storinky: "126–128", typ: "vpravy" },
+        { id: "l6-s48", label: "48", nazva: "Richtige Kleidung", storinky: "129–130", typ: "vpravy", gram: ["possessivartikel"] },
+        { id: "l6-s49", label: "49", nazva: "Schöne Landschaften", storinky: "131–133", typ: "vpravy", gram: ["deklination-nomen"] },
+        { id: "l6-s50", label: "50", nazva: "Im Wald", storinky: "134–135", typ: "vpravy", gram: ["fragen"] },
+        { id: "l6-s51", label: "51", nazva: "Unsere Tierwelt", storinky: "136–138", typ: "vpravy", gram: ["deklination-nomen"] },
+        { id: "l6-s52", label: "52", nazva: "Wildtiere", storinky: "139–140", typ: "vpravy" },
+        { id: "l6-s53", label: "53", nazva: "Liebe Tiere", storinky: "141–142", typ: "vpravy" },
+        { id: "l6-s54", label: "54", nazva: "Die Natur und wir", storinky: "143–145", typ: "vpravy", gram: ["konjugation"] },
+        { id: "l6-s55", label: "55", nazva: "Schützen wir unsere Natur!", storinky: "146–147", typ: "vpravy", gram: ["imperativ"] },
+        { id: "l6-wdh", label: "56–57", nazva: "Wiederholung", storinky: "148–150", typ: "povtorennya", gram: ["imperativ", "deklination-nomen", "possessivartikel"] },
+        { id: "l6-kann", label: "", nazva: "Wie ich das kann", storinky: "151", typ: "bez-storinky" }
+      ] },
+      { id: "l7", label: "7", nazva: "Deutschland und die Ukraine", storinky: "152–171", dity: [
+        { id: "l7-s58", label: "58", nazva: "Wo leben sie?", storinky: "152–153", typ: "vpravy", gram: ["artikel-gebrauch"] },
+        { id: "l7-s59", label: "59", nazva: "Die Bundesrepublik Deutschland", storinky: "154–155", typ: "vpravy", gram: ["imperativ"] },
+        { id: "l7-s60", label: "60", nazva: "Die Ukraine — mein Heimatland", storinky: "156–157", typ: "vpravy", gram: ["fragen"] },
+        { id: "l7-s61", label: "61", nazva: "Im Heimatort", storinky: "158–160", typ: "vpravy", gram: ["praep-akkusativ"] },
+        { id: "l7-s62", label: "62", nazva: "Die Hauptstadt Deutschlands", storinky: "161–163", typ: "vpravy" },
+        { id: "l7-s63", label: "63", nazva: "Unsere Hauptstadt", storinky: "164–165", typ: "vpravy", gram: ["imperativ"] },
+        { id: "l7-s64", label: "64", nazva: "Die Reise durch die Ukraine", storinky: "166–167", typ: "vpravy", gram: ["modalverben"] },
+        { id: "l7-wdh", label: "65–66", nazva: "Wiederholung", storinky: "168–170", typ: "povtorennya", gram: ["praep-akkusativ", "imperativ", "modalverben"] },
+        { id: "l7-kann", label: "", nazva: "Wie ich das kann", storinky: "171", typ: "bez-storinky" }
+      ] },
+      { id: "anhang", label: "", nazva: "Anhang", storinky: "172–191", dity: [
+        { id: "anhang-grammatik", label: "", nazva: "Grammatik", storinky: "172–181", typ: "bez-storinky" },
+        { id: "anhang-woerter", label: "", nazva: "Wörterverzeichnis Deutsch-Ukrainisch", storinky: "182–191", typ: "bez-storinky" }
+      ] }
+    ]
   }
 ];

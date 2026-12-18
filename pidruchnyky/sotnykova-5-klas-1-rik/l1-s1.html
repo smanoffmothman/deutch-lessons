@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 1, Stunde 1: Begrüßung — Німецька мова 5 клас (1-й рік навчання) Сотникова · DeutschHeft</title>
+<link rel="stylesheet" href="../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/material-style.css">
+<link rel="stylesheet" href="../../assets/pidruchnyk.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../assets/site-nav.js"></script>
+<script>renderSiteNav('siteNav', { root: '../../', active: 'pidruchnyky' });</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">СОТНИКОВА · 5 КЛАС · 1-Й РІК</span>
+        <h1>Lektion 1 · Stunde 1: Begrüßung</h1>
+        <p class="sub">Урок про привітання й прощання: Hallo, Guten Morgen, Guten Tag, Guten Abend, Gute Nacht, Tschüs, Auf Wiedersehen. Слова, короткі діалоги з озвученням, вправи, диктант, говоріння, письмо і підсумковий тест.</p>
+        <div class="kn-meta" id="knMeta"></div>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="woerter" aria-selected="true">Wörter</button>
+    <button class="tab-btn" data-tab="text">Text</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Was heißt das?</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Hallo oder Tschüs?</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Guten oder Gute?</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Was sagst du?</button>
+    <button class="tab-btn" data-tab="hoeren">Hören</button>
+    <button class="tab-btn" data-tab="sprechen">Sprechen</button>
+    <button class="tab-btn" data-tab="schreiben">Schreiben</button>
+    <button class="tab-btn" data-tab="test">Test</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== WÖRTER ===== -->
+    <section class="panel active" id="panel-woerter">
+      <p class="section-label">Wörter</p>
+      <h2 class="panel-title">Слова розділу</h2>
+      <p class="lead">Це твої перші німецькі слова. Прочитай їх, натисни «Картки ▶», щоб перевірити себе, і познач ☆ ті, що варто ще повторити.</p>
+      <div class="card"><div id="matWords"></div></div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('text')">Weiter zum Text</button>
+      </div>
+    </section>
+
+    <!-- ===== TEXT — власні мінідіалоги + розуміння ===== -->
+    <section class="panel" id="panel-text">
+      <p class="section-label">Text</p>
+      <h2 class="panel-title">Von morgens bis abends</h2>
+      <p class="lead">Один день Моріца й Неле — від ранку до вечора. Пані Вінклер і пан Ланге — їхні вчителі, пан Бауер — сусід. Послухай і прочитай. Торкнися виділеного слова, щоб побачити переклад. Потім виконай завдання під текстом.</p>
+      <div class="player">
+        <button class="play" id="play1" type="button" aria-label="Abspielen">▶</button>
+        <input type="range" id="seek1" min="0" max="100" step="0.1" value="0" aria-label="Position im Audio">
+        <span class="label" id="time1">0:00</span>
+      </div>
+      <audio id="audio1" preload="none" src="audio/l1-s1-1.mp3"></audio>
+      <p class="kn-tts-note">Озвучено синтезатором мовлення — це не запис із підручника.</p>
+      <article class="mat-text" id="matText">
+        <p><b>Am <span class="gl" data-uk="ранок" data-lemma="der Morgen, -">Morgen</span>, <span class="gl" data-uk="вдома" data-lemma="zu Hause">zu Hause</span></b><br>
+        <b>Moritz:</b> <span class="gl" data-uk="доброго ранку!" data-lemma="Guten Morgen!">Guten Morgen</span>, <span class="gl" data-uk="мама" data-lemma="die Mama, -s">Mama</span>!<br>
+        <b>Mama:</b> Guten Morgen, Moritz!</p>
+        <p><b>Am Morgen, <span class="gl" data-uk="у школі" data-lemma="in der Schule">in der Schule</span></b><br>
+        <b>Moritz:</b> <span class="gl" data-uk="привіт!" data-lemma="Hallo!">Hallo</span>, Nele!<br>
+        <b>Nele:</b> Hallo, Moritz!<br>
+        <b>Frau Winkler:</b> Guten Morgen, Nele! Guten Morgen, Moritz!<br>
+        <b>Moritz:</b> Guten Morgen, <span class="gl" data-uk="пані; жінка" data-lemma="die Frau, -en">Frau</span> Winkler!</p>
+        <p><b>Am <span class="gl" data-uk="день" data-lemma="der Tag, -e">Tag</span>, in der Schule</b><br>
+        <b>Nele:</b> <span class="gl" data-uk="добрий день!" data-lemma="Guten Tag!">Guten Tag</span>, <span class="gl" data-uk="пан" data-lemma="der Herr, -en">Herr</span> Lange!<br>
+        <b>Herr Lange:</b> Guten Tag, Nele!<br>
+        <b>Moritz:</b> <span class="gl" data-uk="до побачення!" data-lemma="Auf Wiedersehen!">Auf Wiedersehen</span>, Frau Winkler!<br>
+        <b>Frau Winkler:</b> Auf Wiedersehen, Moritz!<br>
+        <b>Nele:</b> <span class="gl" data-uk="бувай! па-па!" data-lemma="Tschüs!">Tschüs</span>, Moritz!<br>
+        <b>Moritz:</b> Tschüs, Nele!</p>
+        <p><b>Am <span class="gl" data-uk="вечір" data-lemma="der Abend, -e">Abend</span>, <span class="gl" data-uk="на вулиці" data-lemma="auf der Straße">auf der Straße</span></b><br>
+        <b>Nele:</b> <span class="gl" data-uk="добрий вечір!" data-lemma="Guten Abend!">Guten Abend</span>, Herr Bauer!<br>
+        <b>Herr Bauer:</b> Guten Abend, Nele!</p>
+        <p><b><span class="gl" data-uk="пізно" data-lemma="spät">Spät</span> am Abend, zu Hause</b><br>
+        <b>Nele:</b> <span class="gl" data-uk="на добраніч!" data-lemma="Gute Nacht!">Gute Nacht</span>, <span class="gl" data-uk="тато" data-lemma="der Papa, -s">Papa</span>!<br>
+        <b>Papa:</b> Gute Nacht, Nele!</p>
+      </article>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">Коли що кажемо</p>
+        <div class="tb-wrap"><table class="gtable">
+          <tr><th>Кому</th><th>Вітаємось</th><th>Прощаємось</th></tr>
+          <tr><td>друзям, рідним</td><td><strong>Hallo!</strong></td><td><strong>Tschüs!</strong></td></tr>
+          <tr><td>дорослим, учителям</td><td>Guten Morgen! · Guten Tag! · Guten Abend!</td><td><strong>Auf Wiedersehen!</strong></td></tr>
+        </table></div>
+        <div class="merke"><b>Guten Morgen</b> — зранку, <b>Guten Tag</b> — вдень, <b>Guten Abend</b> — увечері. А <b>Gute Nacht</b> — це не привітання, а побажання перед сном.</div>
+        <div class="merke">Пиши уважно: Gut<b>en</b> Morgen, Gut<b>en</b> Tag, Gut<b>en</b> Abend, але Gut<b>e</b> Nacht.</div>
+        <div class="merke">До дорослих звертаються на прізвище: <b>Herr</b> Bauer (пан Бауер), <b>Frau</b> Winkler (пані Вінклер). До вчительки теж — «Frau Winkler», а не на ім'я та по батькові, як в Україні.</div>
+        <p class="beispiel">Guten Morgen, <b>Frau</b> Winkler! — Auf Wiedersehen, <b>Herr</b> Lange!</p>
+      </div>
+
+      <div class="card" id="ub-text-quiz">
+        <p class="section-label" style="margin:0 0 8px;">Text verstehen</p>
+      </div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('ub1')">Zu den Übungen</button>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 1: зіставлення ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Was heißt das?</h2>
+      <p class="lead">Добери до кожного німецького виразу український переклад.</p>
+      <div class="card" id="ub1-list"></div>
+    </section>
+
+    <!-- ===== Üb. 2: сортування ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">Hallo oder Tschüs?</h2>
+      <p class="lead">Розклади вирази у два кошики: Begrüßung — так вітаються, Abschied — так прощаються. Натисни картку, потім кошик.</p>
+      <div class="card" id="ub2-sort"></div>
+    </section>
+
+    <!-- ===== Üb. 3: пропуски ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Guten oder Gute? Herr oder Frau?</h2>
+      <p class="lead">Вибери слово, якого бракує. Дивись на годинник і на те, до кого звертаються.</p>
+      <div class="card" id="ub3-list">
+        <div class="fill-item"><span class="num">1)</span>
+          <select class="blank inline" data-ans="Guten"><option value="">—</option><option>Gute</option><option>Guten</option></select> Morgen, Papa!</div>
+        <div class="fill-item"><span class="num">2)</span>
+          <select class="blank inline" data-ans="Gute"><option value="">—</option><option>Gute</option><option>Guten</option></select> Nacht, Mama!</div>
+        <div class="fill-item"><span class="num">3)</span>
+          <select class="blank inline" data-ans="Guten"><option value="">—</option><option>Guten</option><option>Gute</option></select> Abend, Herr Bauer!</div>
+        <div class="fill-item"><span class="num">4)</span>
+          <select class="blank inline" data-ans="Guten"><option value="">—</option><option>Gute</option><option>Guten</option></select> Tag, Frau Winkler!</div>
+        <div class="fill-item"><span class="num">5)</span> (учителька) Guten Morgen,
+          <select class="blank inline" data-ans="Frau"><option value="">—</option><option>Herr</option><option>Frau</option></select> Winkler!</div>
+        <div class="fill-item"><span class="num">6)</span> (учитель) Auf Wiedersehen,
+          <select class="blank inline" data-ans="Herr"><option value="">—</option><option>Herr</option><option>Frau</option></select> Lange!</div>
+        <div class="fill-item"><span class="num">7)</span> 🕗 8:00 — Guten
+          <select class="blank inline" data-ans="Morgen"><option value="">—</option><option>Abend</option><option>Tag</option><option>Morgen</option></select>!</div>
+        <div class="fill-item"><span class="num">8)</span> 🕢 19:30 — Guten
+          <select class="blank inline" data-ans="Abend"><option value="">—</option><option>Abend</option><option>Morgen</option><option>Tag</option></select>!</div>
+        <div class="fill-item"><span class="num">9)</span> 🕐 13:00 — Guten
+          <select class="blank inline" data-ans="Tag"><option value="">—</option><option>Morgen</option><option>Tag</option><option>Abend</option></select>!</div>
+        <div class="fill-item"><span class="num">10)</span> Auf
+          <select class="blank inline" data-ans="Wiedersehen"><option value="">—</option><option>Tschüs</option><option>Nacht</option><option>Wiedersehen</option></select>, Herr Bauer!</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub3-check">Prüfen</button>
+        <button class="btn secondary" id="ub3-reset">Zurücksetzen</button>
+        <span class="score-pill" id="ub3-score"></span>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 4: діалоги-чати ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Was sagst du?</h2>
+      <p class="lead">Три короткі розмови: з учителькою, з другом і з сусідом. Вибери доречну відповідь — підказка над варіантами каже, що відбувається.</p>
+      <div class="card" id="ub4-chat1"></div>
+      <div class="card" id="ub4-chat2"></div>
+      <div class="card" id="ub4-chat3"></div>
+    </section>
+
+    <!-- ===== HÖREN ===== -->
+    <section class="panel" id="panel-hoeren">
+      <p class="section-label">Hören</p>
+      <h2 class="panel-title">Vier kurze Dialoge</h2>
+      <p class="lead">Послухай чотири короткі діалоги (можна кілька разів) і дай відповіді. Текст відкривається внизу — але спершу спробуй без нього.</p>
+      <div class="player">
+        <button class="play" id="play2" type="button" aria-label="Abspielen">▶</button>
+        <input type="range" id="seek2" min="0" max="100" step="0.1" value="0" aria-label="Position im Audio">
+        <span class="label" id="time2">0:00</span>
+      </div>
+      <audio id="audio2" preload="none" src="audio/l1-s1-2.mp3"></audio>
+      <p class="kn-tts-note">Озвучено синтезатором мовлення — це не запис із підручника.</p>
+      <div class="card" id="hoeren-quiz"></div>
+      <div class="qa" data-no-report>
+        <button class="btn secondary" type="button" data-reveal="hoeren-transkript">Transkript zeigen</button>
+        <div class="reveal" id="hoeren-transkript">
+          <b>Dialog 1</b><br>
+          <b>Solomija:</b> Guten Morgen, Herr Bauer!<br>
+          <b>Herr Bauer:</b> Guten Morgen, Solomija!<br>
+          <b>Dialog 2</b><br>
+          <b>Marko:</b> Hallo, Nele!<br>
+          <b>Nele:</b> Hallo, Marko!<br>
+          <b>Marko:</b> Tschüs, Nele!<br>
+          <b>Nele:</b> Tschüs, Marko!<br>
+          <b>Dialog 3</b><br>
+          <b>Frau Winkler:</b> Guten Abend, Herr Lange!<br>
+          <b>Herr Lange:</b> Guten Abend, Frau Winkler!<br>
+          <b>Frau Winkler:</b> Auf Wiedersehen, Herr Lange!<br>
+          <b>Herr Lange:</b> Auf Wiedersehen!<br>
+          <b>Dialog 4</b><br>
+          <b>Ostap:</b> Gute Nacht, Mama!<br>
+          <b>Mama:</b> Gute Nacht, Ostap!
+        </div>
+      </div>
+
+      <h2 class="panel-title">Diktat</h2>
+      <p class="lead">Послухай вираз і запиши його. Кнопка 🐢 вмикає повільніший запис.</p>
+      <div class="card" id="hoeren-dikt"></div>
+    </section>
+
+    <!-- ===== SPRECHEN ===== -->
+    <section class="panel" id="panel-sprechen">
+      <p class="section-label">Sprechen</p>
+      <h2 class="panel-title">Sag es laut!</h2>
+      <p class="lead">Спершу потренуй вимову: натисни 🎤 і скажи вираз. Потім виконай завдання вголос — сам(а) або з партнером — і лише тоді відкрий зразок. Зразок — один з можливих варіантів.</p>
+      <div class="card" id="spr-speak"></div>
+      <div class="card" data-no-report>
+        <div class="qa">
+          <label>1. Ранок, 7:30. Привітайся з мамою і з татом.</label>
+          <button class="btn secondary" type="button" data-reveal="spr1">Muster zeigen</button>
+          <div class="reveal" id="spr1">Guten Morgen, Mama! Guten Morgen, Papa!</div>
+        </div>
+        <div class="qa">
+          <label>2. Ти заходиш у клас. Привітайся зі своїм учителем або вчителькою німецької: Herr / Frau + прізвище.</label>
+          <button class="btn secondary" type="button" data-reveal="spr2">Muster zeigen</button>
+          <div class="reveal" id="spr2">Guten Morgen, Frau Winkler! — <i>або:</i> Guten Tag, Herr Lange!</div>
+        </div>
+        <div class="qa">
+          <label>3. З партнером: ви — друзі. Привітайтеся, а потім попрощайтеся.</label>
+          <button class="btn secondary" type="button" data-reveal="spr3">Muster zeigen</button>
+          <div class="reveal" id="spr3">— Hallo, Ostap!<br>— Hallo, Solomija!<br>— Tschüs, Ostap!<br>— Tschüs, Solomija!</div>
+        </div>
+        <div class="qa">
+          <label>4. Вечір, 19:00. У дворі ти зустрічаєш сусідку, пані Кох. Привітайся і попрощайся.</label>
+          <button class="btn secondary" type="button" data-reveal="spr4">Muster zeigen</button>
+          <div class="reveal" id="spr4">Guten Abend, Frau Koch! … Auf Wiedersehen, Frau Koch!</div>
+        </div>
+        <div class="qa">
+          <label>5. Час спати. Побажай рідним на добраніч.</label>
+          <button class="btn secondary" type="button" data-reveal="spr5">Muster zeigen</button>
+          <div class="reveal" id="spr5">Gute Nacht, Mama! Gute Nacht, Papa!</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SCHREIBEN ===== -->
+    <section class="panel" id="panel-schreiben">
+      <p class="section-label">Schreiben</p>
+      <h2 class="panel-title">Ein Tag bei Familie Becker</h2>
+      <p class="lead">Уяви: ти гостюєш у свого німецького друга Моріца Беккера. Запиши, що ти скажеш протягом дня, — п'ять коротких реплік, кожну з нового рядка.</p>
+      <div class="card">
+        <p>1) вранці — мамі Моріца, пані Беккер; 2) Моріцу, коли він заходить на кухню; 3) увечері — сусідові, панові Бауеру; 4) пані Беккер, коли ви з Моріцом ідете гуляти (прощання); 5) Моріцу перед сном.</p>
+        <p class="beispiel">Guten …, Frau …! · Hallo, …! · Guten …, Herr …! · Auf …, Frau …! · Gute …, …!</p>
+        <div class="qa">
+          <label for="schreiben-text">Deine Sätze</label>
+          <textarea id="schreiben-text" rows="6" placeholder="Guten Morgen, …" data-words="12-20" data-must="Guten Morgen|Hallo|Guten Abend|Auf Wiedersehen|Gute Nacht" data-check="Herr або Frau перед прізвищем|Кома перед іменем чи прізвищем|Знак оклику в кінці кожної репліки"></textarea>
+        </div>
+        <div class="qa" data-no-report>
+          <button class="btn secondary" type="button" data-reveal="schreiben-muster">Muster zeigen (erst nach dem Schreiben!)</button>
+          <div class="reveal" id="schreiben-muster">Guten Morgen, Frau Becker!<br>Hallo, Moritz!<br>Guten Abend, Herr Bauer!<br>Auf Wiedersehen, Frau Becker!<br>Gute Nacht, Moritz!</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TEST ===== -->
+    <section class="panel" id="panel-test">
+      <p class="section-label">Test</p>
+      <h2 class="panel-title">Teste dich!</h2>
+      <p class="lead">Підсумковий тест уроку. Тут кожна відповідь — з першої спроби, виправити не можна. Результат тесту — це бал у «Fertig!» і у звіті для вчителя.</p>
+      <div class="card" id="test-quiz"></div>
+      <div class="card" id="test-list">
+        <div class="fill-item"><span class="num">7)</span>
+          <select class="blank inline" data-ans="Guten"><option value="">—</option><option>Gute</option><option>Guten</option></select> Tag, Herr Lange!</div>
+        <div class="fill-item"><span class="num">8)</span> Gute
+          <select class="blank inline" data-ans="Nacht"><option value="">—</option><option>Morgen</option><option>Nacht</option><option>Abend</option></select>, Papa!</div>
+        <div class="fill-item"><span class="num">9)</span> 🕗 7:45 — Guten
+          <select class="blank inline" data-ans="Morgen"><option value="">—</option><option>Abend</option><option>Nacht</option><option>Morgen</option></select>, Mama!</div>
+        <div class="fill-item"><span class="num">10)</span> (учителька) Auf Wiedersehen,
+          <select class="blank inline" data-ans="Frau"><option value="">—</option><option>Frau</option><option>Herr</option></select> Winkler!</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="test-check">Prüfen</button>
+        <button class="btn secondary" id="test-reset">Zurücksetzen</button>
+        <span class="score-pill" id="test-score"></span>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="knGram"></div>
+      </div>
+
+      <div class="card kn-audio-card" hidden><div class="kn-audio" id="knAudio"></div></div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">Weiter im Buch</p>
+        <div class="kn-nav" id="knNext"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+      <p class="kn-disclaimer" id="knDisclaimer"></p>
+    </section>
+  </main>
+</div>
+
+<script src="../../data/pidruchnyky-data.js"></script>
+<script src="../../data/slova/sotnykova-5-klas-1-rik.js"></script>
+<script src="../../data/grammar-data.js"></script>
+<script src="../../assets/lesson-interactions.js"></script>
+<script src="../../assets/material-reader.js"></script>
+<script src="../../assets/pidruchnyk.js"></script>
+<script>
+  const KN_BOOK = "sotnykova-5-klas-1-rik";
+  const KN_UNIT = "l1-s1";
+
+  // Тест — режим контрольної; тренувальні вправи не йдуть у бал
+  enableTestMode({exclude: ['text', 'ub1', 'ub2', 'ub3', 'ub4', 'hoeren', 'sprechen']});
+
+  wirePlayer('audio1', 'play1', 'seek1', 'time1');
+  wirePlayer('audio2', 'play2', 'seek2', 'time2');
+
+  // Text: розуміння
+  buildQuiz('ub-text-quiz', [
+    {q: "Що Моріц каже мамі вранці?", opts: ["Guten Morgen, Mama!", "Guten Abend, Mama!", "Gute Nacht, Mama!"], correct: "Guten Morgen, Mama!"},
+    {q: "Як Моріц і Неле вітаються одне з одним у школі?", opts: ["Hallo!", "Guten Tag!", "Auf Wiedersehen!"], correct: "Hallo!"},
+    {q: "Як Моріц вітається з учителькою вранці?", opts: ["Guten Morgen, Frau Winkler!", "Hallo, Winkler!", "Tschüs, Frau Winkler!"], correct: "Guten Morgen, Frau Winkler!"},
+    {q: "Що Неле каже панові Ланге вдень?", opts: ["Guten Tag, Herr Lange!", "Guten Morgen, Herr Lange!", "Gute Nacht, Herr Lange!"], correct: "Guten Tag, Herr Lange!"},
+    {q: "Як Моріц прощається з пані Вінклер?", opts: ["Auf Wiedersehen!", "Hallo!", "Guten Tag!"], correct: "Auf Wiedersehen!"},
+    {q: "Як прощаються Неле й Моріц?", opts: ["Tschüs!", "Guten Abend!", "Guten Morgen!"], correct: "Tschüs!"},
+    {q: "Кого Неле зустрічає ввечері на вулиці?", opts: ["Herr Bauer", "Herr Lange", "Frau Winkler"], correct: "Herr Bauer"},
+    {q: "Що Неле каже татові пізно ввечері?", opts: ["Gute Nacht, Papa!", "Guten Abend, Papa!", "Hallo, Papa!"], correct: "Gute Nacht, Papa!"}
+  ]);
+
+  // Üb. 1: зіставлення
+  buildMatch('ub1', [
+    ["Hallo!", "привіт!"],
+    ["Guten Morgen!", "доброго ранку!"],
+    ["Guten Tag!", "добрий день!"],
+    ["Guten Abend!", "добрий вечір!"],
+    ["Gute Nacht!", "на добраніч!"],
+    ["Tschüs!", "бувай!"],
+    ["Auf Wiedersehen!", "до побачення!"],
+    ["Herr Bauer", "пан Бауер"],
+    ["Frau Bauer", "пані Бауер"]
+  ]);
+
+  // Üb. 2: привітання чи прощання
+  buildSort('ub2-sort', {
+    buckets: ["Begrüßung", "Abschied"],
+    items: [
+      {t: "Hallo!", b: "Begrüßung"},
+      {t: "Tschüs!", b: "Abschied"},
+      {t: "Guten Morgen!", b: "Begrüßung"},
+      {t: "Gute Nacht!", b: "Abschied"},
+      {t: "Guten Tag!", b: "Begrüßung"},
+      {t: "Auf Wiedersehen!", b: "Abschied"},
+      {t: "Guten Abend!", b: "Begrüßung"}
+    ]
+  });
+
+  // Üb. 3: пропуски
+  wireBlanks('ub3');
+
+  // Üb. 4: три розмови
+  buildChat('ub4-chat1', {
+    partner: "Frau Winkler",
+    steps: [
+      {them: "Guten Morgen!"},
+      {you: ["Guten Morgen, Frau Winkler!", "Gute Nacht, Frau Winkler!", "Tschüs, Frau Winkler!"], correct: 0, hint: "8:00 — ти заходиш у клас"},
+      {them: "Auf Wiedersehen!"},
+      {you: ["Auf Wiedersehen, Frau Winkler!", "Guten Tag, Frau Winkler!", "Hallo!"], correct: 0, hint: "уроки закінчилися"}
+    ]
+  });
+  buildChat('ub4-chat2', {
+    partner: "Marko",
+    steps: [
+      {them: "Hallo!"},
+      {you: ["Hallo, Marko!", "Auf Wiedersehen, Marko!", "Gute Nacht, Marko!"], correct: 0, hint: "ви зустрілися у дворі"},
+      {them: "Tschüs!"},
+      {you: ["Tschüs, Marko!", "Guten Morgen, Marko!", "Hallo, Marko!"], correct: 0, hint: "час іти додому"}
+    ]
+  });
+  buildChat('ub4-chat3', {
+    partner: "Herr Bauer",
+    steps: [
+      {them: "Guten Abend!"},
+      {you: ["Guten Abend, Herr Bauer!", "Guten Morgen, Herr Bauer!", "Hallo, Bauer!"], correct: 0, hint: "19:00 — ти зустрічаєш сусіда"},
+      {them: "Auf Wiedersehen!"},
+      {you: ["Auf Wiedersehen, Herr Bauer!", "Guten Abend, Herr Bauer!", "Gute Nacht, Papa!"], correct: 0, hint: "ви розходитесь"}
+    ]
+  });
+
+  // Hören
+  buildQuiz('hoeren-quiz', [
+    {q: "Dialog 1. Коли відбувається розмова?", opts: ["вранці", "вдень", "увечері"], correct: "вранці"},
+    {q: "Dialog 1. З ким вітається Соломія?", opts: ["з паном Бауером", "з пані Бауер", "з Марком"], correct: "з паном Бауером"},
+    {q: "Dialog 2. Хто розмовляє?", opts: ["двоє друзів", "учень і вчителька", "двоє дорослих"], correct: "двоє друзів"},
+    {q: "Dialog 2. Що Марко каже на прощання?", opts: ["Tschüs!", "Auf Wiedersehen!", "Gute Nacht!"], correct: "Tschüs!"},
+    {q: "Dialog 3. Коли зустрілися пані Вінклер і пан Ланге?", opts: ["увечері", "вранці", "вдень"], correct: "увечері"},
+    {q: "Dialog 3. Як вони прощаються?", opts: ["Auf Wiedersehen!", "Tschüs!", "Gute Nacht!"], correct: "Auf Wiedersehen!"},
+    {q: "Dialog 4. Що каже Остап?", opts: ["Gute Nacht, Mama!", "Guten Morgen, Mama!", "Guten Abend, Papa!"], correct: "Gute Nacht, Mama!"},
+    {q: "Dialog 4. Що зараз робитиме Остап?", opts: ["піде спати", "піде до школи", "піде гуляти"], correct: "піде спати"}
+  ]);
+
+  buildDictation('hoeren-dikt', [
+    {audio: "audio/l1-s1-d1.mp3", ans: "Guten Morgen!", slow: "audio/l1-s1-d1-slow.mp3"},
+    {audio: "audio/l1-s1-d2.mp3", ans: "Gute Nacht, Mama!|Gute Nacht Mama!", slow: "audio/l1-s1-d2-slow.mp3"},
+    {audio: "audio/l1-s1-d3.mp3", ans: "Guten Abend, Herr Bauer!|Guten Abend Herr Bauer!", slow: "audio/l1-s1-d3-slow.mp3"},
+    {audio: "audio/l1-s1-d4.mp3", ans: "Auf Wiedersehen!", slow: "audio/l1-s1-d4-slow.mp3"}
+  ]);
+
+  // Sprechen: вимова
+  buildSpeak('spr-speak', [
+    {say: "Guten Morgen!", uk: "Доброго ранку!"},
+    {say: "Guten Tag, Frau Winkler!", uk: "Добрий день, пані Вінклер!"},
+    {say: "Auf Wiedersehen!", uk: "До побачення!"},
+    {say: "Tschüs!|Tschüss!", uk: "Бувай!"},
+    {say: "Gute Nacht!", uk: "На добраніч!"}
+  ]);
+
+  // Test
+  buildQuiz('test-quiz', [
+    {q: "8:00. Ти заходиш у клас, там учителька. Що скажеш?", opts: ["Guten Morgen, Frau Winkler!", "Hallo, Winkler!", "Gute Nacht, Frau Winkler!"], correct: "Guten Morgen, Frau Winkler!"},
+    {q: "Твій друг іде додому. Що скажеш?", opts: ["Tschüs!", "Guten Tag!", "Guten Morgen!"], correct: "Tschüs!"},
+    {q: "Ти йдеш спати. Що скажеш мамі?", opts: ["Gute Nacht, Mama!", "Guten Nacht, Mama!", "Guten Abend, Mama!"], correct: "Gute Nacht, Mama!"},
+    {q: "20:00. Назустріч іде сусід, пан Бауер. Що скажеш?", opts: ["Guten Abend, Herr Bauer!", "Guten Morgen, Herr Bauer!", "Guten Abend, Frau Bauer!"], correct: "Guten Abend, Herr Bauer!"},
+    {q: "Як німецькою «до побачення»?", opts: ["Auf Wiedersehen!", "Guten Tag!", "Hallo!"], correct: "Auf Wiedersehen!"},
+    {q: "Що з цього — прощання, а не привітання?", opts: ["Gute Nacht!", "Guten Abend!", "Guten Morgen!"], correct: "Gute Nacht!"}
+  ]);
+  wireBlanks('test');
+
+  // Зразки: показати / сховати
+  document.querySelectorAll('[data-reveal]').forEach(b => b.addEventListener('click', () => {
+    document.getElementById(b.dataset.reveal).classList.toggle('show');
+  }));
+
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['👋', '🌅', '🌙', '🎧']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+
+  initBookUnit(KN_BOOK, KN_UNIT);
+</script>
+</body>
+</html>
