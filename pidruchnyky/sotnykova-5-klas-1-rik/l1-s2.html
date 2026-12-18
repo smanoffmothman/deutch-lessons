@@ -162,7 +162,14 @@
 
       <div class="card">
         <p class="section-label" style="margin:0 0 8px;">5. Das Alphabet — як назвати ім'я по літерах</p>
-        <p>Якщо ім'я не розчули, кажуть: <b>Wie bitte?</b> Тоді його називають по літерах (buchstabieren).</p>
+        <p>Якщо ім'я не розчули, кажуть: <b>Wie bitte?</b> Тоді його називають по літерах (buchstabieren). Послухай, як звучать назви літер, і повтори вголос.</p>
+        <div class="player">
+          <button class="play" id="play3" type="button" aria-label="Abspielen">▶</button>
+          <input type="range" id="seek3" min="0" max="100" step="0.1" value="0" aria-label="Position im Audio">
+          <span class="label" id="time3">0:00</span>
+        </div>
+        <audio id="audio3" preload="none" src="audio/l1-s2-3.mp3"></audio>
+        <p class="kn-tts-note">Озвучено синтезатором мовлення — це не запис із підручника.</p>
         <div class="tb-wrap"><table class="gtable">
           <tr><th>Літера</th><th>Назва</th><th>Літера</th><th>Назва</th></tr>
           <tr><td><strong>A</strong></td><td>а</td><td><strong>P</strong></td><td>пе</td></tr>
@@ -174,13 +181,14 @@
           <tr><td><strong>G</strong></td><td>ґе</td><td><strong>V</strong></td><td>фау</td></tr>
           <tr><td><strong>H</strong></td><td>га</td><td><strong>W</strong></td><td>ве</td></tr>
           <tr><td><strong>I</strong></td><td>і</td><td><strong>X</strong></td><td>ікс</td></tr>
-          <tr><td><strong>J</strong></td><td>йот</td><td><strong>Y</strong></td><td>іпсилон</td></tr>
+          <tr><td><strong>J</strong></td><td>йот</td><td><strong>Y</strong></td><td>üпсилон</td></tr>
           <tr><td><strong>K</strong></td><td>ка</td><td><strong>Z</strong></td><td>цет</td></tr>
           <tr><td><strong>L</strong></td><td>ель</td><td><strong>Ä</strong></td><td>а-умлаут</td></tr>
           <tr><td><strong>M</strong></td><td>ем</td><td><strong>Ö</strong></td><td>о-умлаут</td></tr>
           <tr><td><strong>N</strong></td><td>ен</td><td><strong>Ü</strong></td><td>у-умлаут</td></tr>
           <tr><td><strong>O</strong></td><td>о</td><td><strong>ß</strong></td><td>ес-цет</td></tr>
         </table></div>
+        <div class="merke">Звука <b>ü</b> в українській мові немає: склади губи, як на «у», і скажи «і». Так починається назва літери Y і так звучить сама літера Ü. Назви літер Ä, Ö, Ü, ß найкраще запам'ятати на слух — увімкни запис над таблицею.</div>
         <p class="beispiel">Kowal: <b>K, O, W, A, L</b> — ка, о, ве, а, ель.</p>
       </div>
       <div class="check-bar">
@@ -406,6 +414,7 @@
 
   wirePlayer('audio1', 'play1', 'seek1', 'time1');
   wirePlayer('audio2', 'play2', 'seek2', 'time2');
+  wirePlayer('audio3', 'play3', 'seek3', 'time3');
 
   // Text: розуміння
   buildQuiz('ub-text-quiz', [
