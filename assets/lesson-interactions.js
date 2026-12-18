@@ -34,6 +34,7 @@ function showTab(name, tabs, panels){
   tabs.forEach(t => t.setAttribute('aria-selected', t.dataset.tab === name ? 'true' : 'false'));
   panels.forEach(p => p.classList.toggle('active', p.id === 'panel-' + name));
   syncTabbar(true);
+  if(typeof pauseVideos === 'function') pauseVideos(); // відео з YouTube — на паузу, коли вкладка ховається
   if(name === 'ende'){ reportOnFertig(); hookOnFertig(); } // звіт для вчителя: підвантажити PDF-бібліотеки заздалегідь; результат прогнозу
   window.scrollTo({top: 0, behavior: 'smooth'});
 }
@@ -4217,6 +4218,67 @@ function initUaFold(){
 }
 if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initUaFold);
 else initUaFold();
+/* ---------- Відео з YouTube (initVideos) ----------
+   Розмітка (будь-яка сторінка: стаття, урок, тема, розділ підручника):
+     <figure class="yt-video" data-yt="JOGz4QcTFqk">
+       <figcaption>Lara Hulo – „Brich mir nicht mein Herz“ ·
+         <a href="https://www.youtube.com/watch?v=JOGz4QcTFqk" target="_blank" rel="noopener">YouTube</a></figcaption>
+     </figure>
+   - data-yt    — id відео (11 символів з адреси watch?v=…);
+   - data-start — (необов'язково) з якої секунди почати.
+   Два відео поруч (на телефоні — одне під одним): обгорнути їх у
+   <div class="yt-row">.
+   Скрипт ставить над підписом прев'ю з кнопкою ▶. До натискання з YouTube
+   вантажиться лише картинка-прев'ю: ні програвача, ні cookies (сторінка
+   швидка, приватність учня). Після натискання — програвач
+   youtube-nocookie.com. Під час переходу на іншу вкладку відео ставиться
+   на паузу. Без JS (або якщо власник заборонив вбудовування) лишається
+   посилання «YouTube» у підписі. */
+const YT_ID_RE = /^[A-Za-z0-9_-]{11}$/;
+function initVideo(fig){
+  if(fig.querySelector('.yt-box')) return;
+  const id = (fig.dataset.yt || '').trim();
+  if(!YT_ID_RE.test(id)) return;
+  const cap = fig.querySelector('figcaption');
+  const title = (cap ? cap.textContent : '').replace(/\s*·\s*YouTube\s*$/, '').trim() || 'Video';
+  const start = parseInt(fig.dataset.start, 10);
+  const box = document.createElement('div');
+  box.className = 'yt-box';
+  const btn = document.createElement('button');
+  btn.type = 'button'; btn.className = 'yt-play';
+  btn.setAttribute('aria-label', 'Відтворити відео: ' + title);
+  const img = document.createElement('img');
+  img.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';
+  img.alt = ''; img.loading = 'lazy'; img.width = 480; img.height = 360;
+  img.onerror = () => img.remove(); // прев'ю не завантажилось — лишається темне поле з ▶
+  const icon = document.createElement('span');
+  icon.className = 'yt-icon'; icon.setAttribute('aria-hidden', 'true');
+  btn.appendChild(img); btn.appendChild(icon); box.appendChild(btn);
+  btn.addEventListener('click', () => {
+    const f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + id
+      + '?autoplay=1&rel=0&playsinline=1&enablejsapi=1'
+      + (start > 0 ? '&start=' + start : '');
+    f.title = title;
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    box.replaceChildren(f);
+    f.focus();
+  });
+  fig.insertBefore(box, cap || null);
+}
+function pauseVideos(){
+  document.querySelectorAll('.yt-box iframe').forEach(f => {
+    try { f.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":""}', '*'); } catch(_) {}
+  });
+}
+function initVideos(){
+  document.querySelectorAll('figure.yt-video[data-yt]').forEach(initVideo);
+  document.querySelectorAll('.tab-btn').forEach(b => b.addEventListener('click', pauseVideos));
+}
+if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initVideos);
+else initVideos();
 document.addEventListener('DOMContentLoaded', initTableScroll);
 document.addEventListener('DOMContentLoaded', initNoPaste);
 document.addEventListener('DOMContentLoaded', initWritingAids);
