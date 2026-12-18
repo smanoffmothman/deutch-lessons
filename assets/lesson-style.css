@@ -829,6 +829,29 @@ input.blank-input.ct-in.wrong{ border-color:var(--brick); }
 .wf-next{ margin-top:6px; }
 .wf-next[hidden]{ display:none; }
 
+/* Сюжетна картинка (buildScene, з 2026-12-18) */
+.sc-stage{ position:relative; max-width:760px; border-radius:12px; overflow:hidden; border:1px solid var(--line); background:#fff; line-height:0; }
+.sc-stage .hs-loading, .sc-stage .feedback{ line-height:1.4; padding:40px 12px; text-align:center; }
+.sc-img{ display:block; width:100%; height:auto; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none; }
+.sc-stage.sc-tapping{ cursor:pointer; -webkit-tap-highlight-color:transparent; }
+.sc-ring{ position:absolute; border-radius:10px; pointer-events:none; box-sizing:border-box; }
+.sc-ring.sc-mark{ border:3px dashed var(--mustard); box-shadow:0 0 0 3px rgba(255,255,255,.75); animation:sc-pulse 1.6s ease-in-out infinite; }
+.sc-ring.sc-hit{ border:3px solid; box-shadow:0 0 0 3px rgba(255,255,255,.75); }
+.sc-ring.sc-hit.ok{ border-color:var(--forest); background:rgba(72,113,63,.18); }
+.sc-ring.sc-hit.bad{ border-color:var(--brick); background:rgba(177,78,62,.15); }
+@keyframes sc-pulse{ 50%{ box-shadow:0 0 0 6px rgba(222,158,59,.35); } }
+@media (prefers-reduced-motion:reduce){ .sc-ring.sc-mark{ animation:none; } }
+.sc-task{ margin-top:12px; }
+.sc-q{ margin:0 0 10px; font-size:17px; }
+.sc-q .hs-step{ font-family:var(--serif); font-weight:700; color:var(--brick); margin-right:4px; }
+.sc-qt{ font-family:var(--serif); color:var(--teal-deep); }
+.sc-ans{ display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+.sc-ans .sort-tip{ margin:0; }
+.sc-next{ margin-top:6px; }
+.sc-next[hidden]{ display:none; }
+/* телефон: картинка до країв картки — кожен піксель на вагу */
+@media (max-width:520px){ .sc-stage{ margin:0 -16px; border-radius:0; border-left:0; border-right:0; } }
+
 /* ---------- Нові формати вправ, етап 4 (з 2026-10-24) ---------- */
 /* C1. Кросворд (buildCrossword) */
 .cw-clue-bar{

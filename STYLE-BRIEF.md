@@ -31,6 +31,10 @@
 - `assets/svg/deutschland.js`, `assets/svg/ukraine.js` — карти для
   `buildHotspot` (довантажуються самі; id зон — README, «Карти для
   buildHotspot»).
+- `assets/scenes/*.js` + `.webp` — сюжетні картинки для `buildScene`
+  (прийменники: «Wo liegt die Katze?»). Список сцен і предметів — README,
+  «Сцени для buildScene». Нові сцени робить лише техпідтримка (людина
+  генерує картинку за сценарієм) — урок бере наявні.
 - `lessons/lesson-template.html` — структура: `<header class="hero">` →
   `<nav class="tabbar">` → набір `<section class="panel" id="panel-...">`.
 - `README.md` — архітектура сайту, формат `data/*.js`, шляхи до `assets/`.

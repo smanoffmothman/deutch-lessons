@@ -258,6 +258,7 @@ Schritte). Інтерактивні додатки, «онлайн-підтри�
 | нова лексика | `buildQuiz`, `buildMatch`, `buildPicture` (емодзі/картинки), `buildMemory` (розминка), `buildMissing` (Was fehlt? — іменники з артиклем), `buildScramble` (правопис) |
 | лексика в контексті | `buildWordBank`, `buildCTest` (повторення), пропуски `wireBlanks` |
 | форми (відмінки, дієвідмінювання) | `wireBlanks`, `buildTable`, `buildSort` |
+| прийменники місця (Wo? + Dativ) | `buildScene` (сюжетна картинка, якщо є сцена — README), `wireBlanks` |
 | речення цілим (часи, сполучники, порядок слів) | `buildTransform`, `buildOrder` |
 | типові помилки | `buildFixError`, токени `checkTokens` |
 | мовленнєва ситуація (кафе, магазин, знайомство) | `buildChat` |
