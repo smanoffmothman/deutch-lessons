@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 1, Stunde 2: Lasst uns einander kennen lernen — Німецька мова 5 клас (1-й рік навчання) Сотникова · DeutschHeft</title>
+<link rel="stylesheet" href="../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/material-style.css">
+<link rel="stylesheet" href="../../assets/pidruchnyk.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../assets/site-nav.js"></script>
+<script>renderSiteNav('siteNav', { root: '../../', active: 'pidruchnyky' });</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">СОТНИКОВА · 5 КЛАС · 1-Й РІК</span>
+        <h1>Lektion 1 · Stunde 2: Lasst uns einander kennen lernen</h1>
+        <p class="sub">Урок про знайомство: як назвати себе і запитати ім'я в однолітка й у дорослого — Ich heiße…, Mein Name ist…, Wie heißt du?, Wie heißen Sie? Слова, діалоги з озвученням, пояснення, вправи, диктант, говоріння, письмо і підсумковий тест.</p>
+        <div class="kn-meta" id="knMeta"></div>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="woerter" aria-selected="true">Wörter</button>
+    <button class="tab-btn" data-tab="text">Text</button>
+    <button class="tab-btn" data-tab="gram">Grammatik</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Was heißt das?</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · heiße, heißt, heißen</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Sätze bauen</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Was sagst du?</button>
+    <button class="tab-btn" data-tab="hoeren">Hören</button>
+    <button class="tab-btn" data-tab="sprechen">Sprechen</button>
+    <button class="tab-btn" data-tab="schreiben">Schreiben</button>
+    <button class="tab-btn" data-tab="test">Test</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== WÖRTER ===== -->
+    <section class="panel active" id="panel-woerter">
+      <p class="section-label">Wörter</p>
+      <h2 class="panel-title">Слова розділу</h2>
+      <p class="lead">Повтори слова перед уроком. Натисни «Картки ▶», щоб перевірити себе, і познач ☆ ті, що варто ще повторити.</p>
+      <div class="card"><div id="matWords"></div></div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('text')">Weiter zum Text</button>
+      </div>
+    </section>
+
+    <!-- ===== TEXT ===== -->
+    <section class="panel" id="panel-text">
+      <p class="section-label">Text</p>
+      <h2 class="panel-title">Neu im Schwimmkurs</h2>
+      <p class="lead">Соломія Коваль уперше прийшла на заняття з плавання. Пан Ланге — тренер, Моріц — хлопець із групи, пані Коваль — мама Соломії. Послухай і прочитай. Торкнися виділеного слова, щоб побачити переклад. Потім виконай завдання під текстом.</p>
+      <div class="player">
+        <button class="play" id="play1" type="button" aria-label="Abspielen">▶</button>
+        <input type="range" id="seek1" min="0" max="100" step="0.1" value="0" aria-label="Position im Audio">
+        <span class="label" id="time1">0:00</span>
+      </div>
+      <audio id="audio1" preload="none" src="audio/l1-s2-1.mp3"></audio>
+      <p class="kn-tts-note">Озвучено синтезатором мовлення — це не запис із підручника.</p>
+      <article class="mat-text" id="matText">
+        <p><b><span class="gl" data-uk="у басейні" data-lemma="im Schwimmbad">Im Schwimmbad</span></b><br>
+        <b>Herr Lange:</b> Guten Tag! <span class="gl" data-uk="я" data-lemma="ich">Ich</span> <span class="gl" data-uk="називатися, зватися" data-lemma="heißen">heiße</span> Jan Lange. <span class="gl" data-uk="і; а" data-lemma="und">Und</span> <span class="gl" data-uk="Як тебе звати?" data-lemma="Wie heißt du?">wie heißt du</span>?<br>
+        <b>Solomija:</b> Guten Tag, Herr Lange! Ich heiße Solomija Kowal.<br>
+        <b>Herr Lange:</b> <span class="gl" data-uk="Перепрошую? Як-як?" data-lemma="Wie bitte?">Wie bitte</span>? Kowal?<br>
+        <b>Solomija:</b> <span class="gl" data-uk="так" data-lemma="ja">Ja</span>, Kowal: K, O, W, A, L.<br>
+        <b>Herr Lange:</b> <span class="gl" data-uk="добрий; добре" data-lemma="gut">Gut</span>. Hallo, Solomija!</p>
+        <p><b>Moritz:</b> Hallo! <span class="gl" data-uk="Яке твоє ім'я?" data-lemma="Wie ist dein Name?">Wie ist dein Name</span>?<br>
+        <b>Solomija:</b> <span class="gl" data-uk="мій" data-lemma="mein">Mein</span> <span class="gl" data-uk="ім'я; прізвище" data-lemma="der Name, -n">Name</span> ist Solomija. Und wie heißt <span class="gl" data-uk="ти" data-lemma="du">du</span>?<br>
+        <b>Moritz:</b> Ich heiße Moritz. <span class="gl" data-uk="Дуже приємно!" data-lemma="Sehr angenehm!">Sehr angenehm</span>, Solomija!<br>
+        <b>Solomija:</b> <span class="gl" data-uk="Навзаєм!" data-lemma="Gleichfalls!">Gleichfalls</span>, Moritz!</p>
+        <p><b>Frau Kowal:</b> Guten Tag! Mein Name ist Kowal. <span class="gl" data-uk="Як Вас звати?" data-lemma="Wie heißen Sie?">Wie heißen Sie</span>?<br>
+        <b>Herr Lange:</b> Guten Tag, Frau Kowal! Ich heiße Lange. <span class="gl" data-uk="Радий / рада познайомитися!" data-lemma="Freut mich!">Freut mich</span>!<br>
+        <b>Frau Kowal:</b> Gleichfalls, Herr Lange!</p>
+      </article>
+
+      <div class="card" id="ub-text-quiz">
+        <p class="section-label" style="margin:0 0 8px;">Text verstehen</p>
+      </div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('gram')">Weiter zur Grammatik</button>
+      </div>
+    </section>
+
+    <!-- ===== GRAMMATIK ===== -->
+    <section class="panel" id="panel-gram">
+      <p class="section-label">Grammatik</p>
+      <h2 class="panel-title">Ich heiße… Wie heißt du? — як назвати себе і запитати ім'я</h2>
+      <p class="lead">Українською ми кажемо «Мене звати Неле». Німецькою — «Ich heiße Nele», дослівно «Я звуся Неле». Дієслово heißen змінює закінчення залежно від того, про кого мова.</p>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">1. Дієслово heißen</p>
+        <div class="tb-wrap"><table class="gtable">
+          <tr><th>Хто</th><th>heißen</th><th>Приклад</th></tr>
+          <tr><td>ich (я)</td><td>heiß<strong>e</strong></td><td>Ich heiße Nele.</td></tr>
+          <tr><td>du (ти)</td><td>heiß<strong>t</strong></td><td>Wie heißt du?</td></tr>
+          <tr><td>Sie (Ви)</td><td>heiß<strong>en</strong></td><td>Wie heißen Sie?</td></tr>
+        </table></div>
+        <div class="merke"><b>du</b> кажуть другові, однолітку, рідним. <b>Sie</b> — дорослому, якого називаєш Herr або Frau. Ввічливе Sie завжди пишуть з великої літери.</div>
+        <div class="merke">Літера <b>ß</b> читається як «с»: heißen — [гайсен]. Сполучення <b>ei</b> читається «ай»: heißen, mein, dein.</div>
+      </div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">2. Два способи</p>
+        <div class="tb-wrap"><table class="gtable">
+          <tr><th></th><th>Запитання</th><th>Відповідь</th></tr>
+          <tr><td>du</td><td>Wie heißt du?<br>Wie ist <strong>dein</strong> Name?</td><td>Ich heiße Marko.<br><strong>Mein</strong> Name ist Marko.</td></tr>
+          <tr><td>Sie</td><td>Wie heißen Sie?<br>Wie ist <strong>Ihr</strong> Name?</td><td>Ich heiße Greta Winkler.<br><strong>Mein</strong> Name ist Winkler.</td></tr>
+        </table></div>
+        <div class="merke">mein — мій, dein — твій, Ihr — Ваш. З дорослими часто називають лише прізвище: Mein Name ist Winkler.</div>
+      </div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">3. Порядок слів: дієслово — на другому місці</p>
+        <div class="tb-wrap"><table class="gtable">
+          <tr><th>1</th><th>2 — дієслово</th><th>3</th></tr>
+          <tr><td>Ich</td><td><strong>heiße</strong></td><td>Ostap.</td></tr>
+          <tr><td>Mein Name</td><td><strong>ist</strong></td><td>Ostap.</td></tr>
+          <tr><td>Wie</td><td><strong>heißt</strong></td><td>du?</td></tr>
+          <tr><td>Wie</td><td><strong>ist</strong></td><td>Ihr Name?</td></tr>
+        </table></div>
+        <div class="merke">Українською можна сказати і «Як тебе звати?», і «Тебе як звати?». Німецькою порядок один: питальне слово — дієслово — хто. <i>Wie <b>heißt</b> du?</i></div>
+      </div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">4. Типові помилки</p>
+        <p>✗ Ich heißt Nele. → ✓ Ich <b>heiße</b> Nele. <i>(ich → -e)</i></p>
+        <p>✗ Wie du heißt? → ✓ Wie <b>heißt du</b>? <i>(дієслово на другому місці)</i></p>
+        <p>✗ Mein Name heißt Nele. → ✓ Mein Name <b>ist</b> Nele. <i>(або: Ich heiße Nele.)</i></p>
+        <p>✗ Wie heißen sie, Frau Winkler? → ✓ Wie heißen <b>Sie</b>, Frau Winkler? <i>(ввічливе Sie — з великої)</i></p>
+      </div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">5. Das Alphabet — як назвати ім'я по літерах</p>
+        <p>Якщо ім'я не розчули, кажуть: <b>Wie bitte?</b> Тоді його називають по літерах (buchstabieren).</p>
+        <div class="tb-wrap"><table class="gtable">
+          <tr><th>Літера</th><th>Назва</th><th>Літера</th><th>Назва</th></tr>
+          <tr><td><strong>A</strong></td><td>а</td><td><strong>P</strong></td><td>пе</td></tr>
+          <tr><td><strong>B</strong></td><td>бе</td><td><strong>Q</strong></td><td>ку</td></tr>
+          <tr><td><strong>C</strong></td><td>це</td><td><strong>R</strong></td><td>ер</td></tr>
+          <tr><td><strong>D</strong></td><td>де</td><td><strong>S</strong></td><td>ес</td></tr>
+          <tr><td><strong>E</strong></td><td>е</td><td><strong>T</strong></td><td>те</td></tr>
+          <tr><td><strong>F</strong></td><td>еф</td><td><strong>U</strong></td><td>у</td></tr>
+          <tr><td><strong>G</strong></td><td>ґе</td><td><strong>V</strong></td><td>фау</td></tr>
+          <tr><td><strong>H</strong></td><td>га</td><td><strong>W</strong></td><td>ве</td></tr>
+          <tr><td><strong>I</strong></td><td>і</td><td><strong>X</strong></td><td>ікс</td></tr>
+          <tr><td><strong>J</strong></td><td>йот</td><td><strong>Y</strong></td><td>іпсилон</td></tr>
+          <tr><td><strong>K</strong></td><td>ка</td><td><strong>Z</strong></td><td>цет</td></tr>
+          <tr><td><strong>L</strong></td><td>ель</td><td><strong>Ä</strong></td><td>а-умлаут</td></tr>
+          <tr><td><strong>M</strong></td><td>ем</td><td><strong>Ö</strong></td><td>о-умлаут</td></tr>
+          <tr><td><strong>N</strong></td><td>ен</td><td><strong>Ü</strong></td><td>у-умлаут</td></tr>
+          <tr><td><strong>O</strong></td><td>о</td><td><strong>ß</strong></td><td>ес-цет</td></tr>
+        </table></div>
+        <p class="beispiel">Kowal: <b>K, O, W, A, L</b> — ка, о, ве, а, ель.</p>
+      </div>
+      <div class="check-bar">
+        <button class="btn" type="button" onclick="showTab('ub1')">Zu den Übungen</button>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 1 ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Was heißt das?</h2>
+      <p class="lead">Добери до кожного німецького виразу український переклад.</p>
+      <div class="card" id="ub1-list"></div>
+    </section>
+
+    <!-- ===== Üb. 2 ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">heiße, heißt oder heißen? dein oder Ihr?</h2>
+      <p class="lead">Вибери правильну форму. Дивись, хто діє (ich, du, Sie) і до кого звертаються — до однолітка чи до дорослого.</p>
+      <div class="card" id="ub2-list">
+        <div class="fill-item"><span class="num">1)</span> Ich
+          <select class="blank inline" data-ans="heiße"><option value="">—</option><option>heißt</option><option>heiße</option><option>heißen</option></select> Marko.</div>
+        <div class="fill-item"><span class="num">2)</span> Wie
+          <select class="blank inline" data-ans="heißt"><option value="">—</option><option>heißt</option><option>heißen</option><option>heiße</option></select> du?</div>
+        <div class="fill-item"><span class="num">3)</span> Wie
+          <select class="blank inline" data-ans="heißen"><option value="">—</option><option>heiße</option><option>heißt</option><option>heißen</option></select> Sie, Frau Sommer?</div>
+        <div class="fill-item"><span class="num">4)</span> Hallo, Nele! Wie ist
+          <select class="blank inline" data-ans="dein"><option value="">—</option><option>Ihr</option><option>dein</option><option>mein</option></select> Name? — Nele Brandt.</div>
+        <div class="fill-item"><span class="num">5)</span> Guten Tag, Herr Lange! Wie ist
+          <select class="blank inline" data-ans="Ihr"><option value="">—</option><option>Ihr</option><option>dein</option><option>mein</option></select> Name? — Jan Lange.</div>
+        <div class="fill-item"><span class="num">6)</span>
+          <select class="blank inline" data-ans="Mein"><option value="">—</option><option>Dein</option><option>Ihr</option><option>Mein</option></select> Name ist Ostap. Und wie heißt du?</div>
+        <div class="fill-item"><span class="num">7)</span> Mein Name
+          <select class="blank inline" data-ans="ist"><option value="">—</option><option>heißt</option><option>ist</option><option>heiße</option></select> Greta Winkler.</div>
+        <div class="fill-item"><span class="num">8)</span> Ich heiße Solomija. Und wie heißt
+          <select class="blank inline" data-ans="du"><option value="">—</option><option>ich</option><option>Sie</option><option>du</option></select>?</div>
+        <div class="fill-item"><span class="num">9)</span> Guten Abend! Ich heiße Bauer. Und wie heißen
+          <select class="blank inline" data-ans="Sie"><option value="">—</option><option>Sie</option><option>du</option><option>ich</option></select>?</div>
+        <div class="fill-item"><span class="num">10)</span> — Sehr angenehm! —
+          <select class="blank inline" data-ans="Gleichfalls"><option value="">—</option><option>Wie bitte</option><option>Gleichfalls</option><option>Gute Nacht</option></select>!</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub2-check">Prüfen</button>
+        <button class="btn secondary" id="ub2-reset">Zurücksetzen</button>
+        <span class="score-pill" id="ub2-score"></span>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 3 ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Sätze bauen</h2>
+      <p class="lead">Склади речення зі слів. Пам'ятай: дієслово стоїть на другому місці.</p>
+      <div class="card" id="ub3-order"></div>
+    </section>
+
+    <!-- ===== Üb. 4 ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Was sagst du?</h2>
+      <p class="lead">Дві розмови: з новим однокласником і з учителькою. Уяви, що тебе звати Саша. Вибери доречну відповідь.</p>
+      <div class="card" id="ub4-chat1"></div>
+      <div class="card" id="ub4-chat2"></div>
+    </section>
+
+    <!-- ===== HÖREN ===== -->
+    <section class="panel" id="panel-hoeren">
+      <p class="section-label">Hören</p>
+      <h2 class="panel-title">Wie bitte?</h2>
+      <p class="lead">Два діалоги: Остап записується до бібліотеки, а пан Ланге знайомиться на батьківських зборах. Послухай (можна кілька разів) і дай відповіді. Текст відкривається внизу — але спершу спробуй без нього.</p>
+      <div class="player">
+        <button class="play" id="play2" type="button" aria-label="Abspielen">▶</button>
+        <input type="range" id="seek2" min="0" max="100" step="0.1" value="0" aria-label="Position im Audio">
+        <span class="label" id="time2">0:00</span>
+      </div>
+      <audio id="audio2" preload="none" src="audio/l1-s2-2.mp3"></audio>
+      <p class="kn-tts-note">Озвучено синтезатором мовлення — це не запис із підручника.</p>
+      <div class="card" id="hoeren-quiz"></div>
+      <div class="qa" data-no-report>
+        <button class="btn secondary" type="button" data-reveal="hoeren-transkript">Transkript zeigen</button>
+        <div class="reveal" id="hoeren-transkript">
+          <b>Dialog 1</b><br>
+          <b>Frau Sommer:</b> Guten Tag! Ich heiße Sommer. Und wie heißt du?<br>
+          <b>Ostap:</b> Guten Tag, Frau Sommer! Ich heiße Ostap Bondar.<br>
+          <b>Frau Sommer:</b> Wie bitte? Bondar?<br>
+          <b>Ostap:</b> Ja, Bondar: B, O, N, D, A, R.<br>
+          <b>Frau Sommer:</b> B, O, N, D, A, R. Gut. Sehr angenehm, Ostap!<br>
+          <b>Ostap:</b> Gleichfalls, Frau Sommer!<br>
+          <b>Dialog 2</b><br>
+          <b>Herr Lange:</b> Guten Abend! Mein Name ist Lange. Wie ist Ihr Name?<br>
+          <b>Frau Winkler:</b> Guten Abend, Herr Lange! Ich heiße Greta Winkler.<br>
+          <b>Herr Lange:</b> Wie bitte? Winter?<br>
+          <b>Frau Winkler:</b> Nein, Winkler: W, I, N, K, L, E, R.<br>
+          <b>Herr Lange:</b> Freut mich, Frau Winkler!<br>
+          <b>Frau Winkler:</b> Gleichfalls!<br>
+          <b>Herr Lange:</b> Auf Wiedersehen, Frau Winkler!<br>
+          <b>Frau Winkler:</b> Auf Wiedersehen!
+        </div>
+      </div>
+
+      <h2 class="panel-title">Diktat</h2>
+      <p class="lead">Послухай речення і запиши його. Кнопка 🐢 вмикає повільніший запис. Літери ä ö ü ß є на панелі під полем.</p>
+      <div class="card" id="hoeren-dikt"></div>
+    </section>
+
+    <!-- ===== SPRECHEN ===== -->
+    <section class="panel" id="panel-sprechen">
+      <p class="section-label">Sprechen</p>
+      <h2 class="panel-title">Sag es laut!</h2>
+      <p class="lead">Спершу потренуй вимову: натисни 🎤 і скажи речення. Потім виконай завдання вголос — сам(а) або з партнером — і лише тоді відкрий зразок. Зразок — один з можливих варіантів.</p>
+      <div class="card" id="spr-speak"></div>
+      <div class="card" data-no-report>
+        <div class="qa">
+          <label>1. Назви себе двома способами.</label>
+          <button class="btn secondary" type="button" data-reveal="spr1">Muster zeigen</button>
+          <div class="reveal" id="spr1">Ich heiße Daria. Mein Name ist Daria.</div>
+        </div>
+        <div class="qa">
+          <label>2. У класі новий учень. Запитай, як його звати, — двома способами.</label>
+          <button class="btn secondary" type="button" data-reveal="spr2">Muster zeigen</button>
+          <div class="reveal" id="spr2">Hallo! Wie heißt du? — <i>або:</i> Wie ist dein Name?</div>
+        </div>
+        <div class="qa">
+          <label>3. Ти знайомишся з мамою друга. Привітайся, назви себе і запитай, як її звати.</label>
+          <button class="btn secondary" type="button" data-reveal="spr3">Muster zeigen</button>
+          <div class="reveal" id="spr3">Guten Tag! Ich heiße Daria. Und wie heißen Sie? — <i>або:</i> Wie ist Ihr Name?</div>
+        </div>
+        <div class="qa">
+          <label>4. З партнером: познайомтеся. Привітання — імена — «дуже приємно» — «навзаєм».</label>
+          <button class="btn secondary" type="button" data-reveal="spr4">Muster zeigen</button>
+          <div class="reveal" id="spr4">— Hallo! Ich heiße Marko. Und wie heißt du?<br>— Hallo, Marko! Mein Name ist Daria.<br>— Sehr angenehm, Daria!<br>— Gleichfalls!</div>
+        </div>
+        <div class="qa">
+          <label>5. Твоє ім'я не розчули: «Wie bitte?» Назви своє ім'я по літерах (алфавіт — у вкладці Grammatik).</label>
+          <button class="btn secondary" type="button" data-reveal="spr5">Muster zeigen</button>
+          <div class="reveal" id="spr5">Daria: D, A, R, I, A. <i>(де, а, ер, і, а)</i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SCHREIBEN ===== -->
+    <section class="panel" id="panel-schreiben">
+      <p class="section-label">Schreiben</p>
+      <h2 class="panel-title">Im Chat vom Sprachcamp</h2>
+      <p class="lead">Ти їдеш у мовний табір. У чаті групи вже є Марко (твій одноліток) і керівниця, пані Зоммер. Напиши своє перше повідомлення — 5 коротких речень, 15–25 слів.</p>
+      <div class="card">
+        <p>1) привітайся; 2) назви себе; 3) запитай Марка, як його звати; 4) запитай пані Зоммер, як її ім'я; 5) попрощайся.</p>
+        <p class="beispiel">Hallo! · Ich heiße … / Mein Name ist … · Marko, wie … du? · Frau Sommer, wie … Sie? / Wie ist … Name? · Tschüs!</p>
+        <div class="qa">
+          <label for="schreiben-text">Deine Nachricht</label>
+          <textarea id="schreiben-text" rows="6" placeholder="Hallo! Ich heiße …" data-words="15-25" data-must="Ich heiße/Mein Name ist|Wie heißt du/Wie ist dein Name|Wie heißen Sie/Wie ist Ihr Name" data-check="Sie та Ihr — з великої літери|Дієслово на другому місці|Знак питання після запитань"></textarea>
+        </div>
+        <div class="qa" data-no-report>
+          <button class="btn secondary" type="button" data-reveal="schreiben-muster">Muster zeigen (erst nach dem Schreiben!)</button>
+          <div class="reveal" id="schreiben-muster">Hallo! Ich heiße Daria.<br>Marko, wie heißt du?<br>Frau Sommer, wie ist Ihr Name?<br>Tschüs!</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TEST ===== -->
+    <section class="panel" id="panel-test">
+      <p class="section-label">Test</p>
+      <h2 class="panel-title">Teste dich!</h2>
+      <p class="lead">Підсумковий тест уроку. Тут кожна відповідь — з першої спроби, виправити не можна. Результат тесту — це бал у «Fertig!» і у звіті для вчителя.</p>
+      <div class="card" id="test-quiz"></div>
+      <div class="card" id="test-list">
+        <div class="fill-item"><span class="num">6)</span> Ich
+          <select class="blank inline" data-ans="heiße"><option value="">—</option><option>heißen</option><option>heiße</option><option>heißt</option></select> Ostap Bondar.</div>
+        <div class="fill-item"><span class="num">7)</span> Wie
+          <select class="blank inline" data-ans="heißen"><option value="">—</option><option>heißen</option><option>heißt</option><option>heiße</option></select> Sie, Herr Lange?</div>
+        <div class="fill-item"><span class="num">8)</span> Hallo, Marko! Wie ist
+          <select class="blank inline" data-ans="dein"><option value="">—</option><option>mein</option><option>Ihr</option><option>dein</option></select> Name?</div>
+        <div class="fill-item"><span class="num">9)</span> Mein Name
+          <select class="blank inline" data-ans="ist"><option value="">—</option><option>ist</option><option>heißt</option><option>heißen</option></select> Sommer.</div>
+        <div class="fill-item"><span class="num">10)</span> Guten Tag, Frau Winkler! Wie ist
+          <select class="blank inline" data-ans="Ihr"><option value="">—</option><option>dein</option><option>Ihr</option><option>mein</option></select> Name?</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="test-check">Prüfen</button>
+        <button class="btn secondary" id="test-reset">Zurücksetzen</button>
+        <span class="score-pill" id="test-score"></span>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="knGram"></div>
+      </div>
+
+      <div class="card kn-audio-card" hidden><div class="kn-audio" id="knAudio"></div></div>
+
+      <div class="card">
+        <p class="section-label" style="margin:0 0 8px;">Weiter im Buch</p>
+        <div class="kn-nav" id="knNext"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+      <p class="kn-disclaimer" id="knDisclaimer"></p>
+    </section>
+  </main>
+</div>
+
+<script src="../../data/pidruchnyky-data.js"></script>
+<script src="../../data/slova/sotnykova-5-klas-1-rik.js"></script>
+<script src="../../data/grammar-data.js"></script>
+<script src="../../assets/lesson-interactions.js"></script>
+<script src="../../assets/material-reader.js"></script>
+<script src="../../assets/pidruchnyk.js"></script>
+<script>
+  const KN_BOOK = "sotnykova-5-klas-1-rik";
+  const KN_UNIT = "l1-s2";
+
+  // Тест — режим контрольної; тренувальні вправи не йдуть у бал
+  enableTestMode({exclude: ['text', 'ub1', 'ub2', 'ub3', 'ub4', 'hoeren', 'sprechen']});
+
+  wirePlayer('audio1', 'play1', 'seek1', 'time1');
+  wirePlayer('audio2', 'play2', 'seek2', 'time2');
+
+  // Text: розуміння
+  buildQuiz('ub-text-quiz', [
+    {q: "Як звати тренера?", opts: ["Jan Lange", "Moritz Lange", "Jan Kowal"], correct: "Jan Lange"},
+    {q: "Що каже пан Ланге, коли не розчув прізвище Соломії?", opts: ["Wie bitte?", "Gleichfalls!", "Sehr angenehm!"], correct: "Wie bitte?"},
+    {q: "Як пишеться прізвище Соломії?", opts: ["Kowal", "Koval", "Cowal"], correct: "Kowal"},
+    {q: "Як Моріц питає ім'я Соломії?", opts: ["Wie ist dein Name?", "Wie ist Ihr Name?", "Wie heißen Sie?"], correct: "Wie ist dein Name?"},
+    {q: "Що Соломія відповідає на «Sehr angenehm»?", opts: ["Gleichfalls!", "Wie bitte?", "Guten Tag!"], correct: "Gleichfalls!"},
+    {q: "Як пані Коваль звертається до тренера?", opts: ["на «Ви»: Wie heißen Sie?", "на «ти»: Wie heißt du?", "на «ти»: Wie ist dein Name?"], correct: "на «Ви»: Wie heißen Sie?"},
+    {q: "Що каже пан Ланге пані Коваль?", opts: ["Freut mich!", "Tschüs!", "Hallo, Solomija!"], correct: "Freut mich!"}
+  ]);
+
+  // Üb. 1: зіставлення
+  buildMatch('ub1', [
+    ["Ich heiße …", "Мене звати …"],
+    ["Wie heißt du?", "Як тебе звати?"],
+    ["Wie heißen Sie?", "Як Вас звати?"],
+    ["Wie ist dein Name?", "Яке твоє ім'я?"],
+    ["Wie ist Ihr Name?", "Яке Ваше ім'я?"],
+    ["Sehr angenehm!", "Дуже приємно!"],
+    ["Gleichfalls!", "Навзаєм!"],
+    ["Wie bitte?", "Перепрошую? Як-як?"]
+  ]);
+
+  // Üb. 2: форми
+  wireBlanks('ub2');
+
+  // Üb. 3: порядок слів
+  buildOrder('ub3-order', [
+    {words: ["ich", "heiße", "Greta"], end: "."},
+    {words: ["wie", "heißt", "du"], end: "?"},
+    {words: ["mein", "Name", "ist", "Ostap"], end: "."},
+    {words: ["wie", "heißen", "Sie"], end: "?"},
+    {words: ["wie", "ist", "dein", "Name"], end: "?"},
+    {words: ["wie", "ist", "Ihr", "Name"], end: "?"},
+    {words: ["und", "wie", "heißt", "du"], end: "?"}
+  ]);
+
+  // Üb. 4: розмови
+  buildChat('ub4-chat1', {
+    partner: "Marko",
+    steps: [
+      {them: "Hallo! Ich heiße Marko. Und wie heißt du?"},
+      {you: ["Ich heiße Sascha.", "Wie heißen Sie?", "Gleichfalls!"], correct: 0, hint: "назви себе"},
+      {them: "Wie bitte?"},
+      {you: ["Sascha: S, A, S, C, H, A.", "Sehr angenehm!", "Auf Wiedersehen!"], correct: 0, hint: "Марко не розчув"},
+      {them: "Sehr angenehm, Sascha!"},
+      {you: ["Gleichfalls, Marko!", "Wie bitte?", "Mein Name ist Marko."], correct: 0, hint: "відповідай ввічливо"}
+    ]
+  });
+  buildChat('ub4-chat2', {
+    partner: "Frau Winkler",
+    steps: [
+      {them: "Guten Morgen! Mein Name ist Winkler. Wie heißt du?"},
+      {you: ["Guten Morgen, Frau Winkler! Ich heiße Sascha.", "Hallo, Winkler! Ich heißt Sascha.", "Guten Morgen! Wie heißt du?"], correct: 0, hint: "привітайся і назви себе"},
+      {them: "Freut mich, Sascha!"},
+      {you: ["Gleichfalls, Frau Winkler!", "Wie ist dein Name?", "Gute Nacht!"], correct: 0, hint: "відповідай ввічливо"}
+    ]
+  });
+
+  // Hören
+  buildQuiz('hoeren-quiz', [
+    {q: "Dialog 1. Як звати бібліотекарку?", opts: ["Frau Sommer", "Frau Winkler", "Frau Bondar"], correct: "Frau Sommer"},
+    {q: "Dialog 1. Як вона звертається до Остапа?", opts: ["на «ти»", "на «Ви»"], correct: "на «ти»"},
+    {q: "Dialog 1. Як пишеться прізвище Остапа?", opts: ["Bondar", "Bonder", "Pondar"], correct: "Bondar"},
+    {q: "Dialog 1. Що каже Остап наприкінці?", opts: ["Gleichfalls, Frau Sommer!", "Tschüs, Frau Sommer!", "Wie bitte?"], correct: "Gleichfalls, Frau Sommer!"},
+    {q: "Dialog 2. Коли відбувається розмова?", opts: ["увечері", "вранці", "вдень"], correct: "увечері"},
+    {q: "Dialog 2. Яке прізвище спершу почув пан Ланге?", opts: ["Winter", "Winkler", "Sommer"], correct: "Winter"},
+    {q: "Dialog 2. Як насправді звати жінку?", opts: ["Greta Winkler", "Greta Winter", "Nele Winkler"], correct: "Greta Winkler"},
+    {q: "Dialog 2. Як вони прощаються?", opts: ["Auf Wiedersehen!", "Tschüs!", "Gute Nacht!"], correct: "Auf Wiedersehen!"}
+  ]);
+
+  buildDictation('hoeren-dikt', [
+    {audio: "audio/l1-s2-d1.mp3", ans: "Wie heißt du?", slow: "audio/l1-s2-d1-slow.mp3"},
+    {audio: "audio/l1-s2-d2.mp3", ans: "Ich heiße Nele.", slow: "audio/l1-s2-d2-slow.mp3", hint: "ім'я пишеться Nele"},
+    {audio: "audio/l1-s2-d3.mp3", ans: "Wie ist Ihr Name?", slow: "audio/l1-s2-d3-slow.mp3", hint: "звертаються до дорослого"},
+    {audio: "audio/l1-s2-d4.mp3", ans: "Sehr angenehm!", slow: "audio/l1-s2-d4-slow.mp3"}
+  ]);
+
+  // Sprechen: вимова
+  buildSpeak('spr-speak', [
+    {say: "Wie heißt du?", uk: "Як тебе звати?"},
+    {say: "Wie heißen Sie?", uk: "Як Вас звати?"},
+    {say: "Mein Name ist Moritz.", uk: "Моє ім'я — Моріц."},
+    {say: "Sehr angenehm!", uk: "Дуже приємно!"},
+    {say: "Gleichfalls!", uk: "Навзаєм!"}
+  ]);
+
+  // Test
+  buildQuiz('test-quiz', [
+    {q: "Новенька в класі. Як запитаєш її ім'я?", opts: ["Wie heißt du?", "Wie heißen Sie?", "Wie ist Ihr Name?"], correct: "Wie heißt du?"},
+    {q: "Ти знайомишся з учителем. Як запитаєш його ім'я?", opts: ["Wie heißen Sie?", "Wie heißt du?", "Wie ist dein Name?"], correct: "Wie heißen Sie?"},
+    {q: "— Sehr angenehm! — …", opts: ["Gleichfalls!", "Wie bitte?", "Ich heiße."], correct: "Gleichfalls!"},
+    {q: "Ти не розчув ім'я. Що скажеш?", opts: ["Wie bitte?", "Freut mich!", "Gleichfalls!"], correct: "Wie bitte?"},
+    {q: "Яке речення правильне?", opts: ["Wie heißt du?", "Wie du heißt?", "Wie heiße du?"], correct: "Wie heißt du?"}
+  ]);
+  wireBlanks('test');
+
+  // Зразки: показати / сховати
+  document.querySelectorAll('[data-reveal]').forEach(b => b.addEventListener('click', () => {
+    document.getElementById(b.dataset.reveal).classList.toggle('show');
+  }));
+
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['🤝', '🏊', '🔤', '🎧']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+
+  initBookUnit(KN_BOOK, KN_UNIT);
+</script>
+</body>
+</html>

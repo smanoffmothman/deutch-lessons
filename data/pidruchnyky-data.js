@@ -522,7 +522,7 @@ const PIDRUCHNYKY = [
     rozdily: [
       { id: "l1", label: "1", nazva: "Neue Bekanntschaften", storinky: "6–25", dity: [
         { id: "l1-s1", label: "1", nazva: "Begrüßung", storinky: "6–7", typ: "vpravy", opublikovano: 1 },
-        { id: "l1-s2", label: "2", nazva: "Lasst uns einander kennen lernen", storinky: "8–10", typ: "vpravy", gram: ["satzstellung-hauptsatz", "fragen"] },
+        { id: "l1-s2", label: "2", nazva: "Lasst uns einander kennen lernen", storinky: "8–10", typ: "vpravy", gram: ["satzstellung-hauptsatz", "fragen"], opublikovano: 2 },
         { id: "l1-s3", label: "3", nazva: "Wie alt bist du?", storinky: "11–13", typ: "vpravy", gram: ["konjugation", "zahlwoerter"] },
         { id: "l1-s4", label: "4", nazva: "Wie geht’s?", storinky: "14–15", typ: "vpravy" },
         { id: "l1-s5", label: "5", nazva: "Darf ich fragen?", storinky: "16–19", typ: "vpravy", gram: ["fragen"] },
