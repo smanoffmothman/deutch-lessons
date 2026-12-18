@@ -2295,6 +2295,13 @@ function buildMissing(containerId, data){
      правильний прийменник і слово з хибним артиклем → підказка «Dativ».
    - tap — клікнути предмет; питання будується з фрази сцени, у
      орієнтира — «Wo ist …?». q: "…" — своє питання для будь-якого завдання.
+   - Не лише прийменники — своє питання й відповідь (сцена — просто
+     картинка, предмет обведено, якщо є wo):
+       {wo: 'hund', q: "Welche Farbe hat der Sessel?", ans: "grün", opts: ["rot", "blau"]}
+       {q: "Wie viele Stühle siehst du?", ans: "einen", also: ["1", "eins"], write: true}
+     ans — правильна відповідь, also — інші правильні (письмо), opts —
+     хибні (вибір). Орієнтир у wo без ans → «Was ist das?» → його назва
+     (хибні — назви двох інших предметів сцени): лексика.
    Влучати точно не треба: зараховується предмет під пальцем (при
    накладанні — менший), а повз усі — найближчий у межах ~24 px екрана;
    у відгуку — назва того, що вибрано («Nein, das ist der Schrank.»).
@@ -2333,7 +2340,7 @@ function buildScene(containerId, data){
   const scoreEl = wrap.querySelector('.score-pill');
   // для звіту: по завданню — питання й перша відповідь
   wrap._sc = tasks.map(t => ({q: t.q || '', first: null, firstOk: null, solved: false}));
-  let S = null, img = null, cur = -1, misses = 0, solvedFirst = 0, done = false;
+  let S = null, img = null, cur = -1, misses = 0, solvedFirst = 0, done = false, okText = '';
   const say = (t, ok) => { fb.textContent = t; fb.className = 'feedback' + (ok === true ? ' ok' : ok === false ? ' bad' : ''); };
   const updScore = () => { scoreEl.textContent = solvedFirst + ' / ' + tasks.length + ' richtig (1. Versuch zählt)'; };
   updScore();
@@ -2341,7 +2348,7 @@ function buildScene(containerId, data){
   const qOf = t => {
     if(t.q) return t.q;
     const o = S.objects[t.wo || t.tap] || {};
-    if(t.wo) return 'Wo ' + (o.verb || 'ist') + ' ' + o.de + '?';
+    if(t.wo) return o.wo ? 'Wo ' + (o.verb || 'ist') + ' ' + o.de + '?' : 'Was ist das?';
     return o.wo ? 'Was ' + o.verb + ' ' + o.wo + '?' : 'Wo ist ' + o.de + '?';
   };
   const sentence = o => cap(o.de) + ' ' + (o.verb || 'ist') + ' ' + o.wo + '.';
@@ -2385,7 +2392,8 @@ function buildScene(containerId, data){
     const o = S.objects[t.wo || t.tap] || {};
     if(ok){
       r.solved = true;
-      say((r.firstOk ? 'Richtig! ' : 'Jetzt richtig: ') + (o.wo ? sentence(o) : 'Das ist ' + o.de + '.') + ' ✓', true);
+      const msg = okText.trim() || (okText ? '' : (o.wo ? sentence(o) : 'Das ist ' + o.de + '.'));
+      say((r.firstOk ? 'Richtig!' : 'Jetzt richtig:') + (msg ? ' ' + msg : '') + ' ✓', true);
       finish();
     } else if(lockedMode){
       say('Leider falsch ✗', false);
@@ -2403,35 +2411,45 @@ function buildScene(containerId, data){
     nextBtn.hidden = false;
   }
   function show(){
-    cur++; misses = 0; done = false; nextBtn.hidden = true; say(''); clearRings(); ansEl.innerHTML = '';
+    cur++; misses = 0; done = false; okText = ''; nextBtn.hidden = true; say(''); clearRings(); ansEl.innerHTML = ''; ansEl.className = 'sc-ans';
     if(cur >= tasks.length){
       stepEl.textContent = ''; qEl.textContent = 'Fertig! ' + solvedFirst + ' von ' + tasks.length + ' richtig beim ersten Versuch.';
       stage.classList.remove('sc-tapping');
       return;
     }
-    const t = tasks[cur], o = S.objects[t.wo || t.tap];
+    const t = tasks[cur], o = S.objects[t.wo || t.tap] || {};
+    // відповідь: своя (t.ans) → фраза «Wo?» зі сцени → назва предмета («Was ist das?»)
+    const own = t.ans != null;
+    const ans = own ? String(t.ans) : (o.wo || o.de);
+    const also = own ? (t.also || []) : (o.wo ? (o.also || []) : []);
+    let wrongs = t.opts || (own ? [] : (o.wo ? (o.opts || []) : null));
+    if(!wrongs) wrongs = shuffleArray(Object.values(S.objects).map(x => x.de).filter(d => d && d !== o.de)).slice(0, 2);
+    // своя відповідь: ціле речення — повторити його; коротка («grün») — лише «Richtig!»
+    if(own) okText = /\s/.test(ans.trim()) && /^[A-ZÄÖÜ]/.test(ans) ? (/[.!?]$/.test(ans) ? ans : ans + '.') : ' ';
+    else if(!o.wo && o.de) okText = 'Das ist ' + o.de + '.';
     stepEl.textContent = (cur + 1) + '/' + tasks.length;
     qEl.textContent = qOf(t);
     stage.classList.toggle('sc-tapping', !!t.tap);
     if(t.tap){
       ansEl.innerHTML = '<p class="sort-tip">Klick auf das Bild.</p>';
-    } else if(t.wo){
-      ring(t.wo, 'sc-mark');
+    } else if(ans){
+      if(t.wo) ring(t.wo, 'sc-mark');
       if(t.write){
-        ansEl.innerHTML = '<label class="wf-type"><input type="text" data-no-report autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="z. B. auf dem …"></label>'
+        ansEl.innerHTML = '<label class="wf-type"><input type="text" data-no-report autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="' + (!own && o.wo ? 'z. B. auf dem …' : '…') + '"></label>'
           + '<button type="button" class="btn small sc-ok">OK</button>';
         const inp = ansEl.querySelector('input');
         const verbs = '(liegt|liegen|sitzt|sitzen|steht|stehen|hängt|hängen|ist|sind)';
-        const strip = s => normAns(s).replace(new RegExp('^(' + normAns(o.de) + '|er|sie|es)\\s+' + verbs + '\\s+'), '');
+        // «Die Katze liegt unter dem Bett» = «unter dem Bett» (лише для фраз «Wo?»)
+        const strip = s => (!own && o.wo) ? normAns(s).replace(new RegExp('^(' + normAns(o.de) + '|er|sie|es)\\s+' + verbs + '\\s+'), '') : normAns(s);
         const go = () => {
           if(done) return;
           const v = inp.value.trim(); if(!v) return;
           const n = strip(v);
-          const good = [o.wo].concat(o.also || []).map(normAns);
+          const good = [ans].concat(also).map(x => normAns(x)); // не .map(normAns): індекс став би keepCase
           const ok = good.includes(n);
           // той самий прийменник і те саме слово, інший артикль → підказка про Dativ
           const tail = s => s.split(' ').slice(-1)[0];
-          const art = !ok && good.some(g => (g.match(SC_PREPS) || [])[0] === (n.match(SC_PREPS) || [])[0] && tail(g) === tail(n) && g.split(' ').length === n.split(' ').length);
+          const art = !ok && !own && o.wo && good.some(g => (g.match(SC_PREPS) || [])[0] === (n.match(SC_PREPS) || [])[0] && tail(g) === tail(n) && g.split(' ').length === n.split(' ').length);
           inp.classList.toggle('correct', ok); inp.classList.toggle('wrong', !ok);
           result(v, ok, art ? 'Fast! Wo? → Dativ: der/das → dem, die → der.' : '');
         };
@@ -2439,14 +2457,14 @@ function buildScene(containerId, data){
         inp.addEventListener('keydown', e => { if(e.key === 'Enter'){ e.preventDefault(); go(); } });
       } else {
         ansEl.classList.add('quiz-opts');
-        const opts = shuffleArray([o.wo].concat(t.opts || o.opts || []));
+        const opts = shuffleArray([ans].concat(wrongs));
         opts.forEach(x => {
           const b = document.createElement('button');
           b.type = 'button'; b.className = 'opt-btn'; b.textContent = x;
           b.addEventListener('click', () => {
             if(done) return;
             ansEl.querySelectorAll('.opt-btn').forEach(y => y.classList.remove('wrong'));
-            const ok = x === o.wo;
+            const ok = x === ans;
             b.classList.add(ok ? 'correct' : 'wrong');
             result(x, ok);
           });
