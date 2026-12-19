@@ -29,6 +29,8 @@ for dirpath, dirnames, filenames in os.walk('.'):
             continue
         if name.endswith('-template.html') or name.endswith('-preview.html'):
             continue
+        if dirpath == '.' and name == '404.html':  # сторінка помилки, не для пошуку
+            continue
         rel = os.path.relpath(os.path.join(dirpath, name), '.').replace(os.sep, '/')
         url = BASE if rel == 'index.html' else BASE + rel
         pages.append((url, lastmod(rel)))
