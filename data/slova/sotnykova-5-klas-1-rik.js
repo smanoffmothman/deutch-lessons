@@ -99,5 +99,18 @@
   {de: "Es geht.", uk: "Так собі.", r: "l1-s4"},
   {de: "nicht sehr gut", uk: "не дуже добре", r: "l1-s4"},
   {de: "sehr", uk: "дуже", r: "l1-s4"},
-  {de: "nicht", uk: "не", r: "l1-s4"}
+  {de: "nicht", uk: "не", r: "l1-s4"},
+  // ---- Lektion 1 · Stunde 5: Darf ich fragen? ----
+  {de: "Wer ist das?", uk: "Хто це?", r: "l1-s5"},
+  {de: "wer", uk: "хто", r: "l1-s5"},
+  {de: "das", uk: "це", r: "l1-s5"},
+  {de: "Das ist …", uk: "Це …", r: "l1-s5", note: "про одну людину: Das ist Moritz."},
+  {de: "Das sind …", uk: "Це … (про кількох)", r: "l1-s5", note: "Das sind Jonas und Lina."},
+  {de: "Das bin ich!", uk: "Це я!", r: "l1-s5"},
+  {de: "Darf ich fragen?", uk: "Можна запитати?", r: "l1-s5"},
+  {de: "fragen", uk: "питати", r: "l1-s5"},
+  {de: "die Frage, -n", uk: "запитання", r: "l1-s5"},
+  {de: "das Foto, -s", uk: "фото", r: "l1-s5"},
+  {de: "das Klassenfoto, -s", uk: "фото класу", r: "l1-s5"},
+  {de: "meine", uk: "моя", r: "l1-s5", note: "mein Freund — мій друг, meine Freundin — моя подруга"}
 ];
