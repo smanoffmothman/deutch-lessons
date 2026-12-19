@@ -1719,5 +1719,23 @@ const LESSONS = [
     hook: "fehler",
     gram: ["wechselpraepositionen", "perfekt-plusquamperfekt", "kausalsaetze"],
     dz: "Schöne Ferien! Es gibt keine Pflicht-Hausaufgabe. Wenn du Lust hast: Schreib eine Weihnachtskarte auf Deutsch – für deine Familie, einen Freund oder eine Freundin. Beginne mit „Liebe … / Lieber …“, schreib „Frohe Weihnachten und ein gutes neues Jahr!“ und zwei Wünsche mit „Ich wünsche dir …“ (z. B. „Ich wünsche dir viel Glück und schöne Ferien.“). Bring die Karte im Januar mit!"
+  },
+  {
+    klas: "8", modul: "C", lektion: 21,
+    nazva: "Підсумковий урок. Аналіз контрольних робіт",
+    opys: "Підсумковий урок І семестру: розбираємо типові помилки з перевірних робіт (sich interessieren für, відносний займенник, um … zu з відокремлюваним префіксом, haben чи sein, als після Komparativ, закінчення прикметника), обираємо відносні займенники (der, die, das, den, dem), будуємо речення з um … zu, dass, weil і непрямим запитанням, повторюємо Präteritum сильних дієслів і пишемо власний підсумок півріччя. Додатково — кросворд зі словами трьох модулів.",
+    file: "klas-8/modul-c/lektion-21.html",
+    hook: "prognose",
+    gram: ["relativsaetze", "infinitiv-um-zu", "indirekte-fragesaetze", "verben-dass-infinitiv", "starke-verben", "verben-praepositionalobjekt"],
+    dz: "1) Meine Top-3-Fehler: Wähle drei Sätze aus Üb. 1–4, die für dich schwierig waren, und schreib sie richtig ins Heft – jeweils mit einer kurzen Regel auf Ukrainisch (z. B. „um … zu: zu steht zwischen Präfix und Verb – auszuleihen.“). 2) Wie war Weihnachten? Schreib 6–7 Sätze im Perfekt: Wo und mit wem hast du gefeiert? Was habt ihr gegessen? Was hast du geschenkt oder bekommen? Benutze mindestens einen Relativsatz (z. B. „Kutja ist ein Gericht, das …“). Nächstes Mal reisen wir durch die DACH-Region: Wie feiert man Weihnachten in Deutschland, Österreich und der Schweiz?"
+  },
+  {
+    klas: "8", modul: "C", lektion: 22,
+    nazva: "Weihnachten in der DACH-Region",
+    opys: "Різдвяна подорож Німеччиною, Австрією та Швейцарією: три короткі тексти (Advent і Christkindlesmarkt, Крампус і «Stille Nacht», Samichlaus, Grittibänz і Klausjagen) з визначенням країни й запитаннями, пояснення звичаїв відносними реченнями (der, die, das, den, dem), текст про Різдво в Україні й допис у блог школи-партнера. Додатково — різдвяний кросворд.",
+    file: "klas-8/modul-c/lektion-22.html",
+    hook: "fakt",
+    gram: ["relativsaetze", "perfekt-plusquamperfekt"],
+    dz: "Schöne Ferien und einen guten Rutsch ins neue Jahr! Es gibt keine Pflicht-Hausaufgabe. Wenn du Lust hast: Schreib fünf gute Vorsätze für das neue Jahr – mit „Ich nehme mir vor, … zu …“ oder „Im neuen Jahr möchte ich …“ (z. B. „Ich nehme mir vor, jeden Monat ein Buch zu lesen.“). Bring deine Liste im Januar mit: Wir vergleichen, wer welchen Vorsatz geschafft hat!"
   }
 ];

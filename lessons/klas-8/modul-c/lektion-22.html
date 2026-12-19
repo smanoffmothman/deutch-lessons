@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 22 · Modul C · Weihnachten in der DACH-Region</title>
+<link rel="stylesheet" href="../../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../../assets/site-nav.js"></script>
+<script>
+  renderSiteNav('siteNav', { root: '../../../', active: 'klasy' });
+  renderCrumbs('crumbs', [
+    {label: 'Головна', href: '../../../index.html'},
+    {label: 'Уроки', href: '../../../klasy/index.html'},
+    {label: 'Клас 8'},
+    {label: 'Урок 22: Weihnachten in der DACH-Region'}
+  ]);
+</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">LEKTION 22 · MODUL C</span>
+        <h1>Weihnachten in der DACH-Region</h1>
+        <p class="sub">Різдвяна подорож Німеччиною, Австрією та Швейцарією: Advent і різдвяні ярмарки, Миколай, Крампус і Samichlaus, пісня «Stille Nacht», Grittibänz і Klausjagen. Описуємо звичаї відносними реченнями й розповідаємо про Різдво в Україні.</p>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="start" aria-selected="true">Start</button>
+    <button class="tab-btn" data-tab="dz">Hausaufgabe</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Wörter</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Lesen</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Was ist das?</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Und in der Ukraine?</button>
+    <button class="tab-btn" data-tab="ub5">Üb. 5 · Blogbeitrag</button>
+    <button class="tab-btn" data-tab="ub6">Üb. 6 · Kreuzworträtsel</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== ПАНЕЛЬ: вступ ===== -->
+    <section class="panel active" id="panel-start">
+      <p class="section-label">Willkommen an Bord</p>
+      <h2 class="panel-title">Eine Weihnachtsreise durch die DACH-Region</h2>
+      <div class="card">
+        <p>Die letzte Stunde des Jahres – und wir gehen auf Reise! <strong>DACH</strong> bedeutet: <strong>D</strong> wie Deutschland, <strong>A</strong> wie Österreich (Austria) und <strong>CH</strong> wie die Schweiz (Confoederatio Helvetica). In allen drei Ländern spricht man Deutsch, aber Weihnachten feiert man nicht überall gleich. Du liest drei kurze Texte, vergleichst die Bräuche, erklärst sie mit Relativsätzen und schreibst am Ende einen Blogbeitrag über Weihnachten in der <strong>Ukraine</strong>.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Останній урок року — і ми вирушаємо в подорож! <strong>DACH</strong> означає: <strong>D</strong> — Німеччина, <strong>A</strong> — Австрія (Austria), <strong>CH</strong> — Швейцарія (Confoederatio Helvetica). У всіх трьох країнах розмовляють німецькою, але Різдво святкують не всюди однаково. Ти прочитаєш три короткі тексти, порівняєш звичаї, поясниш їх відносними реченнями й наприкінці напишеш допис у блог про Різдво в <strong>Україні</strong>.
+        </div>
+      </div>
+
+      <div id="hook"></div>
+
+      <div id="lz-start"></div>
+
+      <div class="dog-tip">
+        <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#DE9E3B"/></svg>
+        <p class="bubble">Drei Länder in einer Stunde? Ich packe schon meinen Koffer! 🧳 Los geht's!</p>
+      </div>
+    </section>
+
+    <!-- ===== ПАНЕЛЬ: перевірка домашнього завдання (dz уроку 8-C-21) ===== -->
+    <section class="panel" id="panel-dz">
+      <p class="section-label">Hausaufgabenkontrolle</p>
+      <h2 class="panel-title">Перевірка домашнього завдання</h2>
+      <div class="ua-note">
+        Минулого уроку було задано: 1) «Meine Top-3-Fehler» — три складні речення з Üb. 1–4 записати правильно з коротким правилом; 2) «Wie war Weihnachten?» — 6–7 речень у Perfekt про те, як ти святкував / святкувала Різдво, з одним відносним реченням.
+      </div>
+
+      <div id="dz-check">
+        <div class="card" style="margin-top:18px;">
+          <p class="section-label" style="margin:0 0 6px;">Teil A · Wie war Weihnachten?</p>
+          <p class="lead">Ось речення з розповідей однокласників. Обери правильний варіант.</p>
+          <div id="hw-quiz"></div>
+        </div>
+        <div class="card tinted-teal">
+          <p class="section-label" style="margin:0 0 6px;">Teil B · Erzählt!</p>
+          <p style="margin:0;">Erzählt in Paaren: Wie habt ihr Weihnachten gefeiert? Stellt einander zwei Fragen (z. B. „Was hat dir am besten gefallen?“).</p>
+          <div class="ua-note">
+            <span class="ua-label">🇺🇦 У парах</span>
+            Розкажіть у парах, як ви святкували Різдво. Поставте одне одному два запитання (напр. «Was hat dir am besten gefallen?»). Якщо працюєш удома — перечитай свій текст: чи правильно вибрано haben / sein у Perfekt?
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="dz-vocab-wrap" style="margin-top:18px;">
+        <p class="section-label" style="margin:0 0 6px;">Wörter-Check</p>
+        <p class="lead">Перевір слова з минулих уроків.</p>
+        <div id="dz-vocab"></div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 1: слова ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Wörter für die Weihnachtszeit</h2>
+      <p class="lead">Прочитай слова, які знадобляться в текстах, а потім відгадай, про що йдеться.</p>
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Wichtige Wörter</p>
+        <div class="chip-row">
+          <span class="chip static">der Advent — адвент (чотири тижні перед Різдвом)</span>
+          <span class="chip static">der Adventskranz — різдвяний вінок із чотирма свічками</span>
+          <span class="chip static">der Weihnachtsmarkt — різдвяний ярмарок</span>
+          <span class="chip static">der Heiligabend — Святвечір (24 грудня)</span>
+          <span class="chip static">die Bescherung — роздача подарунків</span>
+          <span class="chip static">der Brauch (die Bräuche) — звичай</span>
+          <span class="chip static">der Umzug — хода, процесія</span>
+          <span class="chip static">begleiten — супроводжувати</span>
+          <span class="chip static">riesig — величезний</span>
+        </div>
+      </div>
+      <div id="ub1-quiz"></div>
+    </section>
+
+    <!-- ===== Üb. 2: читання ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">Drei Länder, drei Texte</h2>
+      <p class="lead">Прочитай три тексти. Потім визнач, про яку країну йдеться, і дай відповіді на запитання.</p>
+      <div class="card">
+        <p><b>Deutschland.</b> In Deutschland beginnt die Weihnachtszeit mit dem Advent, also vier Sonntage vor Weihnachten. Viele Familien haben einen Adventskranz, auf dem vier Kerzen stehen, und die Kinder öffnen jeden Tag ein Türchen im Adventskalender. In fast jeder Stadt gibt es einen Weihnachtsmarkt; einer der bekanntesten ist der Christkindlesmarkt in Nürnberg. In der Nacht zum 6. Dezember füllt der Nikolaus die Stiefel der Kinder mit Nüssen und Süßigkeiten. Am Heiligabend, dem 24. Dezember, ist die Bescherung: Im Süden bringt das Christkind die Geschenke, im Norden der Weihnachtsmann.</p>
+      </div>
+      <div class="card">
+        <p><b>Österreich.</b> In Österreich kommt der Nikolaus nicht allein: Am 5. Dezember begleitet ihn der Krampus, eine gruselige Figur mit Fell, Maske und Hörnern, die mit großen Glocken Lärm macht. Aus Österreich kommt auch das Lied „Stille Nacht, heilige Nacht“, das man 1818 in Oberndorf bei Salzburg zum ersten Mal gesungen hat. Die Geschenke bringt das Christkind. In Christkindl, einem Ortsteil von Steyr, gibt es im Advent sogar ein besonderes Postamt, an das Menschen aus der ganzen Welt ihre Weihnachtspost schicken.</p>
+        <figure class="yt-video" data-yt="9p97sxREC00">
+          <figcaption>„Stille Nacht“ zum Mitsingen (Lyric Video). Video: Warner Classics · <a href="https://www.youtube.com/watch?v=9p97sxREC00" target="_blank" rel="noopener">YouTube</a></figcaption>
+        </figure>
+      </div>
+      <div class="card">
+        <p><b>Die Schweiz.</b> In der Deutschschweiz heißt der Nikolaus Samichlaus. Er kommt am 6. Dezember mit seinem Helfer, dem Schmutzli, und oft mit einem Esel. Die Kinder sagen einen Vers auf und bekommen Nüsse und Mandarinen. An diesem Tag isst man den Grittibänz, einen kleinen Mann aus süßem Teig. In Küssnacht am Rigi findet am Abend des 5. Dezember das Klausjagen statt: ein Umzug, bei dem Menschen riesige Laternen aus Papier auf dem Kopf tragen. Übrigens: In der Schweiz schreibt man kein ß, sondern immer ss.</p>
+      </div>
+      <div class="ua-note">
+        <span class="ua-label">Корисні слова</span>
+        <b>der Stiefel</b> — чобіт · <b>die Glocke</b> — дзвін · <b>der Lärm</b> — шум, галас · <b>das Postamt</b> — поштове відділення · <b>der Esel</b> — віслюк · <b>einen Vers aufsagen</b> — розповідати віршик · <b>der Teig</b> — тісто · <b>die Laterne</b> — ліхтар
+      </div>
+      <div class="card" id="ub2-list" style="margin-top:14px;">
+        <p class="section-label" style="margin:0 0 6px;">In welchem Land ist das?</p>
+        <div class="fill-item"><span class="num">1)</span> Hier trägt man bei einem Umzug Laternen auf dem Kopf. <select class="blank inline" data-ans="die Schweiz"><option value="">—</option><option>Deutschland</option><option>Österreich</option><option>die Schweiz</option></select></div>
+        <div class="fill-item"><span class="num">2)</span> Hier hat man „Stille Nacht“ zum ersten Mal gesungen. <select class="blank inline" data-ans="Österreich"><option value="">—</option><option>Deutschland</option><option>Österreich</option><option>die Schweiz</option></select></div>
+        <div class="fill-item"><span class="num">3)</span> Hier liegt die Stadt mit dem bekannten Christkindlesmarkt. <select class="blank inline" data-ans="Deutschland"><option value="">—</option><option>Deutschland</option><option>Österreich</option><option>die Schweiz</option></select></div>
+        <div class="fill-item"><span class="num">4)</span> Hier begleitet eine Figur mit Hörnern den Nikolaus. <select class="blank inline" data-ans="Österreich"><option value="">—</option><option>Deutschland</option><option>Österreich</option><option>die Schweiz</option></select></div>
+        <div class="fill-item"><span class="num">5)</span> Hier isst man am 6. Dezember einen Mann aus Teig. <select class="blank inline" data-ans="die Schweiz"><option value="">—</option><option>Deutschland</option><option>Österreich</option><option>die Schweiz</option></select></div>
+        <div class="fill-item"><span class="num">6)</span> Hier bringt im Norden der Weihnachtsmann die Geschenke. <select class="blank inline" data-ans="Deutschland"><option value="">—</option><option>Deutschland</option><option>Österreich</option><option>die Schweiz</option></select></div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub2-check">Prüfen</button>
+        <button class="btn secondary" id="ub2-reset">Zurücksetzen</button>
+        <span class="score-pill" id="ub2-score"></span>
+      </div>
+      <div id="ub2-quiz" style="margin-top:14px;"></div>
+    </section>
+
+    <!-- ===== Üb. 3: відносні речення ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Was ist das? Erkläre mit einem Relativsatz</h2>
+      <p class="lead">Поясни різдвяні слова — обери правильний відносний займенник.</p>
+      <div class="card" id="ub3-list">
+        <div class="fill-item"><span class="num">1)</span> Der Krampus ist eine Figur, <select class="blank inline" data-ans="die"><option value="">—</option><option>der</option><option>die</option><option>das</option><option>den</option><option>dem</option></select> eine Maske mit Hörnern trägt.</div>
+        <div class="fill-item"><span class="num">2)</span> Der Grittibänz ist ein Mann aus Teig, <select class="blank inline" data-ans="den"><option value="">—</option><option>der</option><option>die</option><option>das</option><option>den</option><option>dem</option></select> man am 6. Dezember isst.</div>
+        <div class="fill-item"><span class="num">3)</span> „Stille Nacht“ ist ein Lied, <select class="blank inline" data-ans="das"><option value="">—</option><option>der</option><option>die</option><option>das</option><option>den</option><option>dem</option></select> man in der ganzen Welt singt.</div>
+        <div class="fill-item"><span class="num">4)</span> Der Adventskranz ist ein Kranz, auf <select class="blank inline" data-ans="dem"><option value="">—</option><option>der</option><option>die</option><option>das</option><option>den</option><option>dem</option></select> vier Kerzen stehen.</div>
+        <div class="fill-item"><span class="num">5)</span> Der Samichlaus hat einen Helfer, <select class="blank inline" data-ans="der"><option value="">—</option><option>der</option><option>die</option><option>das</option><option>den</option><option>dem</option></select> Schmutzli heißt.</div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub3-check">Prüfen</button>
+        <button class="btn secondary" id="ub3-reset">Zurücksetzen</button>
+        <span class="score-pill" id="ub3-score"></span>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 4: Україна ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Und in der Ukraine?</h2>
+      <p class="lead">А як розповісти німецькою про наше Різдво? Встав слова в текст (два слова зайві).</p>
+      <div class="card" id="ub4-bank"></div>
+      <div class="ua-note">
+        <span class="ua-label">Корисні слова</span>
+        <b>das Kissen</b> — подушка · <b>der Himmel</b> — небо · <b>ohne Fleisch</b> — без м'яса · <b>der Weizen</b> — пшениця · <b>der Mohn</b> — мак · <b>der Honig</b> — мед · <b>von Haus zu Haus</b> — від хати до хати
+      </div>
+    </section>
+
+    <!-- ===== Üb. 5: допис у блог (exit ticket) ===== -->
+    <section class="panel" id="panel-ub5">
+      <p class="section-label">Üb. 5</p>
+      <h2 class="panel-title">Ein Blogbeitrag: Weihnachten bei uns</h2>
+      <p class="lead">Ваша школа-партнер у Граці збирає для свого блогу тексти про Різдво в різних країнах. Напиши допис про Різдво в Україні (80–100 слів).</p>
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">So kannst du schreiben</p>
+        <p style="margin:0;"><i>In der Ukraine feiert man Weihnachten am …</i> · <i>Am Heiligabend gibt es …</i> · <i>Kutja ist ein Gericht, das …</i> · <i>Die Kinder, die von Haus zu Haus gehen, singen …</i> · <i>Anders als in Österreich …</i> · <i>Genau wie in Deutschland …</i> · <i>Dieses Jahr habe ich …</i> · <i>Mir gefällt besonders, dass …</i></p>
+      </div>
+      <div class="card" id="ub5-w"></div>
+      <div class="ua-note">
+        <span class="ua-label">🇺🇦 Зверни увагу</span>
+        Вставка тексту в поле вимкнена — набирай текст сам. Чекліст під полем покаже, чи все є у твоєму дописі.
+      </div>
+    </section>
+
+    <!-- ===== Üb. 6: кросворд (Zusatz) ===== -->
+    <section class="panel" id="panel-ub6" data-zusatz>
+      <p class="section-label">Üb. 6</p>
+      <h2 class="panel-title">Weihnachts-Kreuzworträtsel</h2>
+      <p class="lead">Вісім слів із нашої різдвяної подорожі. Пиши іменники без артикля.</p>
+      <div class="card" id="ub6-kw"></div>
+    </section>
+
+    <!-- ===== ПРИКІНЦЕВА ПАНЕЛЬ ===== -->
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+
+      <div id="lz-check"></div>
+
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">Hausaufgabe für nächstes Mal</p>
+        <p>Schöne Ferien und einen guten Rutsch ins neue Jahr! Es gibt keine Pflicht-Hausaufgabe. Wenn du Lust hast: Schreib fünf gute Vorsätze für das neue Jahr – mit „Ich nehme mir vor, … zu …“ oder „Im neuen Jahr möchte ich …“ (z. B. „Ich nehme mir vor, jeden Monat ein Buch zu lesen.“). Bring deine Liste im Januar mit: Wir vergleichen, wer welchen Vorsatz geschafft hat!</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Гарних канікул і щасливого Нового року! Обов'язкового домашнього завдання немає. Якщо маєш бажання: напиши п'ять добрих намірів на новий рік — з «Ich nehme mir vor, … zu …» або «Im neuen Jahr möchte ich …» (напр. «Ich nehme mir vor, jeden Monat ein Buch zu lesen.»). Принеси свій список у січні: порівняємо, кому який намір удалося виконати!
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Wörter zum Lernen</p>
+        <div class="chip-row" id="vocabChips"></div>
+      </div>
+
+      <div class="card" id="lessonGramWrap">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="lessonGram"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script src="../../../data/glossary-data.js"></script>
+<script src="../../../data/lessons-data.js"></script>
+<script src="../../../data/grammar-data.js"></script>
+<script src="../../../assets/lesson-interactions.js"></script>
+<script>
+  // ===== Слова цього уроку у вкладці Fertig =====
+  const LEKTION_KLAS = "8", LEKTION_MODUL = "C", LEKTION_LEKTION = 22;
+  const LEKTION_PREV_LEKTION = 21;
+
+  // ===== Цілі уроку «Ich kann …» (Start) + самооцінка-світлофор (Fertig!) =====
+  const LERNZIELE = [
+    {de: "Ich kann Texte über Weihnachtsbräuche in Deutschland, Österreich und der Schweiz verstehen und vergleichen.", uk: "Я можу зрозуміти й порівняти тексти про різдвяні звичаї в Німеччині, Австрії та Швейцарії."},
+    {de: "Ich kann Weihnachtsbräuche mit Relativsätzen erklären.", uk: "Я можу пояснити різдвяні звичаї за допомогою відносних речень."},
+    {de: "Ich kann einen Blogbeitrag über Weihnachten in der Ukraine schreiben.", uk: "Я можу написати допис у блог про Різдво в Україні."}
+  ];
+  buildLernziele('lz-start', 'lz-check', LERNZIELE);
+
+  // ===== Хук входу: fakt (у 8-C-21 був prognose; країнознавча тема) =====
+  buildHook('hook', {type: 'fakt', pic: '🎶', q: "Woher kommt das Weihnachtslied „Stille Nacht, heilige Nacht“?",
+    opts: ["aus Deutschland", "aus Österreich", "aus der Schweiz"], correct: "aus Österreich",
+    fakt: "„Stille Nacht“ kommt aus Österreich: Man hat das Lied am 24. Dezember 1818 in Oberndorf bei Salzburg zum ersten Mal gesungen.",
+    uk: "«Тиха ніч» походить з Австрії: пісню вперше заспівали 24 грудня 1818 року в Оберндорфі біля Зальцбурга."});
+
+  (function renderLessonVocab(){
+    const box = document.getElementById('vocabChips');
+    if (!box || typeof GLOSSARY === 'undefined') return;
+    const words = GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_LEKTION
+    );
+    if (words.length === 0){
+      box.innerHTML = '<p class="empty-note">Слова для цього уроку ще не додані в глосарій.</p>';
+      return;
+    }
+    box.innerHTML = words.map(w =>
+      '<span class="chip static">' + w.de + ' — ' + w.uk + '</span>'
+    ).join('');
+  })();
+
+  // ===== Граматика до цього уроку у вкладці Fertig (поле gram у lessons-data.js) =====
+  (function renderLessonGrammar(){
+    const wrap = document.getElementById('lessonGramWrap');
+    const box = document.getElementById('lessonGram');
+    if (!wrap || !box) return;
+    const hide = () => { wrap.style.display = 'none'; };
+    if (typeof LESSONS === 'undefined' || typeof GRAMMAR === 'undefined') return hide();
+    const me = LESSONS.find(l => l.klas === LEKTION_KLAS && l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+    const topics = ((me && me.gram) || []).map(id => GRAMMAR.find(t => t.id === id)).filter(t => t && t.opublikovano > 0);
+    if (topics.length === 0) return hide();
+    const src = document.querySelector('script[src$="data/grammar-data.js"]').getAttribute('src');
+    const root = src.slice(0, src.length - 'data/grammar-data.js'.length);
+    box.innerHTML = topics.map(t =>
+      '<a class="gram-link" href="' + root + 'gramatyka/temy/' + t.id + '.html">'
+      + '<span class="k">' + t.uk + '</span>' + t.tema + '</a>'
+    ).join('');
+  })();
+
+  // ---------- Груба евристика частини мови за виглядом "de" ----------
+  function guessPos(de){
+    var base = (de || '').replace(/\([^)]*\)/g, '').trim();
+    if(/^(der|die|das)(\/(der|die|das))?\s/.test(base)) return 'noun';
+    if(/^sich\s/.test(base)) return 'verb';
+    if(/^am\s/.test(base)) return 'other';
+    if(/\(\+(Gen|Dat|Akk)\.?\)/.test(de)) return 'prep';
+    var words = base.split(/\s+/);
+    var last = words[words.length - 1];
+    if(/(en|ern|eln)$/.test(last) && last === last.toLowerCase()) return 'verb';
+    return 'other';
+  }
+
+  (function renderDzVocabCheck(){
+    const wrap = document.getElementById('dz-vocab-wrap');
+    const box = document.getElementById('dz-vocab');
+    if (!wrap || !box || typeof GLOSSARY === 'undefined') return;
+    const same = (w, l) => w.klas === l.klas && w.modul === l.modul && w.lektion === l.lektion;
+    const prevWords = LEKTION_PREV_LEKTION ? GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_PREV_LEKTION
+    ) : [];
+    let olderWords = [];
+    if (typeof LESSONS !== 'undefined'){
+      const mine = LESSONS.filter(l => l.klas === LEKTION_KLAS);
+      const idx = mine.findIndex(l => l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+      if (idx > 0){
+        const older = mine.slice(Math.max(0, idx - 5), idx)
+          .filter(l => !(l.modul === LEKTION_MODUL && l.lektion === LEKTION_PREV_LEKTION));
+        olderWords = GLOSSARY.filter(w => older.some(l => same(w, l)));
+      }
+    }
+    const fromPrev = shuffleArray(prevWords).slice(0, olderWords.length ? 4 : 6);
+    const pool = shuffleArray(fromPrev.concat(shuffleArray(olderWords).slice(0, 6 - fromPrev.length)));
+    if (pool.length < 3){ wrap.style.display = 'none'; return; }
+
+    const quizData = pool.map(w => {
+      const pos = guessPos(w.de);
+      let sameKind = GLOSSARY.filter(g => g.uk !== w.uk && guessPos(g.de) === pos);
+      if(sameKind.length < 2) sameKind = GLOSSARY.filter(g => g.uk !== w.uk);
+      const distractors = shuffleArray(sameKind).slice(0, 2).map(g => g.uk);
+      return { q: w.de, opts: [w.uk, ...distractors], correct: w.uk };
+    });
+    buildQuiz('dz-vocab', quizData);
+  })();
+
+  // ===== Hausaufgabe, Teil A: Wie war Weihnachten? =====
+  buildQuiz('hw-quiz', [
+    {q: "Am Heiligabend … wir zwölf Gerichte gegessen.", opts: ["sind", "haben", "hatte"], correct: "haben"},
+    {q: "Nach dem Essen … wir zu Oma und Opa gegangen.", opts: ["sind", "haben", "seid"], correct: "sind"},
+    {q: "Kutja ist ein Gericht, … man aus Weizen, Mohn und Honig macht.", opts: ["den", "der", "das"], correct: "das"},
+    {q: "Ich habe ein Buch bekommen, … ich mich sehr gefreut habe.", opts: ["für das", "über das", "an das"], correct: "über das"}
+  ]);
+
+  // ===== Üb. 1: Wörter =====
+  buildQuiz('ub1-quiz', [
+    {q: "Das ist die Zeit vor Weihnachten. Sie beginnt vier Sonntage vor dem Fest.",
+     opts: ["der Advent", "der Heiligabend", "der Umzug"], correct: "der Advent"},
+    {q: "Das macht man jedes Jahr so, schon seit vielen Generationen.",
+     opts: ["der Besuch", "der Beruf", "der Brauch"], correct: "der Brauch"},
+    {q: "In diesem Moment bekommen alle ihre Weihnachtsgeschenke.",
+     opts: ["die Bewerbung", "die Bescherung", "die Bestellung"], correct: "die Bescherung"},
+    {q: "Viele Menschen gehen zusammen durch die Straßen, oft mit Musik oder Lichtern.",
+     opts: ["der Umzug", "der Ausflug", "der Weihnachtsmarkt"], correct: "der Umzug"}
+  ]);
+
+  // ===== Üb. 2: Länder zuordnen + Fragen zum Text =====
+  wireBlanks('ub2');
+  buildQuiz('ub2-quiz', [
+    {q: "Wann beginnt der Advent?",
+     opts: ["am ersten Dezember", "vier Sonntage vor Weihnachten", "am sechsten Dezember"], correct: "vier Sonntage vor Weihnachten"},
+    {q: "Was ist in Christkindl besonders?",
+     opts: ["ein Postamt für Weihnachtspost", "ein Umzug mit Laternen", "ein Markt mit Lebkuchen"], correct: "ein Postamt für Weihnachtspost"},
+    {q: "Wer ist der Schmutzli?",
+     opts: ["ein Mann aus süßem Teig", "der Esel vom Nikolaus", "der Helfer vom Samichlaus"], correct: "der Helfer vom Samichlaus"}
+  ]);
+
+  // ===== Üb. 3: Relativsätze =====
+  wireBlanks('ub3');
+
+  // ===== Üb. 4: Weihnachten in der Ukraine =====
+  buildWordBank('ub4-bank', {
+    text: "Auch in der Ukraine ist Weihnachten ein großes Familienfest. Am 6. Dezember bringt der Heilige [Nikolaus] den Kindern Geschenke, die er in der Nacht unter das Kissen legt.\n\nAm 24. Dezember ist Heiligabend. Wenn der erste [Stern] am Himmel steht, setzt sich die Familie an den Tisch. Es gibt zwölf [Gerichte] ohne Fleisch. Das wichtigste Gericht ist Kutja, die man aus Weizen, Mohn und Honig macht.\n\nNach dem Essen gehen Kinder und Jugendliche von Haus zu Haus und singen [Weihnachtslieder], die Koljadky. Am 25. Dezember feiern wir [Weihnachten].",
+    extra: ["Krampus", "Laternen"]
+  });
+
+  // ===== Üb. 5: Blogbeitrag (exit ticket) =====
+  buildWriting('ub5-w', {
+    prompt: "Mein Blogbeitrag: Weihnachten in der Ukraine",
+    words: "80-100",
+    rows: 12,
+    must: ["Heiligabend", "weil/dass", "wie in/als in"],
+    check: ["Коли й як святкують Різдво в Україні", "Що їдять на Святвечір", "Один звичай, пояснений відносним реченням", "Порівняння з Німеччиною, Австрією чи Швейцарією", "Як я святкував / святкувала цього року (Perfekt)"]
+  });
+
+  // ===== Üb. 6 (Zusatz): Kreuzworträtsel =====
+  buildCrossword('ub6-kw', [
+    ["Advent", "чотири тижні перед Різдвом (der)"],
+    ["Bescherung", "роздача подарунків (die)"],
+    ["Krampus", "страшний супутник Миколая в Австрії (der)"],
+    ["Brauch", "звичай (der)"],
+    ["Laterne", "ліхтар (die)"],
+    ["Umzug", "хода, процесія (der)"],
+    ["Heiligabend", "Святвечір (der)"],
+    ["Stern", "зірка (der)"]
+  ]);
+
+  // Фінальна панель зі штампами
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ["🎄", "🔔", "🏮", "⭐"]);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+</script>
+</body>
+</html>
