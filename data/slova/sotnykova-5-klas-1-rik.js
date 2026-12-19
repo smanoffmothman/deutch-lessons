@@ -133,5 +133,24 @@
   {de: "modern", uk: "сучасний", r: "l1-s6"},
   {de: "interessant", uk: "цікавий", r: "l1-s6"},
   {de: "lecker", uk: "смачний", r: "l1-s6"},
-  {de: "cool", uk: "класний, крутий", r: "l1-s6"}
+  {de: "cool", uk: "класний, крутий", r: "l1-s6"},
+
+  // ==== Lektion 2 · Familie und Freunde ====
+  // ---- Lektion 2 · Stunde 9: Familienmitglieder ----
+  {de: "die Familie, -n", uk: "родина, сім'я", r: "l2-s9", note: "Meine Familie ist groß."},
+  {de: "die Mutter, Mütter", uk: "мати, мама", r: "l2-s9"},
+  {de: "der Vater, Väter", uk: "батько, тато", r: "l2-s9"},
+  {de: "die Eltern (Pl.)", uk: "батьки", r: "l2-s9", note: "лише множина: Das sind meine Eltern."},
+  {de: "der Bruder, Brüder", uk: "брат", r: "l2-s9"},
+  {de: "die Schwester, -n", uk: "сестра", r: "l2-s9"},
+  {de: "die Geschwister (Pl.)", uk: "брати й сестри", r: "l2-s9", note: "лише множина"},
+  {de: "die Oma, -s", uk: "бабуся", r: "l2-s9"},
+  {de: "der Opa, -s", uk: "дідусь", r: "l2-s9"},
+  {de: "die Großeltern (Pl.)", uk: "бабуся й дідусь", r: "l2-s9", note: "лише множина"},
+  {de: "der Hund, -e", uk: "собака, пес", r: "l2-s9"},
+  {de: "das Kaninchen, -", uk: "кролик", r: "l2-s9"},
+  {de: "das Haustier, -e", uk: "домашня тварина", r: "l2-s9"},
+  {de: "groß", uk: "великий", r: "l2-s9"},
+  {de: "klein", uk: "малий, маленький", r: "l2-s9"},
+  {de: "deine", uk: "твоя; твої", r: "l2-s9", note: "dein Bruder — твій брат, deine Schwester — твоя сестра"}
 ];
