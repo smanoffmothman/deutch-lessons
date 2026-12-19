@@ -1692,5 +1692,32 @@ const LESSONS = [
     hook: "undu",
     gram: ["satzstellung-hauptsatz", "kausalsaetze", "konjunktionen-position-null", "verben-dass-infinitiv", "perfekt-plusquamperfekt", "wechselpraepositionen"],
     dz: "1) Meine Top-3-Fehler: Wähle drei Sätze aus Üb. 1–4, die für dich schwierig waren, und schreib sie richtig ins Heft – jeweils mit einer kurzen Regel auf Ukrainisch (z. B. „weil: Das Verb steht am Ende.“). 2) Weihnachten bei uns: Wie feiert deine Familie Weihnachten? Schreib 4–5 Sätze: Wann feiert ihr? Was esst ihr? Wer bringt die Geschenke? Was macht ihr zusammen? Benutze einmal „weil“ und einmal das Perfekt (z. B. „Letztes Jahr haben wir …“). Nächstes Mal sprechen wir über Weihnachten in Deutschland, Österreich und der Schweiz."
+  },
+  {
+    klas: "7", modul: "D", lektion: 19,
+    nazva: "Weihnachten in Deutschland",
+    opys: "Різдвяна подорож країнами DACH, зупинка перша — Німеччина: слова про Advent (Adventskranz, Adventskalender, Weihnachtsmarkt, Lebkuchen, Heiligabend), текст про німецькі різдвяні звичаї (richtig / falsch), повідомлення Лени про чобітки для Миколая і прийменники часу am / im / um. Додатково — бліц на різдвяні слова.",
+    file: "klas-7/modul-d/lektion-19.html",
+    hook: "prognose",
+    gram: ["wechselpraepositionen"],
+    dz: "1) Mein Adventskalender: Mal einen kleinen Adventskalender mit sechs Türchen. Schreib hinter jedes Türchen eine Idee für den Advent – einen Satz mit Zeitangabe, z. B. „Am Samstag backe ich mit Oma Plätzchen.“ oder „Am Abend zünden wir eine Kerze an.“ 2) Lern die neuen Wörter. Nächstes Mal reisen wir nach Österreich!"
+  },
+  {
+    klas: "7", modul: "D", lektion: 20,
+    nazva: "Weihnachten in Österreich",
+    opys: "Різдвяна подорож країнами DACH, зупинка друга — Австрія: текст із чотирьох абзаців (ярмарок перед віденською ратушею, Миколай і Крампус, пісня «Stille Nacht», пошта в Christkindl) із заголовками й запитаннями, сортування «Nikolaus oder Krampus?» і список бажань з Ich wünsche mir einen / eine / ein … Додатково — різдвяне Memory.",
+    file: "klas-7/modul-d/lektion-20.html",
+    hook: "fakt",
+    gram: ["artikel-gebrauch", "deklination-nomen", "satzstellung-hauptsatz"],
+    dz: "1) Mein Wunschzettel: Schreib einen kurzen Brief ans Christkind (40–50 Wörter). Beginne mit „Liebes Christkind,“. Schreib drei Wünsche mit „Ich wünsche mir einen / eine / ein …“ und einen Wunsch für eine andere Person („Für meine Oma wünsche ich mir …“). Erkläre einen Wunsch mit „weil“. Mal eine Briefmarke und einen Stempel dazu. 2) Lern die neuen Wörter. Nächstes Mal reisen wir in die Schweiz!"
+  },
+  {
+    klas: "7", modul: "D", lektion: 21,
+    nazva: "Weihnachten in der Schweiz – und bei uns",
+    opys: "Різдвяна подорож країнами DACH, зупинка третя — Швейцарія: текст про Samichlaus і Schmutzli, Grittibänz, Klausjagen та чотири мови країни, сортування звичаїв «Deutschland, Österreich oder die Schweiz?», текст про Різдво в Україні (Миколай, Святвечір, дванадцять страв, колядки) і лист швейцарській подрузі. Додатково — різдвяний кросворд.",
+    file: "klas-7/modul-d/lektion-21.html",
+    hook: "fehler",
+    gram: ["wechselpraepositionen", "perfekt-plusquamperfekt", "kausalsaetze"],
+    dz: "Schöne Ferien! Es gibt keine Pflicht-Hausaufgabe. Wenn du Lust hast: Schreib eine Weihnachtskarte auf Deutsch – für deine Familie, einen Freund oder eine Freundin. Beginne mit „Liebe … / Lieber …“, schreib „Frohe Weihnachten und ein gutes neues Jahr!“ und zwei Wünsche mit „Ich wünsche dir …“ (z. B. „Ich wünsche dir viel Glück und schöne Ferien.“). Bring die Karte im Januar mit!"
   }
 ];
