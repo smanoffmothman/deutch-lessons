@@ -526,7 +526,7 @@ const PIDRUCHNYKY = [
         { id: "l1-s3", label: "3", nazva: "Wie alt bist du?", storinky: "11–13", typ: "vpravy", gram: ["konjugation", "zahlwoerter"], opublikovano: 3 },
         { id: "l1-s4", label: "4", nazva: "Wie geht’s?", storinky: "14–15", typ: "vpravy", opublikovano: 4 },
         { id: "l1-s5", label: "5", nazva: "Darf ich fragen?", storinky: "16–19", typ: "vpravy", gram: ["fragen"], opublikovano: 5 },
-        { id: "l1-s6", label: "6", nazva: "Was ist das?", storinky: "20–21", typ: "vpravy", gram: ["artikel-gebrauch"] },
+        { id: "l1-s6", label: "6", nazva: "Was ist das?", storinky: "20–21", typ: "vpravy", gram: ["artikel-gebrauch"], opublikovano: 6 },
         { id: "l1-wdh", label: "7–8", nazva: "Wiederholung", storinky: "22–24", typ: "povtorennya", gram: ["konjugation", "fragen", "artikel-gebrauch"] },
         { id: "l1-kann", label: "", nazva: "Wie ich das kann", storinky: "25", typ: "bez-storinky" }
       ] },
