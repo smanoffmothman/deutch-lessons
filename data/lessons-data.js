@@ -1737,5 +1737,14 @@ const LESSONS = [
     hook: "fakt",
     gram: ["relativsaetze", "perfekt-plusquamperfekt"],
     dz: "Schöne Ferien und einen guten Rutsch ins neue Jahr! Es gibt keine Pflicht-Hausaufgabe. Wenn du Lust hast: Schreib fünf gute Vorsätze für das neue Jahr – mit „Ich nehme mir vor, … zu …“ oder „Im neuen Jahr möchte ich …“ (z. B. „Ich nehme mir vor, jeden Monat ein Buch zu lesen.“). Bring deine Liste im Januar mit: Wir vergleichen, wer welchen Vorsatz geschafft hat!"
+  },
+  {
+    klas: "9", modul: "C", lektion: 15,
+    nazva: "Підсумковий урок",
+    opys: "Підсумковий урок І семестру: розбираємо типові помилки з перевірних робіт (um … zu з відокремлюваним префіксом, sich interessieren für, відносний займенник в Akkusativ, mit + Dativ, zu + Infinitiv, genauso … wie), обираємо між um … zu, statt … zu, ohne … zu і damit, будуємо речення з wenn, dass і відносним реченням, граємо в Medien-Quiz двома командами й пишемо власний підсумок півріччя. Додатково — різдвяний кросворд.",
+    file: "klas-9/modul-c/lektion-15.html",
+    hook: "fakt",
+    gram: ["infinitiv-um-zu", "finalsaetze", "konditionalsaetze", "verben-dass-infinitiv", "relativsaetze", "verben-praepositionalobjekt"],
+    dz: "Schöne Ferien und frohe Weihnachten! Es gibt keine Pflicht-Hausaufgabe. Wenn du Lust hast: Mach das Experiment „Ein Tag ohne Internet“ und schreib 6–8 Sätze darüber. Was hast du gemacht, statt online zu sein? Was war schwer, was war schön? Benutze mindestens einen Satz mit „statt … zu“ und einen mit „ohne … zu“ (z. B. „Statt Videos anzuschauen, habe ich mit meiner Oma Karten gespielt.“). Bring deinen Text im Januar mit!"
   }
 ];

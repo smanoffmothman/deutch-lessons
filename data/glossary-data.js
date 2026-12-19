@@ -1820,5 +1820,13 @@ const GLOSSARY = [
   {de: "der Weizen", uk: "пшениця", klas: "8", modul: "C", lektion: 22},
   {de: "der Mohn", uk: "мак", klas: "8", modul: "C", lektion: 22},
   {de: "der Honig", uk: "мед", klas: "8", modul: "C", lektion: 22},
-  {de: "Guten Rutsch ins neue Jahr!", uk: "Щасливого Нового року! (побажання перед Новим роком)", klas: "8", modul: "C", lektion: 22}
+  {de: "Guten Rutsch ins neue Jahr!", uk: "Щасливого Нового року! (побажання перед Новим роком)", klas: "8", modul: "C", lektion: 22},
+  {de: "zurückblicken (trennbar) (auf + Akk.)", uk: "озирнутися, згадати (на що)", klas: "9", modul: "C", lektion: 15},
+  {de: "zusammenfassen (trennbar)", uk: "підсумовувати, узагальнювати", klas: "9", modul: "C", lektion: 15},
+  {de: "beherrschen (eine Sprache beherrschen)", uk: "володіти, добре вміти (володіти мовою)", klas: "9", modul: "C", lektion: 15},
+  {de: "die Lücke (die Lücken) (Lücken schließen)", uk: "прогалина (закривати прогалини)", klas: "9", modul: "C", lektion: 15},
+  {de: "schwerfallen (trennbar) (Es fällt mir schwer, … zu …)", uk: "даватися важко (Мені важко …)", klas: "9", modul: "C", lektion: 15},
+  {de: "das Team (die Teams)", uk: "команда", klas: "9", modul: "C", lektion: 15},
+  {de: "die Runde (die Runden)", uk: "раунд, тур", klas: "9", modul: "C", lektion: 15},
+  {de: "der Weihnachtsfeiertag (der erste / zweite Weihnachtsfeiertag)", uk: "день Різдва (перший / другий день Різдва: 25 і 26 грудня)", klas: "9", modul: "C", lektion: 15}
 ];
