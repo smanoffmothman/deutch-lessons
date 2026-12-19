@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 20 · Modul D · Weihnachten in Österreich</title>
+<link rel="stylesheet" href="../../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../../assets/site-nav.js"></script>
+<script>
+  renderSiteNav('siteNav', { root: '../../../', active: 'klasy' });
+  renderCrumbs('crumbs', [
+    {label: 'Головна', href: '../../../index.html'},
+    {label: 'Уроки', href: '../../../klasy/index.html'},
+    {label: 'Клас 7'},
+    {label: 'Урок 20: Weihnachten in Österreich'}
+  ]);
+</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">LEKTION 20 · MODUL D</span>
+        <h1>Weihnachten in Österreich</h1>
+        <p class="sub">Друга зупинка різдвяної подорожі — Австрія: ярмарок перед віденською ратушею, Миколай і страшний Крампус, пісня «Stille Nacht» та пошта для Christkind. Вчимося писати список бажань: Ich wünsche mir einen / eine / ein …</p>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="start" aria-selected="true">Start</button>
+    <button class="tab-btn" data-tab="dz">Hausaufgabe</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Wörter</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Lesen</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · Nikolaus oder Krampus?</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Wunschzettel</button>
+    <button class="tab-btn" data-tab="ub5">Üb. 5 · Memory</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== ПАНЕЛЬ: вступ ===== -->
+    <section class="panel active" id="panel-start">
+      <p class="section-label">Willkommen an Bord</p>
+      <h2 class="panel-title">Nächster Halt: Österreich!</h2>
+      <div class="card">
+        <p>Unsere Weihnachtsreise geht weiter: Heute sind wir in <strong>Österreich</strong>. Dort gibt es einen berühmten Weihnachtsmarkt vor dem Rathaus in Wien, den gruseligen <strong>Krampus</strong> und das bekannteste Weihnachtslied der Welt. Die Geschenke bringt das <strong>Christkind</strong> – und viele Kinder schreiben ihm einen <strong>Wunschzettel</strong>. Das machst du heute auch!</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Наша різдвяна подорож триває: сьогодні ми в <strong>Австрії</strong>. Там є знаменитий різдвяний ярмарок перед ратушею у Відні, страшний <strong>Крампус</strong> і найвідоміша різдвяна пісня світу. Подарунки приносить <strong>Christkind</strong> — і багато дітей пишуть йому <strong>список бажань</strong>. Сьогодні це зробиш і ти!
+        </div>
+      </div>
+
+      <div id="hook"></div>
+
+      <div id="lz-start"></div>
+
+      <div class="dog-tip">
+        <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#DE9E3B"/></svg>
+        <p class="bubble">Ein Krampus? Wuff! Ich bleibe lieber beim Nikolaus. 🔔 Los geht's!</p>
+      </div>
+    </section>
+
+    <!-- ===== ПАНЕЛЬ: перевірка домашнього завдання (dz уроку 7-D-19) ===== -->
+    <section class="panel" id="panel-dz">
+      <p class="section-label">Hausaufgabenkontrolle</p>
+      <h2 class="panel-title">Перевірка домашнього завдання</h2>
+      <div class="ua-note">
+        Минулого уроку було задано: 1) «Mein Adventskalender» — маленький адвент-календар із шістьма віконечками, за кожним — ідея для адвенту (речення з обставиною часу: <i>Am Samstag backe ich mit Oma Plätzchen.</i>); 2) вивчити нові слова.
+      </div>
+
+      <div id="dz-check">
+        <div class="card" style="margin-top:18px;">
+          <p class="section-label" style="margin:0 0 6px;">Teil A · Hinter den Türchen</p>
+          <p class="lead">Що сховалося за віконечками адвент-календаря? Склади речення з карток. Пам'ятай: дієслово — на другому місці.</p>
+          <div id="hw-order"></div>
+        </div>
+        <div class="card tinted-teal">
+          <p class="section-label" style="margin:0 0 6px;">Teil B · Zeigt eure Kalender!</p>
+          <p style="margin:0;">Zeigt eure Adventskalender und lest eure Ideen vor. Welche Idee gefällt euch am besten?</p>
+          <div class="ua-note">
+            <span class="ua-label">🇺🇦 У класі</span>
+            Покажіть свої адвент-календарі й прочитайте свої ідеї. Яка ідея подобається вам найбільше? Якщо працюєш удома — перевір у своїх реченнях місце дієслова.
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="dz-vocab-wrap" style="margin-top:18px;">
+        <p class="section-label" style="margin:0 0 6px;">Wörter-Check</p>
+        <p class="lead">Перевір слова з минулих уроків.</p>
+        <div id="dz-vocab"></div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 1: слова ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Neue Wörter für die Reise</h2>
+      <p class="lead">Прочитай нові слова, а потім відгадай, про що йдеться.</p>
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Neue Wörter</p>
+        <div class="chip-row">
+          <span class="chip static">der Brauch (die Bräuche) — звичай</span>
+          <span class="chip static">die Maske — маска</span>
+          <span class="chip static">das Horn (die Hörner) — ріг</span>
+          <span class="chip static">die Glocke — дзвін, дзвіночок</span>
+          <span class="chip static">der Lärm — шум, галас</span>
+          <span class="chip static">das Weihnachtslied — різдвяна пісня, колядка</span>
+          <span class="chip static">der Wunschzettel — список бажань</span>
+          <span class="chip static">das Postamt — поштове відділення</span>
+        </div>
+      </div>
+      <div id="ub1-quiz"></div>
+    </section>
+
+    <!-- ===== Üb. 2: читання ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">Weihnachten in Österreich</h2>
+      <p class="lead">Прочитай чотири абзаци. Спершу добери до кожного заголовок (два заголовки зайві), потім дай відповіді на запитання.</p>
+      <div class="card">
+        <p><b>A</b> · In Wien gibt es im Advent viele Weihnachtsmärkte. Der bekannteste ist der Christkindlmarkt vor dem Rathaus. Die Bäume im Park leuchten in vielen Farben, und überall riecht es nach gebrannten Mandeln und Kinderpunsch.</p>
+        <p><b>B</b> · Am 5. Dezember kommt in Österreich nicht nur der Nikolaus. Mit ihm kommt der <b>Krampus</b>. Er trägt ein Fell, eine <b>Maske</b> mit Hörnern und große <b>Glocken</b>. Der Nikolaus bringt den braven Kindern Nüsse und Schokolade. Der Krampus macht viel Lärm und sieht gruselig aus. In vielen Orten gibt es einen Krampuslauf: Viele Krampusse laufen am Abend durch die Straßen.</p>
+        <p><b>C</b> · Das <b>Weihnachtslied</b> „Stille Nacht, heilige Nacht“ kommt aus Österreich. Am 24. Dezember 1818 haben der Lehrer Franz Xaver Gruber und der Pfarrer Joseph Mohr es in Oberndorf bei Salzburg zum ersten Mal gesungen. Heute singt man es in der ganzen Welt.</p>
+        <p><b>D</b> · In Österreich bringt das Christkind die Geschenke. Viele Kinder schreiben ihm einen <b>Wunschzettel</b>. In der Stadt Steyr gibt es einen Ort mit dem Namen Christkindl. Dort ist jedes Jahr im Advent ein besonderes <b>Postamt</b> geöffnet. Menschen aus der ganzen Welt schicken ihre Weihnachtspost dorthin – für einen schönen Stempel vom Christkind.</p>
+      </div>
+      <div class="ua-note">
+        <span class="ua-label">Корисні слова</span>
+        <b>leuchten</b> — світитися · <b>gebrannte Mandeln</b> — смажений мигдаль у цукрі · <b>das Fell</b> — хутро, шкура · <b>der Pfarrer</b> — священник · <b>der Stempel</b> — штемпель, печатка
+      </div>
+      <div class="card" id="ub2-list" style="margin-top:14px;">
+        <p class="section-label" style="margin:0 0 6px;">Welche Überschrift passt?</p>
+        <div class="fill-item"><span class="num">A</span> <select class="blank inline" data-ans="Lichter vor dem Rathaus"><option value="">—</option><option>Ein Lied geht um die Welt</option><option>Skifahren in den Alpen</option><option>Post für das Christkind</option><option>Lichter vor dem Rathaus</option><option>Der Nikolaus kommt nicht allein</option><option>Ein Rezept für Lebkuchen</option></select></div>
+        <div class="fill-item"><span class="num">B</span> <select class="blank inline" data-ans="Der Nikolaus kommt nicht allein"><option value="">—</option><option>Ein Lied geht um die Welt</option><option>Skifahren in den Alpen</option><option>Post für das Christkind</option><option>Lichter vor dem Rathaus</option><option>Der Nikolaus kommt nicht allein</option><option>Ein Rezept für Lebkuchen</option></select></div>
+        <div class="fill-item"><span class="num">C</span> <select class="blank inline" data-ans="Ein Lied geht um die Welt"><option value="">—</option><option>Ein Lied geht um die Welt</option><option>Skifahren in den Alpen</option><option>Post für das Christkind</option><option>Lichter vor dem Rathaus</option><option>Der Nikolaus kommt nicht allein</option><option>Ein Rezept für Lebkuchen</option></select></div>
+        <div class="fill-item"><span class="num">D</span> <select class="blank inline" data-ans="Post für das Christkind"><option value="">—</option><option>Ein Lied geht um die Welt</option><option>Skifahren in den Alpen</option><option>Post für das Christkind</option><option>Lichter vor dem Rathaus</option><option>Der Nikolaus kommt nicht allein</option><option>Ein Rezept für Lebkuchen</option></select></div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub2-check">Prüfen</button>
+        <button class="btn secondary" id="ub2-reset">Zurücksetzen</button>
+        <span class="score-pill" id="ub2-score"></span>
+      </div>
+      <div id="ub2-quiz" style="margin-top:14px;"></div>
+    </section>
+
+    <!-- ===== Üb. 3: сортування ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Nikolaus oder Krampus?</h2>
+      <p class="lead">Хто це? Натисни картку, потім кошик.</p>
+      <div class="card" id="ub3-sort"></div>
+    </section>
+
+    <!-- ===== Üb. 4: Wunschzettel ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Ein Wunschzettel ans Christkind</h2>
+      <p class="lead">Яна з Лінца пише список бажань. Обери правильний артикль.</p>
+      <div class="ua-note">
+        <span class="ua-label">Запам'ятай</span>
+        <b>sich</b> (Dat.) <b>etwas</b> (Akk.) <b>wünschen</b> — бажати собі чогось: <i>Ich wünsche <b>mir</b> …</i> В Akkusativ: der → <b>einen</b>, die → <b>eine</b>, das → <b>ein</b>.
+      </div>
+      <div class="card" id="ub4-list">
+        <p style="margin:0 0 8px;"><i>Liebes Christkind,<br>ich war dieses Jahr (fast immer) brav.</i></p>
+        <div class="fill-item"><span class="num">1)</span> Ich wünsche mir <select class="blank inline" data-ans="einen"><option value="">—</option><option>ein</option><option>eine</option><option>einen</option></select> Schlitten. <i>(der Schlitten)</i></div>
+        <div class="fill-item"><span class="num">2)</span> Ich wünsche mir auch <select class="blank inline" data-ans="ein"><option value="">—</option><option>ein</option><option>eine</option><option>einen</option></select> Buch über Tiere. <i>(das Buch)</i></div>
+        <div class="fill-item"><span class="num">3)</span> Für meine Schwester wünsche ich mir <select class="blank inline" data-ans="eine"><option value="">—</option><option>ein</option><option>eine</option><option>einen</option></select> Gitarre. <i>(die Gitarre)</i></div>
+        <div class="fill-item"><span class="num">4)</span> Mein Bruder möchte <select class="blank inline" data-ans="einen"><option value="">—</option><option>ein</option><option>eine</option><option>einen</option></select> Fußball. <i>(der Fußball)</i></div>
+        <div class="fill-item"><span class="num">5)</span> Und für Oma wünsche ich mir <select class="blank inline" data-ans="eine"><option value="">—</option><option>ein</option><option>eine</option><option>einen</option></select> Reise nach Wien. <i>(die Reise)</i></div>
+        <p style="margin:8px 0 0;"><i>Vielen Dank und frohe Weihnachten!<br>Deine Jana</i></p>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub4-check">Prüfen</button>
+        <button class="btn secondary" id="ub4-reset">Zurücksetzen</button>
+        <span class="score-pill" id="ub4-score"></span>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 5: Memory (Zusatz) ===== -->
+    <section class="panel" id="panel-ub5" data-zusatz>
+      <p class="section-label">Üb. 5</p>
+      <h2 class="panel-title">Weihnachts-Memory</h2>
+      <p class="lead">Знайди пари: слово та його переклад.</p>
+      <div class="card" id="ub5-mem"></div>
+    </section>
+
+    <!-- ===== ПРИКІНЦЕВА ПАНЕЛЬ ===== -->
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+
+      <div id="lz-check"></div>
+
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">Hausaufgabe für nächstes Mal</p>
+        <p>1) Mein Wunschzettel: Schreib einen kurzen Brief ans Christkind (40–50 Wörter). Beginne mit „Liebes Christkind,“. Schreib drei Wünsche mit „Ich wünsche mir einen / eine / ein …“ und einen Wunsch für eine andere Person („Für meine Oma wünsche ich mir …“). Erkläre einen Wunsch mit „weil“. Mal eine Briefmarke und einen Stempel dazu. 2) Lern die neuen Wörter. Nächstes Mal reisen wir in die Schweiz!</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          1) Мій список бажань: напиши короткий лист до Christkind (40–50 слів). Почни з «Liebes Christkind,». Напиши три бажання з «Ich wünsche mir einen / eine / ein …» і одне бажання для іншої людини («Für meine Oma wünsche ich mir …»). Поясни одне бажання через «weil». Домалюй поштову марку і штемпель. 2) Вивчи нові слова. Наступного уроку вирушаємо до Швейцарії!
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Wörter zum Lernen</p>
+        <div class="chip-row" id="vocabChips"></div>
+      </div>
+
+      <div class="card" id="lessonGramWrap">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="lessonGram"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script src="../../../data/glossary-data.js"></script>
+<script src="../../../data/lessons-data.js"></script>
+<script src="../../../data/grammar-data.js"></script>
+<script src="../../../assets/lesson-interactions.js"></script>
+<script>
+  // ===== Слова цього уроку у вкладці Fertig =====
+  const LEKTION_KLAS = "7", LEKTION_MODUL = "D", LEKTION_LEKTION = 20;
+  const LEKTION_PREV_LEKTION = 19;
+
+  // ===== Цілі уроку «Ich kann …» (Start) + самооцінка-світлофор (Fertig!) =====
+  const LERNZIELE = [
+    {de: "Ich kann einen Text über Weihnachtsbräuche in Österreich verstehen.", uk: "Я можу зрозуміти текст про різдвяні звичаї в Австрії."},
+    {de: "Ich kann sagen, wie der Nikolaus und der Krampus aussehen und was sie machen.", uk: "Я можу сказати, який вигляд мають Миколай і Крампус та що вони роблять."},
+    {de: "Ich kann einen Wunschzettel schreiben („Ich wünsche mir einen / eine / ein …“).", uk: "Я можу написати список бажань («Ich wünsche mir einen / eine / ein …»)."}
+  ];
+  buildLernziele('lz-start', 'lz-check', LERNZIELE);
+
+  // ===== Хук входу: fakt (у 7-D-19 був prognose; країнознавча тема) =====
+  buildHook('hook', {type: 'fakt', pic: '🎶', q: "Woher kommt das Weihnachtslied „Stille Nacht, heilige Nacht“?",
+    opts: ["aus Deutschland", "aus Österreich", "aus der Schweiz"], correct: "aus Österreich",
+    fakt: "„Stille Nacht“ kommt aus Österreich: Man hat das Lied am 24. Dezember 1818 in Oberndorf bei Salzburg zum ersten Mal gesungen.",
+    uk: "«Тиха ніч» походить з Австрії: пісню вперше заспівали 24 грудня 1818 року в Оберндорфі біля Зальцбурга."});
+
+  (function renderLessonVocab(){
+    const box = document.getElementById('vocabChips');
+    if (!box || typeof GLOSSARY === 'undefined') return;
+    const words = GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_LEKTION
+    );
+    if (words.length === 0){
+      box.innerHTML = '<p class="empty-note">Слова для цього уроку ще не додані в глосарій.</p>';
+      return;
+    }
+    box.innerHTML = words.map(w =>
+      '<span class="chip static">' + w.de + ' — ' + w.uk + '</span>'
+    ).join('');
+  })();
+
+  // ===== Граматика до цього уроку у вкладці Fertig (поле gram у lessons-data.js) =====
+  (function renderLessonGrammar(){
+    const wrap = document.getElementById('lessonGramWrap');
+    const box = document.getElementById('lessonGram');
+    if (!wrap || !box) return;
+    const hide = () => { wrap.style.display = 'none'; };
+    if (typeof LESSONS === 'undefined' || typeof GRAMMAR === 'undefined') return hide();
+    const me = LESSONS.find(l => l.klas === LEKTION_KLAS && l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+    const topics = ((me && me.gram) || []).map(id => GRAMMAR.find(t => t.id === id)).filter(t => t && t.opublikovano > 0);
+    if (topics.length === 0) return hide();
+    const src = document.querySelector('script[src$="data/grammar-data.js"]').getAttribute('src');
+    const root = src.slice(0, src.length - 'data/grammar-data.js'.length);
+    box.innerHTML = topics.map(t =>
+      '<a class="gram-link" href="' + root + 'gramatyka/temy/' + t.id + '.html">'
+      + '<span class="k">' + t.uk + '</span>' + t.tema + '</a>'
+    ).join('');
+  })();
+
+  // ---------- Груба евристика частини мови за виглядом "de" ----------
+  function guessPos(de){
+    var base = (de || '').replace(/\([^)]*\)/g, '').trim();
+    if(/^(der|die|das)(\/(der|die|das))?\s/.test(base)) return 'noun';
+    if(/^sich\s/.test(base)) return 'verb';
+    if(/^am\s/.test(base)) return 'other';
+    if(/\(\+(Gen|Dat|Akk)\.?\)/.test(de)) return 'prep';
+    var words = base.split(/\s+/);
+    var last = words[words.length - 1];
+    if(/(en|ern|eln)$/.test(last) && last === last.toLowerCase()) return 'verb';
+    return 'other';
+  }
+
+  (function renderDzVocabCheck(){
+    const wrap = document.getElementById('dz-vocab-wrap');
+    const box = document.getElementById('dz-vocab');
+    if (!wrap || !box || typeof GLOSSARY === 'undefined') return;
+    const same = (w, l) => w.klas === l.klas && w.modul === l.modul && w.lektion === l.lektion;
+    const prevWords = LEKTION_PREV_LEKTION ? GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_PREV_LEKTION
+    ) : [];
+    let olderWords = [];
+    if (typeof LESSONS !== 'undefined'){
+      const mine = LESSONS.filter(l => l.klas === LEKTION_KLAS);
+      const idx = mine.findIndex(l => l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+      if (idx > 0){
+        const older = mine.slice(Math.max(0, idx - 5), idx)
+          .filter(l => !(l.modul === LEKTION_MODUL && l.lektion === LEKTION_PREV_LEKTION));
+        olderWords = GLOSSARY.filter(w => older.some(l => same(w, l)));
+      }
+    }
+    const fromPrev = shuffleArray(prevWords).slice(0, olderWords.length ? 4 : 6);
+    const pool = shuffleArray(fromPrev.concat(shuffleArray(olderWords).slice(0, 6 - fromPrev.length)));
+    if (pool.length < 3){ wrap.style.display = 'none'; return; }
+
+    const quizData = pool.map(w => {
+      const pos = guessPos(w.de);
+      let sameKind = GLOSSARY.filter(g => g.uk !== w.uk && guessPos(g.de) === pos);
+      if(sameKind.length < 2) sameKind = GLOSSARY.filter(g => g.uk !== w.uk);
+      const distractors = shuffleArray(sameKind).slice(0, 2).map(g => g.uk);
+      return { q: w.de, opts: [w.uk, ...distractors], correct: w.uk };
+    });
+    buildQuiz('dz-vocab', quizData);
+  })();
+
+  // ===== Hausaufgabe, Teil A: Sätze aus dem Adventskalender =====
+  buildOrder('hw-order', [
+    {words: ["Am Samstag", "backe", "ich", "mit Oma", "Plätzchen"], end: ".", alt: ["Ich backe am Samstag mit Oma Plätzchen"]},
+    {words: ["Am Abend", "zünden", "wir", "eine Kerze", "an"], end: ".", alt: ["Wir zünden am Abend eine Kerze an"], hint: "anzünden — префікс an іде в кінець"},
+    {words: ["Am Sonntag", "gehen", "wir", "auf den Weihnachtsmarkt"], end: ".", alt: ["Wir gehen am Sonntag auf den Weihnachtsmarkt"]},
+    {words: ["Heute", "schmücke", "ich", "mein Zimmer"], end: ".", alt: ["Ich schmücke heute mein Zimmer"]}
+  ]);
+
+  // ===== Üb. 1: Wörter =====
+  buildQuiz('ub1-quiz', [
+    {q: "Das macht man jedes Jahr so, schon seit vielen Jahren. Es ist eine Tradition.",
+     opts: ["der Besuch", "der Brauch", "der Beruf"], correct: "der Brauch"},
+    {q: "Man trägt sie vor dem Gesicht.",
+     opts: ["die Maske", "die Mütze", "die Glocke"], correct: "die Maske"},
+    {q: "Auf diese Liste schreiben Kinder, was sie zu Weihnachten bekommen möchten.",
+     opts: ["der Stundenplan", "der Einkaufszettel", "der Wunschzettel"], correct: "der Wunschzettel"},
+    {q: "„Stille Nacht“ und „O Tannenbaum“ sind …",
+     opts: ["Weihnachtsmärkte", "Weihnachtslieder", "Weihnachtsbäume"], correct: "Weihnachtslieder"}
+  ]);
+
+  // ===== Üb. 2: Überschriften + Fragen zum Text =====
+  wireBlanks('ub2');
+  buildQuiz('ub2-quiz', [
+    {q: "Wo ist der bekannteste Christkindlmarkt in Wien?",
+     opts: ["im Stadion", "vor dem Rathaus", "am Bahnhof"], correct: "vor dem Rathaus"},
+    {q: "Was trägt der Krampus?",
+     opts: ["einen roten Mantel", "eine weiße Mütze", "eine Maske mit Hörnern"], correct: "eine Maske mit Hörnern"},
+    {q: "Wann hat man „Stille Nacht“ zum ersten Mal gesungen?",
+     opts: ["1818", "1618", "1918"], correct: "1818"},
+    {q: "Warum schicken viele Menschen ihre Post nach Christkindl?",
+     opts: ["Dort kostet die Post nicht so viel.", "Sie möchten einen besonderen Stempel.", "Sie möchten das Rathaus besuchen."], correct: "Sie möchten einen besonderen Stempel."}
+  ]);
+
+  // ===== Üb. 3: Nikolaus oder Krampus? =====
+  buildSort('ub3-sort', {
+    buckets: ["der Nikolaus", "der Krampus"],
+    items: [
+      {t: "bringt Nüsse und Schokolade", b: "der Nikolaus"},
+      {t: "trägt eine Maske mit Hörnern", b: "der Krampus"},
+      {t: "ist freundlich zu den Kindern", b: "der Nikolaus"},
+      {t: "macht Lärm mit großen Glocken", b: "der Krampus"},
+      {t: "sieht gruselig aus", b: "der Krampus"},
+      {t: "legt etwas in die Stiefel", b: "der Nikolaus"}
+    ]
+  });
+
+  // ===== Üb. 4: Wunschzettel =====
+  wireBlanks('ub4');
+
+  // ===== Üb. 5 (Zusatz): Memory =====
+  buildMemory('ub5-mem', {pairs: [
+    ["der Brauch", "звичай"], ["die Glocke", "дзвіночок"], ["die Maske", "маска"],
+    ["das Weihnachtslied", "різдвяна пісня"], ["der Wunschzettel", "список бажань"], ["das Postamt", "пошта"]
+  ]});
+
+  // Фінальна панель зі штампами
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ["🔔", "🎭", "🎶", "✉️"]);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+</script>
+</body>
+</html>
