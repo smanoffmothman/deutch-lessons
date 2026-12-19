@@ -112,5 +112,26 @@
   {de: "die Frage, -n", uk: "запитання", r: "l1-s5"},
   {de: "das Foto, -s", uk: "фото", r: "l1-s5"},
   {de: "das Klassenfoto, -s", uk: "фото класу", r: "l1-s5"},
-  {de: "meine", uk: "моя", r: "l1-s5", note: "mein Freund — мій друг, meine Freundin — моя подруга"}
+  {de: "meine", uk: "моя", r: "l1-s5", note: "mein Freund — мій друг, meine Freundin — моя подруга"},
+  // ---- Lektion 1 · Stunde 6: Was ist das? ----
+  {de: "Was ist das?", uk: "Що це?", r: "l1-s6"},
+  {de: "was", uk: "що", r: "l1-s6"},
+  {de: "ein", uk: "(якийсь) один — неозначений артикль", r: "l1-s6", note: "чоловічий і середній рід: ein Ball, ein Buch"},
+  {de: "eine", uk: "(якась) одна — неозначений артикль жіночого роду", r: "l1-s6", note: "eine Gitarre"},
+  {de: "kein", uk: "не, жоден — заперечення перед іменником", r: "l1-s6", note: "Das ist kein Handy. · жіночий рід і множина: keine"},
+  {de: "der Ball, Bälle", uk: "м'яч", r: "l1-s6"},
+  {de: "der Apfel, Äpfel", uk: "яблуко", r: "l1-s6"},
+  {de: "der Computer, -", uk: "комп'ютер", r: "l1-s6"},
+  {de: "das Buch, Bücher", uk: "книжка", r: "l1-s6"},
+  {de: "das Handy, -s", uk: "мобільний телефон", r: "l1-s6"},
+  {de: "das Spiel, -e", uk: "гра", r: "l1-s6"},
+  {de: "das Bonbon, -s", uk: "цукерка", r: "l1-s6"},
+  {de: "die Gitarre, -n", uk: "гітара", r: "l1-s6"},
+  {de: "die Banane, -n", uk: "банан", r: "l1-s6"},
+  {de: "die Ananas, -", uk: "ананас", r: "l1-s6"},
+  {de: "neu", uk: "новий", r: "l1-s6"},
+  {de: "modern", uk: "сучасний", r: "l1-s6"},
+  {de: "interessant", uk: "цікавий", r: "l1-s6"},
+  {de: "lecker", uk: "смачний", r: "l1-s6"},
+  {de: "cool", uk: "класний, крутий", r: "l1-s6"}
 ];
