@@ -171,5 +171,15 @@
   {de: "sechzehn", uk: "шістнадцять", r: "l2-s10", note: "sech + zehn — без s"},
   {de: "siebzehn", uk: "сімнадцять", r: "l2-s10", note: "sieb + zehn — без en"},
   {de: "achtzehn", uk: "вісімнадцять", r: "l2-s10"},
-  {de: "neunzehn", uk: "дев'ятнадцять", r: "l2-s10"}
+  {de: "neunzehn", uk: "дев'ятнадцять", r: "l2-s10"},
+  // ---- Lektion 2 · Stunde 11: Verschiedene Familien ----
+  {de: "der Onkel, -", uk: "дядько", r: "l2-s11", note: "Onkel Jens ist Mamas Bruder."},
+  {de: "die Tante, -n", uk: "тітка", r: "l2-s11"},
+  {de: "das Kind, -er", uk: "дитина", r: "l2-s11", note: "Onkel Jens hat zwei Kinder."},
+  {de: "der Großvater, Großväter", uk: "дідусь", r: "l2-s11", note: "офіційніше, ніж der Opa"},
+  {de: "die Großmutter, Großmütter", uk: "бабуся", r: "l2-s11", note: "офіційніше, ніж die Oma"},
+  {de: "wessen?", uk: "чий? чия? чиє?", r: "l2-s11", note: "Wessen Bruder ist das? — Das ist Annas Bruder."},
+  {de: "nur", uk: "лише, тільки", r: "l2-s11"},
+  {de: "also", uk: "отже", r: "l2-s11"},
+  {de: "verschieden", uk: "різний", r: "l2-s11", note: "verschiedene Familien — різні родини"}
 ];
