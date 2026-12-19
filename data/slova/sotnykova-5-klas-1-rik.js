@@ -152,5 +152,24 @@
   {de: "das Haustier, -e", uk: "домашня тварина", r: "l2-s9"},
   {de: "groß", uk: "великий", r: "l2-s9"},
   {de: "klein", uk: "малий, маленький", r: "l2-s9"},
-  {de: "deine", uk: "твоя; твої", r: "l2-s9", note: "dein Bruder — твій брат, deine Schwester — твоя сестра"}
+  {de: "deine", uk: "твоя; твої", r: "l2-s9", note: "dein Bruder — твій брат, deine Schwester — твоя сестра"},
+  // ---- Lektion 2 · Stunde 10: Geschwister ----
+  {de: "haben", uk: "мати", r: "l2-s10", note: "ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben · Ich habe einen Bruder. — У мене є брат."},
+  {de: "einen", uk: "(якогось) одного — після haben, чоловічий рід", r: "l2-s10", note: "Das ist ein Hund. → Ich habe einen Hund."},
+  {de: "keinen", uk: "не, жодного — після haben, чоловічий рід", r: "l2-s10", note: "Ich habe keinen Bruder."},
+  {de: "wie viele", uk: "скільки", r: "l2-s10", note: "Wie viele Geschwister hast du?"},
+  {de: "viele", uk: "багато", r: "l2-s10"},
+  {de: "der Cousin, -s", uk: "двоюрідний брат, кузен", r: "l2-s10", note: "читається [кузен]"},
+  {de: "die Cousine, -n", uk: "двоюрідна сестра, кузина", r: "l2-s10", note: "читається [кузіне]"},
+  {de: "das Einzelkind, -er", uk: "єдина дитина в родині", r: "l2-s10", note: "Ich bin ein Einzelkind."},
+  {de: "oder", uk: "або, чи", r: "l2-s10"},
+  {de: "aber", uk: "але", r: "l2-s10"},
+  {de: "leider", uk: "на жаль", r: "l2-s10"},
+  {de: "dreizehn", uk: "тринадцять", r: "l2-s10"},
+  {de: "vierzehn", uk: "чотирнадцять", r: "l2-s10"},
+  {de: "fünfzehn", uk: "п'ятнадцять", r: "l2-s10"},
+  {de: "sechzehn", uk: "шістнадцять", r: "l2-s10", note: "sech + zehn — без s"},
+  {de: "siebzehn", uk: "сімнадцять", r: "l2-s10", note: "sieb + zehn — без en"},
+  {de: "achtzehn", uk: "вісімнадцять", r: "l2-s10"},
+  {de: "neunzehn", uk: "дев'ятнадцять", r: "l2-s10"}
 ];
