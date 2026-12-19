@@ -1683,5 +1683,14 @@ const LESSONS = [
     opys: "Підсумкова перевірна робота за І семестр з письма: учень витягує одну з восьми карток (порада другові про сварки з батьками, допис «Яким має бути справжній друг?», допис про шкільну форму, e-mail про власний стиль і секонд-хенд, стаття про молодіжну організацію, допис «Чи можна жити без інтернету?», e-mail про телебачення й стримінг, стаття «Sicher im Netz» для п'ятикласників) і пише текст на 100–120 слів з лічильником слів і чеклістом. Оцінює вчитель за 4 критеріями × 3 бали; текст і картка — у звіті-PDF для Classroom.",
     file: "klas-9/modul-c/lektion-14.html",
     dz: "Keine Hausaufgabe – nächstes Mal besprechen wir die Kontrollarbeiten, wiederholen, was wir im Halbjahr gelernt haben, und spielen unser Medien-Quiz in zwei Teams. Bring deine Quiz-Karten mit!"
+  },
+  {
+    klas: "7", modul: "D", lektion: 18,
+    nazva: "Підсумковий урок. Аналіз контрольних робіт",
+    opys: "Підсумковий урок І семестру: розбираємо типові помилки з перевірних робіт (Lieber / Liebe, haben чи sein, Dativ після Wo?, zu + Infinitiv, Modalverb + Infinitiv, welcher), повторюємо порядок слів із weil / dass / denn і в Perfekt, сортуємо дієслова на haben і sein, обираємо артикль після Wo? / Wohin? і пишемо власний підсумок півріччя. Додатково — кросворд зі словами чотирьох модулів.",
+    file: "klas-7/modul-d/lektion-18.html",
+    hook: "undu",
+    gram: ["satzstellung-hauptsatz", "kausalsaetze", "konjunktionen-position-null", "verben-dass-infinitiv", "perfekt-plusquamperfekt", "wechselpraepositionen"],
+    dz: "1) Meine Top-3-Fehler: Wähle drei Sätze aus Üb. 1–4, die für dich schwierig waren, und schreib sie richtig ins Heft – jeweils mit einer kurzen Regel auf Ukrainisch (z. B. „weil: Das Verb steht am Ende.“). 2) Weihnachten bei uns: Wie feiert deine Familie Weihnachten? Schreib 4–5 Sätze: Wann feiert ihr? Was esst ihr? Wer bringt die Geschenke? Was macht ihr zusammen? Benutze einmal „weil“ und einmal das Perfekt (z. B. „Letztes Jahr haben wir …“). Nächstes Mal sprechen wir über Weihnachten in Deutschland, Österreich und der Schweiz."
   }
 ];
