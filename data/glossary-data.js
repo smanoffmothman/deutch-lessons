@@ -1759,5 +1759,15 @@ const GLOSSARY = [
   {de: "der Kleiderschrank (die Kleiderschränke)", uk: "шафа для одягу", klas: "9", modul: "C", lektion: 14},
   {de: "das Lieblingsstück (die Lieblingsstücke)", uk: "улюблена річ", klas: "9", modul: "C", lektion: 14},
   {de: "der Ratschlag (die Ratschläge)", uk: "порада", klas: "9", modul: "C", lektion: 14},
-  {de: "die Partnerschule (die Partnerschulen)", uk: "школа-партнер", klas: "9", modul: "C", lektion: 14}
+  {de: "die Partnerschule (die Partnerschulen)", uk: "школа-партнер", klas: "9", modul: "C", lektion: 14},
+  {de: "die Bilanz (Bilanz ziehen)", uk: "підсумок (підбивати підсумки)", klas: "7", modul: "D", lektion: 18},
+  {de: "das Zeugnis (die Zeugnisse)", uk: "табель, свідоцтво з оцінками", klas: "7", modul: "D", lektion: 18},
+  {de: "der Fortschritt (die Fortschritte)", uk: "успіх, прогрес (у навчанні)", klas: "7", modul: "D", lektion: 18},
+  {de: "schwierig", uk: "складний, важкий (про завдання)", klas: "7", modul: "D", lektion: 18},
+  {de: "wiederholen (Wir wiederholen die Grammatik.)", uk: "повторювати", klas: "7", modul: "D", lektion: 18},
+  {de: "üben", uk: "вправлятися, тренувати", klas: "7", modul: "D", lektion: 18},
+  {de: "das Beispiel (die Beispiele) (zum Beispiel)", uk: "приклад (наприклад)", klas: "7", modul: "D", lektion: 18},
+  {de: "typisch (ein typischer Fehler)", uk: "типовий (типова помилка)", klas: "7", modul: "D", lektion: 18},
+  {de: "aus Fehlern lernen", uk: "вчитися на помилках", klas: "7", modul: "D", lektion: 18},
+  {de: "die Winterferien (Pl.)", uk: "зимові канікули", klas: "7", modul: "D", lektion: 18}
 ];

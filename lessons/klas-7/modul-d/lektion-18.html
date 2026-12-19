@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lektion 18 · Modul D · Підсумковий урок. Аналіз контрольних робіт</title>
+<link rel="stylesheet" href="../../../assets/lesson-style.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+
+<div id="siteNav"></div>
+<div id="crumbs"></div>
+<script src="../../../assets/site-nav.js"></script>
+<script>
+  renderSiteNav('siteNav', { root: '../../../', active: 'klasy' });
+  renderCrumbs('crumbs', [
+    {label: 'Головна', href: '../../../index.html'},
+    {label: 'Уроки', href: '../../../klasy/index.html'},
+    {label: 'Клас 7'},
+    {label: 'Урок 18: Підсумковий урок. Аналіз контрольних робіт'}
+  ]);
+</script>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <span class="hero-badge">LEKTION 18 · MODUL D</span>
+        <h1>Bilanz: Was können wir schon?</h1>
+        <p class="sub">Підсумковий урок семестру: розбираємо типові помилки з перевірних робіт (аудіювання, говоріння, читання, письмо), повторюємо порядок слів із weil / dass / denn, Perfekt із haben і sein та Wo? / Wohin? — і підбиваємо власні підсумки півріччя.</p>
+      </div>
+      <svg class="compass" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5EFDE" stroke-width="2"/><path d="M32 8 L38 32 L32 56 L26 32 Z" fill="#DE9E3B"/></svg>
+    </div>
+    <div class="progress-strip">
+      <div class="progress-track"><div class="progress-plane" id="progressPlane">✈️</div></div>
+      <span class="progress-text" id="progressText">0 / 0 Aufgaben gemeistert</span>
+    </div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-btn" data-tab="start" aria-selected="true">Start</button>
+    <button class="tab-btn" data-tab="dz">Hausaufgabe</button>
+    <button class="tab-btn" data-tab="ub1">Üb. 1 · Fehlerdetektive</button>
+    <button class="tab-btn" data-tab="ub2">Üb. 2 · Satzbau</button>
+    <button class="tab-btn" data-tab="ub3">Üb. 3 · haben oder sein?</button>
+    <button class="tab-btn" data-tab="ub4">Üb. 4 · Wo? Wohin?</button>
+    <button class="tab-btn" data-tab="ub5">Üb. 5 · Meine Bilanz</button>
+    <button class="tab-btn" data-tab="ub6">Üb. 6 · Kreuzworträtsel</button>
+    <button class="tab-btn" data-tab="ende">Fertig!</button>
+  </nav>
+
+  <main>
+    <!-- ===== ПАНЕЛЬ: вступ ===== -->
+    <section class="panel active" id="panel-start">
+      <p class="section-label">Willkommen an Bord</p>
+      <h2 class="panel-title">Das erste Halbjahr ist geschafft!</h2>
+      <div class="card">
+        <p>Vier Module, vier Kontrollarbeiten – das erste <strong>Halbjahr</strong> ist fast zu Ende! Heute ziehen wir <strong>Bilanz</strong>. Wir sind noch einmal <strong>Fehlerdetektive</strong>: Wir suchen typische Fehler aus den Kontrollarbeiten und korrigieren sie zusammen. Dann wiederholen wir drei wichtige Themen: Sätze mit <em>weil, dass</em> und <em>denn</em>, das Perfekt mit <em>haben</em> oder <em>sein</em> und die Fragen <em>Wo?</em> und <em>Wohin?</em> Am Ende schreibst du deine eigene Bilanz. Fehler sind kein Problem – aus Fehlern lernt man!</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          Чотири модулі, чотири перевірні роботи — перше <strong>півріччя</strong> майже завершено! Сьогодні підбиваємо <strong>підсумки</strong>. Ми знову <strong>детективи помилок</strong>: шукаємо типові помилки з перевірних робіт і разом їх виправляємо. Потім повторюємо три важливі теми: речення з <em>weil, dass</em> і <em>denn</em>, Perfekt з <em>haben</em> чи <em>sein</em> та запитання <em>Wo?</em> і <em>Wohin?</em> Наприкінці ти напишеш власний підсумок. Помилки — не біда: на помилках вчаться!
+        </div>
+      </div>
+
+      <div id="hook"></div>
+
+      <div id="lz-start"></div>
+
+      <div class="dog-tip">
+        <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#DE9E3B"/></svg>
+        <p class="bubble">Ich habe meine Lupe dabei! 🔎 Wir finden heute jeden Fehler. Los geht's!</p>
+      </div>
+    </section>
+
+    <!-- ===== ПАНЕЛЬ: перевірка домашнього завдання (dz уроку 7-D-17) ===== -->
+    <section class="panel" id="panel-dz">
+      <p class="section-label">Hausaufgabenkontrolle</p>
+      <h2 class="panel-title">Перевірка домашнього завдання</h2>
+      <div class="ua-note">
+        Минулого уроку ми писали перевірну з письма, і домашнього завдання не було (<i>„Keine Hausaufgabe – nächstes Mal besprechen wir die Kontrollarbeiten und wiederholen, was wir im Halbjahr gelernt haben.“</i>).<br>
+        Тож замість перевірки ДЗ — коротке повторення слів з останніх уроків.
+      </div>
+
+      <div class="card" id="dz-vocab-wrap" style="margin-top:18px;">
+        <p class="section-label" style="margin:0 0 6px;">Wörter-Check</p>
+        <p class="lead">Перевір слова з минулих уроків.</p>
+        <div id="dz-vocab"></div>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 1: типові помилки з перевірних робіт ===== -->
+    <section class="panel" id="panel-ub1">
+      <p class="section-label">Üb. 1</p>
+      <h2 class="panel-title">Fehlerdetektive: typische Fehler</h2>
+      <p class="lead">Такі помилки найчастіше трапляються в листах і розповідях. Натисни на слово з помилкою й напиши правильну форму. Обережно: два речення — без помилок, для них є кнопка «Fehlerfrei».</p>
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Mein Fehlerprotokoll</p>
+        <p style="margin:0;">Schau zuerst in deine Kontrollarbeiten (Hören, Lesen, Schreiben): Wo hast du Fehler gemacht? Notiere zwei oder drei Fehler im Heft. Findest du ähnliche Fehler in den Sätzen unten?</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 У класі</span>
+          Спершу переглянь свої перевірні роботи (аудіювання, читання, письмо): де в тебе були помилки? Запиши дві-три в зошит. Чи є схожі помилки в реченнях нижче? Якщо працюєш удома — відкрий свої звіти-PDF з перевірних.
+        </div>
+      </div>
+      <div class="card" id="ub1-fix"></div>
+    </section>
+
+    <!-- ===== Üb. 2: порядок слів ===== -->
+    <section class="panel" id="panel-ub2">
+      <p class="section-label">Üb. 2</p>
+      <h2 class="panel-title">Satzbau: Wo steht das Verb?</h2>
+      <p class="lead">Склади речення з карток.</p>
+      <div class="ua-note">
+        <span class="ua-label">Запам'ятай</span>
+        У звичайному реченні дієслово — на <b>другому</b> місці: <i>Am Samstag <b>backen</b> wir …</i> Після <b>weil</b> і <b>dass</b> дієслово йде <b>в кінець</b>: <i>…, weil ich Sport <b>mag</b>.</i> Після <b>denn</b> порядок слів звичайний: <i>…, denn ich <b>mag</b> Sport.</i> У Perfekt Partizip II стоїть у кінці: <i>Wir <b>haben</b> … <b>gemacht</b>.</i>
+      </div>
+      <div class="card" id="ub2-order"></div>
+    </section>
+
+    <!-- ===== Üb. 3: Perfekt — haben чи sein ===== -->
+    <section class="panel" id="panel-ub3">
+      <p class="section-label">Üb. 3</p>
+      <h2 class="panel-title">Perfekt: haben oder sein?</h2>
+      <p class="lead">З яким допоміжним дієсловом утворюється Perfekt? Натисни картку, потім кошик.</p>
+      <div class="ua-note">
+        <span class="ua-label">Правило</span>
+        <b>sein</b> — рух з місця на місце або зміна стану (<i>Ich <b>bin</b> nach Lwiw <b>gefahren</b>.</i>), а також <i>bleiben</i> і <i>sein</i>. Усі інші дієслова — з <b>haben</b> (<i>Ich <b>habe</b> Pizza <b>gebacken</b>.</i>).
+      </div>
+      <div class="card" id="ub3-sort"></div>
+    </section>
+
+    <!-- ===== Üb. 4: Wo? Wohin? ===== -->
+    <section class="panel" id="panel-ub4">
+      <p class="section-label">Üb. 4</p>
+      <h2 class="panel-title">Wo? oder Wohin?</h2>
+      <p class="lead">Обери правильний артикль. <b>Wo?</b> (де?) → Dativ: <i>dem, der</i>. <b>Wohin?</b> (куди?) → Akkusativ: <i>den, die, das</i>.</p>
+      <div class="card" id="ub4-list">
+        <div class="fill-item"><span class="num">1)</span> Ich stelle die Teller auf
+          <select class="blank inline" data-ans="den"><option value="">—</option><option>dem</option><option>den</option><option>der</option></select>
+          Tisch. <i>(der Tisch)</i></div>
+        <div class="fill-item"><span class="num">2)</span> Die Teller stehen schon auf
+          <select class="blank inline" data-ans="dem"><option value="">—</option><option>den</option><option>das</option><option>dem</option></select>
+          Tisch.</div>
+        <div class="fill-item"><span class="num">3)</span> Im Winter spielen wir in
+          <select class="blank inline" data-ans="der"><option value="">—</option><option>der</option><option>die</option><option>dem</option></select>
+          Turnhalle Basketball. <i>(die Turnhalle)</i></div>
+        <div class="fill-item"><span class="num">4)</span> Nach der Schule gehe ich oft in
+          <select class="blank inline" data-ans="das"><option value="">—</option><option>dem</option><option>der</option><option>das</option></select>
+          Schwimmbad. <i>(das Schwimmbad)</i></div>
+        <div class="fill-item"><span class="num">5)</span> Das Messer liegt rechts neben
+          <select class="blank inline" data-ans="dem"><option value="">—</option><option>dem</option><option>den</option><option>die</option></select>
+          Löffel. <i>(der Löffel)</i></div>
+        <div class="fill-item"><span class="num">6)</span> In den Ferien fahren wir in
+          <select class="blank inline" data-ans="die"><option value="">—</option><option>den</option><option>die</option><option>der</option></select>
+          Karpaten. <i>(die Karpaten, Plural)</i></div>
+      </div>
+      <div class="check-bar">
+        <button class="btn" id="ub4-check">Prüfen</button>
+        <button class="btn secondary" id="ub4-reset">Zurücksetzen</button>
+        <span class="score-pill" id="ub4-score"></span>
+      </div>
+    </section>
+
+    <!-- ===== Üb. 5: власний підсумок (exit ticket) ===== -->
+    <section class="panel" id="panel-ub5">
+      <p class="section-label">Üb. 5</p>
+      <h2 class="panel-title">Meine Bilanz</h2>
+      <p class="lead">Підбий підсумки півріччя: напиши 4–5 речень (30–50 слів) про те, чого ти навчився / навчилася, що сподобалося найбільше і що ще треба потренувати.</p>
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">So kannst du schreiben</p>
+        <p style="margin:0;"><i>In diesem Halbjahr habe ich viel über … gelernt.</i> · <i>Am besten hat mir das Thema „…“ gefallen, weil …</i> · <i>… war für mich schwierig / leicht.</i> · <i>Ich kann jetzt gut …</i> · <i>Im neuen Jahr möchte ich mehr … üben.</i></p>
+      </div>
+      <div class="card" id="ub5-w"></div>
+      <div class="ua-note">
+        <span class="ua-label">🇺🇦 Зверни увагу</span>
+        Вставка тексту в поле вимкнена — набирай текст сам. Чекліст під полем покаже, чи все є у твоєму підсумку.
+      </div>
+    </section>
+
+    <!-- ===== Üb. 6: кросворд (Zusatz) ===== -->
+    <section class="panel" id="panel-ub6" data-zusatz>
+      <p class="section-label">Üb. 6</p>
+      <h2 class="panel-title">Kreuzworträtsel: Wörter aus vier Modulen</h2>
+      <p class="lead">Вісім слів — по два з кожного модуля півріччя (сім'я, харчування, школа, спорт). Пиши іменники без артикля.</p>
+      <div class="card" id="ub6-kw"></div>
+    </section>
+
+    <!-- ===== ПРИКІНЦЕВА ПАНЕЛЬ ===== -->
+    <section class="panel" id="panel-ende">
+      <h2 class="panel-title">Fertig!</h2>
+
+      <div id="lz-check"></div>
+
+      <div class="card tinted-mustard">
+        <p class="section-label" style="margin:0 0 6px;">Hausaufgabe für nächstes Mal</p>
+        <p>1) Meine Top-3-Fehler: Wähle drei Sätze aus Üb. 1–4, die für dich schwierig waren, und schreib sie richtig ins Heft – jeweils mit einer kurzen Regel auf Ukrainisch (z. B. „weil: Das Verb steht am Ende.“). 2) Weihnachten bei uns: Wie feiert deine Familie Weihnachten? Schreib 4–5 Sätze: Wann feiert ihr? Was esst ihr? Wer bringt die Geschenke? Was macht ihr zusammen? Benutze einmal „weil“ und einmal das Perfekt (z. B. „Letztes Jahr haben wir …“). Nächstes Mal sprechen wir über Weihnachten in Deutschland, Österreich und der Schweiz.</p>
+        <div class="ua-note">
+          <span class="ua-label">🇺🇦 Українською</span>
+          1) Мої топ-3 помилки: обери три речення з Üb. 1–4, які були для тебе складними, і запиши їх правильно в зошит — кожне з коротким правилом українською (напр. «weil: дієслово стоїть у кінці»). 2) Різдво в нас: як твоя родина святкує Різдво? Напиши 4–5 речень: коли ви святкуєте? Що їсте? Хто приносить подарунки? Що ви робите разом? Використай один раз «weil» і один раз Perfekt (напр. «Letztes Jahr haben wir …»). Наступного уроку говоримо про Різдво в Німеччині, Австрії та Швейцарії.
+        </div>
+      </div>
+
+      <div class="card tinted-teal">
+        <p class="section-label" style="margin:0 0 6px;">Wörter zum Lernen</p>
+        <div class="chip-row" id="vocabChips"></div>
+      </div>
+
+      <div class="card" id="lessonGramWrap">
+        <p class="section-label" style="margin:0 0 8px;">Grammatik zum Nachschlagen</p>
+        <div class="gram-related" id="lessonGram"></div>
+      </div>
+
+      <footer class="end-card">
+        <div class="stamps" id="stampRow"></div>
+        <p id="finalScoreText"></p>
+        <button class="btn" id="restart-all">Von vorn beginnen</button>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script src="../../../data/glossary-data.js"></script>
+<script src="../../../data/lessons-data.js"></script>
+<script src="../../../data/grammar-data.js"></script>
+<script src="../../../assets/lesson-interactions.js"></script>
+<script>
+  // ===== Слова цього уроку у вкладці Fertig =====
+  const LEKTION_KLAS = "7", LEKTION_MODUL = "D", LEKTION_LEKTION = 18;
+  const LEKTION_PREV_LEKTION = 17;
+
+  // ===== Цілі уроку «Ich kann …» (Start) + самооцінка-світлофор (Fertig!) =====
+  const LERNZIELE = [
+    {de: "Ich kann typische Fehler aus den Kontrollarbeiten finden und korrigieren.", uk: "Я можу знаходити й виправляти типові помилки з перевірних робіт."},
+    {de: "Ich kann Sätze mit weil, dass und denn und Sätze im Perfekt richtig bauen.", uk: "Я можу правильно будувати речення з weil, dass і denn та речення в Perfekt."},
+    {de: "Ich kann in ein paar Sätzen sagen, was ich im ersten Halbjahr gelernt habe.", uk: "Я можу кількома реченнями сказати, чого навчився / навчилася за перше півріччя."}
+  ];
+  buildLernziele('lz-start', 'lz-check', LERNZIELE);
+
+  // ===== Хук входу: undu (у 7-D-13 був fehler; тема — особистий підсумок) =====
+  buildHook('hook', {type: 'undu',
+    q: "Welches Thema hat dir in diesem Halbjahr am besten gefallen: Familie, Essen, Schule oder Sport? Warum?",
+    uk: "Яка тема сподобалася тобі цього півріччя найбільше: сім'я, їжа, школа чи спорт? Чому?",
+    words: "8"});
+
+  (function renderLessonVocab(){
+    const box = document.getElementById('vocabChips');
+    if (!box || typeof GLOSSARY === 'undefined') return;
+    const words = GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_LEKTION
+    );
+    if (words.length === 0){
+      box.innerHTML = '<p class="empty-note">Слова для цього уроку ще не додані в глосарій.</p>';
+      return;
+    }
+    box.innerHTML = words.map(w =>
+      '<span class="chip static">' + w.de + ' — ' + w.uk + '</span>'
+    ).join('');
+  })();
+
+  // ===== Граматика до цього уроку у вкладці Fertig (поле gram у lessons-data.js) =====
+  (function renderLessonGrammar(){
+    const wrap = document.getElementById('lessonGramWrap');
+    const box = document.getElementById('lessonGram');
+    if (!wrap || !box) return;
+    const hide = () => { wrap.style.display = 'none'; };
+    if (typeof LESSONS === 'undefined' || typeof GRAMMAR === 'undefined') return hide();
+    const me = LESSONS.find(l => l.klas === LEKTION_KLAS && l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+    const topics = ((me && me.gram) || []).map(id => GRAMMAR.find(t => t.id === id)).filter(t => t && t.opublikovano > 0);
+    if (topics.length === 0) return hide();
+    const src = document.querySelector('script[src$="data/grammar-data.js"]').getAttribute('src');
+    const root = src.slice(0, src.length - 'data/grammar-data.js'.length);
+    box.innerHTML = topics.map(t =>
+      '<a class="gram-link" href="' + root + 'gramatyka/temy/' + t.id + '.html">'
+      + '<span class="k">' + t.uk + '</span>' + t.tema + '</a>'
+    ).join('');
+  })();
+
+  // ---------- Груба евристика частини мови за виглядом "de" ----------
+  function guessPos(de){
+    var base = (de || '').replace(/\([^)]*\)/g, '').trim();
+    if(/^(der|die|das)(\/(der|die|das))?\s/.test(base)) return 'noun';
+    if(/^sich\s/.test(base)) return 'verb';
+    if(/^am\s/.test(base)) return 'other';
+    if(/\(\+(Gen|Dat|Akk)\.?\)/.test(de)) return 'prep';
+    var words = base.split(/\s+/);
+    var last = words[words.length - 1];
+    if(/(en|ern|eln)$/.test(last) && last === last.toLowerCase()) return 'verb';
+    return 'other';
+  }
+
+  (function renderDzVocabCheck(){
+    const wrap = document.getElementById('dz-vocab-wrap');
+    const box = document.getElementById('dz-vocab');
+    if (!wrap || !box || typeof GLOSSARY === 'undefined') return;
+    const same = (w, l) => w.klas === l.klas && w.modul === l.modul && w.lektion === l.lektion;
+    const prevWords = LEKTION_PREV_LEKTION ? GLOSSARY.filter(w =>
+      w.klas === LEKTION_KLAS && w.modul === LEKTION_MODUL && w.lektion === LEKTION_PREV_LEKTION
+    ) : [];
+    let olderWords = [];
+    if (typeof LESSONS !== 'undefined'){
+      const mine = LESSONS.filter(l => l.klas === LEKTION_KLAS);
+      const idx = mine.findIndex(l => l.modul === LEKTION_MODUL && l.lektion === LEKTION_LEKTION);
+      if (idx > 0){
+        const older = mine.slice(Math.max(0, idx - 5), idx)
+          .filter(l => !(l.modul === LEKTION_MODUL && l.lektion === LEKTION_PREV_LEKTION));
+        olderWords = GLOSSARY.filter(w => older.some(l => same(w, l)));
+      }
+    }
+    const fromPrev = shuffleArray(prevWords).slice(0, olderWords.length ? 4 : 6);
+    const pool = shuffleArray(fromPrev.concat(shuffleArray(olderWords).slice(0, 6 - fromPrev.length)));
+    if (pool.length < 3){ wrap.style.display = 'none'; return; }
+
+    const quizData = pool.map(w => {
+      const pos = guessPos(w.de);
+      let sameKind = GLOSSARY.filter(g => g.uk !== w.uk && guessPos(g.de) === pos);
+      if(sameKind.length < 2) sameKind = GLOSSARY.filter(g => g.uk !== w.uk);
+      const distractors = shuffleArray(sameKind).slice(0, 2).map(g => g.uk);
+      return { q: w.de, opts: [w.uk, ...distractors], correct: w.uk };
+    });
+    buildQuiz('dz-vocab', quizData);
+  })();
+
+  // ===== Üb. 1: typische Fehler aus den Kontrollarbeiten =====
+  buildFixError('ub1-fix', [
+    {s: "Liebe Tom, wie geht es dir?", wrong: 0, fix: "Lieber", hint: "Tom — хлопець"},
+    {s: "Gestern bin ich mit Papa einen Kuchen gebacken.", wrong: 1, fix: "habe", hint: "haben чи sein?"},
+    {s: "Wir sind am Wochenende nach Lwiw gefahren.", ok: true},
+    {s: "Die Gabel liegt links neben den Teller.", wrong: 5, fix: "dem", hint: "Wo? → Dativ"},
+    {s: "Ich habe Lust, heute Abend Volleyball spielen.", wrong: 6, fix: "zu spielen", hint: "Lust haben, … zu + Infinitiv"},
+    {s: "Meine Schwester hat nach dem Essen das Geschirr gespült.", ok: true},
+    {s: "Ich möchte bitte ein Kilo Äpfel kauft.", wrong: 6, fix: "kaufen", hint: "Modalverb + Infinitiv"},
+    {s: "Welche Sport machst du gern?", wrong: 0, fix: "Welchen", hint: "der Sport → Akkusativ"}
+  ]);
+
+  // ===== Üb. 2: Sätze bauen =====
+  buildOrder('ub2-order', [
+    {words: ["Am Samstag", "backen", "wir", "einen Kuchen"], end: ".",
+     alt: ["Wir backen am Samstag einen Kuchen"], hint: "дієслово — на другому місці"},
+    {words: ["Ich", "helfe", "zu Hause,", "weil", "meine Eltern", "viel", "arbeiten"], end: ".", hint: "weil → дієслово в кінці"},
+    {words: ["Ich", "finde,", "dass", "die Theater-AG", "Spaß", "macht"], end: ".", hint: "dass → дієслово в кінці"},
+    {words: ["Gestern", "hat", "unsere Klasse", "einen Ausflug", "gemacht"], end: ".",
+     alt: ["Unsere Klasse hat gestern einen Ausflug gemacht"], hint: "Perfekt: Partizip II у кінці"},
+    {words: ["Leo", "macht", "viel", "Sport,", "denn", "er", "möchte", "fit", "bleiben"], end: ".", gross: true, hint: "denn → звичайний порядок слів"}
+  ]);
+
+  // ===== Üb. 3: haben oder sein =====
+  buildSort('ub3-sort', {
+    buckets: ["haben", "sein"],
+    items: [
+      {t: "fahren", b: "sein"}, {t: "kochen", b: "haben"}, {t: "schwimmen", b: "sein"},
+      {t: "gewinnen", b: "haben"}, {t: "aufstehen", b: "sein"}, {t: "einkaufen", b: "haben"}
+    ]
+  });
+
+  // ===== Üb. 4: Wo? / Wohin? =====
+  wireBlanks('ub4');
+
+  // ===== Üb. 5: Meine Bilanz (exit ticket) =====
+  buildWriting('ub5-w', {
+    prompt: "Meine Bilanz: das erste Halbjahr",
+    words: "30-50",
+    rows: 8,
+    must: ["gelernt", "weil"],
+    check: ["Чого я навчився / навчилася (Perfekt)", "Улюблена тема і чому (weil)", "Що було складно або легко", "Що хочу потренувати в новому році"]
+  });
+
+  // ===== Üb. 6 (Zusatz): Kreuzworträtsel =====
+  buildCrossword('ub6-kw', [
+    ["Staubsauger", "пилосос (der) — прибирання вдома"],
+    ["Geburtstag", "день народження (der)"],
+    ["Rezept", "рецепт (das)"],
+    ["Gabel", "виделка (die)"],
+    ["Ausflug", "екскурсія, прогулянка класом (der)"],
+    ["Schulfest", "шкільне свято (das)"],
+    ["Turnhalle", "спортзал (die)"],
+    ["Medaille", "медаль (die)"]
+  ]);
+
+  // Фінальна панель зі штампами
+  document.querySelector('[data-tab="ende"]').addEventListener('click', () => {
+    renderEndStamps('stampRow', 'finalScoreText', ['🔎','✏️','🏆','🎄']);
+  });
+  document.getElementById('restart-all').addEventListener('click', () => location.reload());
+</script>
+</body>
+</html>
