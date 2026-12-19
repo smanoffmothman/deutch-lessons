@@ -84,5 +84,20 @@
   {de: "die Zwillinge (Pl.)", uk: "близнюки", r: "l1-s3"},
   {de: "der Freund, -e", uk: "друг", r: "l1-s3"},
   {de: "die Freundin, -nen", uk: "подруга", r: "l1-s3"},
-  {de: "auch", uk: "також, теж", r: "l1-s3"}
+  {de: "auch", uk: "також, теж", r: "l1-s3"},
+  // ---- Lektion 1 · Stunde 4: Wie geht’s? ----
+  {de: "Wie geht’s?", uk: "Як справи?", r: "l1-s4", note: "скорочено від Wie geht es?; друзям"},
+  {de: "Wie geht es dir?", uk: "Як у тебе справи?", r: "l1-s4"},
+  {de: "Wie geht es Ihnen?", uk: "Як у Вас справи?", r: "l1-s4", note: "до дорослого"},
+  {de: "danke", uk: "дякую", r: "l1-s4"},
+  {de: "Und dir?", uk: "А в тебе?", r: "l1-s4"},
+  {de: "Und Ihnen?", uk: "А у Вас?", r: "l1-s4", note: "до дорослого"},
+  {de: "super", uk: "супер", r: "l1-s4"},
+  {de: "prima", uk: "чудово", r: "l1-s4"},
+  {de: "sehr gut", uk: "дуже добре", r: "l1-s4"},
+  {de: "ganz gut", uk: "цілком добре, непогано", r: "l1-s4"},
+  {de: "Es geht.", uk: "Так собі.", r: "l1-s4"},
+  {de: "nicht sehr gut", uk: "не дуже добре", r: "l1-s4"},
+  {de: "sehr", uk: "дуже", r: "l1-s4"},
+  {de: "nicht", uk: "не", r: "l1-s4"}
 ];
