@@ -181,5 +181,22 @@
   {de: "wessen?", uk: "чий? чия? чиє?", r: "l2-s11", note: "Wessen Bruder ist das? — Das ist Annas Bruder."},
   {de: "nur", uk: "лише, тільки", r: "l2-s11"},
   {de: "also", uk: "отже", r: "l2-s11"},
-  {de: "verschieden", uk: "різний", r: "l2-s11", note: "verschiedene Familien — різні родини"}
+  {de: "verschieden", uk: "різний", r: "l2-s11", note: "verschiedene Familien — різні родини"},
+  // ---- Lektion 2 · Stunde 12: Das Alter ----
+  {de: "zwanzig", uk: "двадцять", r: "l2-s12", note: "не «zweizig»"},
+  {de: "dreißig", uk: "тридцять", r: "l2-s12", note: "з ß"},
+  {de: "vierzig", uk: "сорок", r: "l2-s12"},
+  {de: "fünfzig", uk: "п'ятдесят", r: "l2-s12"},
+  {de: "sechzig", uk: "шістдесят", r: "l2-s12", note: "без s"},
+  {de: "siebzig", uk: "сімдесят", r: "l2-s12", note: "без en"},
+  {de: "achtzig", uk: "вісімдесят", r: "l2-s12"},
+  {de: "neunzig", uk: "дев'яносто", r: "l2-s12"},
+  {de: "hundert", uk: "сто", r: "l2-s12"},
+  {de: "einundzwanzig", uk: "двадцять один", r: "l2-s12", note: "одиниці + und + десятки, одним словом: ein-und-zwanzig"},
+  {de: "das Alter, -", uk: "вік", r: "l2-s12"},
+  {de: "jung", uk: "молодий", r: "l2-s12"},
+  {de: "noch", uk: "ще", r: "l2-s12", note: "Sie ist noch jung. — Вона ще молода."},
+  {de: "der Student, -en", uk: "студент", r: "l2-s12", note: "студентка — die Studentin, -nen"},
+  {de: "die Urgroßmutter, Urgroßmütter", uk: "прабабуся", r: "l2-s12", note: "прадідусь — der Urgroßvater"},
+  {de: "zählen", uk: "рахувати", r: "l2-s12"}
 ];
