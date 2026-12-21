@@ -537,7 +537,7 @@ const PIDRUCHNYKY = [
         { id: "l2-s12", label: "12", nazva: "Das Alter", storinky: "34–35", typ: "vpravy", gram: ["zahlwoerter"], opublikovano: 11 },
         { id: "l2-s13", label: "13", nazva: "Wie ist deine Adresse?", storinky: "36–38", typ: "vpravy", gram: ["possessivartikel"], opublikovano: 12 },
         { id: "l2-s14", label: "14", nazva: "Mein Wohnort", storinky: "39–41", typ: "vpravy", gram: ["konjugation"], opublikovano: 13 },
-        { id: "l2-wdh", label: "15–16", nazva: "Wiederholung", storinky: "42–44", typ: "povtorennya", gram: ["possessivartikel", "konjugation", "zahlwoerter"] },
+        { id: "l2-wdh", label: "15–16", nazva: "Wiederholung", storinky: "42–44", typ: "povtorennya", gram: ["possessivartikel", "konjugation", "zahlwoerter"], opublikovano: 14 },
         { id: "l2-kann", label: "", nazva: "Wie ich das kann", storinky: "45", typ: "bez-storinky" }
       ] },
       { id: "l3", label: "3", nazva: "In der Schule", storinky: "46–73", dity: [
