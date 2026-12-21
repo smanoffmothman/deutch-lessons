@@ -215,5 +215,21 @@
   {de: "null", uk: "нуль", r: "l2-s13"},
   {de: "der Trainer, -", uk: "тренер", r: "l2-s13", note: "тренерка — die Trainerin, -nen"},
   {de: "der Schwimmkurs, -e", uk: "курс плавання", r: "l2-s13"},
-  {de: "Willkommen!", uk: "Ласкаво просимо!", r: "l2-s13"}
+  {de: "Willkommen!", uk: "Ласкаво просимо!", r: "l2-s13"},
+  // ---- Lektion 2 · Stunde 14: Mein Wohnort ----
+  {de: "leben", uk: "жити", r: "l2-s14", note: "у країні, у місті: Ich lebe in der Ukraine."},
+  {de: "wohnen", uk: "мешкати, жити (за адресою)", r: "l2-s14", note: "Ich wohne in der Schulstraße."},
+  {de: "wo", uk: "де", r: "l2-s14", note: "Wo wohnst du?"},
+  {de: "hier", uk: "тут", r: "l2-s14"},
+  {de: "die Stadt, Städte", uk: "місто", r: "l2-s14", note: "in der Stadt — у місті"},
+  {de: "das Dorf, Dörfer", uk: "село", r: "l2-s14"},
+  {de: "auf dem Land", uk: "у селі, за містом", r: "l2-s14", note: "не «in dem Land»"},
+  {de: "das Haus, Häuser", uk: "будинок, дім", r: "l2-s14"},
+  {de: "der Wohnort, -e", uk: "місце проживання", r: "l2-s14"},
+  {de: "liegen", uk: "лежати; бути розташованим", r: "l2-s14", note: "Das Dorf liegt in der Ukraine."},
+  {de: "die Verwandten (Pl.)", uk: "родичі", r: "l2-s14"},
+  {de: "Deutschland", uk: "Німеччина", r: "l2-s14", note: "без артикля: in Deutschland"},
+  {de: "die Ukraine", uk: "Україна", r: "l2-s14", note: "з артиклем: in der Ukraine"},
+  {de: "schön", uk: "гарний", r: "l2-s14"},
+  {de: "gemütlich", uk: "затишний", r: "l2-s14"}
 ];
