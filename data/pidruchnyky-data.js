@@ -541,7 +541,7 @@ const PIDRUCHNYKY = [
         { id: "l2-kann", label: "", nazva: "Wie ich das kann", storinky: "45", typ: "bez-storinky" }
       ] },
       { id: "l3", label: "3", nazva: "In der Schule", storinky: "46–73", dity: [
-        { id: "l3-s17", label: "17", nazva: "Was lernen wir?", storinky: "46–48", typ: "vpravy" },
+        { id: "l3-s17", label: "17", nazva: "Was lernen wir?", storinky: "46–48", typ: "vpravy", opublikovano: 15 },
         { id: "l3-s18", label: "18", nazva: "Im Unterricht", storinky: "49–51", typ: "vpravy", gram: ["konjugation"] },
         { id: "l3-s19", label: "19", nazva: "Wir lernen Deutsch", storinky: "52–54", typ: "vpravy", gram: ["konjugation"] },
         { id: "l3-s20", label: "20", nazva: "Was machst du gern?", storinky: "55–57", typ: "vpravy", gram: ["konjugation"] },
