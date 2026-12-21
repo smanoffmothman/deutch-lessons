@@ -252,5 +252,23 @@
   {de: "pro Woche", uk: "на тиждень", r: "l3-s17", note: "zweimal pro Woche — двічі на тиждень"},
   {de: "Mir gefällt …", uk: "Мені подобається …", r: "l3-s17", note: "кілька: Mir gefallen Sport und Musik."},
   {de: "toll", uk: "чудовий, класний", r: "l3-s17"},
-  {de: "schwer", uk: "важкий, складний", r: "l3-s17"}
+  {de: "schwer", uk: "важкий, складний", r: "l3-s17"},
+  // ---- Lektion 3 · Stunde 18: Im Unterricht ----
+  {de: "der Unterricht", uk: "заняття, уроки", r: "l3-s18", note: "Mein Unterricht ist interessant."},
+  {de: "machen", uk: "робити", r: "l3-s18", note: "Was machst du? — Що ти робиш?"},
+  {de: "schreiben", uk: "писати", r: "l3-s18"},
+  {de: "malen", uk: "малювати", r: "l3-s18"},
+  {de: "singen", uk: "співати", r: "l3-s18"},
+  {de: "basteln", uk: "майструвати, робити вироби", r: "l3-s18", note: "ich bastle, du bastelst"},
+  {de: "turnen", uk: "займатися гімнастикою, фізкультурою", r: "l3-s18"},
+  {de: "rechnen", uk: "рахувати, розв'язувати приклади", r: "l3-s18", note: "du rechnest, er rechnet"},
+  {de: "fragen", uk: "запитувати", r: "l3-s18"},
+  {de: "antworten", uk: "відповідати", r: "l3-s18", note: "du antwortest, er antwortet"},
+  {de: "diskutieren", uk: "обговорювати, дискутувати", r: "l3-s18"},
+  {de: "die Klasse, -n", uk: "клас", r: "l3-s18", note: "in der Klasse — у класі"},
+  {de: "die Lehrerin, -nen", uk: "вчителька", r: "l3-s18", note: "вчитель — der Lehrer"},
+  {de: "das Bild, -er", uk: "малюнок, картина", r: "l3-s18", note: "ein Bild malen"},
+  {de: "das Lied, -er", uk: "пісня", r: "l3-s18", note: "ein Lied singen"},
+  {de: "viel", uk: "багато", r: "l3-s18", note: "Wir rechnen viel."},
+  {de: "Das stimmt nicht.", uk: "Це не так. Неправда.", r: "l3-s18"}
 ];
