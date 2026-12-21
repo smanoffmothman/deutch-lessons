@@ -231,5 +231,26 @@
   {de: "Deutschland", uk: "Німеччина", r: "l2-s14", note: "без артикля: in Deutschland"},
   {de: "die Ukraine", uk: "Україна", r: "l2-s14", note: "з артиклем: in der Ukraine"},
   {de: "schön", uk: "гарний", r: "l2-s14"},
-  {de: "gemütlich", uk: "затишний", r: "l2-s14"}
+  {de: "gemütlich", uk: "затишний", r: "l2-s14"},
+  // ---- Lektion 3 · Stunde 17: Was lernen wir? ----
+  {de: "die Schule, -n", uk: "школа", r: "l3-s17", note: "in der Schule — у школі"},
+  {de: "die Stunde, -n", uk: "урок", r: "l3-s17", note: "die Deutschstunde — урок німецької"},
+  {de: "die Lieblingsstunde, -n", uk: "улюблений урок", r: "l3-s17", note: "Meine Lieblingsstunde ist Sport."},
+  {de: "Deutsch", uk: "німецька мова", r: "l3-s17", note: "назви предметів — без артикля"},
+  {de: "Englisch", uk: "англійська мова", r: "l3-s17"},
+  {de: "Ukrainisch", uk: "українська мова", r: "l3-s17"},
+  {de: "Mathe", uk: "математика", r: "l3-s17", note: "повна назва — Mathematik"},
+  {de: "Musik", uk: "музика, музичне мистецтво", r: "l3-s17"},
+  {de: "Kunst", uk: "образотворче мистецтво, малювання", r: "l3-s17"},
+  {de: "Sport", uk: "фізкультура", r: "l3-s17"},
+  {de: "Informatik", uk: "інформатика", r: "l3-s17"},
+  {de: "Werken", uk: "трудове навчання, технології", r: "l3-s17"},
+  {de: "lernen", uk: "вчити, вчитися", r: "l3-s17", note: "Ich lerne Deutsch."},
+  {de: "heute", uk: "сьогодні", r: "l3-s17", note: "Was haben wir heute?"},
+  {de: "wie oft", uk: "як часто", r: "l3-s17", note: "Wie oft hast du Sport?"},
+  {de: "einmal", uk: "один раз", r: "l3-s17", note: "zweimal, dreimal, viermal, fünfmal — двічі, тричі…"},
+  {de: "pro Woche", uk: "на тиждень", r: "l3-s17", note: "zweimal pro Woche — двічі на тиждень"},
+  {de: "Mir gefällt …", uk: "Мені подобається …", r: "l3-s17", note: "кілька: Mir gefallen Sport und Musik."},
+  {de: "toll", uk: "чудовий, класний", r: "l3-s17"},
+  {de: "schwer", uk: "важкий, складний", r: "l3-s17"}
 ];
