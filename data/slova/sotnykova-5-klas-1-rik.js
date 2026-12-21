@@ -198,5 +198,22 @@
   {de: "noch", uk: "ще", r: "l2-s12", note: "Sie ist noch jung. — Вона ще молода."},
   {de: "der Student, -en", uk: "студент", r: "l2-s12", note: "студентка — die Studentin, -nen"},
   {de: "die Urgroßmutter, Urgroßmütter", uk: "прабабуся", r: "l2-s12", note: "прадідусь — der Urgroßvater"},
-  {de: "zählen", uk: "рахувати", r: "l2-s12"}
+  {de: "zählen", uk: "рахувати", r: "l2-s12"},
+  // ---- Lektion 2 · Stunde 13: Wie ist deine Adresse? ----
+  {de: "die Adresse, -n", uk: "адреса", r: "l2-s13", note: "Wie ist deine Adresse?"},
+  {de: "die Telefonnummer, -n", uk: "номер телефону", r: "l2-s13"},
+  {de: "die Straße, -n", uk: "вулиця", r: "l2-s13", note: "Gartenstraße 24 — номер після назви вулиці"},
+  {de: "die Nummer, -n", uk: "номер", r: "l2-s13"},
+  {de: "der Vorname, -n", uk: "ім'я", r: "l2-s13"},
+  {de: "der Familienname, -n", uk: "прізвище", r: "l2-s13"},
+  {de: "sein, seine", uk: "його", r: "l2-s13", note: "Das ist Nasar. Seine Schwester heißt Solomija."},
+  {de: "ihr, ihre", uk: "її; їхній", r: "l2-s13", note: "Das ist Solomija. Ihr Bruder heißt Nasar."},
+  {de: "unser, unsere", uk: "наш", r: "l2-s13", note: "Unsere Adresse ist …"},
+  {de: "euer, eure", uk: "ваш (до кількох друзів)", r: "l2-s13", note: "euer Trainer, але eure Adresse"},
+  {de: "die Anmeldung, -en", uk: "реєстрація, запис", r: "l2-s13"},
+  {de: "der Steckbrief, -e", uk: "анкета", r: "l2-s13"},
+  {de: "null", uk: "нуль", r: "l2-s13"},
+  {de: "der Trainer, -", uk: "тренер", r: "l2-s13", note: "тренерка — die Trainerin, -nen"},
+  {de: "der Schwimmkurs, -e", uk: "курс плавання", r: "l2-s13"},
+  {de: "Willkommen!", uk: "Ласкаво просимо!", r: "l2-s13"}
 ];
