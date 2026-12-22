@@ -332,5 +332,25 @@
   {de: "natürlich", uk: "звичайно, авжеж", r: "l3-s22"},
   {de: "die Schere, -n", uk: "ножиці", r: "l3-s22", note: "в німецькій — однина: eine Schere"},
   {de: "der Kleber, -", uk: "клей", r: "l3-s22"},
-  {de: "der Buntstift, -e", uk: "кольоровий олівець", r: "l3-s22"}
+  {de: "der Buntstift, -e", uk: "кольоровий олівець", r: "l3-s22"},
+  // ---- Lektion 3 · Stunde 23: Unser Klassenzimmer ----
+  {de: "das Klassenzimmer, -", uk: "класна кімната", r: "l3-s23"},
+  {de: "der Tisch, -e", uk: "стіл", r: "l3-s23"},
+  {de: "der Stuhl, Stühle", uk: "стілець", r: "l3-s23"},
+  {de: "der Schrank, Schränke", uk: "шафа", r: "l3-s23"},
+  {de: "die Tafel, -n", uk: "дошка", r: "l3-s23"},
+  {de: "die Uhr, -en", uk: "годинник", r: "l3-s23"},
+  {de: "die Schulbank, Schulbänke", uk: "парта", r: "l3-s23", note: "у сучасних школах частіше кажуть просто der Tisch"},
+  {de: "die Sache, -n", uk: "річ", r: "l3-s23"},
+  {de: "weiß", uk: "білий", r: "l3-s23"},
+  {de: "schwarz", uk: "чорний", r: "l3-s23"},
+  {de: "rot", uk: "червоний", r: "l3-s23"},
+  {de: "grün", uk: "зелений", r: "l3-s23"},
+  {de: "gelb", uk: "жовтий", r: "l3-s23"},
+  {de: "blau", uk: "синій, блакитний", r: "l3-s23"},
+  {de: "grau", uk: "сірий", r: "l3-s23"},
+  {de: "braun", uk: "коричневий", r: "l3-s23"},
+  {de: "hell", uk: "світлий", r: "l3-s23"},
+  {de: "Wie ist …?", uk: "Який …? Яка …? Яке …?", r: "l3-s23", note: "Wie ist der Tisch? — Der Tisch ist weiß."},
+  {de: "falsch", uk: "неправильно; неправильний", r: "l3-s23", note: "Das ist falsch."}
 ];
