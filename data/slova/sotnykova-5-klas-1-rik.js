@@ -410,5 +410,24 @@
   {de: "der Dezember", uk: "грудень", r: "l4-s28", note: "im Dezember — у грудні"},
   {de: "bald", uk: "скоро, незабаром", r: "l4-s28", note: "Bald ist Weihnachten."},
   {de: "jedes Jahr", uk: "щороку", r: "l4-s28"},
-  {de: "der Tag der Unabhängigkeit", uk: "День Незалежності", r: "l4-s28", note: "в Україні — у серпні"}
+  {de: "der Tag der Unabhängigkeit", uk: "День Незалежності", r: "l4-s28", note: "в Україні — у серпні"},
+  // ---- Lektion 4 · Stunde 29: Lieblingsfeste ----
+  {de: "das Lieblingsfest, -e", uk: "улюблене свято", r: "l4-s29"},
+  {de: "das Symbol, -e", uk: "символ", r: "l4-s29"},
+  {de: "die Tradition, -en", uk: "традиція", r: "l4-s29"},
+  {de: "das Geschenk, -e", uk: "подарунок", r: "l4-s29"},
+  {de: "der Nikolaus", uk: "святий Миколай", r: "l4-s29"},
+  {de: "der Schuh, -e", uk: "черевик", r: "l4-s29"},
+  {de: "der Kuchen, -", uk: "пиріг, торт", r: "l4-s29", note: "der Kuchen mit Kerzen — торт зі свічками"},
+  {de: "die Kerze, -n", uk: "свічка", r: "l4-s29"},
+  {de: "der Tannenbaum, Tannenbäume", uk: "ялинка", r: "l4-s29"},
+  {de: "das Osterei, -er", uk: "великоднє яйце, крашанка", r: "l4-s29", note: "яйце — das Ei"},
+  {de: "der Gast, Gäste", uk: "гість", r: "l4-s29"},
+  {de: "schmücken", uk: "прикрашати", r: "l4-s29", note: "den Tannenbaum schmücken"},
+  {de: "suchen", uk: "шукати", r: "l4-s29"},
+  {de: "bunt", uk: "барвистий, різнокольоровий", r: "l4-s29"},
+  {de: "immer", uk: "завжди", r: "l4-s29"},
+  {de: "warum", uk: "чому", r: "l4-s29"},
+  {de: "mit", uk: "з, із", r: "l4-s29", note: "der Kuchen mit Kerzen"},
+  {de: "zum Beispiel", uk: "наприклад", r: "l4-s29"}
 ];
