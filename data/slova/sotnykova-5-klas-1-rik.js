@@ -429,5 +429,21 @@
   {de: "immer", uk: "завжди", r: "l4-s29"},
   {de: "warum", uk: "чому", r: "l4-s29"},
   {de: "mit", uk: "з, із", r: "l4-s29", note: "der Kuchen mit Kerzen"},
-  {de: "zum Beispiel", uk: "наприклад", r: "l4-s29"}
+  {de: "zum Beispiel", uk: "наприклад", r: "l4-s29"},
+  // ---- Lektion 4 · Stunde 30: Geschenke vom Nikolaus ----
+  {de: "für", uk: "для", r: "l4-s30", note: "für meinen Bruder — для мого брата"},
+  {de: "Für wen?", uk: "Для кого?", r: "l4-s30", note: "Für wen ist das Geschenk?"},
+  {de: "für mich", uk: "для мене", r: "l4-s30"},
+  {de: "für dich", uk: "для тебе", r: "l4-s30"},
+  {de: "vom Nikolaus", uk: "від святого Миколая", r: "l4-s30", note: "Geschenke vom Nikolaus"},
+  {de: "das Fahrrad, Fahrräder", uk: "велосипед", r: "l4-s30"},
+  {de: "der Roller, -", uk: "самокат", r: "l4-s30"},
+  {de: "die Puppe, -n", uk: "лялька", r: "l4-s30"},
+  {de: "das Computerspiel, -e", uk: "комп'ютерна гра", r: "l4-s30"},
+  {de: "das Bonbon, -s", uk: "цукерка", r: "l4-s30"},
+  {de: "die Schokolade, -n", uk: "шоколад", r: "l4-s30"},
+  {de: "das Baby, -s", uk: "немовля, малюк", r: "l4-s30"},
+  {de: "der Brief, -e", uk: "лист", r: "l4-s30"},
+  {de: "der Wunschzettel, -", uk: "список бажань", r: "l4-s30", note: "лист із побажаннями до Миколая чи на Різдво"},
+  {de: "brav", uk: "чемний, слухняний", r: "l4-s30"}
 ];
