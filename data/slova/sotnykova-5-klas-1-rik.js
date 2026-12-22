@@ -389,5 +389,26 @@
   {de: "der Herbst", uk: "осінь", r: "l4-s27", note: "im Herbst — восени"},
   {de: "wann", uk: "коли", r: "l4-s27", note: "Wann feierst du Geburtstag?"},
   {de: "zusammen", uk: "разом", r: "l4-s27"},
-  {de: "lustig", uk: "веселий, кумедний", r: "l4-s27"}
+  {de: "lustig", uk: "веселий, кумедний", r: "l4-s27"},
+  // ---- Lektion 4 · Stunde 28: Feiertagskalender ----
+  {de: "der Monat, -e", uk: "місяць", r: "l4-s28", note: "Das Jahr hat zwölf Monate."},
+  {de: "das Jahr, -e", uk: "рік", r: "l4-s28", note: "jedes Jahr — щороку"},
+  {de: "der Tag, -e", uk: "день", r: "l4-s28"},
+  {de: "der Kalender, -", uk: "календар", r: "l4-s28"},
+  {de: "das Fest, -e", uk: "свято, святкування", r: "l4-s28"},
+  {de: "der Januar", uk: "січень", r: "l4-s28", note: "im Januar — у січні"},
+  {de: "der Februar", uk: "лютий", r: "l4-s28", note: "im Februar — у лютому"},
+  {de: "der März", uk: "березень", r: "l4-s28", note: "im März — у березні"},
+  {de: "der April", uk: "квітень", r: "l4-s28", note: "im April — у квітні"},
+  {de: "der Mai", uk: "травень", r: "l4-s28", note: "im Mai — у травні"},
+  {de: "der Juni", uk: "червень", r: "l4-s28", note: "im Juni — у червні"},
+  {de: "der Juli", uk: "липень", r: "l4-s28", note: "im Juli — у липні"},
+  {de: "der August", uk: "серпень", r: "l4-s28", note: "im August — у серпні"},
+  {de: "der September", uk: "вересень", r: "l4-s28", note: "im September — у вересні"},
+  {de: "der Oktober", uk: "жовтень", r: "l4-s28", note: "im Oktober — у жовтні"},
+  {de: "der November", uk: "листопад", r: "l4-s28", note: "im November — у листопаді"},
+  {de: "der Dezember", uk: "грудень", r: "l4-s28", note: "im Dezember — у грудні"},
+  {de: "bald", uk: "скоро, незабаром", r: "l4-s28", note: "Bald ist Weihnachten."},
+  {de: "jedes Jahr", uk: "щороку", r: "l4-s28"},
+  {de: "der Tag der Unabhängigkeit", uk: "День Незалежності", r: "l4-s28", note: "в Україні — у серпні"}
 ];
