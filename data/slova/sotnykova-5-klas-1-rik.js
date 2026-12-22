@@ -270,5 +270,24 @@
   {de: "das Bild, -er", uk: "малюнок, картина", r: "l3-s18", note: "ein Bild malen"},
   {de: "das Lied, -er", uk: "пісня", r: "l3-s18", note: "ein Lied singen"},
   {de: "viel", uk: "багато", r: "l3-s18", note: "Wir rechnen viel."},
-  {de: "Das stimmt nicht.", uk: "Це не так. Неправда.", r: "l3-s18"}
+  {de: "Das stimmt nicht.", uk: "Це не так. Неправда.", r: "l3-s18"},
+  // ---- Lektion 3 · Stunde 19: Wir lernen Deutsch ----
+  {de: "lesen", uk: "читати", r: "l3-s19", note: "du liest, er liest"},
+  {de: "sprechen", uk: "говорити, розмовляти", r: "l3-s19", note: "du sprichst, er spricht"},
+  {de: "sehen", uk: "бачити; дивитися", r: "l3-s19", note: "du siehst, er sieht"},
+  {de: "hören", uk: "слухати; чути", r: "l3-s19"},
+  {de: "spielen", uk: "грати; розігрувати", r: "l3-s19", note: "Dialoge spielen — розігрувати діалоги"},
+  {de: "üben", uk: "тренуватися, вправлятися", r: "l3-s19"},
+  {de: "der Text, -e", uk: "текст", r: "l3-s19"},
+  {de: "der Dialog, -e", uk: "діалог", r: "l3-s19"},
+  {de: "das Video, -s", uk: "відео", r: "l3-s19"},
+  {de: "das Wort, Wörter", uk: "слово", r: "l3-s19"},
+  {de: "die E-Mail, -s", uk: "електронний лист", r: "l3-s19"},
+  {de: "der Lehrer, -", uk: "вчитель", r: "l3-s19", note: "вчителька — die Lehrerin"},
+  {de: "nett", uk: "приємний, милий", r: "l3-s19", note: "Sie ist sehr nett."},
+  {de: "jetzt", uk: "зараз, тепер", r: "l3-s19"},
+  {de: "auf Deutsch", uk: "німецькою (мовою)", r: "l3-s19", note: "Wie heißt das auf Deutsch?"},
+  {de: "Na klar!", uk: "Авжеж! Звісно!", r: "l3-s19"},
+  {de: "Lieber … / Liebe …", uk: "Дорогий … / Дорога …", r: "l3-s19", note: "початок листа: Lieber Roman, Liebe Nele"},
+  {de: "Liebe Grüße", uk: "Щирі вітання", r: "l3-s19", note: "наприкінці листа"}
 ];
