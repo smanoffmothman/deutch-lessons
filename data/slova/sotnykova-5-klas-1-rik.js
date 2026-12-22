@@ -445,5 +445,19 @@
   {de: "das Baby, -s", uk: "немовля, малюк", r: "l4-s30"},
   {de: "der Brief, -e", uk: "лист", r: "l4-s30"},
   {de: "der Wunschzettel, -", uk: "список бажань", r: "l4-s30", note: "лист із побажаннями до Миколая чи на Різдво"},
-  {de: "brav", uk: "чемний, слухняний", r: "l4-s30"}
+  {de: "brav", uk: "чемний, слухняний", r: "l4-s30"},
+  // ---- Lektion 4 · Stunde 31: Frohe Weihnachten! ----
+  {de: "die Karte, -n", uk: "листівка", r: "l4-s31", note: "die Glückwunschkarte — вітальна листівка"},
+  {de: "das Glück", uk: "щастя; удача", r: "l4-s31"},
+  {de: "wünschen", uk: "бажати", r: "l4-s31", note: "Ich wünsche dir viel Glück."},
+  {de: "Frohe Weihnachten!", uk: "Веселого Різдва!", r: "l4-s31"},
+  {de: "Frohes neues Jahr!", uk: "З Новим роком!", r: "l4-s31"},
+  {de: "Alles Gute im neuen Jahr!", uk: "Усього найкращого в новому році!", r: "l4-s31"},
+  {de: "Guten Rutsch!", uk: "Гарно зустріти Новий рік!", r: "l4-s31", note: "кажуть наприкінці грудня, до опівночі 31-го"},
+  {de: "Frohe Ostern!", uk: "Веселого Великодня!", r: "l4-s31"},
+  {de: "Alles Gute zum Geburtstag!", uk: "З днем народження! Усього найкращого!", r: "l4-s31"},
+  {de: "Herzlichen Glückwunsch!", uk: "Щиро вітаю!", r: "l4-s31"},
+  {de: "Viel Glück!", uk: "Щасти! Багато щастя!", r: "l4-s31"},
+  {de: "Gleichfalls!", uk: "Навзаєм! І тобі так само!", r: "l4-s31"},
+  {de: "Dein … / Deine …", uk: "Твій … / Твоя …", r: "l4-s31", note: "підпис у листівці: Dein Ostap, Deine Nele"}
 ];
