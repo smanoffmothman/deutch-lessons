@@ -352,5 +352,22 @@
   {de: "braun", uk: "коричневий", r: "l3-s23"},
   {de: "hell", uk: "світлий", r: "l3-s23"},
   {de: "Wie ist …?", uk: "Який …? Яка …? Яке …?", r: "l3-s23", note: "Wie ist der Tisch? — Der Tisch ist weiß."},
-  {de: "falsch", uk: "неправильно; неправильний", r: "l3-s23", note: "Das ist falsch."}
+  {de: "falsch", uk: "неправильно; неправильний", r: "l3-s23", note: "Das ist falsch."},
+  // ---- Lektion 3 · Stunde 24: Im Klassenzimmer ----
+  {de: "es gibt", uk: "є, існує", r: "l3-s24", note: "Es gibt hier einen Computer. — Тут є комп'ютер."},
+  {de: "Gibt es …?", uk: "Чи є …?", r: "l3-s24", note: "Gibt es hier eine Uhr?"},
+  {de: "im Klassenzimmer", uk: "у класі, у класній кімнаті", r: "l3-s24"},
+  {de: "das Fenster, -", uk: "вікно", r: "l3-s24"},
+  {de: "die Tür, -en", uk: "двері", r: "l3-s24", note: "в німецькій — однина: eine Tür"},
+  {de: "die Gardine, -n", uk: "гардина, фіранка", r: "l3-s24"},
+  {de: "die Pflanze, -n", uk: "рослина", r: "l3-s24"},
+  {de: "die Pause, -n", uk: "перерва", r: "l3-s24", note: "in der Pause — на перерві"},
+  {de: "links", uk: "ліворуч", r: "l3-s24"},
+  {de: "rechts", uk: "праворуч", r: "l3-s24"},
+  {de: "vorne", uk: "попереду, спереду", r: "l3-s24"},
+  {de: "finden", uk: "вважати; знаходити", r: "l3-s24", note: "Ich finde das gut. — Мені це подобається."},
+  {de: "Wie findest du …?", uk: "Як тобі …?", r: "l3-s24", note: "Wie findest du das Klassenzimmer?"},
+  {de: "alle", uk: "усі", r: "l3-s24"},
+  {de: "sogar", uk: "навіть", r: "l3-s24"},
+  {de: "oft", uk: "часто", r: "l3-s24"}
 ];
