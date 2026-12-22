@@ -556,7 +556,7 @@ const PIDRUCHNYKY = [
         { id: "l4-s27", label: "27", nazva: "Feiertage", storinky: "74–76", typ: "vpravy", gram: ["konjugation"], opublikovano: 24 },
         { id: "l4-s28", label: "28", nazva: "Feiertagskalender", storinky: "77–79", typ: "vpravy", opublikovano: 25 },
         { id: "l4-s29", label: "29", nazva: "Lieblingsfeste", storinky: "80–82", typ: "vpravy", opublikovano: 26 },
-        { id: "l4-s30", label: "30", nazva: "Geschenke vom Nikolaus", storinky: "83–85", typ: "vpravy", gram: ["praep-akkusativ"] },
+        { id: "l4-s30", label: "30", nazva: "Geschenke vom Nikolaus", storinky: "83–85", typ: "vpravy", gram: ["praep-akkusativ"], opublikovano: 27 },
         { id: "l4-s31", label: "31", nazva: "Frohe Weihnachten!", storinky: "86–87", typ: "vpravy" },
         { id: "l4-s32", label: "32", nazva: "Kommt zu unserem Fest!", storinky: "88–89", typ: "vpravy", gram: ["praep-akkusativ"] },
         { id: "l4-wdh", label: "33–34", nazva: "Wiederholung", storinky: "90–92", typ: "povtorennya", gram: ["praep-akkusativ", "konjugation"] },
