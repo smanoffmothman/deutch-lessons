@@ -459,5 +459,22 @@
   {de: "Herzlichen Glückwunsch!", uk: "Щиро вітаю!", r: "l4-s31"},
   {de: "Viel Glück!", uk: "Щасти! Багато щастя!", r: "l4-s31"},
   {de: "Gleichfalls!", uk: "Навзаєм! І тобі так само!", r: "l4-s31"},
-  {de: "Dein … / Deine …", uk: "Твій … / Твоя …", r: "l4-s31", note: "підпис у листівці: Dein Ostap, Deine Nele"}
+  {de: "Dein … / Deine …", uk: "Твій … / Твоя …", r: "l4-s31", note: "підпис у листівці: Dein Ostap, Deine Nele"},
+  // ---- Lektion 4 · Stunde 32: Kommt zu unserem Fest! ----
+  {de: "Wie spät ist es?", uk: "Котра година?", r: "l4-s32", note: "Es ist drei Uhr. — Третя година."},
+  {de: "um … Uhr", uk: "о … годині (рівно)", r: "l4-s32", note: "um vier Uhr — о четвертій"},
+  {de: "gegen … Uhr", uk: "близько … години", r: "l4-s32", note: "gegen vier Uhr — близько четвертої"},
+  {de: "kommen", uk: "приходити", r: "l4-s32", note: "Ich komme gegen fünf."},
+  {de: "beginnen", uk: "починатися; починати", r: "l4-s32", note: "Das Fest beginnt um vier Uhr."},
+  {de: "die Einladung, -en", uk: "запрошення", r: "l4-s32"},
+  {de: "die Party, -s", uk: "вечірка", r: "l4-s32"},
+  {de: "das Konzert, -e", uk: "концерт", r: "l4-s32"},
+  {de: "das Kostümfest, -e", uk: "костюмоване свято, маскарад", r: "l4-s32", note: "das Kostüm — костюм"},
+  {de: "zum Fest", uk: "на свято", r: "l4-s32", note: "zum Fest kommen"},
+  {de: "ins Kino gehen", uk: "іти в кіно", r: "l4-s32"},
+  {de: "dabei sein", uk: "бути з усіма, брати участь", r: "l4-s32", note: "Bist du dabei? — Ich bin dabei!"},
+  {de: "glauben", uk: "думати, вважати; вірити", r: "l4-s32", note: "Ich glaube, ja."},
+  {de: "schon", uk: "уже", r: "l4-s32"},
+  {de: "Komm bitte!", uk: "Приходь, будь ласка!", r: "l4-s32", note: "до кількох людей: Kommt bitte!"},
+  {de: "Herzlich willkommen!", uk: "Ласкаво просимо!", r: "l4-s32"}
 ];
