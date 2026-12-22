@@ -289,5 +289,20 @@
   {de: "auf Deutsch", uk: "німецькою (мовою)", r: "l3-s19", note: "Wie heißt das auf Deutsch?"},
   {de: "Na klar!", uk: "Авжеж! Звісно!", r: "l3-s19"},
   {de: "Lieber … / Liebe …", uk: "Дорогий … / Дорога …", r: "l3-s19", note: "початок листа: Lieber Roman, Liebe Nele"},
-  {de: "Liebe Grüße", uk: "Щирі вітання", r: "l3-s19", note: "наприкінці листа"}
+  {de: "Liebe Grüße", uk: "Щирі вітання", r: "l3-s19", note: "наприкінці листа"},
+  // ---- Lektion 3 · Stunde 20: Was machst du gern? ----
+  {de: "gern", uk: "охоче, залюбки", r: "l3-s20", note: "Ich lese gern. — Я люблю читати."},
+  {de: "nicht gern", uk: "неохоче", r: "l3-s20", note: "Ich rechne nicht gern. — Я не люблю рахувати."},
+  {de: "Was machst du gern?", uk: "Що ти любиш робити?", r: "l3-s20"},
+  {de: "die Umfrage, -n", uk: "опитування", r: "l3-s20", note: "eine Umfrage machen"},
+  {de: "der Film, -e", uk: "фільм", r: "l3-s20", note: "Filme sehen"},
+  {de: "das Gedicht, -e", uk: "вірш", r: "l3-s20", note: "Gedichte lesen"},
+  {de: "die Übung, -en", uk: "вправа", r: "l3-s20", note: "Übungen machen"},
+  {de: "das Plakat, -e", uk: "плакат", r: "l3-s20"},
+  {de: "der Roboter, -", uk: "робот", r: "l3-s20"},
+  {de: "die Farbe, -n", uk: "фарба; колір", r: "l3-s20", note: "mit Farben malen — малювати фарбами"},
+  {de: "arbeiten", uk: "працювати", r: "l3-s20", note: "du arbeitest, er arbeitet"},
+  {de: "am Computer", uk: "за комп'ютером", r: "l3-s20", note: "am Computer arbeiten"},
+  {de: "gehen", uk: "іти, ходити", r: "l3-s20", note: "in die Schule gehen — ходити до школи"},
+  {de: "Ball spielen", uk: "грати з м'ячем", r: "l3-s20"}
 ];

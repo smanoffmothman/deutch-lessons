@@ -544,7 +544,7 @@ const PIDRUCHNYKY = [
         { id: "l3-s17", label: "17", nazva: "Was lernen wir?", storinky: "46–48", typ: "vpravy", opublikovano: 15 },
         { id: "l3-s18", label: "18", nazva: "Im Unterricht", storinky: "49–51", typ: "vpravy", gram: ["konjugation"], opublikovano: 16 },
         { id: "l3-s19", label: "19", nazva: "Wir lernen Deutsch", storinky: "52–54", typ: "vpravy", gram: ["konjugation"], opublikovano: 17 },
-        { id: "l3-s20", label: "20", nazva: "Was machst du gern?", storinky: "55–57", typ: "vpravy", gram: ["konjugation"] },
+        { id: "l3-s20", label: "20", nazva: "Was machst du gern?", storinky: "55–57", typ: "vpravy", gram: ["konjugation"], opublikovano: 18 },
         { id: "l3-s21", label: "21", nazva: "Schulsachen", storinky: "58–60", typ: "vpravy", gram: ["deklination-nomen"] },
         { id: "l3-s22", label: "22", nazva: "Gib mir bitte einen Kuli!", storinky: "61–63", typ: "vpravy", gram: ["imperativ", "deklination-nomen"] },
         { id: "l3-s23", label: "23", nazva: "Unser Klassenzimmer", storinky: "64–65", typ: "vpravy" },
