@@ -318,5 +318,19 @@
   {de: "der Anspitzer, -", uk: "стругачка", r: "l3-s21"},
   {de: "der Pinsel, -", uk: "пензель", r: "l3-s21"},
   {de: "da", uk: "там; тут", r: "l3-s21", note: "Da habe ich zwei Kulis."},
-  {de: "richtig", uk: "правильно; правильний", r: "l3-s21"}
+  {de: "richtig", uk: "правильно; правильний", r: "l3-s21"},
+  // ---- Lektion 3 · Stunde 22: Gib mir bitte einen Kuli! ----
+  {de: "brauchen", uk: "потребувати", r: "l3-s22", note: "Ich brauche einen Kuli. — Мені потрібна ручка."},
+  {de: "geben", uk: "давати", r: "l3-s22", note: "du gibst, er gibt"},
+  {de: "nehmen", uk: "брати", r: "l3-s22", note: "du nimmst, er nimmt"},
+  {de: "bringen", uk: "приносити", r: "l3-s22"},
+  {de: "Gib mir bitte …!", uk: "Дай мені, будь ласка, …!", r: "l3-s22"},
+  {de: "Nimm bitte!", uk: "Візьми, будь ласка!", r: "l3-s22", note: "Hier, nimm bitte. — Ось, бери."},
+  {de: "Danke schön!", uk: "Дуже дякую!", r: "l3-s22"},
+  {de: "Bitte schön!", uk: "Прошу! Будь ласка!", r: "l3-s22", note: "відповідь на подяку"},
+  {de: "Vielen Dank!", uk: "Щиро дякую!", r: "l3-s22"},
+  {de: "natürlich", uk: "звичайно, авжеж", r: "l3-s22"},
+  {de: "die Schere, -n", uk: "ножиці", r: "l3-s22", note: "в німецькій — однина: eine Schere"},
+  {de: "der Kleber, -", uk: "клей", r: "l3-s22"},
+  {de: "der Buntstift, -e", uk: "кольоровий олівець", r: "l3-s22"}
 ];
