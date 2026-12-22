@@ -304,5 +304,19 @@
   {de: "arbeiten", uk: "працювати", r: "l3-s20", note: "du arbeitest, er arbeitet"},
   {de: "am Computer", uk: "за комп'ютером", r: "l3-s20", note: "am Computer arbeiten"},
   {de: "gehen", uk: "іти, ходити", r: "l3-s20", note: "in die Schule gehen — ходити до школи"},
-  {de: "Ball spielen", uk: "грати з м'ячем", r: "l3-s20"}
+  {de: "Ball spielen", uk: "грати з м'ячем", r: "l3-s20"},
+  // ---- Lektion 3 · Stunde 21: Schulsachen ----
+  {de: "die Schulsachen", uk: "шкільне приладдя, шкільні речі", r: "l3-s21", note: "лише в множині"},
+  {de: "der Rucksack, Rucksäcke", uk: "рюкзак", r: "l3-s21", note: "шкільний — der Schulrucksack"},
+  {de: "im Rucksack", uk: "у рюкзаку", r: "l3-s21", note: "Im Rucksack habe ich Bücher."},
+  {de: "das Mäppchen, -", uk: "пенал", r: "l3-s21"},
+  {de: "das Heft, -e", uk: "зошит", r: "l3-s21"},
+  {de: "der Kuli, -s", uk: "кулькова ручка", r: "l3-s21"},
+  {de: "der Bleistift, -e", uk: "олівець", r: "l3-s21"},
+  {de: "das Lineal, -e", uk: "лінійка", r: "l3-s21"},
+  {de: "der Radiergummi, -s", uk: "гумка", r: "l3-s21"},
+  {de: "der Anspitzer, -", uk: "стругачка", r: "l3-s21"},
+  {de: "der Pinsel, -", uk: "пензель", r: "l3-s21"},
+  {de: "da", uk: "там; тут", r: "l3-s21", note: "Da habe ich zwei Kulis."},
+  {de: "richtig", uk: "правильно; правильний", r: "l3-s21"}
 ];
