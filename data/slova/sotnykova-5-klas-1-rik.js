@@ -369,5 +369,25 @@
   {de: "Wie findest du …?", uk: "Як тобі …?", r: "l3-s24", note: "Wie findest du das Klassenzimmer?"},
   {de: "alle", uk: "усі", r: "l3-s24"},
   {de: "sogar", uk: "навіть", r: "l3-s24"},
-  {de: "oft", uk: "часто", r: "l3-s24"}
+  {de: "oft", uk: "часто", r: "l3-s24"},
+
+  // ==== Lektion 4 · Wir feiern gern ====
+  // ---- Lektion 4 · Stunde 27: Feiertage ----
+  {de: "der Feiertag, -e", uk: "свято, святковий день", r: "l4-s27"},
+  {de: "feiern", uk: "святкувати", r: "l4-s27", note: "ich feiere, du feierst, er feiert"},
+  {de: "der Geburtstag, -e", uk: "день народження", r: "l4-s27", note: "Geburtstag feiern / haben"},
+  {de: "Weihnachten", uk: "Різдво", r: "l4-s27", note: "без артикля"},
+  {de: "Ostern", uk: "Великдень", r: "l4-s27", note: "без артикля"},
+  {de: "Silvester", uk: "переддень Нового року, 31 грудня", r: "l4-s27", note: "без артикля"},
+  {de: "Neujahr", uk: "Новий рік, 1 січня", r: "l4-s27", note: "без артикля"},
+  {de: "der Nikolaustag", uk: "День святого Миколая", r: "l4-s27", note: "у Німеччині — 6 грудня"},
+  {de: "der Muttertag", uk: "День матері", r: "l4-s27", note: "друга неділя травня"},
+  {de: "die Jahreszeit, -en", uk: "пора року", r: "l4-s27"},
+  {de: "der Winter", uk: "зима", r: "l4-s27", note: "im Winter — взимку"},
+  {de: "der Frühling", uk: "весна", r: "l4-s27", note: "im Frühling — навесні"},
+  {de: "der Sommer", uk: "літо", r: "l4-s27", note: "im Sommer — влітку"},
+  {de: "der Herbst", uk: "осінь", r: "l4-s27", note: "im Herbst — восени"},
+  {de: "wann", uk: "коли", r: "l4-s27", note: "Wann feierst du Geburtstag?"},
+  {de: "zusammen", uk: "разом", r: "l4-s27"},
+  {de: "lustig", uk: "веселий, кумедний", r: "l4-s27"}
 ];
