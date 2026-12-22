@@ -553,7 +553,7 @@ const PIDRUCHNYKY = [
         { id: "l3-kann", label: "", nazva: "Wie ich das kann", storinky: "73", typ: "bez-storinky" }
       ] },
       { id: "l4", label: "4", nazva: "Wir feiern gern", storinky: "74–93", dity: [
-        { id: "l4-s27", label: "27", nazva: "Feiertage", storinky: "74–76", typ: "vpravy", gram: ["konjugation"] },
+        { id: "l4-s27", label: "27", nazva: "Feiertage", storinky: "74–76", typ: "vpravy", gram: ["konjugation"], opublikovano: 24 },
         { id: "l4-s28", label: "28", nazva: "Feiertagskalender", storinky: "77–79", typ: "vpravy" },
         { id: "l4-s29", label: "29", nazva: "Lieblingsfeste", storinky: "80–82", typ: "vpravy" },
         { id: "l4-s30", label: "30", nazva: "Geschenke vom Nikolaus", storinky: "83–85", typ: "vpravy", gram: ["praep-akkusativ"] },
