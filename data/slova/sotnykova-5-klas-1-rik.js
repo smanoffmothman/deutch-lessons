@@ -588,5 +588,21 @@
   {de: "Schlittschuh laufen", uk: "кататися на ковзанах", r: "l5-s41"},
   {de: "Eishockey spielen", uk: "грати в хокей", r: "l5-s41"},
   {de: "kalt", uk: "холодний; холодно", r: "l5-s41", note: "Es ist kalt."},
-  {de: "Das macht Spaß.", uk: "Це весело. Це приносить задоволення.", r: "l5-s41"}
+  {de: "Das macht Spaß.", uk: "Це весело. Це приносить задоволення.", r: "l5-s41"},
+  // ---- Lektion 5 · Stunde 42: Ich mag den Sommer ----
+  {de: "fahren", uk: "їхати, їздити", r: "l5-s42", note: "du fährst, er fährt"},
+  {de: "Rad fahren", uk: "їздити на велосипеді", r: "l5-s42", note: "das Rad = das Fahrrad"},
+  {de: "Boot fahren", uk: "кататися на човні", r: "l5-s42", note: "das Boot — човен"},
+  {de: "Roller fahren", uk: "кататися на самокаті", r: "l5-s42"},
+  {de: "baden", uk: "купатися", r: "l5-s42", note: "du badest, er badet"},
+  {de: "der Fluss, Flüsse", uk: "річка", r: "l5-s42", note: "im Fluss baden — купатися в річці"},
+  {de: "das Meer, -e", uk: "море", r: "l5-s42", note: "ans Meer fahren — їхати на море"},
+  {de: "Federball spielen", uk: "грати в бадмінтон", r: "l5-s42"},
+  {de: "das Picknick, -s", uk: "пікнік", r: "l5-s42", note: "ein Picknick machen"},
+  {de: "die Sonne", uk: "сонце", r: "l5-s42", note: "in der Sonne liegen — лежати на сонці, засмагати"},
+  {de: "der Garten, Gärten", uk: "сад", r: "l5-s42", note: "im Garten arbeiten"},
+  {de: "die Ferien", uk: "канікули", r: "l5-s42", note: "лише в множині"},
+  {de: "warm", uk: "теплий; тепло", r: "l5-s42", note: "Es ist warm."},
+  {de: "manchmal", uk: "іноді", r: "l5-s42"},
+  {de: "selten", uk: "рідко", r: "l5-s42"}
 ];
