@@ -571,7 +571,7 @@ const PIDRUCHNYKY = [
         { id: "l5-s40", label: "40", nazva: "Spielst du gern Fußball?", storinky: "109–111", typ: "vpravy", gram: ["satzstellung-hauptsatz", "fragen"], opublikovano: 36 },
         { id: "l5-s41", label: "41", nazva: "Der Winter macht Spaß", storinky: "112–113", typ: "vpravy", gram: ["konjugation"], opublikovano: 37 },
         { id: "l5-s42", label: "42", nazva: "Ich mag den Sommer", storinky: "114–116", typ: "vpravy", gram: ["konjugation", "adverbien"], opublikovano: 38 },
-        { id: "l5-s43", label: "43", nazva: "Was hast du vor?", storinky: "117–119", typ: "vpravy", gram: ["modalverben"] },
+        { id: "l5-s43", label: "43", nazva: "Was hast du vor?", storinky: "117–119", typ: "vpravy", gram: ["modalverben"], opublikovano: 39 },
         { id: "l5-wdh", label: "44–45", nazva: "Wiederholung", storinky: "120–122", typ: "povtorennya", gram: ["konjugation", "modalverben", "satzstellung-hauptsatz"] },
         { id: "l5-kann", label: "", nazva: "Wie ich das kann", storinky: "123", typ: "bez-storinky" }
       ] },

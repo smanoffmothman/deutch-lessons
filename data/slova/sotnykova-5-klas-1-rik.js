@@ -604,5 +604,23 @@
   {de: "die Ferien", uk: "канікули", r: "l5-s42", note: "лише в множині"},
   {de: "warm", uk: "теплий; тепло", r: "l5-s42", note: "Es ist warm."},
   {de: "manchmal", uk: "іноді", r: "l5-s42"},
-  {de: "selten", uk: "рідко", r: "l5-s42"}
+  {de: "selten", uk: "рідко", r: "l5-s42"},
+  // ---- Lektion 5 · Stunde 43: Was hast du vor? ----
+  {de: "die Woche, -n", uk: "тиждень", r: "l5-s43"},
+  {de: "der Montag", uk: "понеділок", r: "l5-s43", note: "am Montag — у понеділок"},
+  {de: "der Dienstag", uk: "вівторок", r: "l5-s43", note: "am Dienstag — у вівторок"},
+  {de: "der Mittwoch", uk: "середа", r: "l5-s43", note: "am Mittwoch — у середу"},
+  {de: "der Donnerstag", uk: "четвер", r: "l5-s43", note: "am Donnerstag — у четвер"},
+  {de: "der Freitag", uk: "п'ятниця", r: "l5-s43", note: "am Freitag — у п'ятницю"},
+  {de: "der Samstag", uk: "субота", r: "l5-s43", note: "am Samstag — у суботу"},
+  {de: "der Sonntag", uk: "неділя", r: "l5-s43", note: "am Sonntag — у неділю"},
+  {de: "das Wochenende, -n", uk: "вихідні", r: "l5-s43", note: "am Wochenende — на вихідних"},
+  {de: "morgen", uk: "завтра", r: "l5-s43"},
+  {de: "möchte", uk: "хотів би, хотіла б", r: "l5-s43", note: "ich möchte, du möchtest, er möchte"},
+  {de: "Was hast du vor?", uk: "Які в тебе плани?", r: "l5-s43"},
+  {de: "der Plan, Pläne", uk: "план", r: "l5-s43"},
+  {de: "die Idee, -n", uk: "ідея", r: "l5-s43", note: "Deine Idee ist super!"},
+  {de: "besuchen", uk: "відвідувати", r: "l5-s43"},
+  {de: "schwimmen gehen", uk: "іти плавати", r: "l5-s43"},
+  {de: "mitmachen", uk: "приєднатися, робити разом", r: "l5-s43", note: "Ich möchte mitmachen!"}
 ];
