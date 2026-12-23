@@ -411,13 +411,13 @@
 
   buildOrder('ub4-order', [
     {words: ["sprichst", "du", "Deutsch"], end: "?"},
-    {words: ["ich", "spreche", "gut", "Englisch"], end: "."},
-    {words: ["Moritz", "liest", "einen Text"], end: ".", gross: true},
-    {words: ["wir", "sehen", "ein Video", "auf Deutsch"], end: "."},
-    {words: ["in der Deutschstunde", "hören", "wir", "Dialoge"], end: "."},
+    {words: ["ich", "spreche", "gut", "Englisch"], end: ".", alt: ["Englisch spreche ich gut"]},
+    {words: ["Moritz", "liest", "einen Text"], end: ".", gross: true, alt: ["einen Text liest Moritz"]},
+    {words: ["wir", "sehen", "ein Video", "auf Deutsch"], end: ".", alt: ["auf Deutsch sehen wir ein Video", "ein Video auf Deutsch sehen wir"]},
+    {words: ["in der Deutschstunde", "hören", "wir", "Dialoge"], end: ".", alt: ["wir hören in der Deutschstunde Dialoge", "wir hören Dialoge in der Deutschstunde", "Dialoge hören wir in der Deutschstunde"]},
     {words: ["siehst", "du", "das Bild"], end: "?"},
-    {words: ["unsere Lehrerin", "ist", "sehr", "nett"], end: "."},
-    {words: ["ich", "übe", "jetzt", "neue Wörter"], end: "."}
+    {words: ["unsere Lehrerin", "ist", "sehr", "nett"], end: ".", alt: ["sehr nett ist unsere Lehrerin"]},
+    {words: ["ich", "übe", "jetzt", "neue Wörter"], end: ".", alt: ["jetzt übe ich neue Wörter", "neue Wörter übe ich jetzt"]}
   ]);
 
   buildQuiz('hoeren-quiz', [

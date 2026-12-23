@@ -411,13 +411,13 @@
 
   buildOrder('ub3-order', [
     {words: ["was", "machst", "du", "in der Freizeit"], end: "?"},
-    {words: ["in der Freizeit", "male", "ich"], end: "."},
-    {words: ["ich", "spiele", "oft", "Schach"], end: "."},
-    {words: ["in der Freizeit", "hört", "Nasar", "Musik"], end: "."},
+    {words: ["in der Freizeit", "male", "ich"], end: ".", alt: ["ich male in der Freizeit"]},
+    {words: ["ich", "spiele", "oft", "Schach"], end: ".", alt: ["oft spiele ich Schach", "Schach spiele ich oft"]},
+    {words: ["in der Freizeit", "hört", "Nasar", "Musik"], end: ".", alt: ["Nasar hört in der Freizeit Musik", "Nasar hört Musik in der Freizeit", "Musik hört Nasar in der Freizeit"]},
     {words: ["tanzt", "du", "auch", "gern"], end: "?"},
-    {words: ["das", "ist", "mein Hobby"], end: "."},
-    {words: ["Ostap", "fotografiert", "seinen Hund"], end: ".", gross: true},
-    {words: ["wir", "haben", "viele Hobbys"], end: "."}
+    {words: ["das", "ist", "mein Hobby"], end: ".", alt: ["mein Hobby ist das"]},
+    {words: ["Ostap", "fotografiert", "seinen Hund"], end: ".", gross: true, alt: ["seinen Hund fotografiert Ostap"]},
+    {words: ["wir", "haben", "viele Hobbys"], end: ".", alt: ["viele Hobbys haben wir"]}
   ]);
 
   wireBlanks('ub4');

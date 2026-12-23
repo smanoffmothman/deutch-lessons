@@ -409,13 +409,13 @@
 
   buildOrder('ub4-order', [
     {words: ["wann", "feierst", "du", "Geburtstag"], end: "?"},
-    {words: ["ich", "feiere", "im Sommer", "Geburtstag"], end: "."},
-    {words: ["im Winter", "feiern", "wir", "Weihnachten"], end: "."},
-    {words: ["Ostern", "feiern", "wir", "im Frühling"], end: ".", gross: true},
-    {words: ["feiert", "ihr", "Silvester", "zusammen"], end: "?"},
-    {words: ["was", "feiert", "deine Familie", "im Herbst"], end: "?"},
-    {words: ["wir", "feiern", "den Muttertag", "im Frühling"], end: "."},
-    {words: ["Silvester", "finde", "ich", "lustig"], end: ".", gross: true}
+    {words: ["ich", "feiere", "im Sommer", "Geburtstag"], end: ".", alt: ["im Sommer feiere ich Geburtstag", "ich feiere Geburtstag im Sommer", "Geburtstag feiere ich im Sommer"]},
+    {words: ["im Winter", "feiern", "wir", "Weihnachten"], end: ".", alt: ["wir feiern im Winter Weihnachten", "wir feiern Weihnachten im Winter", "Weihnachten feiern wir im Winter"]},
+    {words: ["Ostern", "feiern", "wir", "im Frühling"], end: ".", gross: true, alt: ["wir feiern Ostern im Frühling", "im Frühling feiern wir Ostern", "wir feiern im Frühling Ostern"]},
+    {words: ["feiert", "ihr", "Silvester", "zusammen"], end: "?", alt: ["feiert ihr zusammen Silvester"]},
+    {words: ["was", "feiert", "deine Familie", "im Herbst"], end: "?", alt: ["was feiert im Herbst deine Familie"]},
+    {words: ["wir", "feiern", "den Muttertag", "im Frühling"], end: ".", alt: ["wir feiern im Frühling den Muttertag", "im Frühling feiern wir den Muttertag", "den Muttertag feiern wir im Frühling"]},
+    {words: ["Silvester", "finde", "ich", "lustig"], end: ".", gross: true, alt: ["ich finde Silvester lustig", "lustig finde ich Silvester"]}
   ]);
 
   buildQuiz('hoeren-quiz', [

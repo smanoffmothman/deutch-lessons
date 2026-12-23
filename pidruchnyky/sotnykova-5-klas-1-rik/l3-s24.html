@@ -399,14 +399,14 @@
   wireBlanks('ub2');
 
   buildOrder('ub3-order', [
-    {words: ["es", "gibt", "hier", "einen Computer"], end: "."},
-    {words: ["im Klassenzimmer", "gibt", "es", "drei Fenster"], end: "."},
-    {words: ["gibt", "es", "hier", "eine Uhr"], end: "?"},
-    {words: ["vorne", "gibt", "es", "eine Tafel"], end: "."},
-    {words: ["leider", "gibt", "es", "da", "keine Pflanzen"], end: "."},
+    {words: ["es", "gibt", "hier", "einen Computer"], end: ".", alt: ["hier gibt es einen Computer"]},
+    {words: ["im Klassenzimmer", "gibt", "es", "drei Fenster"], end: ".", alt: ["es gibt im Klassenzimmer drei Fenster", "es gibt drei Fenster im Klassenzimmer", "drei Fenster gibt es im Klassenzimmer"]},
+    {words: ["gibt", "es", "hier", "eine Uhr"], end: "?", alt: ["gibt es eine Uhr hier"]},
+    {words: ["vorne", "gibt", "es", "eine Tafel"], end: ".", alt: ["es gibt vorne eine Tafel", "es gibt eine Tafel vorne", "eine Tafel gibt es vorne"]},
+    {words: ["leider", "gibt", "es", "da", "keine Pflanzen"], end: ".", alt: ["da gibt es leider keine Pflanzen", "es gibt da leider keine Pflanzen", "es gibt leider da keine Pflanzen", "leider gibt es keine Pflanzen da"]},
     {words: ["wie", "findest", "du", "das Klassenzimmer"], end: "?"},
-    {words: ["ich", "finde", "es", "toll"], end: "."},
-    {words: ["die Tür", "ist", "rechts"], end: "."}
+    {words: ["ich", "finde", "es", "toll"], end: ".", alt: ["toll finde ich es"]},
+    {words: ["die Tür", "ist", "rechts"], end: ".", alt: ["rechts ist die Tür"]}
   ]);
 
   wireBlanks('ub4');

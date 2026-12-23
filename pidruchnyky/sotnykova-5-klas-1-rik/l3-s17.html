@@ -416,13 +416,13 @@
 
   buildOrder('ub4-order', [
     {words: ["was", "haben", "wir", "heute"], end: "?"},
-    {words: ["heute", "haben", "wir", "Mathe und Sport"], end: "."},
-    {words: ["wir", "haben", "Musik", "einmal", "pro Woche"], end: "."},
-    {words: ["Sport", "haben", "wir", "dreimal", "pro Woche"], end: ".", gross: true},
+    {words: ["heute", "haben", "wir", "Mathe und Sport"], end: ".", alt: ["wir haben heute Mathe und Sport", "Mathe und Sport haben wir heute"]},
+    {words: ["wir", "haben", "Musik", "einmal", "pro Woche"], end: ".", alt: ["wir haben einmal pro Woche Musik", "Musik haben wir einmal pro Woche", "einmal pro Woche haben wir Musik"]},
+    {words: ["Sport", "haben", "wir", "dreimal", "pro Woche"], end: ".", gross: true, alt: ["wir haben Sport dreimal pro Woche", "wir haben dreimal pro Woche Sport", "dreimal pro Woche haben wir Sport"]},
     {words: ["wie oft", "hast", "du", "Deutsch"], end: "?"},
-    {words: ["mir", "gefallen", "Kunst und Musik"], end: "."},
-    {words: ["Mathe", "gefällt", "mir", "nicht"], end: ".", gross: true},
-    {words: ["meine Lieblingsstunde", "ist", "Informatik"], end: "."}
+    {words: ["mir", "gefallen", "Kunst und Musik"], end: ".", alt: ["Kunst und Musik gefallen mir"]},
+    {words: ["Mathe", "gefällt", "mir", "nicht"], end: ".", gross: true, alt: ["mir gefällt Mathe nicht"]},
+    {words: ["meine Lieblingsstunde", "ist", "Informatik"], end: ".", alt: ["Informatik ist meine Lieblingsstunde"]}
   ]);
 
   buildQuiz('hoeren-quiz', [
