@@ -680,5 +680,17 @@
   {de: "weit", uk: "широкий, безкраїй; далеко", r: "l6-s49"},
   {de: "hoch", uk: "високий", r: "l6-s49", note: "Die Berge sind hoch."},
   {de: "da", uk: "там", r: "l6-s49", note: "Da gibt es einen See."},
-  {de: "Wohin?", uk: "Куди?", r: "l6-s49", note: "in den Wald, an den See, ans Meer"}
+  {de: "Wohin?", uk: "Куди?", r: "l6-s49", note: "in den Wald, an den See, ans Meer"},
+  // ---- Lektion 6 · Stunde 50: Im Wald ----
+  {de: "der Vogel, Vögel", uk: "птах", r: "l6-s50"},
+  {de: "im Wald", uk: "у лісі", r: "l6-s50", note: "Wo? — im Wald; Wohin? — in den Wald"},
+  {de: "doch", uk: "та ні; авжеж (заперечує запитання з nicht або kein)", r: "l6-s50", note: "Hast du keine Kamera? — Doch!"},
+  {de: "der Park, -s", uk: "парк", r: "l6-s50", note: "im Park — у парку; in den Park — до парку"},
+  {de: "die Kamera, -s", uk: "фотоапарат, камера", r: "l6-s50"},
+  {de: "wandern", uk: "мандрувати пішки, іти в похід", r: "l6-s50", note: "ich wandere, du wanderst"},
+  {de: "der Weg, -e", uk: "дорога, стежка", r: "l6-s50"},
+  {de: "die Luft", uk: "повітря", r: "l6-s50"},
+  {de: "frisch", uk: "свіжий", r: "l6-s50"},
+  {de: "leise", uk: "тихий; тихо", r: "l6-s50"},
+  {de: "laut", uk: "голосний; голосно", r: "l6-s50"}
 ];
