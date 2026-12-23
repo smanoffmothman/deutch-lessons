@@ -476,5 +476,26 @@
   {de: "glauben", uk: "думати, вважати; вірити", r: "l4-s32", note: "Ich glaube, ja."},
   {de: "schon", uk: "уже", r: "l4-s32"},
   {de: "Komm bitte!", uk: "Приходь, будь ласка!", r: "l4-s32", note: "до кількох людей: Kommt bitte!"},
-  {de: "Herzlich willkommen!", uk: "Ласкаво просимо!", r: "l4-s32"}
+  {de: "Herzlich willkommen!", uk: "Ласкаво просимо!", r: "l4-s32"},
+
+  // ==== Lektion 5 · Alles, was ich mag ====
+  // ---- Lektion 5 · Stunde 35: Meine Lieblingskleidung ----
+  {de: "die Kleidung", uk: "одяг", r: "l5-s35", note: "лише в однині"},
+  {de: "die Lieblingskleidung", uk: "улюблений одяг", r: "l5-s35"},
+  {de: "tragen", uk: "носити (одяг)", r: "l5-s35", note: "du trägst, er trägt"},
+  {de: "das Hemd, -en", uk: "сорочка", r: "l5-s35"},
+  {de: "das T-Shirt, -s", uk: "футболка", r: "l5-s35"},
+  {de: "der Pulli, -s", uk: "светр", r: "l5-s35"},
+  {de: "die Jacke, -n", uk: "куртка", r: "l5-s35"},
+  {de: "die Hose, -n", uk: "штани", r: "l5-s35", note: "в німецькій — однина: eine Hose"},
+  {de: "die Jeans", uk: "джинси", r: "l5-s35", note: "множина: Die Jeans sind blau."},
+  {de: "der Rock, Röcke", uk: "спідниця", r: "l5-s35"},
+  {de: "das Kleid, -er", uk: "сукня", r: "l5-s35"},
+  {de: "die Turnschuhe", uk: "кросівки", r: "l5-s35", note: "множина"},
+  {de: "die Lieblingsfarbe, -n", uk: "улюблений колір", r: "l5-s35", note: "Meine Lieblingsfarbe ist Blau."},
+  {de: "rosa", uk: "рожевий", r: "l5-s35"},
+  {de: "kurz", uk: "короткий", r: "l5-s35"},
+  {de: "lang", uk: "довгий", r: "l5-s35"},
+  {de: "bequem", uk: "зручний", r: "l5-s35"},
+  {de: "besonders gern", uk: "особливо охоче", r: "l5-s35", note: "Besonders gern trage ich Jeans."}
 ];
