@@ -574,5 +574,19 @@
   {de: "trainieren", uk: "тренуватися", r: "l5-s40"},
   {de: "der Chor, Chöre", uk: "хор", r: "l5-s40", note: "im Chor singen — співати в хорі"},
   {de: "das Mädchen, -", uk: "дівчинка, дівчина", r: "l5-s40"},
-  {de: "der Junge, -n", uk: "хлопчик, хлопець", r: "l5-s40"}
+  {de: "der Junge, -n", uk: "хлопчик, хлопець", r: "l5-s40"},
+  // ---- Lektion 5 · Stunde 41: Der Winter macht Spaß ----
+  {de: "der Schnee", uk: "сніг", r: "l5-s41"},
+  {de: "der Schneemann, Schneemänner", uk: "сніговик", r: "l5-s41", note: "einen Schneemann bauen — ліпити сніговика"},
+  {de: "bauen", uk: "будувати; ліпити", r: "l5-s41"},
+  {de: "der Schneeball, Schneebälle", uk: "сніжка", r: "l5-s41"},
+  {de: "die Schneeballschlacht, -en", uk: "гра в сніжки", r: "l5-s41", note: "eine Schneeballschlacht machen"},
+  {de: "rodeln", uk: "кататися на санчатах", r: "l5-s41", note: "ich rodle, du rodelst"},
+  {de: "der Schlitten, -", uk: "санчата", r: "l5-s41", note: "в німецькій — однина: ein Schlitten"},
+  {de: "laufen", uk: "бігати; кататися (на лижах, ковзанах)", r: "l5-s41", note: "du läufst, er läuft"},
+  {de: "Ski laufen", uk: "кататися на лижах", r: "l5-s41", note: "Ski читається «ші»"},
+  {de: "Schlittschuh laufen", uk: "кататися на ковзанах", r: "l5-s41"},
+  {de: "Eishockey spielen", uk: "грати в хокей", r: "l5-s41"},
+  {de: "kalt", uk: "холодний; холодно", r: "l5-s41", note: "Es ist kalt."},
+  {de: "Das macht Spaß.", uk: "Це весело. Це приносить задоволення.", r: "l5-s41"}
 ];
