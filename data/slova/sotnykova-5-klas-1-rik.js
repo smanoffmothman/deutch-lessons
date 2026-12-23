@@ -622,5 +622,19 @@
   {de: "die Idee, -n", uk: "ідея", r: "l5-s43", note: "Deine Idee ist super!"},
   {de: "besuchen", uk: "відвідувати", r: "l5-s43"},
   {de: "schwimmen gehen", uk: "іти плавати", r: "l5-s43"},
-  {de: "mitmachen", uk: "приєднатися, робити разом", r: "l5-s43", note: "Ich möchte mitmachen!"}
+  {de: "mitmachen", uk: "приєднатися, робити разом", r: "l5-s43", note: "Ich möchte mitmachen!"},
+  // ---- Lektion 6 · Stunde 46: Jahreszeiten ----
+  {de: "die Jahreszeit, -en", uk: "пора року", r: "l6-s46", note: "Das Jahr hat vier Jahreszeiten."},
+  {de: "die Lieblingsjahreszeit, -en", uk: "улюблена пора року", r: "l6-s46"},
+  {de: "die Wintermonate", uk: "зимові місяці", r: "l6-s46", note: "так само: die Frühlingsmonate, die Sommermonate, die Herbstmonate"},
+  {de: "nach", uk: "після", r: "l6-s46", note: "Nach Oktober kommt November."},
+  {de: "die Natur", uk: "природа", r: "l6-s46"},
+  {de: "der Baum, Bäume", uk: "дерево", r: "l6-s46"},
+  {de: "das Blatt, Blätter", uk: "листок", r: "l6-s46"},
+  {de: "die Blume, -n", uk: "квітка", r: "l6-s46"},
+  {de: "die Beere, -n", uk: "ягода", r: "l6-s46"},
+  {de: "der Pilz, -e", uk: "гриб", r: "l6-s46"},
+  {de: "sammeln", uk: "збирати", r: "l6-s46", note: "ich sammle, du sammelst, er sammelt"},
+  {de: "gern haben", uk: "любити", r: "l6-s46", note: "Besonders gern habe ich den Mai."},
+  {de: "Das stimmt.", uk: "Це так. Правда.", r: "l6-s46"}
 ];
