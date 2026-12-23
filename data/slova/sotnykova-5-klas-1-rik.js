@@ -652,5 +652,19 @@
   {de: "das Thermometer, -", uk: "термометр", r: "l6-s47"},
   {de: "zeigen", uk: "показувати", r: "l6-s47", note: "Das Thermometer zeigt plus 5 Grad."},
   {de: "der Grad", uk: "градус", r: "l6-s47", note: "plus 20 Grad, minus 5 Grad — у множині не змінюється"},
-  {de: "draußen", uk: "надворі", r: "l6-s47"}
+  {de: "draußen", uk: "надворі", r: "l6-s47"},
+  // ---- Lektion 6 · Stunde 48: Richtige Kleidung ----
+  {de: "der Mantel, Mäntel", uk: "пальто", r: "l6-s48"},
+  {de: "die Mütze, -n", uk: "шапка", r: "l6-s48"},
+  {de: "der Schal, -s", uk: "шарф", r: "l6-s48"},
+  {de: "der Handschuh, -e", uk: "рукавичка", r: "l6-s48", note: "die Hand + der Schuh"},
+  {de: "der Stiefel, -", uk: "чобіт", r: "l6-s48", note: "die Stiefel — чоботи"},
+  {de: "die Socke, -n", uk: "шкарпетка", r: "l6-s48"},
+  {de: "die Sandale, -n", uk: "сандаля", r: "l6-s48"},
+  {de: "die Shorts", uk: "шорти", r: "l6-s48", note: "множина: Die Shorts sind kurz."},
+  {de: "der Regen", uk: "дощ", r: "l6-s48"},
+  {de: "der Regenschirm, -e", uk: "парасолька", r: "l6-s48", note: "der Regen + der Schirm"},
+  {de: "mitnehmen", uk: "брати з собою", r: "l6-s48", note: "Ich nehme meinen Regenschirm mit."},
+  {de: "seinen", uk: "його, свій (для слів на der після tragen, haben…)", r: "l6-s48", note: "Er trägt seinen Mantel."},
+  {de: "ihren", uk: "її, свій (для слів на der після tragen, haben…)", r: "l6-s48", note: "Sie trägt ihren Mantel."}
 ];
