@@ -666,5 +666,19 @@
   {de: "der Regenschirm, -e", uk: "парасолька", r: "l6-s48", note: "der Regen + der Schirm"},
   {de: "mitnehmen", uk: "брати з собою", r: "l6-s48", note: "Ich nehme meinen Regenschirm mit."},
   {de: "seinen", uk: "його, свій (для слів на der після tragen, haben…)", r: "l6-s48", note: "Er trägt seinen Mantel."},
-  {de: "ihren", uk: "її, свій (для слів на der після tragen, haben…)", r: "l6-s48", note: "Sie trägt ihren Mantel."}
+  {de: "ihren", uk: "її, свій (для слів на der після tragen, haben…)", r: "l6-s48", note: "Sie trägt ihren Mantel."},
+  // ---- Lektion 6 · Stunde 49: Schöne Landschaften ----
+  {de: "die Landschaft, -en", uk: "ландшафт, краєвид", r: "l6-s49"},
+  {de: "der Berg, -e", uk: "гора", r: "l6-s49", note: "in die Berge — у гори"},
+  {de: "der Wald, Wälder", uk: "ліс", r: "l6-s49", note: "in den Wald — до лісу"},
+  {de: "die Wiese, -n", uk: "лука, галявина", r: "l6-s49"},
+  {de: "der See, -n", uk: "озеро", r: "l6-s49", note: "an den See — на озеро; не плутай з das Meer — море"},
+  {de: "die Steppe, -n", uk: "степ", r: "l6-s49"},
+  {de: "der Ausflug, Ausflüge", uk: "прогулянка, екскурсія, вилазка", r: "l6-s49", note: "einen Ausflug machen"},
+  {de: "der Naturpark, -s", uk: "природний парк", r: "l6-s49", note: "in den Naturpark"},
+  {de: "malerisch", uk: "мальовничий", r: "l6-s49"},
+  {de: "weit", uk: "широкий, безкраїй; далеко", r: "l6-s49"},
+  {de: "hoch", uk: "високий", r: "l6-s49", note: "Die Berge sind hoch."},
+  {de: "da", uk: "там", r: "l6-s49", note: "Da gibt es einen See."},
+  {de: "Wohin?", uk: "Куди?", r: "l6-s49", note: "in den Wald, an den See, ans Meer"}
 ];
