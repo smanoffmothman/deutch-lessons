@@ -561,5 +561,18 @@
   {de: "kochen", uk: "готувати їжу, куховарити", r: "l5-s39"},
   {de: "lachen", uk: "сміятися", r: "l5-s39"},
   {de: "chatten", uk: "листуватися в чаті", r: "l5-s39", note: "du chattest, er chattet"},
-  {de: "auf Platz 1", uk: "на першому місці", r: "l5-s39"}
+  {de: "auf Platz 1", uk: "на першому місці", r: "l5-s39"},
+  // ---- Lektion 5 · Stunde 40: Spielst du gern Fußball? ----
+  {de: "Fußball spielen", uk: "грати у футбол", r: "l5-s40"},
+  {de: "Tennis spielen", uk: "грати в теніс", r: "l5-s40"},
+  {de: "Basketball spielen", uk: "грати в баскетбол", r: "l5-s40"},
+  {de: "Volleyball spielen", uk: "грати у волейбол", r: "l5-s40"},
+  {de: "Gitarre spielen", uk: "грати на гітарі", r: "l5-s40"},
+  {de: "Klavier spielen", uk: "грати на піаніно", r: "l5-s40", note: "das Klavier — піаніно"},
+  {de: "das Spiel, -e", uk: "гра", r: "l5-s40"},
+  {de: "die Mannschaft, -en", uk: "команда", r: "l5-s40"},
+  {de: "trainieren", uk: "тренуватися", r: "l5-s40"},
+  {de: "der Chor, Chöre", uk: "хор", r: "l5-s40", note: "im Chor singen — співати в хорі"},
+  {de: "das Mädchen, -", uk: "дівчинка, дівчина", r: "l5-s40"},
+  {de: "der Junge, -n", uk: "хлопчик, хлопець", r: "l5-s40"}
 ];
