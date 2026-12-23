@@ -546,5 +546,20 @@
   {de: "das Interesse, -n", uk: "зацікавлення, інтерес", r: "l5-s38"},
   {de: "kommen aus", uk: "бути родом з", r: "l5-s38", note: "Ich komme aus der Ukraine."},
   {de: "der Brieffreund, -e", uk: "друг за листуванням", r: "l5-s38", note: "дівчинка — die Brieffreundin"},
-  {de: "Schreib mir!", uk: "Напиши мені!", r: "l5-s38"}
+  {de: "Schreib mir!", uk: "Напиши мені!", r: "l5-s38"},
+  // ---- Lektion 5 · Stunde 39: Hobbys und Interessen ----
+  {de: "das Hobby, -s", uk: "хобі, захоплення", r: "l5-s39", note: "Das ist mein Hobby."},
+  {de: "die Freizeit", uk: "вільний час, дозвілля", r: "l5-s39"},
+  {de: "in der Freizeit", uk: "у вільний час", r: "l5-s39", note: "In der Freizeit male ich."},
+  {de: "tanzen", uk: "танцювати", r: "l5-s39", note: "du tanzt, er tanzt"},
+  {de: "fotografieren", uk: "фотографувати", r: "l5-s39"},
+  {de: "das Foto, -s", uk: "фото, світлина", r: "l5-s39", note: "auf dem Foto — на фото"},
+  {de: "Musik hören", uk: "слухати музику", r: "l5-s39"},
+  {de: "Schach spielen", uk: "грати в шахи", r: "l5-s39"},
+  {de: "Computer spielen", uk: "грати в комп'ютерні ігри", r: "l5-s39"},
+  {de: "Sport machen", uk: "займатися спортом", r: "l5-s39"},
+  {de: "kochen", uk: "готувати їжу, куховарити", r: "l5-s39"},
+  {de: "lachen", uk: "сміятися", r: "l5-s39"},
+  {de: "chatten", uk: "листуватися в чаті", r: "l5-s39", note: "du chattest, er chattet"},
+  {de: "auf Platz 1", uk: "на першому місці", r: "l5-s39"}
 ];

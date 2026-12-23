@@ -567,7 +567,7 @@ const PIDRUCHNYKY = [
         { id: "l5-s36", label: "36", nazva: "Mein Lieblingsessen", storinky: "97–99", typ: "vpravy", gram: ["modalverben", "artikel-gebrauch"], opublikovano: 32 },
         { id: "l5-s37", label: "37", nazva: "Mein Haustier", storinky: "100–102", typ: "vpravy", gram: ["deklination-nomen"], opublikovano: 33 },
         { id: "l5-s38", label: "38", nazva: "Was magst du?", storinky: "103–105", typ: "vpravy", gram: ["possessivartikel"], opublikovano: 34 },
-        { id: "l5-s39", label: "39", nazva: "Hobbys und Interessen", storinky: "106–108", typ: "vpravy", gram: ["konjugation"] },
+        { id: "l5-s39", label: "39", nazva: "Hobbys und Interessen", storinky: "106–108", typ: "vpravy", gram: ["konjugation"], opublikovano: 35 },
         { id: "l5-s40", label: "40", nazva: "Spielst du gern Fußball?", storinky: "109–111", typ: "vpravy", gram: ["satzstellung-hauptsatz", "fragen"] },
         { id: "l5-s41", label: "41", nazva: "Der Winter macht Spaß", storinky: "112–113", typ: "vpravy", gram: ["konjugation"] },
         { id: "l5-s42", label: "42", nazva: "Ich mag den Sommer", storinky: "114–116", typ: "vpravy", gram: ["konjugation", "adverbien"] },
