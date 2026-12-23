@@ -516,5 +516,22 @@
   {de: "die Cola, -s", uk: "кола", r: "l5-s36"},
   {de: "gesund", uk: "здоровий, корисний", r: "l5-s36", note: "Obst ist gesund."},
   {de: "süß", uk: "солодкий", r: "l5-s36"},
-  {de: "schmecken", uk: "смакувати", r: "l5-s36", note: "Das schmeckt gut. — Це смачно."}
+  {de: "schmecken", uk: "смакувати", r: "l5-s36", note: "Das schmeckt gut. — Це смачно."},
+  // ---- Lektion 5 · Stunde 37: Mein Haustier ----
+  {de: "das Tier, -e", uk: "тварина", r: "l5-s37"},
+  {de: "die Katze, -n", uk: "кішка, кіт", r: "l5-s37"},
+  {de: "der Papagei, -en", uk: "папуга", r: "l5-s37"},
+  {de: "der Hamster, -", uk: "хом'як", r: "l5-s37"},
+  {de: "die Schildkröte, -n", uk: "черепаха", r: "l5-s37"},
+  {de: "der Fisch, -e", uk: "риба, рибка", r: "l5-s37"},
+  {de: "zu Hause", uk: "удома", r: "l5-s37", note: "Hast du ein Tier zu Hause?"},
+  {de: "springen", uk: "стрибати", r: "l5-s37"},
+  {de: "fliegen", uk: "літати", r: "l5-s37"},
+  {de: "schwimmen", uk: "плавати", r: "l5-s37"},
+  {de: "schlafen", uk: "спати", r: "l5-s37", note: "du schläfst, er schläft"},
+  {de: "bellen", uk: "гавкати", r: "l5-s37"},
+  {de: "miauen", uk: "нявкати", r: "l5-s37"},
+  {de: "lieb", uk: "милий, лагідний", r: "l5-s37"},
+  {de: "schnell", uk: "швидкий; швидко", r: "l5-s37"},
+  {de: "langsam", uk: "повільний; повільно", r: "l5-s37"}
 ];
