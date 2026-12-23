@@ -533,5 +533,18 @@
   {de: "miauen", uk: "нявкати", r: "l5-s37"},
   {de: "lieb", uk: "милий, лагідний", r: "l5-s37"},
   {de: "schnell", uk: "швидкий; швидко", r: "l5-s37"},
-  {de: "langsam", uk: "повільний; повільно", r: "l5-s37"}
+  {de: "langsam", uk: "повільний; повільно", r: "l5-s37"},
+  // ---- Lektion 5 · Stunde 38: Was magst du? ----
+  {de: "das Lieblingstier, -e", uk: "улюблена тварина", r: "l5-s38"},
+  {de: "das Lieblingsbuch, Lieblingsbücher", uk: "улюблена книжка", r: "l5-s38"},
+  {de: "der Lieblingsname, -n", uk: "улюблене ім'я", r: "l5-s38"},
+  {de: "das Pferd, -e", uk: "кінь", r: "l5-s38"},
+  {de: "essen", uk: "їсти", r: "l5-s38", note: "du isst, er isst"},
+  {de: "über", uk: "про", r: "l5-s38", note: "ein Buch über Tiere — книжка про тварин"},
+  {de: "das Interview, -s", uk: "інтерв'ю", r: "l5-s38", note: "ein Interview machen"},
+  {de: "der Steckbrief, -e", uk: "анкета, коротка розповідь про себе", r: "l5-s38"},
+  {de: "das Interesse, -n", uk: "зацікавлення, інтерес", r: "l5-s38"},
+  {de: "kommen aus", uk: "бути родом з", r: "l5-s38", note: "Ich komme aus der Ukraine."},
+  {de: "der Brieffreund, -e", uk: "друг за листуванням", r: "l5-s38", note: "дівчинка — die Brieffreundin"},
+  {de: "Schreib mir!", uk: "Напиши мені!", r: "l5-s38"}
 ];
