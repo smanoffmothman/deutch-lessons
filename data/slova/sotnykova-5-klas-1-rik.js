@@ -497,5 +497,24 @@
   {de: "kurz", uk: "короткий", r: "l5-s35"},
   {de: "lang", uk: "довгий", r: "l5-s35"},
   {de: "bequem", uk: "зручний", r: "l5-s35"},
-  {de: "besonders gern", uk: "особливо охоче", r: "l5-s35", note: "Besonders gern trage ich Jeans."}
+  {de: "besonders gern", uk: "особливо охоче", r: "l5-s35", note: "Besonders gern trage ich Jeans."},
+  // ---- Lektion 5 · Stunde 36: Mein Lieblingsessen ----
+  {de: "das Essen", uk: "їжа", r: "l5-s36"},
+  {de: "das Lieblingsessen", uk: "улюблена їжа, улюблена страва", r: "l5-s36"},
+  {de: "mögen", uk: "любити, подобатися", r: "l5-s36", note: "ich mag, du magst, er mag"},
+  {de: "das Obst", uk: "фрукти", r: "l5-s36", note: "лише в однині: Obst ist gesund."},
+  {de: "die Birne, -n", uk: "груша", r: "l5-s36"},
+  {de: "die Mandarine, -n", uk: "мандарин", r: "l5-s36"},
+  {de: "die Orange, -n", uk: "апельсин", r: "l5-s36", note: "у підручнику — die Apfelsine"},
+  {de: "die Pizza, -s", uk: "піца", r: "l5-s36"},
+  {de: "der Hamburger, -", uk: "гамбургер", r: "l5-s36"},
+  {de: "der Salat, -e", uk: "салат", r: "l5-s36"},
+  {de: "die Suppe, -n", uk: "суп", r: "l5-s36"},
+  {de: "das Eis", uk: "морозиво", r: "l5-s36"},
+  {de: "der Keks, -e", uk: "печиво", r: "l5-s36"},
+  {de: "die Limo, -s", uk: "лимонад", r: "l5-s36", note: "повна назва — die Limonade"},
+  {de: "die Cola, -s", uk: "кола", r: "l5-s36"},
+  {de: "gesund", uk: "здоровий, корисний", r: "l5-s36", note: "Obst ist gesund."},
+  {de: "süß", uk: "солодкий", r: "l5-s36"},
+  {de: "schmecken", uk: "смакувати", r: "l5-s36", note: "Das schmeckt gut. — Це смачно."}
 ];
