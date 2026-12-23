@@ -563,7 +563,7 @@ const PIDRUCHNYKY = [
         { id: "l4-kann", label: "", nazva: "Wie ich das kann", storinky: "93", typ: "bez-storinky" }
       ] },
       { id: "l5", label: "5", nazva: "Alles, was ich mag", storinky: "94–123", dity: [
-        { id: "l5-s35", label: "35", nazva: "Meine Lieblingskleidung", storinky: "94–96", typ: "vpravy", gram: ["konjugation"] },
+        { id: "l5-s35", label: "35", nazva: "Meine Lieblingskleidung", storinky: "94–96", typ: "vpravy", gram: ["konjugation"], opublikovano: 31 },
         { id: "l5-s36", label: "36", nazva: "Mein Lieblingsessen", storinky: "97–99", typ: "vpravy", gram: ["modalverben", "artikel-gebrauch"] },
         { id: "l5-s37", label: "37", nazva: "Mein Haustier", storinky: "100–102", typ: "vpravy", gram: ["deklination-nomen"] },
         { id: "l5-s38", label: "38", nazva: "Was magst du?", storinky: "103–105", typ: "vpravy", gram: ["possessivartikel"] },
