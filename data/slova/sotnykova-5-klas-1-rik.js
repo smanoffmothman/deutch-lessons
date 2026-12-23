@@ -710,5 +710,23 @@
   {de: "böse", uk: "злий", r: "l6-s51"},
   {de: "gefährlich", uk: "небезпечний", r: "l6-s51"},
   {de: "Ich meine, …", uk: "Я вважаю, що…", r: "l6-s51", note: "Ich meine, der Igel ist nett."},
-  {de: "in der Nähe", uk: "поблизу", r: "l6-s51"}
+  {de: "in der Nähe", uk: "поблизу", r: "l6-s51"},
+  // ---- Lektion 6 · Stunde 52: Wildtiere ----
+  {de: "das Wildtier, -e", uk: "дика тварина", r: "l6-s52"},
+  {de: "der Löwe, -n", uk: "лев", r: "l6-s52"},
+  {de: "der Tiger, -", uk: "тигр", r: "l6-s52"},
+  {de: "der Elefant, -en", uk: "слон", r: "l6-s52"},
+  {de: "die Giraffe, -n", uk: "жирафа", r: "l6-s52"},
+  {de: "der Affe, -n", uk: "мавпа", r: "l6-s52"},
+  {de: "das Zebra, -s", uk: "зебра", r: "l6-s52"},
+  {de: "das Krokodil, -e", uk: "крокодил", r: "l6-s52"},
+  {de: "das Känguru, -s", uk: "кенгуру", r: "l6-s52"},
+  {de: "der Koala, -s", uk: "коала", r: "l6-s52"},
+  {de: "fressen", uk: "їсти (про тварин)", r: "l6-s52", note: "du frisst, er frisst — про людей кажемо essen"},
+  {de: "das Fleisch", uk: "м'ясо", r: "l6-s52"},
+  {de: "das Gras", uk: "трава", r: "l6-s52"},
+  {de: "komisch", uk: "кумедний, чудний", r: "l6-s52"},
+  {de: "Afrika", uk: "Африка", r: "l6-s52", note: "in Afrika — в Африці; так само: in Europa, in Amerika"},
+  {de: "Asien", uk: "Азія", r: "l6-s52", note: "in Asien — в Азії"},
+  {de: "Australien", uk: "Австралія", r: "l6-s52", note: "in Australien — в Австралії"}
 ];
