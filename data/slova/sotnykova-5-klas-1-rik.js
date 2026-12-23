@@ -636,5 +636,21 @@
   {de: "der Pilz, -e", uk: "гриб", r: "l6-s46"},
   {de: "sammeln", uk: "збирати", r: "l6-s46", note: "ich sammle, du sammelst, er sammelt"},
   {de: "gern haben", uk: "любити", r: "l6-s46", note: "Besonders gern habe ich den Mai."},
-  {de: "Das stimmt.", uk: "Це так. Правда.", r: "l6-s46"}
+  {de: "Das stimmt.", uk: "Це так. Правда.", r: "l6-s46"},
+  // ---- Lektion 6 · Stunde 47: Das Wetter ----
+  {de: "das Wetter", uk: "погода", r: "l6-s47", note: "Wie ist das Wetter? — Яка погода?"},
+  {de: "sonnig", uk: "сонячний; сонячно", r: "l6-s47", note: "Es ist sonnig."},
+  {de: "wolkig", uk: "хмарний; хмарно", r: "l6-s47", note: "Es ist wolkig."},
+  {de: "windig", uk: "вітряний; вітряно", r: "l6-s47", note: "Es ist windig."},
+  {de: "Es regnet.", uk: "Іде дощ.", r: "l6-s47", note: "regnen — дощити"},
+  {de: "Es schneit.", uk: "Іде сніг.", r: "l6-s47", note: "schneien — сніжити"},
+  {de: "Es taut.", uk: "Тане. Відлига.", r: "l6-s47"},
+  {de: "Die Sonne scheint.", uk: "Світить сонце.", r: "l6-s47"},
+  {de: "schlecht", uk: "поганий; погано", r: "l6-s47"},
+  {de: "nicht besonders gut", uk: "не дуже добрий; не дуже добре", r: "l6-s47"},
+  {de: "meistens", uk: "здебільшого, зазвичай", r: "l6-s47", note: "Im Sommer ist es meistens warm."},
+  {de: "das Thermometer, -", uk: "термометр", r: "l6-s47"},
+  {de: "zeigen", uk: "показувати", r: "l6-s47", note: "Das Thermometer zeigt plus 5 Grad."},
+  {de: "der Grad", uk: "градус", r: "l6-s47", note: "plus 20 Grad, minus 5 Grad — у множині не змінюється"},
+  {de: "draußen", uk: "надворі", r: "l6-s47"}
 ];
