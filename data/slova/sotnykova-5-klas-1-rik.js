@@ -728,5 +728,19 @@
   {de: "komisch", uk: "кумедний, чудний", r: "l6-s52"},
   {de: "Afrika", uk: "Африка", r: "l6-s52", note: "in Afrika — в Африці; так само: in Europa, in Amerika"},
   {de: "Asien", uk: "Азія", r: "l6-s52", note: "in Asien — в Азії"},
-  {de: "Australien", uk: "Австралія", r: "l6-s52", note: "in Australien — в Австралії"}
+  {de: "Australien", uk: "Австралія", r: "l6-s52", note: "in Australien — в Австралії"},
+  // ---- Lektion 6 · Stunde 53: Liebe Tiere ----
+  {de: "der Meter, -", uk: "метр", r: "l6-s53", note: "fünf Meter groß, vier Meter lang"},
+  {de: "der Zentimeter, -", uk: "сантиметр", r: "l6-s53"},
+  {de: "das Kilo, -s", uk: "кілограм", r: "l6-s53", note: "після числа не змінюється: zwei Kilo"},
+  {de: "wiegen", uk: "важити", r: "l6-s53", note: "ich wiege, du wiegst, er wiegt"},
+  {de: "Wie groß?", uk: "Якого зросту? Який завбільшки?", r: "l6-s53"},
+  {de: "Wie viel?", uk: "Скільки?", r: "l6-s53", note: "Wie viel wiegt der Elefant?"},
+  {de: "bis", uk: "до", r: "l6-s53", note: "vier bis fünf Meter — від чотирьох до п'яти метрів"},
+  {de: "tausend", uk: "тисяча", r: "l6-s53", note: "fünftausend — 5000"},
+  {de: "leicht", uk: "легкий", r: "l6-s53"},
+  {de: "füttern", uk: "годувати (тварин)", r: "l6-s53", note: "ich füttere, du fütterst"},
+  {de: "das Futter", uk: "корм", r: "l6-s53"},
+  {de: "die Hilfe", uk: "допомога", r: "l6-s53", note: "Die Tiere brauchen unsere Hilfe."},
+  {de: "der Zirkus, -se", uk: "цирк", r: "l6-s53", note: "im Zirkus — у цирку"}
 ];
