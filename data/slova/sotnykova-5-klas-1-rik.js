@@ -692,5 +692,23 @@
   {de: "die Luft", uk: "повітря", r: "l6-s50"},
   {de: "frisch", uk: "свіжий", r: "l6-s50"},
   {de: "leise", uk: "тихий; тихо", r: "l6-s50"},
-  {de: "laut", uk: "голосний; голосно", r: "l6-s50"}
+  {de: "laut", uk: "голосний; голосно", r: "l6-s50"},
+  // ---- Lektion 6 · Stunde 51: Unsere Tierwelt ----
+  {de: "der Igel, -", uk: "їжак", r: "l6-s51"},
+  {de: "der Fuchs, Füchse", uk: "лисиця, лис", r: "l6-s51"},
+  {de: "der Hase, -n", uk: "заєць", r: "l6-s51"},
+  {de: "der Wolf, Wölfe", uk: "вовк", r: "l6-s51"},
+  {de: "der Bär, -en", uk: "ведмідь", r: "l6-s51"},
+  {de: "die Maus, Mäuse", uk: "миша", r: "l6-s51"},
+  {de: "das Eichhörnchen, -", uk: "білка", r: "l6-s51", note: "усі слова на -chen — das"},
+  {de: "der Frosch, Frösche", uk: "жаба", r: "l6-s51"},
+  {de: "der Delfin, -e", uk: "дельфін", r: "l6-s51"},
+  {de: "der Zoo, -s", uk: "зоопарк", r: "l6-s51", note: "im Zoo — у зоопарку"},
+  {de: "das Ohr, -en", uk: "вухо", r: "l6-s51"},
+  {de: "klettern", uk: "лазити, дертися", r: "l6-s51", note: "Das Eichhörnchen klettert gern."},
+  {de: "stark", uk: "сильний", r: "l6-s51"},
+  {de: "böse", uk: "злий", r: "l6-s51"},
+  {de: "gefährlich", uk: "небезпечний", r: "l6-s51"},
+  {de: "Ich meine, …", uk: "Я вважаю, що…", r: "l6-s51", note: "Ich meine, der Igel ist nett."},
+  {de: "in der Nähe", uk: "поблизу", r: "l6-s51"}
 ];

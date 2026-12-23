@@ -581,7 +581,7 @@ const PIDRUCHNYKY = [
         { id: "l6-s48", label: "48", nazva: "Richtige Kleidung", storinky: "129–130", typ: "vpravy", gram: ["possessivartikel"], opublikovano: 43 },
         { id: "l6-s49", label: "49", nazva: "Schöne Landschaften", storinky: "131–133", typ: "vpravy", gram: ["deklination-nomen"], opublikovano: 44 },
         { id: "l6-s50", label: "50", nazva: "Im Wald", storinky: "134–135", typ: "vpravy", gram: ["fragen"], opublikovano: 45 },
-        { id: "l6-s51", label: "51", nazva: "Unsere Tierwelt", storinky: "136–138", typ: "vpravy", gram: ["deklination-nomen"] },
+        { id: "l6-s51", label: "51", nazva: "Unsere Tierwelt", storinky: "136–138", typ: "vpravy", gram: ["deklination-nomen"], opublikovano: 46 },
         { id: "l6-s52", label: "52", nazva: "Wildtiere", storinky: "139–140", typ: "vpravy" },
         { id: "l6-s53", label: "53", nazva: "Liebe Tiere", storinky: "141–142", typ: "vpravy" },
         { id: "l6-s54", label: "54", nazva: "Die Natur und wir", storinky: "143–145", typ: "vpravy", gram: ["konjugation"] },
