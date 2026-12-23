@@ -742,5 +742,19 @@
   {de: "füttern", uk: "годувати (тварин)", r: "l6-s53", note: "ich füttere, du fütterst"},
   {de: "das Futter", uk: "корм", r: "l6-s53"},
   {de: "die Hilfe", uk: "допомога", r: "l6-s53", note: "Die Tiere brauchen unsere Hilfe."},
-  {de: "der Zirkus, -se", uk: "цирк", r: "l6-s53", note: "im Zirkus — у цирку"}
+  {de: "der Zirkus, -se", uk: "цирк", r: "l6-s53", note: "im Zirkus — у цирку"},
+  // ---- Lektion 6 · Stunde 54: Die Natur und wir ----
+  {de: "schützen", uk: "захищати, берегти", r: "l6-s54", note: "du schützt, er schützt"},
+  {de: "der Naturschutz", uk: "охорона природи", r: "l6-s54"},
+  {de: "pflanzen", uk: "садити", r: "l6-s54", note: "du pflanzt, er pflanzt"},
+  {de: "helfen", uk: "допомагати", r: "l6-s54", note: "du hilfst, er hilft; der Natur helfen — допомагати природі"},
+  {de: "das Vogelhaus, Vogelhäuser", uk: "годівничка, будиночок для птахів", r: "l6-s54", note: "у підручнику — die Krippe"},
+  {de: "sauber", uk: "чистий", r: "l6-s54"},
+  {de: "sauber machen", uk: "прибирати, чистити", r: "l6-s54", note: "Wir machen den Park sauber."},
+  {de: "der Müll", uk: "сміття", r: "l6-s54", note: "Müll sammeln — збирати сміття"},
+  {de: "zu Fuß gehen", uk: "ходити пішки", r: "l6-s54", note: "Ich gehe viel zu Fuß."},
+  {de: "das Projekt, -e", uk: "проєкт", r: "l6-s54"},
+  {de: "organisieren", uk: "організовувати", r: "l6-s54"},
+  {de: "wichtig", uk: "важливий", r: "l6-s54"},
+  {de: "dann", uk: "тоді, потім", r: "l6-s54"}
 ];
