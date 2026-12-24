@@ -769,5 +769,20 @@
   {de: "der Schulgarten, Schulgärten", uk: "шкільний сад", r: "l6-s55"},
   {de: "die Aktion, -en", uk: "акція, захід", r: "l6-s55"},
   {de: "Gerne!", uk: "Охоче! Залюбки!", r: "l6-s55"},
-  {de: "Bis morgen!", uk: "До завтра!", r: "l6-s55"}
+  {de: "Bis morgen!", uk: "До завтра!", r: "l6-s55"},
+  // ---- Lektion 7 · Stunde 58: Wo leben sie? ----
+  {de: "das Land, Länder", uk: "країна", r: "l7-s58"},
+  {de: "Österreich", uk: "Австрія", r: "l7-s58", note: "in Österreich, aus Österreich"},
+  {de: "die Schweiz", uk: "Швейцарія", r: "l7-s58", note: "in der Schweiz, aus der Schweiz"},
+  {de: "Frankreich", uk: "Франція", r: "l7-s58", note: "in Frankreich, aus Frankreich"},
+  {de: "England", uk: "Англія", r: "l7-s58", note: "in England, aus England"},
+  {de: "Polen", uk: "Польща", r: "l7-s58", note: "in Polen, aus Polen"},
+  {de: "die USA", uk: "США", r: "l7-s58", note: "множина: in den USA, aus den USA"},
+  {de: "Europa", uk: "Європа", r: "l7-s58", note: "in Europa"},
+  {de: "der Mensch, -en", uk: "людина", r: "l7-s58"},
+  {de: "Woher?", uk: "Звідки?", r: "l7-s58", note: "Woher kommst du? — Aus der Ukraine."},
+  {de: "ich war", uk: "я був, я була", r: "l7-s58", note: "du warst, er war, Sie waren"},
+  {de: "noch nicht", uk: "ще ні", r: "l7-s58", note: "In den USA war ich noch nicht."},
+  {de: "der Mann, Männer", uk: "чоловік", r: "l7-s58", note: "mein Mann — мій чоловік"},
+  {de: "der Fotograf, -en", uk: "фотограф", r: "l7-s58", note: "die Fotografin — фотографка"}
 ];

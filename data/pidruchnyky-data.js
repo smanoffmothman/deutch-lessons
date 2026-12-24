@@ -590,7 +590,7 @@ const PIDRUCHNYKY = [
         { id: "l6-kann", label: "", nazva: "Wie ich das kann", storinky: "151", typ: "bez-storinky" }
       ] },
       { id: "l7", label: "7", nazva: "Deutschland und die Ukraine", storinky: "152–171", dity: [
-        { id: "l7-s58", label: "58", nazva: "Wo leben sie?", storinky: "152–153", typ: "vpravy", gram: ["artikel-gebrauch"] },
+        { id: "l7-s58", label: "58", nazva: "Wo leben sie?", storinky: "152–153", typ: "vpravy", gram: ["artikel-gebrauch"], opublikovano: 52 },
         { id: "l7-s59", label: "59", nazva: "Die Bundesrepublik Deutschland", storinky: "154–155", typ: "vpravy", gram: ["imperativ"] },
         { id: "l7-s60", label: "60", nazva: "Die Ukraine — mein Heimatland", storinky: "156–157", typ: "vpravy", gram: ["fragen"] },
         { id: "l7-s61", label: "61", nazva: "Im Heimatort", storinky: "158–160", typ: "vpravy", gram: ["praep-akkusativ"] },
