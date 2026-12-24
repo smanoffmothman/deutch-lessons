@@ -586,7 +586,7 @@ const PIDRUCHNYKY = [
         { id: "l6-s53", label: "53", nazva: "Liebe Tiere", storinky: "141–142", typ: "vpravy", opublikovano: 48 },
         { id: "l6-s54", label: "54", nazva: "Die Natur und wir", storinky: "143–145", typ: "vpravy", gram: ["konjugation"], opublikovano: 49 },
         { id: "l6-s55", label: "55", nazva: "Schützen wir unsere Natur!", storinky: "146–147", typ: "vpravy", gram: ["imperativ"], opublikovano: 50 },
-        { id: "l6-wdh", label: "56–57", nazva: "Wiederholung", storinky: "148–150", typ: "povtorennya", gram: ["imperativ", "deklination-nomen", "possessivartikel"] },
+        { id: "l6-wdh", label: "56–57", nazva: "Wiederholung", storinky: "148–150", typ: "povtorennya", gram: ["imperativ", "deklination-nomen", "possessivartikel"], opublikovano: 51 },
         { id: "l6-kann", label: "", nazva: "Wie ich das kann", storinky: "151", typ: "bez-storinky" }
       ] },
       { id: "l7", label: "7", nazva: "Deutschland und die Ukraine", storinky: "152–171", dity: [
