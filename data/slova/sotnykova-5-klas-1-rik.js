@@ -756,5 +756,18 @@
   {de: "das Projekt, -e", uk: "проєкт", r: "l6-s54"},
   {de: "organisieren", uk: "організовувати", r: "l6-s54"},
   {de: "wichtig", uk: "важливий", r: "l6-s54"},
-  {de: "dann", uk: "тоді, потім", r: "l6-s54"}
+  {de: "dann", uk: "тоді, потім", r: "l6-s54"},
+  // ---- Lektion 6 · Stunde 55: Schützen wir unsere Natur! ----
+  {de: "der Tipp, -s", uk: "порада", r: "l6-s55"},
+  {de: "die Person, -en", uk: "особа, людина", r: "l6-s55", note: "für eine Person — для однієї людини; für viele Personen — для багатьох"},
+  {de: "Schützt die Natur!", uk: "Бережіть природу!", r: "l6-s55", note: "наказ для ihr: ihr schützt → Schützt!"},
+  {de: "Seid leise!", uk: "Будьте тихо!", r: "l6-s55", note: "одній людині: Sei leise!"},
+  {de: "werfen", uk: "кидати", r: "l6-s55", note: "du wirfst, er wirft; Wirf! — Werft!"},
+  {de: "sagen", uk: "казати, говорити", r: "l6-s55"},
+  {de: "ein Foto machen", uk: "фотографувати, робити фото", r: "l6-s55", note: "Macht viele Fotos!"},
+  {de: "die Fotoausstellung, -en", uk: "фотовиставка", r: "l6-s55"},
+  {de: "der Schulgarten, Schulgärten", uk: "шкільний сад", r: "l6-s55"},
+  {de: "die Aktion, -en", uk: "акція, захід", r: "l6-s55"},
+  {de: "Gerne!", uk: "Охоче! Залюбки!", r: "l6-s55"},
+  {de: "Bis morgen!", uk: "До завтра!", r: "l6-s55"}
 ];
