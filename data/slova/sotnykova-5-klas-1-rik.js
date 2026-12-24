@@ -784,5 +784,21 @@
   {de: "ich war", uk: "я був, я була", r: "l7-s58", note: "du warst, er war, Sie waren"},
   {de: "noch nicht", uk: "ще ні", r: "l7-s58", note: "In den USA war ich noch nicht."},
   {de: "der Mann, Männer", uk: "чоловік", r: "l7-s58", note: "mein Mann — мій чоловік"},
-  {de: "der Fotograf, -en", uk: "фотограф", r: "l7-s58", note: "die Fotografin — фотографка"}
+  {de: "der Fotograf, -en", uk: "фотограф", r: "l7-s58", note: "die Fotografin — фотографка"},
+  // ---- Lektion 7 · Stunde 59: Die Bundesrepublik Deutschland ----
+  {de: "die Bundesrepublik", uk: "федеративна республіка", r: "l7-s59", note: "die Bundesrepublik Deutschland — офіційна назва Німеччини"},
+  {de: "die Hauptstadt, Hauptstädte", uk: "столиця", r: "l7-s59", note: "Die Hauptstadt Deutschlands heißt Berlin."},
+  {de: "das Nachbarland, Nachbarländer", uk: "сусідня країна", r: "l7-s59"},
+  {de: "der Einwohner, -", uk: "мешканець", r: "l7-s59"},
+  {de: "die Million, -en", uk: "мільйон", r: "l7-s59", note: "über 83 Millionen — понад 83 мільйони"},
+  {de: "die Sprache, -n", uk: "мова", r: "l7-s59"},
+  {de: "die Flagge, -n", uk: "прапор", r: "l7-s59"},
+  {de: "gold", uk: "золотий", r: "l7-s59", note: "Schwarz-Rot-Gold — кольори німецького прапора"},
+  {de: "die Nordsee", uk: "Північне море", r: "l7-s59", note: "die See — море; der See — озеро"},
+  {de: "die Ostsee", uk: "Балтійське море", r: "l7-s59"},
+  {de: "im Norden", uk: "на півночі", r: "l7-s59"},
+  {de: "im Süden", uk: "на півдні", r: "l7-s59"},
+  {de: "das Quiz", uk: "вікторина", r: "l7-s59"},
+  {de: "Sagen Sie bitte!", uk: "Скажіть, будь ласка!", r: "l7-s59"},
+  {de: "Entschuldigen Sie bitte!", uk: "Перепрошую! Вибачте, будь ласка!", r: "l7-s59"}
 ];
