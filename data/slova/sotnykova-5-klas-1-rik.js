@@ -817,5 +817,22 @@
   {de: "im Westen", uk: "на заході", r: "l7-s60"},
   {de: "im Osten", uk: "на сході", r: "l7-s60"},
   {de: "Welche?", uk: "Яка? Які?", r: "l7-s60", note: "Welche Sprache sprechen die Ukrainer?"},
-  {de: "Wie viele?", uk: "Скільки?", r: "l7-s60", note: "Wie viele Nachbarländer hat die Ukraine?"}
+  {de: "Wie viele?", uk: "Скільки?", r: "l7-s60", note: "Wie viele Nachbarländer hat die Ukraine?"},
+  // ---- Lektion 7 · Stunde 61: Im Heimatort ----
+  {de: "der Heimatort, -e", uk: "рідне місто чи село", r: "l7-s61"},
+  {de: "das Museum, Museen", uk: "музей", r: "l7-s61"},
+  {de: "das Theater, -", uk: "театр", r: "l7-s61"},
+  {de: "das Kino, -s", uk: "кінотеатр", r: "l7-s61"},
+  {de: "die Kirche, -n", uk: "церква", r: "l7-s61"},
+  {de: "das Denkmal, Denkmäler", uk: "пам'ятник", r: "l7-s61"},
+  {de: "der Laden, Läden", uk: "крамниця, магазин", r: "l7-s61"},
+  {de: "das Stadion, Stadien", uk: "стадіон", r: "l7-s61"},
+  {de: "die Universität, -en", uk: "університет", r: "l7-s61"},
+  {de: "die Fabrik, -en", uk: "фабрика, завод", r: "l7-s61"},
+  {de: "die Farm, -en", uk: "ферма", r: "l7-s61"},
+  {de: "durch", uk: "через, крізь", r: "l7-s61", note: "durch den Park — через парк"},
+  {de: "um … herum", uk: "навколо", r: "l7-s61", note: "um den Park herum — навколо парку"},
+  {de: "um die Ecke", uk: "за рогом", r: "l7-s61"},
+  {de: "bleiben", uk: "залишатися", r: "l7-s61", note: "Wir bleiben bis fünf Uhr."},
+  {de: "spazieren gehen", uk: "гуляти, прогулюватися", r: "l7-s61", note: "Opa geht durch den Wald spazieren."}
 ];
