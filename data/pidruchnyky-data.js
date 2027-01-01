@@ -593,7 +593,7 @@ const PIDRUCHNYKY = [
         { id: "l7-s58", label: "58", nazva: "Wo leben sie?", storinky: "152–153", typ: "vpravy", gram: ["artikel-gebrauch"], opublikovano: 52 },
         { id: "l7-s59", label: "59", nazva: "Die Bundesrepublik Deutschland", storinky: "154–155", typ: "vpravy", gram: ["imperativ"], opublikovano: 53 },
         { id: "l7-s60", label: "60", nazva: "Die Ukraine — mein Heimatland", storinky: "156–157", typ: "vpravy", gram: ["fragen"], opublikovano: 54 },
-        { id: "l7-s61", label: "61", nazva: "Im Heimatort", storinky: "158–160", typ: "vpravy", gram: ["praep-akkusativ"] },
+        { id: "l7-s61", label: "61", nazva: "Im Heimatort", storinky: "158–160", typ: "vpravy", gram: ["praep-akkusativ"], opublikovano: 55 },
         { id: "l7-s62", label: "62", nazva: "Die Hauptstadt Deutschlands", storinky: "161–163", typ: "vpravy" },
         { id: "l7-s63", label: "63", nazva: "Unsere Hauptstadt", storinky: "164–165", typ: "vpravy", gram: ["imperativ"] },
         { id: "l7-s64", label: "64", nazva: "Die Reise durch die Ukraine", storinky: "166–167", typ: "vpravy", gram: ["modalverben"] },
