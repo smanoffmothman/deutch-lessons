@@ -800,5 +800,22 @@
   {de: "im Süden", uk: "на півдні", r: "l7-s59"},
   {de: "das Quiz", uk: "вікторина", r: "l7-s59"},
   {de: "Sagen Sie bitte!", uk: "Скажіть, будь ласка!", r: "l7-s59"},
-  {de: "Entschuldigen Sie bitte!", uk: "Перепрошую! Вибачте, будь ласка!", r: "l7-s59"}
+  {de: "Entschuldigen Sie bitte!", uk: "Перепрошую! Вибачте, будь ласка!", r: "l7-s59"},
+  // ---- Lektion 7 · Stunde 60: Die Ukraine — mein Heimatland ----
+  {de: "das Heimatland", uk: "батьківщина, рідна країна", r: "l7-s60", note: "Die Ukraine ist mein Heimatland."},
+  {de: "Kyjiw", uk: "Київ", r: "l7-s60", note: "так пишемо німецькою за українською вимовою; стара назва Kiew — з російської"},
+  {de: "der Ukrainer, -", uk: "українець", r: "l7-s60", note: "die Ukrainerin — українка"},
+  {de: "Ungarn", uk: "Угорщина", r: "l7-s60"},
+  {de: "Rumänien", uk: "Румунія", r: "l7-s60"},
+  {de: "die Slowakei", uk: "Словаччина", r: "l7-s60", note: "in der Slowakei"},
+  {de: "Moldau", uk: "Молдова", r: "l7-s60"},
+  {de: "Belarus", uk: "Білорусь", r: "l7-s60"},
+  {de: "Russland", uk: "Росія", r: "l7-s60"},
+  {de: "das Schwarze Meer", uk: "Чорне море", r: "l7-s60"},
+  {de: "das Asowsche Meer", uk: "Азовське море", r: "l7-s60"},
+  {de: "die Karpaten", uk: "Карпати", r: "l7-s60", note: "множина: Die Karpaten liegen im Westen."},
+  {de: "im Westen", uk: "на заході", r: "l7-s60"},
+  {de: "im Osten", uk: "на сході", r: "l7-s60"},
+  {de: "Welche?", uk: "Яка? Які?", r: "l7-s60", note: "Welche Sprache sprechen die Ukrainer?"},
+  {de: "Wie viele?", uk: "Скільки?", r: "l7-s60", note: "Wie viele Nachbarländer hat die Ukraine?"}
 ];
