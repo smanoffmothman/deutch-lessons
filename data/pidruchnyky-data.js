@@ -597,7 +597,7 @@ const PIDRUCHNYKY = [
         { id: "l7-s62", label: "62", nazva: "Die Hauptstadt Deutschlands", storinky: "161–163", typ: "vpravy", opublikovano: 56 },
         { id: "l7-s63", label: "63", nazva: "Unsere Hauptstadt", storinky: "164–165", typ: "vpravy", gram: ["imperativ"], opublikovano: 57 },
         { id: "l7-s64", label: "64", nazva: "Die Reise durch die Ukraine", storinky: "166–167", typ: "vpravy", gram: ["modalverben"], opublikovano: 58 },
-        { id: "l7-wdh", label: "65–66", nazva: "Wiederholung", storinky: "168–170", typ: "povtorennya", gram: ["praep-akkusativ", "imperativ", "modalverben"] },
+        { id: "l7-wdh", label: "65–66", nazva: "Wiederholung", storinky: "168–170", typ: "povtorennya", gram: ["praep-akkusativ", "imperativ", "modalverben"], opublikovano: 59 },
         { id: "l7-kann", label: "", nazva: "Wie ich das kann", storinky: "171", typ: "bez-storinky" }
       ] },
       { id: "anhang", label: "", nazva: "Anhang", storinky: "172–191", dity: [
