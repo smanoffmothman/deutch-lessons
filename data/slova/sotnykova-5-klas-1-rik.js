@@ -803,7 +803,7 @@
   {de: "Entschuldigen Sie bitte!", uk: "Перепрошую! Вибачте, будь ласка!", r: "l7-s59"},
   // ---- Lektion 7 · Stunde 60: Die Ukraine — mein Heimatland ----
   {de: "das Heimatland", uk: "батьківщина, рідна країна", r: "l7-s60", note: "Die Ukraine ist mein Heimatland."},
-  {de: "Kyjiw", uk: "Київ", r: "l7-s60", note: "так пишемо німецькою за українською вимовою; стара назва Kiew — з російської"},
+  {de: "Kyjiw", uk: "Київ", r: "l7-s60", note: "Kyjiw ist die Hauptstadt der Ukraine."},
   {de: "der Ukrainer, -", uk: "українець", r: "l7-s60", note: "die Ukrainerin — українка"},
   {de: "Ungarn", uk: "Угорщина", r: "l7-s60"},
   {de: "Rumänien", uk: "Румунія", r: "l7-s60"},
