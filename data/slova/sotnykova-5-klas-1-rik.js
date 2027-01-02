@@ -851,5 +851,18 @@
   {de: "der Reichstag", uk: "Райхстаг", r: "l7-s62", note: "будівля парламенту Німеччини"},
   {de: "der Fernsehturm", uk: "телевежа", r: "l7-s62", note: "der Berliner Fernsehturm — 368 метрів"},
   {de: "der Alexanderplatz", uk: "Александерплац", r: "l7-s62", note: "площа в центрі Берліна"},
-  {de: "der Tiergarten", uk: "Тірґартен", r: "l7-s62", note: "великий парк у центрі Берліна; поруч — зоопарк"}
+  {de: "der Tiergarten", uk: "Тірґартен", r: "l7-s62", note: "великий парк у центрі Берліна; поруч — зоопарк"},
+  // ---- Lektion 7 · Stunde 63: Unsere Hauptstadt ----
+  {de: "die Stadtmitte", uk: "центр міста", r: "l7-s63", note: "die Stadt + die Mitte"},
+  {de: "die Hauptstraße, -n", uk: "головна вулиця", r: "l7-s63"},
+  {de: "der Chreschtschatyk", uk: "Хрещатик", r: "l7-s63", note: "головна вулиця Києва"},
+  {de: "die Kathedrale, -n", uk: "собор", r: "l7-s63"},
+  {de: "die Sophienkathedrale", uk: "Софійський собор", r: "l7-s63"},
+  {de: "die Andreaskirche", uk: "Андріївська церква", r: "l7-s63"},
+  {de: "das Goldene Tor", uk: "Золоті ворота", r: "l7-s63", note: "німецькою — однина: Das Goldene Tor ist alt."},
+  {de: "die Schewtschenko-Universität", uk: "університет імені Шевченка", r: "l7-s63"},
+  {de: "der Dnipro", uk: "Дніпро", r: "l7-s63", note: "am Dnipro — на Дніпрі, біля Дніпра"},
+  {de: "besichtigen", uk: "оглядати (пам'ятку)", r: "l7-s63", note: "Wir besichtigen die Kathedrale."},
+  {de: "zuerst", uk: "спершу", r: "l7-s63"},
+  {de: "in erster Linie", uk: "насамперед", r: "l7-s63", note: "так у підручнику; простіше — zuerst"}
 ];
