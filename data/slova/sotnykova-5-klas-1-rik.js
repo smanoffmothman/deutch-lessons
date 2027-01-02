@@ -864,5 +864,19 @@
   {de: "der Dnipro", uk: "Дніпро", r: "l7-s63", note: "am Dnipro — на Дніпрі, біля Дніпра"},
   {de: "besichtigen", uk: "оглядати (пам'ятку)", r: "l7-s63", note: "Wir besichtigen die Kathedrale."},
   {de: "zuerst", uk: "спершу", r: "l7-s63"},
-  {de: "in erster Linie", uk: "насамперед", r: "l7-s63", note: "так у підручнику; простіше — zuerst"}
+  {de: "in erster Linie", uk: "насамперед", r: "l7-s63", note: "так у підручнику; простіше — zuerst"},
+  // ---- Lektion 7 · Stunde 64: Die Reise durch die Ukraine ----
+  {de: "die Reise, -n", uk: "подорож", r: "l7-s64", note: "eine Reise machen — подорожувати, їхати в подорож"},
+  {de: "reisen", uk: "подорожувати", r: "l7-s64", note: "du reist, er reist"},
+  {de: "können", uk: "могти, вміти", r: "l7-s64", note: "ich kann, du kannst, er kann, wir können, ihr könnt"},
+  {de: "man kann", uk: "можна", r: "l7-s64", note: "Man kann ins Museum gehen."},
+  {de: "die Großstadt, Großstädte", uk: "велике місто", r: "l7-s64"},
+  {de: "die Altstadt", uk: "старе місто, історичний центр", r: "l7-s64"},
+  {de: "die Burg, -en", uk: "замок, фортеця", r: "l7-s64"},
+  {de: "die Oper, -n", uk: "опера, оперний театр", r: "l7-s64", note: "in die Oper gehen"},
+  {de: "der Strand, Strände", uk: "пляж", r: "l7-s64", note: "am Strand — на пляжі"},
+  {de: "Wie lange?", uk: "Як довго? На скільки?", r: "l7-s64", note: "Wie lange bleiben wir? — Zwei Tage."},
+  {de: "Lwiw", uk: "Львів", r: "l7-s64"},
+  {de: "Odesa", uk: "Одеса", r: "l7-s64"},
+  {de: "Charkiw", uk: "Харків", r: "l7-s64"}
 ];
