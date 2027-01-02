@@ -834,5 +834,22 @@
   {de: "um … herum", uk: "навколо", r: "l7-s61", note: "um den Park herum — навколо парку"},
   {de: "um die Ecke", uk: "за рогом", r: "l7-s61"},
   {de: "bleiben", uk: "залишатися", r: "l7-s61", note: "Wir bleiben bis fünf Uhr."},
-  {de: "spazieren gehen", uk: "гуляти, прогулюватися", r: "l7-s61", note: "Opa geht durch den Wald spazieren."}
+  {de: "spazieren gehen", uk: "гуляти, прогулюватися", r: "l7-s61", note: "Opa geht durch den Wald spazieren."},
+  // ---- Lektion 7 · Stunde 62: Die Hauptstadt Deutschlands ----
+  {de: "die Sehenswürdigkeit, -en", uk: "визначне місце, пам'ятка", r: "l7-s62", note: "sehen + würdig — «варте, щоб побачити»"},
+  {de: "das Tor, -e", uk: "ворота, брама", r: "l7-s62"},
+  {de: "der Turm, Türme", uk: "вежа", r: "l7-s62"},
+  {de: "der Platz, Plätze", uk: "площа; місце", r: "l7-s62"},
+  {de: "das Parlament, -e", uk: "парламент", r: "l7-s62"},
+  {de: "die Kuppel, -n", uk: "купол", r: "l7-s62"},
+  {de: "der Tourist, -en", uk: "турист", r: "l7-s62"},
+  {de: "beliebt", uk: "улюблений, популярний", r: "l7-s62"},
+  {de: "stehen", uk: "стояти", r: "l7-s62", note: "Der Turm steht am Alexanderplatz."},
+  {de: "studieren", uk: "навчатися в університеті", r: "l7-s62"},
+  {de: "nicht weit", uk: "недалеко", r: "l7-s62"},
+  {de: "das Brandenburger Tor", uk: "Бранденбурзькі ворота", r: "l7-s62", note: "символ Берліна"},
+  {de: "der Reichstag", uk: "Райхстаг", r: "l7-s62", note: "будівля парламенту Німеччини"},
+  {de: "der Fernsehturm", uk: "телевежа", r: "l7-s62", note: "der Berliner Fernsehturm — 368 метрів"},
+  {de: "der Alexanderplatz", uk: "Александерплац", r: "l7-s62", note: "площа в центрі Берліна"},
+  {de: "der Tiergarten", uk: "Тірґартен", r: "l7-s62", note: "великий парк у центрі Берліна; поруч — зоопарк"}
 ];
